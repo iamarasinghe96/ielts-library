@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script>window.__APP_BUILD="20261218-001748";</script>
+<head><script>window.__APP_BUILD="20261218-102943";</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IELTS GT mock tests</title>
@@ -644,12 +644,14 @@ function record(t,used){
     const lab=k=>u.item?.options&&k?`${k} – ${u.item.options[k.charCodeAt(0)-65]??''}`:labelOf(g,k);
     const yours=u.kind==='multi'?(v||[]).map(k=>`${k} – ${g.options[k.charCodeAt(0)-65]||''}`).join('; '):u.kind==='text'?(v||''):lab(v);
     const key=u.kind==='multi'?u.key.map(k=>`${k} – ${g.options[k.charCodeAt(0)-65]||''}`).join('; '):u.kind==='text'?String(u.key).split('|').join(' / '):lab(u.key);
-    return{label:u.label,p:u.p,sc,max,yours,key,type:u.type}});
+    return{label:u.label,p:u.p,g:u.g,q:qCtx(u,g),sc,max,yours,key,type:u.type}});
   const raw=rows.reduce((a,r)=>a+r.sc,0),total=rows.reduce((a,r)=>a+r.max,0);
   const raw40=total===40?raw:Math.round(raw*40/total);const band=toBand(raw40,pk.module);
   const rec={hid:'h'+t.started,mid:t.mid,id:pk.id,title:pk.title,module:pk.module,at:Date.now(),raw,total,band,used};pushHist(rec);
   const byPart=pk.parts.map((pt,p)=>{const rs=rows.filter(r=>r.p===p);return{t:pt.title||'Part '+(p+1),a:rs.reduce((x,r)=>x+r.sc,0),b:rs.reduce((x,r)=>x+r.max,0)}});
-  return{pk,used,rows,raw,total,raw40,band,byPart,rec,sum:{module:pk.module,title:pk.title,raw,total,raw40,band,rows,byPart,used}};
+  const groups=Object.fromEntries(Object.entries(t.groups).map(([k,g])=>[k,{title:g.title||'',instr:plainQ(g.instructions),opts:g.type==='select'?g.options:null,img:!!g.image}]));
+  const passages=pk.module==='reading'?pk.parts.map((pt,i)=>({t:pt.title||'Part '+(i+1),x:plainPassage(pt.passage)})):null;
+  return{pk,used,rows,raw,total,raw40,band,byPart,rec,sum:{module:pk.module,title:pk.title,raw,total,raw40,band,rows,byPart,used,groups,passages}};
 }
 const mmss=u=>Math.floor(u/60)+' min '+(u%60)+' s';
 const bar=(t,a,b)=>`<div class="bar"><span>${esc(t)}</span><span class="tr"><i style="width:${b?Math.round(a/b*100):0}%"></i></span><b>${a}/${b}</b></div>`;
@@ -659,7 +661,41 @@ function lrDetail(d){
    <div class="sec"><h2>By question type</h2><div class="bars">${Object.entries(types).map(([k,x])=>bar(k,x.a,x.b)).join('')}</div></div>
    <div class="sec"><h2>Every answer</h2><div class="scroll"><table class="qt stack"><thead><tr><th>Q</th><th>Your answer</th><th>Correct answer</th><th>Mark</th></tr></thead><tbody>${d.rows.map(r=>`<tr><td><b>${r.label}</b></td><td>${esc(r.yours)||'<i>blank</i>'}</td><td>${esc(r.key)}</td><td class="${r.sc===r.max?'ok':'no'}">${r.sc===r.max?'✓':r.sc?r.sc+'/'+r.max:'✗'}</td></tr>`).join('')}</tbody></table></div></div>`;
 }
-const lrCopy=d=>`My IELTS ${d.module} practice result: ${d.raw}/${d.total} (estimated band ${bandStr(d.band)}). Here are the questions I got wrong — explain each correct answer directly and tell me which skill I should practise.\n\n`+d.rows.filter(r=>r.sc<r.max).map(r=>`Q${r.label} [${TYPEN[r.type]||r.type}] my answer: ${r.yours||'(blank)'} | correct: ${r.key}`).join('\n');
+const plainQ=x=>String(x||'').replace(/\*\*/g,'').replace(/!\[[^\]]*\]\([^)]*\)/g,'[picture]').replace(/\{\{(\d+)\}\}/g,(_,k)=>'('+k+') ______').replace(/\u00a0/g,' ').replace(/^\s*\|\s*|\s*\|\s*$/gm,'').replace(/\s*\|\s*/g,' | ').replace(/[ \t]+/g,' ').trim();
+const plainPassage=x=>String(x||'').replace(/!\[[^\]]*\]\([^)]*\)/g,'[picture]').replace(/\*\*/g,'').replace(/^\[([A-Z])\]\s*/gm,'$1  ').replace(/\u00a0/g,' ').trim();
+function qCtx(u,g){if(!g)return'';const L=i=>String.fromCharCode(65+i);
+  if(u.item&&u.item.q)return plainQ(u.item.q)+(u.item.options?' — options: '+u.item.options.map((o,i)=>L(i)+' '+o).join('; '):'');
+  if(g.type==='multi')return plainQ(g.q)+' — options: '+(g.options||[]).map((o,i)=>L(i)+' '+o).join('; ');
+  if(g.body){const n=u.nums[0];const ln=String(g.body).split('\n').find(l=>l.includes('{{'+n+'}}'))||'';
+    const t=plainQ(ln.replace('{{'+n+'}}','@@')).replace(/^\(?\d+\)?[.)]?\s+/,'').replace('@@','______').trim();return /^_+$/.test(t)?'':t}
+  return''}
+const lrCopy=d=>{
+  const mod=d.module==='listening'?'Listening':'General Training Reading';
+  const table=(d.module==='listening'?LBAND:RBAND_GT).filter(([,b])=>b>=4).map(([m,b],i,a)=>{const hi=i?a[i-1][0]-1:40;return `${hi===m?m:m+'–'+hi} = ${bandStr(b)}`}).join(', ');
+  const gs=d.groups||{};const byG={},order=[];d.rows.forEach(r=>{const k=r.g??'-';if(!byG[k]){byG[k]=[];order.push(k)}byG[k].push(r)});
+  const qs=order.map(k=>{const g=gs[k]||{};
+    return `${g.title||'Questions'}${g.instr?'\nInstructions: '+g.instr:''}${g.opts?'\nOptions: '+g.opts.join('; '):''}${g.img?'\n(This group uses a picture, which is not included.)':''}\n`+
+      byG[k].map(r=>`Q${r.label}${r.q?': '+r.q:''}\n   my answer: ${r.yours||'(blank)'} | key: ${r.key} | ${r.sc===r.max?'correct':r.sc?r.sc+'/'+r.max:'WRONG'}`).join('\n')}).join('\n\n');
+  return `You are an experienced IELTS examiner and coach. Below is my result from a practice IELTS ${mod} test (${d.title}), marked automatically by my practice app against the answer key. I am aiming for band 8 or higher. Answer in this chat.
+
+DO THIS, IN ORDER
+1. Score and band: confirm my raw score and the band using the standard ${mod} conversion (out of 40): ${table}. ${d.total!==40?`This test has ${d.total} questions, so the app scaled my score to about ${d.raw40}/40. `:''}Tell me how many more correct answers I need for the next half band and for band 8.
+2. Marking check: for every answer marked WRONG, check it against official IELTS marking rules — the word limit in the instructions (e.g. ONE WORD ONLY), spelling must be correct, singular/plural must match the key, numbers may be digits or words, capitals don't matter, optional words are shown in brackets in the key. If one of my answers should have been accepted, say so clearly; if a "correct" one breaks the word limit, say that too.
+3. Every mistake, one short line each: Q number — correct answer — why I lost the mark (word limit / spelling / plural / wrong detail / distractor / misread the question / blank) — a tip for that question type.${d.module==='reading'?' Quote the sentence in the text that gives the answer.':' You cannot hear the recording: explain from the question and the key what was being tested (a number, a spelling, a distractor or correction, a paraphrase) and do not invent what the speakers said.'}
+4. Patterns: group my mistakes by error type and by question type, and say which one costs me most marks.
+5. Plan: the three changes that would raise my band fastest, each with a concrete drill.
+Keep it direct: give the correct answers straight away.
+
+MY RESULT
+${d.raw} of ${d.total} correct · estimated band ${bandStr(d.band)} · time used ${mmss(d.used||0)}
+By part: ${(d.byPart||[]).map(x=>`${x.t} ${x.a}/${x.b}`).join(' · ')}
+
+QUESTIONS, MY ANSWERS AND THE KEY
+${qs}${d.passages?`
+
+THE READING TEXTS
+${d.passages.map(x=>`=== ${x.t} ===\n${x.x}`).join('\n\n')}`:''}`;
+};
 const bandNote=d=>`${d.module==='listening'?'Listening':'General Training reading'} band from the commonly published conversion table${d.total!==40?`, after scaling your score to 40 (≈${d.raw40}/40) because this test has ${d.total} questions`:''}. Treat it as an estimate: the official table shifts slightly between test versions.`;
 function wDetail(ws){return ws.map((w,p)=>`<div class="sec"><h2>${esc(w.pt.title||'Task '+(p+1))}: ${w.n} words ${w.n<w.min?`<span style="color:var(--bad)">— under ${w.min}, this is penalised</span>`:''}</h2><div class="wbox">${esc(w.tx)||'<i>No answer</i>'}</div></div>`).join('')}
 function showResults(d){
@@ -674,8 +710,8 @@ function showResults(d){
     return;
   }
   R.innerHTML=`<div class="top"><b>${esc(pk.title)}${d.rec.mid?' · '+esc(d.rec.mid):''}</b><button class="btn s" data-home>Back</button></div>
-   <div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">${d.raw} of ${d.total} correct.</h1><p class="note">${bandNote(d.sum)}</p><p class="note">Time used: ${mmss(d.used)}.</p><div class="acts" style="justify-content:flex-start;margin-top:12px"><button class="btn" id="cp-r">Copy results for a chat review</button></div></div><div class="b"><small>Estimated band</small><div class="big">${bandStr(d.band)}</div><small>${pk.module==='listening'?'Listening':'Reading (GT)'}</small></div></div>${lrDetail(d.sum)}`;
-  $('#cp-r').onclick=()=>copy(lrCopy(d.sum));
+   <div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">${d.raw} of ${d.total} correct.</h1><p class="note">${bandNote(d.sum)}</p><p class="note">Time used: ${mmss(d.used)}.</p><div class="acts" style="justify-content:flex-start;margin-top:12px"><button class="btn p" id="cp-r">Copy prompt for a full breakdown</button></div></div><div class="b"><small>Estimated band</small><div class="big">${bandStr(d.band)}</div><small>${pk.module==='listening'?'Listening':'Reading (GT)'}</small></div></div>${lrDetail(d.sum)}`;
+  $('#cp-r').onclick=()=>copy(lrCopy(d.sum),'Prompt copied — paste it into a new Claude chat');
 }
 
 /* ---------- marking results returned by Claude as a JSON file ---------- */
@@ -716,12 +752,13 @@ function between(){
    <div style="overflow:auto;display:grid;place-items:center;padding:24px"><div style="max-width:620px"><h2 style="font:700 26px Arial;margin:0 0 12px">${MODN[nx.module]}</h2>
    <p>Time allowed: <b>${mins} minutes</b>. ${nx.module==='reading'?`There are ${nx.parts.length} parts. Read the texts and answer all the questions.`:'There are two tasks. Task 2 carries more weight than Task 1. Write your answers in the boxes provided.'}</p>
    <p>The clock starts when you select Start. In the real test this screen moves on almost at once, so start promptly.</p>
-   <div class="mbtns" style="justify-content:flex-start"><button class="pri" id="mk-next">Start ${MODN[nx.module].toLowerCase()}</button><button id="mk-see">See ${MODN[MOCK.queue[MOCK.i-1].module].toLowerCase()} results</button><button id="mk-end">End the mock here</button></div>
+   <div class="mbtns" style="justify-content:flex-start"><button class="pri" id="mk-next">Start ${MODN[nx.module].toLowerCase()}</button><button id="mk-see">See ${MODN[MOCK.queue[MOCK.i-1].module].toLowerCase()} results</button>${MOCK.out[MOCK.out.length-1]?.rows?'<button id="mk-cpy0">Copy prompt for a full breakdown</button>':''}<button id="mk-end">End the mock here</button></div>
    <p style="font-size:14px;margin-top:22px">Mock exam: ${MOCK.queue.map((q,i)=>`${i<MOCK.i?'✓ ':''}${MODN[q.module]}`).join(' → ')}</p></div></div><div></div>`;
   $('#mk-next').onclick=()=>startExam(JSON.parse(JSON.stringify(nx)),null);
+  const c0=$('#mk-cpy0');if(c0)c0.onclick=()=>copy(lrCopy(MOCK.out[MOCK.out.length-1]),'Prompt copied — paste it into a new Claude chat');
   $('#mk-see').onclick=()=>{const d=MOCK.out[MOCK.out.length-1];const o=document.createElement('div');o.className='ov';o.id='ovx';
-    o.innerHTML=`<div class="ovh"><span></span><h2>${MODN[d.module]} results</h2><button class="x" data-ovx aria-label="Close">✕</button></div><div class="res" style="max-width:1000px">${d.rows?`<h2 style="font:700 28px Arial;margin:6px 0">${d.raw} of ${d.total} correct · band ${bandStr(d.band)}</h2><p style="font-size:14px">${esc(bandNote(d))}</p><div class="mbtns" style="justify-content:flex-start"><button id="mk-cpy">Copy mistakes for a chat review</button><button class="pri" data-ovx>Back to the mock</button></div>${lrDetail(d)}`:`<p>Writing is marked by Claude: use “Copy questions + answers + marking guide” in the ☰ menu during Writing, or on the results page.</p><div class="mbtns"><button class="pri" data-ovx>Back</button></div>`}</div>`;
-    o.onclick=e=>{if(e.target.closest('[data-ovx]'))o.remove();if(e.target.closest('#mk-cpy'))copy(lrCopy(d))};$('#exam').append(o)};
+    o.innerHTML=`<div class="ovh"><span></span><h2>${MODN[d.module]} results</h2><button class="x" data-ovx aria-label="Close">✕</button></div><div class="res" style="max-width:1000px">${d.rows?`<h2 style="font:700 28px Arial;margin:6px 0">${d.raw} of ${d.total} correct · band ${bandStr(d.band)}</h2><p style="font-size:14px">${esc(bandNote(d))}</p><div class="mbtns" style="justify-content:flex-start"><button id="mk-cpy">Copy prompt for a full breakdown</button><button class="pri" data-ovx>Back to the mock</button></div>${lrDetail(d)}`:`<p>Writing is marked by Claude: use “Copy questions + answers + marking guide” in the ☰ menu during Writing, or on the results page.</p><div class="mbtns"><button class="pri" data-ovx>Back</button></div>`}</div>`;
+    o.onclick=e=>{if(e.target.closest('[data-ovx]'))o.remove();if(e.target.closest('#mk-cpy'))copy(lrCopy(d),'Prompt copied — paste it into a new Claude chat')};$('#exam').append(o)};
   $('#mk-end').onclick=()=>confirmBox('End the mock here?','The parts you have finished are kept and marked; the rest are skipped. You can still sit those tests on their own later.',()=>{$('#exam').hidden=true;$('#exam').innerHTML='';document.body.style.overflow='';finishMock()},'End and see results');
 }
 function overallBand(arr){const v=arr.filter(x=>x!=null&&x!=='').map(Number).filter(x=>!isNaN(x));if(v.length<4)return null;const m=v.reduce((a,b)=>a+b,0)/4;const f=m-Math.floor(m);return Math.floor(m)+(f<.25?0:f<.75?.5:1)}
