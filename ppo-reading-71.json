@@ -1,0 +1,213 @@
+{
+ "id": "ppo-reading-71",
+ "module": "reading",
+ "title": "GT Reading Test 71",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-71/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–13.",
+   "passage": "Youth Adventure Package\n\nTravel Insurance.\n\nDon’t let anything spoil your fun! Your vacation is all about exploring, adventure and fun. You want to see new places and try new things.\n\nThe Youth Adventure Package is an affordable just in case’ backup plan, so you aren’t hit with unexpected medical costs while on the adventure of a lifetime. You’ll be a long way from home. If you have an unexpected illness or, accidental injury, well be there to help and ensure you get the care you need.\n\nOur emergency travel assistance services are available from anywhere in the world at anytime of the day or night.\n\n[A] Even for young healthy travellers, sickness or accidental injury can happen at any time. Charges for hospital stays can be thousands of dollars per day not including doctors’ fees and diagnostic services. This easily adds up to a devastating financial loss. You are on the adventure of a lifetime and don’t want to be burdened with a medical bill or to pay for lost or stolen luggage.\n\n[B] Travel insurance is intended to cover sudden, unexpected and unforeseeable circumstances. Your plan is comprised of 4 different coverages. For more information, please read the Benefits under each\n\n[C] The Youth Adventure Package does not cover everything. This insurance has some exclusions. You should read and understand them before you travel. Prior-existing medical conditions may be excluded. Any medical condition you are aware of prior to the effective date of coverage, whether diagnosed or not, may not be covered. Sickness or accidental injury that occurs as a result of the use of alcohol or illegal drugs is not covered.\n\n[D] We are dedicated to protecting your privacy. Your medical history will be collected when required and will only be used or disclosed for the purpose of adjudicating the claim.\n\n[E] Yes you can. Just call your agent no sooner than 7 days prior to the expiry of your policy. You can purchase an extension if you are in good health and have not filed any claims on the policy.\n\n[F] You are covered for any country outside of the USA. However, transit for 5 days only is allowed through the USA.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Which accommodation would you choose for each of the requirements below? Choose the correct letter (A-E) from the list below.",
+     "type": "select",
+     "body": "- **A**  Oceanrest Motel at Sea Bay $205 per person( twin share )\n- **B**  The Fery hotel in cliftion for $211 per person (twin share)\n- **C**  Seabreeze hotel at Seal Bay for $252 per person (including full breakfast)\n- **D**  Island Escape Lodge at Frech River for $314 per person ( twin share ), water view, includes continental breakfast.\n- **E**  Sanctwary Beach self-contained cables for $273.50 per person (twin share) also includes chocolate, wine, 4WD tour of nature reserve and $10 meat\n\n1  You want accommodation close to the ferry boat terminal {{1}}\n\n2  You are looking for the least expensive place to stay {{2}}\n\n3  You have heard that the best spots are on the south coast {{3}}\n\n4  You want to be sure to have a good view from your room {{4}}\n\n5  You like the idea of a big breakfast {{5}}",
+     "options": [
+      "A  Oceanrest Motel at Sea Bay $205 per person( twin share )",
+      "B  The Fery hotel in cliftion for $211 per person (twin share)",
+      "C  Seabreeze hotel at Seal Bay for $252 per person (including full breakfast)",
+      "D  Island Escape Lodge at Frech River for $314 per person ( twin share ), water view, includes continental breakfast.",
+      "E  Sanctwary Beach self-contained cables for $273.50 per person (twin share) also includes chocolate, wine, 4WD tour of nature reserve and $10 meat"
+     ],
+     "answers": {
+      "1": "B",
+      "2": "A",
+      "3": "E",
+      "4": "D",
+      "5": "C"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Look at the travel insurance notice on the following page. Choose the most suitable heading for each of the Frequently Asked Questions (B-F) from the list (i-x) below List of headings",
+     "type": "select",
+     "body": "- **i**  Do i have to reveal my medical history?\n- **ii**  Does the plan cover lost luggage?\n- **iii**  If i want to stay longer can i extend my policy?\n- **iv**  Can i travel anywhere in the world?\n- **v**  what is not covered?\n- **vi**  what if I have an emergency or claim?\n- **vii**  How much will it cost?\n- **viii**  Why do i need travel insurance EXAMPLE\n- **ix**  Can i buy insurance after i have begun my travels?\n- **x**  In what situations am i covered when travelling?\n\n6  Part B {{6}}\n\n7  Part C {{7}}\n\n8  Part D {{8}}\n\n9  Part E {{9}}\n\n10  Part F {{10}}",
+     "options": [
+      "i  Do i have to reveal my medical history?",
+      "ii  Does the plan cover lost luggage?",
+      "iii  If i want to stay longer can i extend my policy?",
+      "iv  Can i travel anywhere in the world?",
+      "v  what is not covered?",
+      "vi  what if I have an emergency or claim?",
+      "vii  How much will it cost?",
+      "viii  Why do i need travel insurance EXAMPLE",
+      "ix  Can i buy insurance after i have begun my travels?",
+      "x  In what situations am i covered when travelling?"
+     ],
+     "answers": {
+      "6": "J",
+      "7": "E",
+      "8": "A",
+      "9": "C",
+      "10": "D"
+     }
+    },
+    {
+     "title": "Questions 11–13",
+     "instructions": "Look at the travel insurance notice on the following page. Using **NO MORE THAN THREE WORDS** from the passage answer each of these questions.",
+     "type": "gap",
+     "body": "11  What item is covered in addition to health and medical expenses? {{11}}\n\n12  Accidental injury not covered if a person use {{12}}\n\n13  What is special about the coverage for the United States? {{13}}",
+     "answers": {
+      "11": "lost|stolen luggage",
+      "12": "alcohol, illegal drugs",
+      "13": "transit (only)|5 days transit|five days transit"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 14–27.",
+   "passage": "DIVING: TAKE THE PLUNGE\n\nHave you always wanted to learn to dive?\n\nGetting a Diving Certificate will be one of the most exciting experiences of your life as you learn how to explore a new world underwater!\n\nHere’s the 10-step path to becoming a certified diver:\n\nSTEP 1: Decide you really want to do it.\n\nSTEP 2: Find a dive store and dive instructor you like.\n\nSTEP 3: Discuss how you will complete your open-water certification: meeting weekly for classroom and pool sessions, weekend classes, home study, class trip for your open-water dives, and more.\n\nSTEP 4: With your instructor, decide on a plan that best fits your schedule.\n\nSTEP 5: Put on a mask, a snorkel and a pair of fins. These are the basic items of personal equipment that need to be fitted to you by a dive store professional.\n\nFor reasons of safety and comfort, we recommend that you buy dive equipment only at a dive store.\n\nSTEP 6: Be enthusiastic. An important part of your training involves going back to the classroom and learning about the dive environment, physics and safety practices.\n\nSTEP 7: Get wet! Your first dives will take place in a swimming pool. Be prepared for your first breath on a regulator (breathing apparatus) under water!\n\nSTEP 8: Go diving Your open-water training dives provide the opportunity to practise the skills you learned in your classroom and pool work!\n\nSTEP 9: Use your ‘C-card’ now that you’re a certified diver! Only card-carrying divers can buy scuba life-support equipment. We also encourage you to begin right now selecting your personal equipment, especially a regulator, buoyancy compensator and dive computer. Having your own equipment will make you safer and more comfortable under water.\n\nSTEP 10: Go for more. Your certification is really just the beginning. You still need to serve a diving internship with your instructor and other experienced divers. Sign up for more training or dives under supervision as soon as you can\n\nFEAR NO MORE\n\n[A] It’s natural to be scared at first, but statistics show scuba diving is not particularly dangerous. It is estimated that there are 2.4 million divers and 17 million dives made in the U.S. per year. Divers Alert Network, the leading safety organisation for divers. reported only 85 fatalities in the past year. Most of us find that as our ability increases, our fears decrease. The risks in scuba diving, while real, can all be reduced significantly by what you do for your own safely. Here are some of the most common fears of new scuba divers.\n\n[B] It’s understandable if you mistrust your scuba regulator. But mechanical failure of your breathing equipment is highly unlikely. A regulator is simple, strong and designed so that if it does fail, it delivers more air than you need, not less. You will also have an extra breathing system, and so will your diving buddy. Keep an eye on your air gauges and time. If you are running out of air you will find that you have to suck harder to breathe. You will still have time to ascend slowly, even if you have to hold your breath. If you stay above 60 feet and stay out of caves and wrecks — good advice for all new divers — there is no reason to be afraid of running out of air under water.\n\n[C] “The bends’* is the decompression sickness most people associate with diving, but in fact it is almost preventable. Divers most often get the bends by going too deep and coming up too quickly. It is not a serious risk if you stay above 60 feet. A safety stop of three minutes at 15 feet is a wise precaution. Cases of the bends do occur rarely, but the sickness is normally treatable.\n\n[D] Most fish ignore you or swim away. They have very narrow diets and eat only what they are accustomed to; however, sometimes sharks have been known to make attacks on humans. Even here, there is evidence that the shark mistakes a human for his regular meal, a seal or sea-lion, and shark attacks are very rare. In the presence of sharks, remain calm. Don’t annoy sharks by poking at them. Almost all fish will leave you alone if you do the same to them.\n\n[E] Fear can sometimes overwhelm the intellect and leaves some people paralysed. The best prevention is training. You will be taught the correct response to danger. When you practise the response, it will be there when you need it. When you know just what to do, you’re much less likely to lose self-control. And experience — simply diving again and again — reduces the general anxiety level that is natural when diving is still new. When you realise you are not helpless, your fears are likely to disappear.\n\nThe section ‘Fear No More’ on the next page has 5 paragraphs (A-E). Choose the most suitable headings for paragraphs B to E from the list (i-ix) below.",
+   "groups": [
+    {
+     "title": "Questions 14–19",
+     "type": "gap",
+     "body": "Using NO MORE THAN THREE WORDS FROM THE PASSAGE answer the following questions.\n\n14  What THREE pieces of personal equipment do you need to buy before starting the course? {{14}}\n\n15  Why should you buy your equipment from a dive store? {{15}}\n\n16  Name ONE topic studied in the classroom. {{16}}\n\n17  What must you show before being allowed to buy scuba diving equipment? {{17}}\n\n18  What thing can make you feel more comfortable and safer by possessing it? {{18}}\n\n19  What thing do you need to do with instructor and other experienced divers after being certified? {{19}}",
+     "answers": {
+      "14": "mask, snorkel, fins",
+      "15": "(for)safety|(and) comfort",
+      "16": "safety practices|dive environment|physics",
+      "17": "C-card",
+      "18": "your own equipment",
+      "19": "(a) diving internship"
+     }
+    },
+    {
+     "title": "Questions 20–23",
+     "instructions": "List of Headings",
+     "type": "select",
+     "body": "- **i**  do not panic\n- **ii**  if you get lost\n- **iii**  do not be trapped\n- **iv**  I won’t be able to swim\n- **v**  if I get the bends\n- **vi**  I won’t be able to see\n- **vii**  don’t get eaten\n- **viii**  if you run out of air\n\n20  Paragraph B {{20}}\n\n21  Paragraph C {{21}}\n\n22  Paragraph D {{22}}\n\n23  Paragraph E {{23}}",
+     "options": [
+      "i  do not panic",
+      "ii  if you get lost",
+      "iii  do not be trapped",
+      "iv  I won’t be able to swim",
+      "v  if I get the bends",
+      "vi  I won’t be able to see",
+      "vii  don’t get eaten",
+      "viii  if you run out of air"
+     ],
+     "answers": {
+      "20": "H",
+      "21": "E",
+      "22": "G",
+      "23": "A"
+     }
+    },
+    {
+     "title": "Questions 24–27",
+     "instructions": "Complete the notes below using **NO MORE THAN THREE WORDS** from the passage for each answer.",
+     "type": "gap",
+     "body": "Dive with a buddy.\n\nCheck your gauges so you don’t run out of air.\n\nDive no deeper than {{24}} until you feel comfortable.\n\nDon’t as mind {{25}} make a 3-minute safety stop at 15 feet.\n\nIf you see a shark {{26}} avoid splashing, kicking or poking at fish.\n\nVisualise emergencies and {{27}}- your responses. Experience gives you confidence.",
+     "answers": {
+      "24": "60 feet",
+      "25": "too quickly",
+      "26": "remain calm",
+      "27": "practice"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "SLOW FOOD\n\n[A] Slow Food is an international grass roots movement dedicated to preserving the cultural heritage of good food. It started as a humorous protest against the spread of 7 fast food around the world and has developed into a major advocate for the world’s unique food products. The movement’s logo is a snail. Since being founded in 1986 the Slow Food snail has crept from its home in Italy to 45 other countries around the world and now boasts over 650,000 members. The movement challenges the loss of flavour resulting from the industrialisation of food and agriculture. Its approach is ‘eco-gastronomic’. Slow Food is committed to compiling and distributing information about local foods, drink and culture. Its purpose is to preserve endangered foods, encourage bio-diversity, and support small-scale producers of ethnic and local products around the world.\n\n[B] Modern agri-business has given the world cheap food with little taste, produced at a high cost to the environment. Slow Food has been instrumental in developing initiatives to revive products that take time and craftsmanship to create and which are threatened by global corporate practices. Protecting traditional local products also means safeguarding the people and ecosystems involved in their manufacture. It also provides incentives for the pursuit of production methods which are healthier for taste, the environment and the agricultural economy.\n\n[C] Statistics on the loss of biodiversity in our food chain are alarming. In less than a century over 300,000 plant species have disappeared — one plant species disappears every six hours. Today less than 30 varieties of plant feed 95% of the world’s population. In Europe, half the breeds of domestic livestock became extinct during the course of the twentieth century. The crisis over mad cow disease and the ongoing debate over genetically modified food have given Slow Food, with its emphasis on organic methods, unexpected political influence.\n\n[D] In the space of a few years, Slow Food has become a major lobbying force in the European Union on agriculture and trade policy. Agri-business practices that have become dominant worldwide are geared to production in quantity. This is a carryover from agricultural policies set in the 1950s in Europe, when hunger from the war was still a vivid memory. At that time, when the goal was self sufficiency, farmers received subsidies according to the amounts they produced. There was and still is no reward for quality. Two generations ago, the average European family spent about one half of its income on food. Today it spends about 15 per cent. Surveys conducted by Slow Food show that a large majority of Italians would be willing to pay up to 20 per cent more for food in order to guarantee its quality, especially given recent food scares and scandals.\n\n[E] As national boundaries disappear in Europe and become more open around the world, food has emerged as an important source of identity. Slow Food’s position on globalisation is that it has the potential to help as well as harm the small food producer. On the one hand, globalisation has allowed multinational corporations to extend their reach to virtually every comer of the world. However, rather than being afraid of the fast food giants, Slow Food is attempting to offer an alternative choice of “virtuous globalisation” by choosing to focus on quality and helping the small, local producer to access the global market.\n\n[F] The Slow Food organisation had to find ways to ensure its own economic viability. An initial strategy to generate income through publishing led to a number of food guides that were quickly successful Some of the most popular of these feature restaurants serving authentic, local foods at local prices. Numerous and varied initiatives have sprung up since. The popular quarterly magazine, ‘SLOW’, features articles about food culture around the world. Italy’s largest food show, the ‘Salon de Gusto’, sponsored by the Slow Food movement, provides an international market to hundreds of small producers whose goods, until recently, rarely left their village or region. Now there is even ‘slow travel’. A growing number of tour operators in Italy, France, Australia and India subscribe to the movement, promoting “cultural and educational journeys using food and the people that produce it as the learning medium.” ‘Slow cities’ are entire communities dedicated to improving the quality of life for their citizens through environmentally sound, culturally-aware, eco-gastronomic policies and activities.\n\n[G] Another significant initiative of Slow Food is the Ark of Taste, a database of endangered species of edible plants and domestic animals worldwide. Commissions have been set up in many countries to seek out and catalogue new products. So far, 800 products from 26 countries have been figuratively brought onboard the Ark in an attempt to save them. The Ark of Taste has become an international project and a resource for agricultural biodiversity around the world.\n\n[H] So, a movement that began as a humorous protest against fast food has, in its own organic way, evolved into a versatile and intelligent advocate for the protection of the environment. The best response to global forces challenging the ability to enjoy our food and our lives begins, according to the Slow Food movement, ‘at the table’. We are invited to slow down, appreciate the flavours of food and drink, and cultivate the art of living. Fast food isn’t likely to disappear, but Slow Food seems to be here to stay as well. Its message is getting through — encouraging a pleasure-loving environmentalism as an alternative to the highspeed pace of the fast-food world. From its humble beginnings, Slow Food now includes a global network of people capable of generating ideas, and programs to defend the right to a responsible form of pleasure, respectful of cultural diversity and available to all.",
+   "groups": [
+    {
+     "title": "Questions 28–31",
+     "instructions": "The passage “Slew Food’ has 8 paragraphs (A-H). In which paragraph can the information below be found?",
+     "type": "select",
+     "body": "28 a catalogue of domestic animal* at risk of disappearing\n\n29 statistics on the loss of variety in agricultural species\n\n30 initiatives to ensure the financial survival of the organisation\n\n31 information on the food budget of an average family\n\n28  {{28}}\n\n29  {{29}}\n\n30  {{30}}\n\n31  {{31}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "answers": {
+      "28": "G",
+      "29": "C",
+      "30": "F",
+      "31": "D"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Question 32",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      32
+     ],
+     "pick": 2,
+     "q": "Question 32",
+     "options": [
+      "old fashioned cooking methods",
+      "genetically modified foods",
+      "endangered species of edible plants",
+      "junk food culture",
+      "the enjoyment of good food and drink",
+      "high yield industrial fanning",
+      "rare local domestic animals",
+      "organic methods of production"
+     ],
+     "a": [
+      "B",
+      "F"
+     ]
+    },
+    {
+     "title": "Questions 33–38",
+     "instructions": "Choose **ONE** phrase from the list (A-H) that matches each of the expressions below. There are more phrases than expressions so you will not use all of them. The first one has been done for you as an example.",
+     "type": "select",
+     "body": "33  slow travel {{33}}\n\n34  Ark of Taste {{34}}\n\n35  virtuous globalisation {{35}}\n\n36  Salon de Gusto {{36}}\n\n37  agri-business {{37}}\n\n38  SLOW {{38}}\n\nList of Phrases\n\n- **A**  a resource for agricultural biodiversity\n- **B**  a showcase for Italian food products\n- **C**  a database of Slow Food members\n- **D**  helping local producers compete in the international market\n- **E**  published four times a year\n- **F**  operates in Europe, Asia and Australia\n- **G**  promotes protection of the environment and good eating\n- **H**  produces food using industrial methods",
+     "options": [
+      "A  a resource for agricultural biodiversity",
+      "B  a showcase for Italian food products",
+      "C  a database of Slow Food members",
+      "D  helping local producers compete in the international market",
+      "E  published four times a year",
+      "F  operates in Europe, Asia and Australia",
+      "G  promotes protection of the environment and good eating",
+      "H  produces food using industrial methods"
+     ],
+     "answers": {
+      "33": "F",
+      "34": "A",
+      "35": "D",
+      "36": "B",
+      "37": "H",
+      "38": "E"
+     }
+    },
+    {
+     "title": "Questions 39–40",
+     "instructions": "Answer the following questions using **NO MORE THAN THREE WORDS** from the passage.",
+     "type": "gap",
+     "body": "39  Following which crisis did the Slow Food movement become a political force? {{39}}\n\n40  This movement was started as a reaction against what? {{40}}",
+     "answers": {
+      "39": "mad cow disease",
+      "40": "fast food (giants)"
+     }
+    }
+   ]
+  }
+ ]
+}

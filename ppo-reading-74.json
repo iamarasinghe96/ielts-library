@@ -1,0 +1,279 @@
+{
+ "id": "ppo-reading-74",
+ "module": "reading",
+ "title": "GT Reading Test 74",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-74/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–13.",
+   "passage": "daily work record\n\nA1 Office Temps Pty Ltd\n\nTemporary Office Staff—no job too small\n\nLevel 4 356 Elizabeth Elswick\n\nTelephone 9390 5647 Facsimile 9390 7733\n\nDAILY WORK RECORD\n\nCompany details\n\nReporting to: Kate Shea. Office Removalist Pty Ltd, 21 West street, Box Hill\n\nEmployee details\n\nName (BLOCK CAPITALS PLEASE): AMANDA LEE\n\nWeek Ending: Sunday 14/1/2011\n\n| Day | Date | Start | Finish | (Less) Break | Total |\n| Monday | 8/1/2011 | 9:00 | 17:15 | :45 | 7:30 |\n| Tuesday | 9/1/2011 | 8:30 | 17:00 | :30 | 8:00 |\n| Wednesday | 10/1/2011 | 8:45 | 17:30 | :15 | 8:30 |\n| Thursday | 11/1/2011 | 9:15 | 17:45 | 1:00 | 7:30 |\n| Friday | 12/1/2011 | 9:00 | 17:00 | :30 | 7:30 |\n| Saturday | 13/1/2011 |  |  |  |  |\n| Sunday | 14/1/2011 |  |  |  |  |\n| Total | 39:00 |  |  |  |  |\n\nClient Signature:\n\nPlease sign and also print name (BLOCK CAPITALS PLEASE)\n\nI certify that the above hours, including any overtime, are a true and correct record of hours worked.\n\nAssignment details:\n\nContinuing\n\nA1 teamp signature\n\nI certify that the above hours, including any overtime, are a true and correct record of hours worked.\n\nINSTRUCTIONS\n\nComplete this Dally Work Record using the format hh:mm (nine-fifteen in the morning = 9:15 am). If you do not use this format your hours may not be entered properly and your pay may be delayed. Work to the nearest 15 minutes.\n\nSign the completed Daily Work Record as a correct record of your hours worked.\n\nWhen you have completed the Work Record, ask your supervisor to check and sign. Your pay will not be processed until this ss done.\n\nMake a copy of the Dally Work Record for your own records.\n\nFax the Work Record back to A1 Pty Ltd., on 9390 7733, by 10:00 am Monday.\n\nTO PROCESS YOUR PAY WE REQUIRE: Your bank details to be completed on the enclosed Banking Form\n\nDETAILS REQUIRED ARE: Bank Code (BSB), Account Number, Account Name. A completed Employment Declaration Form including your Tax Number, to ensure you are taxed correctly. Tax Certificates are sent out at the end of the financial year to your home address.\n\ngeneral information for students\n\nSTAMPS: These are sold at the Union Newsagency at both Broadway (Level 3A) and Markets (A Block) Campuses.\n\nSTREET DIRECTORY: A copy can be found at the Students’ Association Office, Level 3A, Broadway.\n\nLECTURE TIMETABLES: Lecture timetables can be obtained online, but if you have any timetable clashes, go to the Student Centre in your discipline or email the area Academic Advisor.\n\nSTUDENT ID CARDS: This card allows you to borrow library books and table tennis equipment, get discounts at local stores, borrow sports equipment, and get cinema concessions at the smaller movie houses. It also acts as proof of identity where required. You will be given a card when you enrol. A lost card can be replaced by the Student Information Office, Level 4, Broadway.\n\nTRAVEL CONCESSION CARDS: These get you half price on public transport and they are issued upon enrolment. If you lose it or you need a replacement, then contact Student Information on Level 4-\n\nMOVIE CONCESSION PASS: To get a discount on movie tickets at major cinemas you need a special card, available from the Union Office at Broadway.\n\nLIBRARY BOOK RETURN: In front of the Security Office at the Broadway Campus there is a library book return box. Overdue books, however, cannot be left there and must be returned directly to the library.\n\nTRAVEL: The International Student Identity Card gets you discounts at museums, theatres, cinemas and retail outlets all over the world. It costs $8 (plus you need a passport-sized colour photograph of yourself) and is only available to full-time students. It is available at the Students’ Association Office, Level 3A, Broadway.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Answer the following questions. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.",
+     "type": "gap",
+     "body": "1  Who is Amanda Lee? {{1}}\n\n2  Which day is the longest working day? {{2}}\n\n3  At what stage is the assignment? {{3}}\n\n4  What format must be used to record the hours worked? {{4}}\n\n5  Who must verify and sign the work record before payment is processed? {{5}}\n\n6  On which number must the work record be sent? {{6}}\n\n7  What must be written on the Employment Declaration form? {{7}}",
+     "answers": {
+      "1": "Employee",
+      "2": "Wednesday",
+      "3": "Continuing",
+      "4": "hh:mm",
+      "5": "Supervisor",
+      "6": "93907733",
+      "7": "Tax number"
+     }
+    },
+    {
+     "title": "Questions 8–13",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 8,
+       "q": "Students who are having problems with their timetable",
+       "options": [
+        "should first talk to their lecturer at the Student Centre",
+        "can send an email to the Academic Advisor",
+        "should email a Student Advisor."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 9,
+       "q": "Lost student identification cards are reissued",
+       "options": [
+        "on proof of identity.",
+        "at the Students’ Association Office.",
+        "at the Office on Level 4, Broadway."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 10,
+       "q": "The concession card allows students",
+       "options": [
+        "to get discounted bus tickets.",
+        "to travel half price when using public transit.",
+        "to get half price cinema tickets."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 11,
+       "q": "Students can see a movie at a discounted rate",
+       "options": [
+        "at the bigger cinemas on a concession pass",
+        "using a special card from the University",
+        "if there are any available at the Union Office."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "Overdue library books must be returned",
+       "options": [
+        "at the Security Office",
+        "in the library return box",
+        "only to the library."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 13,
+       "q": "The International Student ID card",
+       "options": [
+        "gives students discount prices at shops",
+        "is available to part-time students for an $8 fee",
+        "can be used for discounted international travel."
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 14–27.",
+   "passage": "Read the following passage and answer Questions 14-22.\n\nuniversity of houston information for students\n\nSTUDENT INFORMATION Campus Activities\n\nLanguage and Culture Centre (LCC) students can enjoy many sports at the university. There are tennis and handball courts, gymnasiums, and indoor and outdoor swimming pools. At the University Centre (UC), you can play pool or table tennis. LCC student teams compete in university intramural sports. The LCC has one of the best soccer teams on campus! Please sign up and play. You can also see films and plays, attend lectures, and go to concerts on campus. There are many international clubs where you can meet other students from your home country.\n\nEmergencies\n\nWeather Emergency\n\nIf the University of Houston closes because of bad weather conditions, the LCC will also close. In the event of an emergency, all LCC students are advised to listen to major radio or television stations for announcements regarding cancellation of classes or the closing of the campus.\n\nWithdrawing from the LCC\n\nYou may withdraw from the LCC if you have a medical emergency, a family emergency, or if you wish to return to your home country. If you withdraw for one of these reasons, you may receive a partial refund of your tuition. The LCC cannot refund your application fee, contract fee, insurance fee, or late registration fee. A tuition refund must be approved by the director and will be given according to the following schedule:\n\nTime of Withdrawal\n\nRegistration week\n\nFirst week of classes\n\nSecond week of classes\n\nThird week and after\n\nAmount of Refund\n\n90%\n\n75%\n\n50%\n\nNo refund\n\nHealth Care\n\nIf you are ill, you can see a doctor at the University Health Centre (UHC). Medicines are available through the pharmacy. You may use the Health Centre as often as you need to. The UHC is located behind the Student Service Centre. For some health problems, you may need to see an outside doctor. The UHC can help you find one. There are many clinics in Houston for minor emergencies. Some of them are open 24 hours a day. For major emergencies there are good hospitals in Houston. All LCC students must have health insurance. You must buy health insurance through the LCC unless you have proof of another health insurance plan or financial responsibility for at least $50,000.\n\nLCC POLICIES\n\nAttendance and Academic Progress\n\nThe best way to learn English is to come to class regularly and to do your homework. If you miss several days of classes, for any reason, you cannot keep up with the other students. The Language and Culture Centre is a serious academic program in intensive English and wants all of its students to succeed. Therefore, students are expected to attend all classes regularly, do all classroom assignments, meet all class requirements, and make academic progress. Students who do not meet these standards may be placed on academic probation. Students placed on academic probation will meet with their teacher(s) and with either or both the Associate Director and International Student Advisor. Students will be informed in writing of the terms and length of their probation.\n\nStudents who have 30 hours of absences are in danger of being placed on academic probation. Students failing to meet the terms of their probation will be terminated from the LCC for the remainder of the semester. This will also likely result in loss of student status with the US Immigration and Naturalisation Service.\n\nStudents who have 50 hours of absences will not receive a Certificate of Successful Completion and will be terminated from the program. If a student is absent for 10 consecutive days with no explanation, the student will be terminated automatically from the program.\n\nsjh maintenance policy\n\nThe purpose of this policy is to outline the duties and responsibilities of janitorial staff in the maintenance of workplace amenities, facilities and grounds in order to meet the health, safety, welfare and hygiene needs of staff and students at and visitors to SJH Secondary School.\n\nGeneral Cleanliness\n\nClassrooms are to be kept clean and tidy at all times. On each school day after school hours, floors are swept and mopped, or vacuumed if carpeted. In the event of any spills, floor surfaces are never left wet to prevent injuries due to slipping. Furniture is dusted and polished, but equipment, such as computer screens and overhead projectors, is wiped with appropriate agents to prevent damage. Keyboards, telephones and desk tops are wiped down with special solutions to keep these surface areas sanitised.\n\nBathrooms are serviced and cleaned mid-morning, mid-day and early afternoon, and supplies restocked as necessary. Disinfectants are used on floors and toilets as well as wastebaskets. Dispensers are refilled with toilet paper, liquid soap and paper towels.\n\nGeneral repairs\n\nJanitors take care of minor repairs in the school. These include fixing school and office furniture, repairing clogged drains and toilets, replacing tight bulbs and tubes; and troubleshooting. It is the responsibility of the caretaker to ensure classroom equipment, such as ceiling mounted projectors, is in good working order. Managers are to be notified in a timely manner of any major repairs that need to be undertaken.\n\nSchool Grounds\n\nCaretakers are responsible for the upkeep of the school grounds. This includes cutting the grass, trimming the shrubs and looking after the garden beds as well as removing snow from the walkways and parking areas in winter. Gutters and drains are cleaned of debris regularly. Tree branches that obstruct or create hazardous situations take priority. Playground equipment is checked on a regular basis to make sure it is safe to use.\n\nWaste Materials\n\nAppropriately identified waste containers need to be available at locations where particular waste is generated. Two paper recycling bins and a secure waste bin service the high traffic area in the photocopying room. Removal of the former waste is carried out as necessary. Confidential waste Is collected by Poison Security on notification, usually weekly. Four bins are also strategically placed on school grounds – two for general waste and the other two for recyclable materials, namely cans and bottles, and paper. These are checked on a daily basis and emptied accordingly.",
+   "groups": [
+    {
+     "title": "Questions 14–17",
+     "instructions": "Complete the following sentences. Choose **NO MORE THAN ONE WORDS** from the text for each answer. Write your answers in boxes 14-17 on your answer sheet.",
+     "type": "gap",
+     "body": "LCC’s in-house sporting teams are competitive but none excel like the {{14}} team.\n\nThree-quarters of a student’s tuition fee can be refunded on compassionate grounds in the {{15}} teaching week.\n\nHealth emergencies of a {{16}} nature are referred to a clinic.\n\nAll students are responsible for their own {{17}} for the duration of their studies at LCC.",
+     "answers": {
+      "14": "Soccer",
+      "15": "First",
+      "16": "Minor",
+      "17": "Attendance"
+     }
+    },
+    {
+     "title": "Questions 18–22",
+     "instructions": "Complete the following flow charts. Choose the appropriate consequence from the list in the box below for each action. You may use any consequence more than once.",
+     "type": "select",
+     "body": "CONSEQUENCES\n\nStudent frequently fails to complete homework:\n\n- {{18}}\n- {{19}}\n\nStudent does not respond to written notification of probation:\n\n- {{20}}\n- {{21}}\n\nStudent is absent for 50 hours:\n\n- {{22}}\n\n- **A**  expelled from the program\n- **B**  may lose student status with US Immigration and Naturalisation Service\n- **C**  receives advice and counselling\n- **D**  may be put on academic probation",
+     "options": [
+      "A  expelled from the program",
+      "B  may lose student status with US Immigration and Naturalisation Service",
+      "C  receives advice and counselling",
+      "D  may be put on academic probation"
+     ],
+     "answers": {
+      "18": "D",
+      "19": "C",
+      "20": "A",
+      "21": "B",
+      "22": "A"
+     }
+    },
+    {
+     "title": "Questions 23–27",
+     "instructions": "Do the following statements agree with the information in the text? **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** If there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 23,
+       "q": "Care must be taken in terms of the type of cleaning product used on classroom equipment.",
+       "a": "TRUE"
+      },
+      {
+       "n": 24,
+       "q": "Dispensing receptacles in washrooms are topped up as necessary.",
+       "a": "TRUE"
+      },
+      {
+       "n": 25,
+       "q": "Janitorial staff are required to diagnose and fix minor problems.",
+       "a": "TRUE"
+      },
+      {
+       "n": 26,
+       "q": "Outdoor play areas are not used in winter.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 27,
+       "q": "Recycling bins are emptied on a weekly basis.",
+       "a": "FALSE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "international business institute buddy peer support scheme\n\nThink back to your first days and weeks in a new country. Were there times when you had questions that you wished you could ask a friend, or when you wanted to have a chat about how you were feeling? To help new students, the International Business Institute (IBI) plans to set up a Buddy Peer Support Scheme. The scheme will help new students meet current students at IBI who can provide them with some friendly company during their first months in Newcastle and help them with any small problems that they may have. Often, buddies may not be able to solve the problem, but they may know who can help.\n\nWhat’s in it for you?\n\nWe believe that being a buddy will be rewarding in several ways. As a volunteer, it will be personally satisfying to know that you are able to help new students. However, it will also help you to make contacts that may be valuable in your future academic and professional lives. If you are an overseas student, it will give you another opportunity to practise speaking English. Lastly and most importantly, we hope that it will be enjoyable for you to be a buddy!\n\nResponsibilities of buddies\n\n1. Telephone and arrange to make contact with the new student.\n\n2. Meet the student and show him/her around the campus and the local area. Meet for coffee, perhaps. Answer questions about living in Newcastle and administration procedures at IBI. (We will give you a checklist of things to mention when we send you the new student’s name and telephone number).\n\n3. Arrange to meet the new student one morning or afternoon one weekend early in the semester, and take the student to places that you enjoy in Newcastle.\n\n4. Be prepared to take telephone calls from the new student to answer further questions that he/she may have from time to time. Meet to explain information in person, if required.\n\n5. You will be matched to an individual new student. However, if you have friends who are also buddies, you might prefer to form a support group together. This would mean that you meet the new students as a group rather than one-on-one.\n\n6. Being a buddy is voluntary. There is no ‘requirement’ to provide assistance beyond the help outlined above. However, we hope that the buddy and new students will enjoy each other’s company and continue to meet.\n\nPlease note that if you agree to become a peer support buddy, you will be expected to fulfil your role conscientiously and cheerfully. It will be important to be considerate and reliable so that our student can feel confident of your support.\n\n7. When you agree to act as a buddy for a particular term, your commitment covers that term only. For example, if you act as a buddy for Term 2, and would prefer to be free in the following term, there is no obligation to continue as a buddy in Term 3. Of course, we hope that you will want to assist every term.\n\nims leave entitlements\n\nThe purpose of this document is to advise IMS employees of their leave entitlements, such as paid vacation time, holidays and time off to look after yourself or others during times of sickness or difficulty.\n\nAnnual Leave\n\nEmployees are entitled to 4 weeks of paid annual leave for each 12 months of service to IMS. Being determined on your standard hours of work, this base entitlement accrues progressively during the year and accumulates from year to year. The accrued leave, expressed in hours, is printed on your fortnightly payslip. Should you work additional hours over and above your contracted hours a pro rata amount is calculated toward your annual leave.\n\nEmployees are required to take 5 of their annual leave days during the closedown period between Christmas and New Year. The remaining leave may be taken at a time agreed to by IMS though, under the law, IMS cannot unduly reject any reasonable application for such leave.\n\nEmployees are entitled to payment for all public holidays which fall on a working day.\n\nPersonal/Carer’s Leave and Compassionate Leave\n\nIMS employees are provided with personal/carer’s leave and compassionate leave as per Workplace Relations Standards.\n\nFor each 12 month period you are entitled to 10 days of paid personal/ carer’s leave, which covers both sick leave and carer’s leave, and 2 days of paid compassionate leave. This leave also accrues and accumulates under the same conditions as your annual leave.\n\nPersonal/carer’s leave can be taken as a result of personal illness or injury, or to provide care or support for a member of your immediate family who is sick, injured or has an unexpected emergency\n\nCompassionate leave may be taken in the event of a death or life threatening illness of a member of your immediate family.\n\nFor the purposes of this document, ‘immediate family’ includes the following: spouse, de facto partner, children, parents, grandparents, grandchildren and siblings.\n\nWhen personal, carer’s or compassionate leave is taken, you must notify IMS as soon as possible of your inability to attend work. IMS may request evidence in the form of a medical certificate or statutory declaration to support your reason for the leave.",
+   "groups": [
+    {
+     "title": "Questions 28–35",
+     "instructions": "Do the following statements agree with the information given in the passage? **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** If there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 28,
+       "q": "The main aim of the Buddy Peer Support Scheme is to help new students during exam periods.",
+       "a": "FALSE"
+      },
+      {
+       "n": 29,
+       "q": "Students will be put in touch with others from their own language group.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 30,
+       "q": "The principal reward for the buddy is making new friends.",
+       "a": "FALSE"
+      },
+      {
+       "n": 31,
+       "q": "The buddy is responsible for making the first move to meet the new student.",
+       "a": "TRUE"
+      },
+      {
+       "n": 32,
+       "q": "Buddies need to work one-on-one with the student in their care.",
+       "a": "FALSE"
+      },
+      {
+       "n": 33,
+       "q": "Buddies participate on a voluntary basis.",
+       "a": "TRUE"
+      },
+      {
+       "n": 34,
+       "q": "Buddies are required to attend two meetings per term.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 35,
+       "q": "The buddy’s obligations finish at the end of each term.",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Choose the appropriate letter, A, B or C. Write the appropriate letter in boxes 22-27 on your answer sheet.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 36,
+       "q": "Annual leave entitlements for IMS workers",
+       "options": [
+        "increase only after a year of service.",
+        "are based on the number of hours worked.",
+        "apply to those employees who have worked for a year."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 37,
+       "q": "Employees who work extra hours",
+       "options": [
+        "earn additional paid leave entitlements.",
+        "will receive additional leave shown in hours on their payslip.",
+        "must submit a pay claim."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 38,
+       "q": "An employee’s request to take holidays",
+       "options": [
+        "can be easily refused by IMS under the law.",
+        "has to be during IMS’s shutdown period.",
+        "must be fairly considered by IMS."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 39,
+       "q": "IMS employees’ paid personal/carer’s leave",
+       "options": [
+        "is determined by the employer on a yearly basis.",
+        "is provided under the same conditions as their annual leave.",
+        "includes both sick leave and compassionate leave."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 40,
+       "q": "An IMS worker is entitled to use carer’s leave to",
+       "options": [
+        "help his/her sister who’s been in a car accident.",
+        "attend a grandmother’s funeral.",
+        "take a nephew who accidently broke his arm to hospital."
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

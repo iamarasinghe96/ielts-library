@@ -1,0 +1,298 @@
+{
+ "id": "ppo-listening-104",
+ "module": "listening",
+ "title": "Listening Test 104",
+ "source": "https://practicepteonline.com/ielts-listening-test-104/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Complete the form below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Model – Ford Fiesta\n\nRegistration: 3R1 {{1}}\n\nCurrent mileage: {{2}} miles\n\nEstimated yearly mileage: 6,000 a year\n\nOvernight parking: {{3}}\n\nCover: third party {{4}}\n\nNo claim bonus: 6 years",
+     "answers": {
+      "1": "JTW",
+      "2": "90,000|90000",
+      "3": "on the road",
+      "4": "fire and theft"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 5–7",
+     "instructions": "Choose **THREE** letters A-G. Which additional cover does Liam want?",
+     "n": [
+      5,
+      6,
+      7
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "legal",
+      "14 day cover courtesy car",
+      "driver injury",
+      "protected no claim bonus",
+      "breakdown",
+      "lost car key",
+      "windscreen"
+     ],
+     "a": [
+      "B",
+      "D",
+      "G"
+     ]
+    },
+    {
+     "title": "Questions 8–10",
+     "instructions": "Complete the form below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Name: Liam Byrd\n\nAddress: 35 Bottiville Crescent, Birmingham\n\nPostcode: {{8}}\n\nDate of birth: 11/11/1969\n\nTelephone: 0121 677 9887\n\nPayment by: {{9}}\n\nCard number: **** 1551\n\nSecurity number: ***\n\nHow did the customer hear about Hartline? {{10}}",
+     "answers": {
+      "8": "B561ED",
+      "9": "debit card|Visa card",
+      "10": "on the internet"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "11  Every year more than {{11}} people try to climb Mont Blanc.\n\n12  Approximately {{12}} reach the top every day in the summer months.\n\n13  In July 2007 there were 30 fatalities, chiefly due to {{13}}\n\n14  One danger is {{14}} caused by other climbers.",
+     "answers": {
+      "11": "30,000|30000",
+      "12": "200",
+      "13": "bad weather",
+      "14": "falling rocks"
+     }
+    },
+    {
+     "title": "Questions 15–17",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 15,
+       "q": "How did Katherine do her most recent climb?",
+       "options": [
+        "in a group",
+        "with a guide",
+        "on her own"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 16,
+       "q": "Why did Katherine find her first climb on Mont Blanc difficult?",
+       "options": [
+        "because of poor weather conditions",
+        "because of the time she was climbing",
+        "because the route was crowded"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 17,
+       "q": "What did Katherine do on her second climb that made it easier?",
+       "options": [
+        "she spent a few days in Charnonix beforehand",
+        "she did the climb over two days",
+        "she climbed smaller peaks for training"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 18–20",
+     "instructions": "Choose **THREE** letters A-F.",
+     "n": [
+      18,
+      19,
+      20
+     ],
+     "q": "What has experience taught Katherine about climbing Mont Blanc?",
+     "options": [
+      "be in good physical condition",
+      "have the right climbing equipment",
+      "wear several layers of clothing",
+      "protect yourself from the sun",
+      "climb with others",
+      "acclimatize yourself to the altitude first"
+     ],
+     "a": [
+      "C",
+      "D",
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "21  When do Elaine and Adam decide to meet for revision? {{21}}\n\n22  What item does Adam think will help them work independently on revision? {{22}}\n\n23  How does Elaine suggest they spend their revision time between meetings? {{23}}",
+     "answers": {
+      "21": "monday and thursday",
+      "22": "timetable",
+      "23": "arranging materials"
+     }
+    },
+    {
+     "title": "Questions 24–28",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "24  It’s best to avoid notes {{24}}\n\n25  Relate {{25}} to key theories and arguments.\n\n26  Using diagrams can help keep a lot of information {{26}}\n\n27  Bullet points can enable you to highlight {{27}}\n\n28  Keep a record of your sources, such as the {{28}}",
+     "answers": {
+      "24": "word for word",
+      "25": "facts",
+      "26": "organised",
+      "27": "key points",
+      "28": "author and publisher"
+     }
+    },
+    {
+     "title": "Questions 29–30",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 29,
+       "q": "In future revision sessions Adam suggests using past papers",
+       "options": [
+        "to try to predict future exam questions",
+        "to test each other",
+        "to discuss the questions"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 30,
+       "q": "Elaine suggests",
+       "options": [
+        "adding essay practice to the timetable",
+        "doing essays under exam conditions",
+        "asking a tutor to mark their essays"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "According to the text, shared space",
+       "options": [
+        "is very popular in the Netherlands",
+        "reduces the number of cars in an area",
+        "improves the dynamic between drivers and pedestrians"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 32,
+       "q": "Shared space design results in",
+       "options": [
+        "fewer road signs",
+        "stronger boundaries between pedestrians and motorists",
+        "increased local employment"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 33,
+       "q": "Supporters of shared space argue that it",
+       "options": [
+        "leads to new businesses opening",
+        "makes people happier to shop in the area",
+        "encourages wildlife"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–37",
+     "instructions": "Match the groups A-D with their concerns about shared space 34-37.",
+     "type": "select",
+     "body": "- **A**  Motorists\n- **B**  Blind people\n- **C**  Cyclists\n- **D**  Supporters of shared space\n\n34  Insufficient experience amongst planners {{34}}\n\n35  A lack of important signage {{35}}\n\n36  Intimidation by motorists {{36}}\n\n37  The loss of familiar street furniture {{37}}",
+     "options": [
+      "A  Motorists",
+      "B  Blind people",
+      "C  Cyclists",
+      "D  Supporters of shared space"
+     ],
+     "answers": {
+      "34": "D",
+      "35": "A",
+      "36": "C",
+      "37": "B"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 38–39",
+     "instructions": "Choose **TWO** letters A-D.",
+     "n": [
+      38,
+      39
+     ],
+     "q": "People will be able to answer the questions",
+     "options": [
+      "on the internet",
+      "at the local library",
+      "at the proposed site",
+      "at home"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "title": "Question 40",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 40,
+       "q": "Questions must be designed so that they",
+       "options": [
+        "do not reflect the views of the campaign group",
+        "do not require an understanding of shared space",
+        "are easy to answer."
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "104_we.mp3"
+}

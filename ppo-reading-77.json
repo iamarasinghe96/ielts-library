@@ -1,0 +1,234 @@
+{
+ "id": "ppo-reading-77",
+ "module": "reading",
+ "title": "GT Reading Test 77",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-77/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Enrolment in the self-access centre\n\nWho can enrol?\n\nAny permanent or temporary migrant (anyone on a student visa is only eligible if an individual exemption is granted)\n\nWhere to enrol?\n\nThe Advance School of English 4th floor, J block, main campus, 120 portsmith road, Portsmith\n\nHow to enrol?\n\nAsk at the ESOL enquiries counter (room 404, 4th floor, J block)\n\nWhat does it cost?\n\n$0.50 per hour for holders of concession cards\n\n$1 per hour for permanent visas (casual)\n\nHow many hours?\n\nYou can choose how many hours per week or per month you attend. A concession card is issued to anyone on a permanent visa who wishes to pay for a minimum of 50 hours in advance (50 hours x 50c = $25). All other visitors to the SAC are charged the higher casual fee.\n\nWhat does enrolment in the SAC give access to?\n\nAll books, CDs, DVDs, and CALL materials (CALL = computer assisted language training). A booking system is used with resources in high demand.\n\nSpeaking practice with conversation tutors\n\nMonday-Thursday: 11.30 am – 1.30 pm / Friday: 12.30 – 3 pm\n\nWord processing – a self-paced, internet-based program\n\nTuesday: 9 am – 3 pm\n\nWednesday: 1 pm – 3 pm\n\nThursday: 9 am – 3 pm\n\nWho can help?\n\nThe SAC manager and SAC facilitators (who are all ESOL teachers) are on duty every day from 9 am – 3 pm.\n\nProcedure:\n\nFirst enrol as above\n\nRegister your attendance at the SAC information desk when you arrive – please note: you pay for a minimum of 2 hours each time\n\nEnergy saving tips\n\nHome appliances\n\nRefrigerator\n\nTurn the thermostat down so that your refrigerator temperature is around 3 degree Celsius and the freezer is as close to minus 16 degrees as possible. Check the door seals for a tight fit and leave the door open for no longer than absolute necessary. These appliance account for about 20% of household electricity.\n\nWater cylinder\n\nTurn down the thermostat to 60 degrees (or even 50 degrees is usually sufficient). This is also a much safer temperature for water – it reduces the likelihood of a household member getting scalded when using a hot tap.\n\nWashing machine\n\nUse cold water – around 20 degrees. Anything less than 15 degrees is too cold and won’t get your laundry clean. Only start the machine when it is full and when possible hang your laundry outside instead of using a dryer.\n\nDishwater\n\nOnly use it when it is full and turn off the drying cycle – allowing the contents to air dry will save 20% of the dishwater’s total energy use.\n\nHow heating and cooling\n\nThermostat settings\n\nIn winter, set the temperature at 20 degrees during the day and reduce it to 12 degrees before you go to bed. You can save energy by wearing an extra layer of clothing or putting another blanket on the bed. In summer, use blinds and drapes to keep the sun out and don’t set your thermostat lower than 24.\n\nFilters\n\nClean air filters regularly – energy is wasted when air conditioner have to work harder to draw air through dirty filters.\n\nA small investment\n\nCompact fluorescent lights\n\nThese cost more initially but they use only 25% of the energy of an incandescent light bulb and they last ten times longer.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Complete each sentence with the correct ending A-H below.",
+     "type": "select",
+     "body": "1  Students on a student visa need special permission to be able to {{1}}\n\n2  Students who want to enrol in the SAC should {{2}}\n\n3  Only permanent migrants can {{3}}\n\n4  Temporary migrants must {{4}}\n\n- **A**  enrol in the School of English\n- **B**  go to room 404 in J block\n- **C**  have access to DVDs\n- **D**  pay more per visit\n- **E**  pay their fees at the enquiries counter\n- **F**  purchase a concession card\n- **G**  reserve popular materials\n- **H**  use the SAC",
+     "options": [
+      "A  enrol in the School of English",
+      "B  go to room 404 in J block",
+      "C  have access to DVDs",
+      "D  pay more per visit",
+      "E  pay their fees at the enquiries counter",
+      "F  purchase a concession card",
+      "G  reserve popular materials",
+      "H  use the SAC"
+     ],
+     "answers": {
+      "1": "H",
+      "2": "B",
+      "3": "F",
+      "4": "D"
+     }
+    },
+    {
+     "title": "Questions 5–9",
+     "instructions": "Do the following statements agree with the information in the text? Write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 5,
+       "q": "The tutors who take conversation groups are not paid.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 6,
+       "q": "Conversation tutors are unavailable on Wednesday.",
+       "a": "FALSE"
+      },
+      {
+       "n": 7,
+       "q": "Students cannot access the word processing program on Wednesday morning.",
+       "a": "TRUE"
+      },
+      {
+       "n": 8,
+       "q": "The SAC facilitators are also teachers at the Advance School of English.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 9,
+       "q": "Students cannot use the SAC for more than two hours at a time.",
+       "a": "FALSE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–14",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN TWO WORDS** AND OR A NUMBER from the text for each answer.",
+     "type": "gap",
+     "body": "10  The most energy efficient temperature for ensuring food stays frozen is {{10}} degrees Celsius.\n\n11  You can get your clothes clean quite economically by washing them in water no hotter than {{11}} degrees Celsius.\n\n12  On a cold night you can save energy and still stay warm by setting your heater’s thermostat at {{12}} degrees Celsius.\n\n13  Letting your dishes {{13}} saves energy.\n\n14  Buying {{14}} light bulbs costs less in the long term.",
+     "answers": {
+      "10": "MINUS 16|-16",
+      "11": "20|twenty",
+      "12": "12|twelve",
+      "13": "AIR DRY",
+      "14": "(COMPACT) FLOURESCENT"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Company dress code policy\n\nPolicy Statement\n\nEmployees are representatives of the company and should dress appropriately. Ii is recognised that employees dealing with customers should dress accordingly, whereas those working in the office, laboratories or warehouses should dress in a manner consistent with the nature of their work and Health and Safety regulations.\n\nDress Code Requirements\n\nAn employee’s schedule of duties should largely determine his or her work attire. The company’s objective is to allow employees to work comfortably, so smart-casual attire is the standard except in the following circumstance:\n\n- When employees me meeting with clients, community visitors of interviewing candidates, in order to project a professional image, they should dress in a conventional business like manner.\n- Employees must abide by the safety procedures of their department and wear whatever protective clothing and/ or safety equipment is necessary\n\nIn the Laboratory\n\n- Long-sleeved shirts and trousers offer the best protection. Shorts and short skirts do not give adequate protection to your legs\n- Loose-fitting clothing and long hair may create a fire hazard when burners are in use: loose-fitting clothing is unacceptable but long hair can be secured with a rubber band\n- Sandals and open-toed shoes are not suitable footwear\n- Clothing such as ties, scarves and long jewellery which could droop in chemicals or a flame, should be removed\n- Hair spray is highly flammable and should not be used before entering the lab\n- Synthetic fingernails are also highly flammable and therefore not permissible\n\nIn the warehouse\n\nDress core for warehouse employees are also based on safety concerns; thus the requirement for steel-toes boots and durable trousers (jeans are acceptable) or overalls. Workers may wear T-shirts as long as they conform to the rules.\n\nInappropriate clothing\n\n- Sport-related clothing including T-shirt’ or ties with a slogan or club insignia\n- T-shirts or tops displaying offensive pictures or bad language\n- Revealing clothing that exposes too much cleavage, your back, chest, feet, stomach or your underwear\n- Wrinkled, torn, dirty or frayed clothing\n\nSome common issues – piercing, tattoos, hairstyle, jewellery\n\n- Any jewellery that could pose a safety hazard for employee’s operating machinery must be removed\n- Employees wearing a business standard of dress may be asked to remove certain piercings (such as nose and eyebrow rings) and cover up tattoos\n- Hairstyles should always be tidy and hair should never hang over the eyes\n\nAll employees of the company should adhere to the dress code policy at all times.\n\nCustomer service – tips for handling complaints\n\nMany complaints are made by telephone. In this case, there is a simple 7-step procedure to follow. At the outset, you should make a note of the person’s phone number and explain that you have done this in case the call should be disconnected for any reason. Getting cut off is a major source of upset and distress, so demonstrating that you have guarded against this is a positive first step. This is especially important if the customer has been transferred, made to wait or if there have been previous attempts at resolving the problem.\n\nState your name clearly because customers are tired of automated answer-phone menu systems and anonymous voices at the end of the line. You should also provide the customer with your direct line so that he feels he can make contact with you quickly and easily in the future. Establishing fast personal responsibility in this way is another positive step.\n\nExplain to the customer that you will deal with the issue until it is resolved. Your making a personal commitment to do this lightens the pressure on a frustrated customer. Once you have done this, just listen – be sure to listen with empathy and feeling – and let the customer unload his problem. He is most likely feeling very angry and exasperated and you can help him calm down and make him feel better by listening patiently and trying to understand how he feels.\n\nTake notes – get the facts and write them down, even if it takes time. The customer will appreciate this as it shows you are treating his problem seriously and with respect. Asking the person to focus on the facts can also help defuse an emotional situation.\n\nIf the complaint is justified and shows that our company’s product is defective or our service is to blame, then you should immediately acknowledge the problem and unreservedly apologise. Finally, quickly move on to settling the issue. However, it is a mistake to guarantee remedial action or compensation that you or the company will be unable to deliver.",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Do the following statements agree with the information given in the text? Write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 15,
+       "q": "The company wants its workers to wear comfortable clothes.",
+       "a": "TRUE"
+      },
+      {
+       "n": 16,
+       "q": "Employees dealing with external visitors should wear smart-casual attire.",
+       "a": "FALSE"
+      },
+      {
+       "n": 17,
+       "q": "Lab workers must keep dwelt fingernails short.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 18,
+       "q": "Sturdy footwear is compulsory for warehouse workers.",
+       "a": "TRUE"
+      },
+      {
+       "n": 19,
+       "q": "Clothing should always be clean and pressed",
+       "a": "TRUE"
+      },
+      {
+       "n": 20,
+       "q": "Machine operators must remove all jewellery.",
+       "a": "FALSE"
+      },
+      {
+       "n": 21,
+       "q": "Employees who come into contact with customers must not have visible tattoos.",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Complete the flow chart below. Choose **NO MORE THAN TWO WORDS** from text for each answer.",
+     "type": "gap",
+     "body": "Step 1: Write down the caller’s {{22}}\n\nStep 2: Give your own name and {{23}}\n\nStep 3: Promise to see the problem through to the end\n\nStep 4: {{24}}\n\nStep 5: {{25}}\n\nStep 6: If the company is at fault, accept and {{26}}\n\nStep 7: Try to resolve the situation but don’t promise what you can’t {{27}}",
+     "answers": {
+      "22": "TELEPHONE NUMBER",
+      "23": "DIRECT LINE",
+      "24": "(JUST) LISTEN|LISTEN PATIENTLY",
+      "25": "TAKE NOTES",
+      "26": "(UNRESERVEDLY) APOLOGISE|APOLOGIZE",
+      "27": "DELIVER"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Walking on water\n\nThe availability of groundwater has always been taken for granted by Australians. Groundwater supplies have in prior times been perceived as a resource of infinite bounds – the prevailing mindset was “out of sight out of mind”. This has all changed with the modern epoch. Persistent neglect has resulted in numerous complications for groundwater users and many interest groups have great stake in its management and allocation. Over-allocation of surface water and persistent water shortages mean that reliance of groundwater supplies is expected to swell.\n\nThe main point of concern now is whether or not a groundwater source can deliver a sustainable yield. This relies on a proper management of discharge (outflow) and recharge (inflow) rates. Discharge occurs when humans extract water as well as through vegetation and evaporation into the atmosphere. Sustainable use therefore depends on more than keeping within the recharge rate: if humans use water at precisely the recharge rate, discharge through other ways can be adversely affected.\n\nQueensland has been one of the most active states in managing groundwater supplies. This is because the territory sits atop the Great Artesian Basin (GAB) an expansive underwater aquifer that covers nearly one-fifth of the Australian continent. This resource has long been used by indigenous people and outback communities, particularly in times of drought (when surface water could dry up for hundreds of kilometres on end). Since farmers at Kerribee pioneered the use of bores in the country, the number has spiralled beyond sustainable levels and caused water pressure and flow rates across the region to decline. Furthermore, estimates indicate that 80% of GAB outflow is wasted because of inefficient and out-dated delivery systems. Open drains used to keep livestock hydrated are a particular scourge – much water is lost due to seepage and evaporation.\n\nA number of initiatives have been undertaken to help stem this problem. The Queensland government declared in 2005 a moratorium on issuing new licences for water extraction from GAB. A strategy group known as the Great Artesian Basin Consultative Council has also published a management plan that involved capping some bores (to prevent further declines in pressure) and rehabilitating hundreds of other bores and bore drains with troughs and polyester piping (to prevent water seeping into the earth).\n\nIt is now also apparent that corruption of groundwater supplies by humans is going to be an issue to contend with. In 2006, thousands of Sydney residents had their groundwater usage curtailed due to industrial pollution of the Botany Stands aquifer. Bore water for any domestic purposes has since been off limits due to chemical seepage from an estimated 8 industrial sites.\n\nNevertheless, groundwater plans continue apace. Development of a controversial desalination plant has been postponed indefinitely while the feasibility of exploiting two aquifers near Sydney is explored. Authorities intend to use the aquifers to provide up to 30 gigalitres of water a year during dry spells and then leave them alone to replenish during higher rainfall years. But the proposed scheme it riddled with difficulties: low flow rates are hampering extraction: replenishment rates are lower than expected, and salinity imbalances caused by the procedure could wreak havoc on efforts to preserve wetland flora and fauna ecosystems that rely on a plentiful, clean and steady supply of water from the aquifers.\n\nIt is not too late to turn groundwater into a sustainable resource. Groundwater is renewable through surface run off (and, a much slower rate, in organic springs where it is literally drip fed through rock on its way to aquifers). At present however, experts believe excessive amounts of groundwater are being squandered on aesthetic projects such as keeping parks, gardens and golf courses green.\n\nAside from more judicious use of groundwater, many experts also believe that we need to look at harnessing other potential sources in order to meet our water needs. During rainy seasons for example urban areas are inundated with storm water and flash flooding that can bring cities to a standstill. Better storm water control mechanisms could potentially capture and preserve this rainwater for use at a later date.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 28–31",
+     "instructions": "Choose **FOUR** letters A-J. Write the correct letters A-J in boxes 28-31 on your answer sheet.",
+     "n": [
+      28,
+      29,
+      30,
+      31
+     ],
+     "q": "Which FOUR of the following uses are mentioned by the writer of the text?",
+     "options": [
+      "maintaining recreational areas",
+      "helping sewer systems function",
+      "providing opportunities for underground adventure sports",
+      "supporting wildlife habitats",
+      "storing excess amounts of surface water in cities",
+      "naturally removing salt content from water",
+      "personal household use",
+      "forming hot springs for bathing",
+      "providing water for animals",
+      "dumping toxic waste products"
+     ],
+     "a": [
+      "A",
+      "D",
+      "G",
+      "I"
+     ]
+    },
+    {
+     "title": "Questions 32–35",
+     "instructions": "Do the following statements agree with the information given in the text? Write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 32,
+       "q": "Australians have always seen groundwater as a precious resource.",
+       "a": "FALSE"
+      },
+      {
+       "n": 33,
+       "q": "Use of groundwater is predicted to increase.",
+       "a": "TRUE"
+      },
+      {
+       "n": 34,
+       "q": "Humans cannot alter the recharge rate of groundwater.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 35,
+       "q": "Using water at the recharge rate or lower will ensure sustainable use.",
+       "a": "FALSE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete each sentence with the correct ending A-I below.",
+     "type": "select",
+     "body": "36  Outback communities {{36}}\n\n37  Farmers at Kerribee station {{37}}\n\n38  In 2005, Queensland authorities {{38}}\n\n39  The Great Artesian Basin Consultative Committee {{39}}\n\n40  Some residents in Sydney {{40}}\n\n- **A**  took action to stop more people from being able to use groundwater.\n- **B**  released a plan to improve bores and lessen wasted water.\n- **C**  used groundwater to create artificial rivers.\n- **D**  began a formal register to control access to groundwater.\n- **E**  decreased the amount of water in movement.\n- **F**  used their bore holes to dispose of waste products.\n- **G**  were prevented from using ground water due to contamination.\n- **H**  relied on ground water during long periods of dry weather.\n- **I**  were the first to use a bore in Australia.",
+     "options": [
+      "A  took action to stop more people from being able to use groundwater.",
+      "B  released a plan to improve bores and lessen wasted water.",
+      "C  used groundwater to create artificial rivers.",
+      "D  began a formal register to control access to groundwater.",
+      "E  decreased the amount of water in movement.",
+      "F  used their bore holes to dispose of waste products.",
+      "G  were prevented from using ground water due to contamination.",
+      "H  relied on ground water during long periods of dry weather.",
+      "I  were the first to use a bore in Australia."
+     ],
+     "answers": {
+      "36": "H",
+      "37": "I",
+      "38": "A",
+      "39": "B",
+      "40": "G"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "id": "ppo-reading-63",
+ "module": "reading",
+ "title": "GT Reading Test 63",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-63/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "total fire bans\n\nTotal Fire Bans affect everyone. Whether you live in the city, the suburbs or in the country, you need to know when one is declared and what this means you can’t do.\n\nWHAT IS A TOTAL FIRE BAN?\n\n[A] Total Fire Ban prohibits:\n\n- the lighting of any fires in the open air\n- any other activities in the open air that may start a fire.\n\nUndercover areas such as patios, pergolas and huts that are open or partially open to the weather are deemed to be in the open air.\n\nWHEN WILL A TOTAL FIRE BAN BE DECLARED?\n\nThe decision to put a ban in place is based on weather forecast and local conditions. A Total Fire Ban will be declared on days when fires are most likely to threaten lives and property.\n\nHOW WILL I KNOW WHEN A TOTAL FIRE BAN HAS BEEN DECLARED?\n\nWhen a ban has been declared it will be:\n\n- on the DFES website www.dfes.wa.gov.au\n- on the Total Fire Ban information line 1800 709 355\n- broadcast on ABC local radio and other media outlets\n- published to subscribers through the DFES website’s automated RSS feeds\n- published on DFES’s Twitter account\n- displayed on local government roadside Fire Danger Rating signs.\n\nHOW LONG IS A TOTAL FIRE BAN IN PLACE FOR?\n\nThe ban will generally be in place from 12.01am to 11.59pm on the day declared; however, if weather conditions change significantly, times may vary.\n\nWHAT ARE THE PENALTIES FOR IGNORING A TOTAL FIRE BAN?\n\nYou could be fined up to $25 000 and/or jailed for 12 months for ignoring the ban.\n\ni. Salmonella\n\nOrigins – Bowel, intestine of humans and animals [especially chickens). raw foods, untreated water\n\nOnset – 12-48 hours\n\nSymptoms – Nausea, vomiting, stomach cramps, diarrhoea, fever and headache for 3-21 days\n\nii Staphylococcus aureus (Toxin)\n\nOrigins – Skin, nose, saliva, bowel of humans\n\nOnset – 1-8 hours\n\nSymptoms – Diarrhoea, stomach cramps, nausea and vomiting. Last for about 24 hours\n\niii Clostridium perfringens\n\nOrigins – Soil, bowel, intestine of humans and animals\n\nOnset – 8-12 hours\n\nSymptoms – Stomach pains, diarrhoea and sometimes nausea and vomiting. Lasts for about 24 hours\n\niv Vibrio parahaemolyticus\n\nOrigins – Drinking water, shellfish and fish\n\nOnset – 12-24 hours\n\nSymptoms – Diarrhoea, stomach cramps, sometimes nausea and vomiting. May last for several days\n\nv Listeria monocytogenes\n\nOrigins – Soil, bowel, intestine of humans and animals, raw vegetables, processed foods\n\nOnset – 2 days to 3 months\n\nSymptoms – Flu-like symptoms: fever, headaches and pains. May cause miscarriage and stillbirth, meningitis and septicaemia\n\nvi Campylobacter\n\nOrigins – Raw poultry, raw meats, untreated water, unpasteurised milk; puppies, kittens, wild animals and birds\n\nOnset – 2-5 days\n\nSymptoms – Diarrhoea, abdominal pain, vomiting, fever and nausea. Last for 2-5 days\n\nthe facts about plastic\n\nPLASTIC BOTTLES\n\n- It takes less energy to manufacture and transport a plastic sauce bottle than a glass sauce bottle, as plastics are lightweight.\n- It takes 125 recycled plastic milk bottles to manufacture one 140-litre wheelie-bin from recycled plastic.\n- Over 24 000 tonnes of PET was recovered in Australia last year-that’s over 5 7 5 million PET soft drink bottles! Around 18 000 tonnes of these were recycled in Australia-mainly into new soft drink bottles.\n- It takes 33 000 plastic soft drink bottles to make one tonne of plastic.\n\nSAVE OUR OCEANS\n\n- There are about 46 000 pieces of plastic floating in each square mile of our oceans. Discarded plastic has even been found on uninhabited South Pacific islands!\n- It is estimated that plastic kills up to 1 million sea birds, 100 000 sea mammals and countless fish each year, with many getting entangled in plastic six-pack rings, plastic strapping and nylon ropes.\n- The disposal of plastics into the ocean is prohibited under the international Convention for the Prevention of Pollution from Ships (MARPOL).\n\nContribution to plastic:\n\n- Soft drink bottles – 36%\n- Shrink wrap films, shopping bags and other plastics – 36%\n- Milk bottles – 21%\n- Detergent and shampoo bottles – 7%",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 1-4 on your answer sheet, write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** If there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "You can go to prison for a year if you light a fire outside.",
+       "a": "TRUE"
+      },
+      {
+       "n": 2,
+       "q": "Fire bans last for two days.",
+       "a": "FALSE"
+      },
+      {
+       "n": 3,
+       "q": "You can contact your local radio station for more information.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 4,
+       "q": "You can use your pizza oven if it is under your patio.",
+       "a": "FALSE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 5–10",
+     "instructions": "Read the information on food poisoning in the table and answer questions 5-10. Look at the information on food poisoning and match the statements with the appropriate type of poisoning. Choose the correct number i-vi and write your answer in boxes 5-10 on your answer sheet.",
+     "type": "select",
+     "body": "5  Found in seafood. {{5}}\n\n6  Dangerous for pregnant women. {{6}}\n\n7  You can be sick for up to three weeks. {{7}}\n\n8  You can catch this from some common household pets. {{8}}\n\n9  Not usually found in animals. {{9}}\n\n10  You can pick this disease up from the garden and it starts within a few hours. {{10}}",
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi"
+     ],
+     "answers": {
+      "5": "D",
+      "6": "E",
+      "7": "A",
+      "8": "F",
+      "9": "B",
+      "10": "C"
+     }
+    },
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose **NO MORE THAN THREE WORDS** from the text for your answer.",
+     "type": "gap",
+     "body": "Just under a quarter of waste plastic comes from {{11}}\n\nJust over two-thirds of recovered PET was made into {{12}}\n\nPlastic bottles are more energy efficient because they are {{13}}\n\nPlastic that is thrown away has been found on {{14}} where no people Live.",
+     "answers": {
+      "11": "milk bottles",
+      "12": "new|soft drink bottles",
+      "13": "lightweight",
+      "14": "South Pacific islands"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "advice to help you prevent plagiarism in your work\n\n[A] You must clearly indicate which part of your work is drawn from somewhere else. Paraphrasing is when you use what someone else has said or written, but you write it in your own words. If you paraphrase you must include an in-text citation so that readers can locate the source.\n\n[B] Carefully selected quotations add to the points you are making, but they don’t, in themselves, add to the quality of your work. Put another way, if you submitted an essay made up entirely of quotations from other sources you would probably gain a low or zero mark. It is fine to quote other people occasionally, and it is expected that you do-but make sure you provide your own contribution or viewpoint. It is your work that earns you marks. Direct quotes . . . should always be put inside quotation marks. Longer quotes can be indented so they stand apart from the main body of the text. Each quote must be followed by an in-text citation.\n\n[C] Creation is when you produce something new. If you edit an existing item it would still need to be referenced.\n\n[D] Make sure you understand what type of referencing protocol you are required to follow for your unit.\n\n- For text-based assessments you will usually need to include in-text citations and a reference list that gives the full details of the source material.\n- For visual-based artefacts or portfolios you will usually need to include a reference list that gives the full details of the sources that you referred to when creating your work, anything that you have used and modified must be listed.\n\n[E] Always keep your work and the original reference together. Losing the original source of the information is poor academic practice, and it means you might end up submitting work without a reference, or you might end up submitting it with the wrong reference. You could, at any time, be required to produce the original source for comparison.\n\n[F] This is very important. If you copy and paste from a source and fail to reference it properly, then you have plagiarised. It doesn’t matter whether you did this intentionally or not. Depending on the circumstances of the case, plagiarism may be treated as academic misconduct where serious penalties can apply.\n\n[G] Often students are encouraged to work together, to cooperate by sharing ideas and understandings. However, individual assessments (where your name is the only name on the cover sheet) are meant to be your own work. Copying from someone else’s work is plagiarism, and serious penalties can apply. Do not allow anyone else to submit your work as their own: this is collusion, which is considered academic misconduct.\n\nacton community health centre\n\nThe Acton Community Health Centre seeks to assist the local community and businesses with their health-care needs. The centre offers high standards of care in general practice as well as specialists in travel medicine and occupational health. This expertise offers solutions for local communities, local businesses and employers, medical specialists and insurers.\n\nSERVICES AVAILABLE\n\n- preventative services such as immunisations, well woman examinations and physicals\n- blood tests\n- treatment of chronic medical conditions such as diabetes, asthma, hypertension and heart disease\n- pregnancy testing and antenatal care\n- specialised medicals: diving, commercial drivers, aviation and insurance medicals.\n\nOFFICE HOURS, APPOINTMENTS AND PHYSICIAN REFERRALS\n\nNew patients may schedule an appointment by calling (317) 555-2611, extension 3310. Office hours are 8:30 am to 5:00 pm, Monday to Friday, although some doctors may see patients as early as 7:30 am. Established patients should contact their doctor’s secretary for a convenient appointment time or to obtain test results.\n\nAFTER-HOURS CARE\n\nPatients needing urgent medical attention when the centre is closed may contact their physician by calling the main clinic telephone number: (317) 555-2611. The clinic’s answering service will then contact the physician on call. While it is not usual for doctors to make home visits, in an emergency, such a visit is possible.\n\nPREVENTIVE MEDICINE\n\nActon Health Centre has a strong commitment to preventive medicine. The College of General Practitioners recommends checkups according to the following schedule:\n\n| Frequency* | Who** |  |\n| Smoking discussion | annual | smokers |\n| Physical activity advice | annual | all |\n| Cardio vascular risk check | 2 yearly | >45 years |\n| Blood pressure check | annual | >18 years |\n| Cholesterol check | 2 yearly | >45 years |\n| Diabetes check | annual | >40 years |\n| Kidney disease check | 5 yearly | >50 years |\n\n*Minimum frequency; more often for some at risk groups / **For general population; earlier checks necessary for some at risk groups\n\nAll consultations at Acton Community Health Centre are completely confidential. We never disclose anything discussed at a consultation to anyone without your permission.\n\nSCUBA DIVING MEDICALS\n\nBecause the underwater environment places unique physiological stresses on the body, before doing a diving course you will need a valid SCUBA Diving Medical Certificate. Acton Community Health Centre has been performing diving medicals for over 40 years, carrying out a large number each week. For the medical, the doctor will review your medical history, and perform a lung function tests, audiometry (hearing test), a urine test, a physical exam and, in some cases, an ECG (heart tracing).",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "The text has seven sections: A-G. Choose the correct heading for each section from the list of headings below. List of headings",
+     "type": "select",
+     "body": "- **i**  Everything must be referenced, unless you made it yourself.\n- **ii**  Express others· work your own way and acknowledge that it is not yours.\n- **iii**  It is a bad habit to forget your sources.\n- **iv**  To get better marks, use your own work as much as possible.\n- **v**  Don’t say another student’s work is yours.\n- **vi**  You can copy work as long as you reference it.\n- **vii**  Note all sources used and reference them in the body of the text also.\n- **viii**  Know where your material comes from and keep the information handy.\n- **ix**  Copying and pasting is plagiarism.\n\n15  Section A {{15}}\n\n16  Section B {{16}}\n\n17  Section C {{17}}\n\n18  Section D {{18}}\n\n19  Section E {{19}}\n\n20  Section F {{20}}\n\n21  Section G {{21}}",
+     "options": [
+      "i  Everything must be referenced, unless you made it yourself.",
+      "ii  Express others· work your own way and acknowledge that it is not yours.",
+      "iii  It is a bad habit to forget your sources.",
+      "iv  To get better marks, use your own work as much as possible.",
+      "v  Don’t say another student’s work is yours.",
+      "vi  You can copy work as long as you reference it.",
+      "vii  Note all sources used and reference them in the body of the text also.",
+      "viii  Know where your material comes from and keep the information handy.",
+      "ix  Copying and pasting is plagiarism."
+     ],
+     "answers": {
+      "15": "B",
+      "16": "D",
+      "17": "A",
+      "18": "G",
+      "19": "H",
+      "20": "F",
+      "21": "E"
+     }
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN THREE WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "The main focus of the health centre is to ensure simple {{22}} for patients.\n\nPatients may be able to see some doctors before {{23}}\n\nIn an emergency, you should call the {{24}} telephone number.\n\nIf you are over 45 years of age, you should have a heart check-up and a {{25}} every two years.\n\nPatients must give {{26}} for their medical history to be disclosed to a third party.\n\nYou will need a valid certificate before you undertake a {{27}}",
+     "answers": {
+      "22": "healthcare",
+      "23": "8.30 am",
+      "24": "main clinic",
+      "25": "cholesterol check",
+      "26": "permission",
+      "27": "diving course"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Read the following extract and answer questions 28-40.\n\ntrolley psychology\n\nHave you ever noticed that when you walk into a shop, you tend to look over or veer to the right? Consumer psychologists say this is a classic biological trait, linked to most people’s preference for using their right hand. While it’s something we tend to do in shops as well as places such as museums and art galleries, supermarkets really capitalise on this. It’s to the right where you’ll see temporary displays of products designed to grab your attention and entice you to make a snap purchase. This can be anything from fresh flowers and chocolates to umbrellas if it’s been raining.\n\nConsumer psychologist and Senior Lecturer at Deakin University Dr Paul Harrison says the location of a store’s entry point has a significant effect on how people shop, and even how much they spend. ‘Right-hand side entries favour anti-clockwise movement through the shop, while left-hand side entries favour clockwise patterns. Research in the US has shown that shoppers who travel in an anti-clockwise direction will spend, on average, two dollars more per trip than clockwise shoppers.’\n\nContrary to popular belief, once we’re in the store most of us don’t weave up and down the aisles in an orderly way. Research conducted on shopper movement patterns in-store · suggests people travel to some aisles only, and rarely in a systematic up-and-down pattern. Even longer, planned shopping trips follow this pattern.\n\nThe most common path to travel in-store is around the outside perimeter, dipping in and out of the aisles as needed. As a result, the ends of each aisle are the most profitable part of the store. Product manufacturers pay big dollars to place their products there to grab shoppers’ attention, and it’s usually familiar brands that provide the greatest profit margin.\n\nMany supermarkets micro-manage the various fresh food sections of the shop. Instead of approaching the shop as a single entity, they separate areas into particular zones and have developed different marketing plans for each of these areas. These anchor departments usually include fresh fruit and vegetables, meat, dairy, and the bakery-and all are designed to give shoppers a sense of individual difference. Research indicates consumers will spend more time in the supermarket because of these different zones.\n\nEver walked into a big supermarket just to buy some bread and milk and found yourself leaving with a basket of additional items? A classic retailing trick is to locate the milk and bread at the very back of the store ( often at either end) to encourage short-term shoppers to walk right through the shop and be tempted by the other, more expensive products along the way.\n\nAccording to Harrison, no matter what we might like to think, it’s human nature to be attracted to a bargain. ‘Although we think we know we’re being manipulated, we tend to fall for it anyway.’ Even the word ‘special’ plays on our subconscious. ‘Just the word sets off a psychological process in your mind where if something is labelled “special” we think it must be good. It also feeds into a theory known as the scarcity effect. This is where we think that if it’s on special, then it must only be available at this shop or for a short time, and we afford it more value than the products around it.’\n\nConfusion and emotional involvement will have an effect on how long a person spends in front of a particular area in the supermarket. You might, for example, find consumers spending a long time in front of the coffee selection area. Similarly, baby food and pet food purchases take longer because of emotional involvement.\n\nSoups and dressings often involve long buy times because of the sometimes-confusing variety of options on offer. As a result, long buy-time products are placed where shoppers will not feel hurried, crowded or that they’re getting in the way of other customers while they work out what they’re going to buy. These product areas will often be clearly marked out in a separate area. Take a list. People who shop with a list tend to spend less. Shop alone. People who shop as a couple tend to put more in their trolley, as each person will have their own ideas about what’s important and should be purchased.\n\nAvoid big supermarkets. Don’t shop at a big supermarket if you just want to drop in and pick up a few things-you’re much better off in a small store. It takes more effort to get in and out of a big supermarket, and as a result you may feel the need to stock up once you’re in there. Eat before you shop. Don’t shop when you’re hungry-it’s a sure-fire way to end up with a trolley full of unnecessary purchases.",
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instructions": "Choose the appropriate letters A-D and write them in boxes 28-33 in your answer sheet.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 28,
+       "q": "Shoppers generally move:",
+       "options": [
+        "anti-clockwise around a shop",
+        "clockwise around a shop",
+        "around the edge and go down the aisles when they want something",
+        "up one aisle and down the next."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 29,
+       "q": "Why are essential, everyday items generally found at the back of the shop?",
+       "options": [
+        "It’s easier for the staff to restock.",
+        "It tempts you to buy more as you walk through the shop.",
+        "Walking through is good exercise for the customer.",
+        "It’s cooler at the back and better for fresh food."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 30,
+       "q": "Why are there different fresh food sections in a supermarket?",
+       "options": [
+        "to make you feel you are visiting more than one shop",
+        "to make you think the staff are experts in these sections",
+        "to provide extra customer service",
+        "to create a stronger aroma."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 31,
+       "q": "The word ‘special’ in a supermarket specifically refers to:",
+       "options": [
+        "an item you believe must be worthwhile buying",
+        "items you think you cannot buy anywhere else",
+        "items you think might be available for only a short time",
+        "all of the above."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 32,
+       "q": "What makes us spend a long time in certain sections of a supermarket?",
+       "options": [
+        "price and freshness",
+        "price and quality",
+        "brand and who we are buying for",
+        "too much choice and who we are buying for."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 33,
+       "q": "Which of the following will make you spend more?",
+       "options": [
+        "taking a shopping list",
+        "shopping alone",
+        "shopping in a big store",
+        "having a meal before you go to the supermarket."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 34-40 on your answer sheet, write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** If there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 34,
+       "q": "People spend millions of dollars in supermarkets.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 35,
+       "q": "People tend to spend more than they intended in supermarkets.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 36,
+       "q": "Bread and milk are usually more expensive than other items in the store.",
+       "a": "FALSE"
+      },
+      {
+       "n": 37,
+       "q": "You will usually save money by going on one big shopping trip, less frequently.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 38,
+       "q": "Bread and milk are usually found together.",
+       "a": "FALSE"
+      },
+      {
+       "n": 39,
+       "q": "Left-handed people tend to walk over to the left in a shop.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 40,
+       "q": "Most shoppers can’t resist a bargain.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

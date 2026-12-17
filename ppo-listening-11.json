@@ -1,0 +1,170 @@
+{
+ "id": "ppo-listening-11",
+ "module": "listening",
+ "title": "Listening Test 11",
+ "source": "https://practicepteonline.com/ielts-listening-test-11/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "|  | ClearPoint Telephone Company Customer Order Form |\n| Order taken by: | Ms. Jones |\n| Name: | Harold {{1}} |\n| Address: | {{2}} Fulton Avenue apartment 12 |\n| Type of service: | {{3}} |\n| Employer: | Wrightsville Medical Group |\n| Occupation: | {{4}} |\n| Work Phone: | {{5}} |\n| Time at current job: | {{6}} |\n| Special services: | {{7}} and {{8}} |\n| Installation scheduled for: | Day {{9}} / Time of day {{10}} |",
+     "answers": {
+      "1": "Kramer",
+      "2": "58",
+      "3": "residential",
+      "4": "office manager",
+      "5": "6375559014",
+      "6": "nine years",
+      "7": "long distance",
+      "8": "internet",
+      "9": "friday",
+      "10": "morning"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Answer the questions below. Choose the correct letter, A, B, or C.",
+     "type": "select",
+     "body": "11  The fair will take place at the {{11}}\n\n12  The fair will begin on Friday {{12}}\n\nA Morning\n\nB Afternoon\n\nC Evening\n\n13  The fair will begin with a {{13}}\n\n14  {{14}}\n\n- **A**  Fairgrounds\n- **B**  Park\n- **C**  School",
+     "options": [
+      "A  Fairgrounds",
+      "B  Park",
+      "C  School"
+     ],
+     "answers": {
+      "11": "B",
+      "12": "C",
+      "13": "B",
+      "14": "A"
+     }
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the table below. Write **NO MORE THAN ONE WORD** for each answer.",
+     "type": "gap",
+     "body": "| Day/ Time | Event |\n| Saturday afternoon | {{15}} show |\n| Saturday evening | {{16}} by the lake |\n| Sunday afternoon | {{17}} contest |\n| All weekend | {{18}} food / {{19}} for children / {{20}} for sale |",
+     "answers": {
+      "15": "clown",
+      "16": "concert",
+      "17": "singing",
+      "18": "international",
+      "19": "games",
+      "20": "crafts"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Complete the information below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "How you get academic credit for work experience\n\nFirst, read the {{21}} Find courses that match your work experience. Then write\n\n{{22}} of your work experience. Submit that together with a letter from your\n\n{{23}} to the university admissions office.",
+     "answers": {
+      "21": "university catalog",
+      "22": "a summary",
+      "23": "work supervisor"
+     }
+    },
+    {
+     "title": "Questions 24–28",
+     "type": "select",
+     "body": "- **A**  admissions office\n- **B**  counseling center\n- **C**  library\n\nWhere can the items listed below be found?\n\nWrite the correct letter, A, B, or C, next to questions 24-28.\n\n24  university catalog {{24}}\n\n25  application for admission form {{25}}\n\n26  requirements list {{26}}\n\n27  recommendation forms {{27}}\n\n28  job listings {{28}}",
+     "options": [
+      "A  admissions office",
+      "B  counseling center",
+      "C  library"
+     ],
+     "answers": {
+      "24": "C",
+      "25": "A",
+      "26": "B",
+      "27": "A",
+      "28": "C"
+     }
+    },
+    {
+     "title": "Questions 29–30",
+     "instructions": "Choose the correct letters, A, B, or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 29,
+       "q": "What are full-time students eligible for?",
+       "options": [
+        "Discounted books",
+        "The work-study program",
+        "A free bus pass"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 30,
+       "q": "How can a student get financial assistance?",
+       "options": [
+        "Speak with a counselor",
+        "Apply to the admissions office",
+        "Make arrangements with a bank"
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the chart with information about the black bear. Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Range | Lives in {{31}} of North America |\n| Diet | Ninety percent of diet consists of {{32}}, also eats {{33}} |\n| Cubs | Baby bear cubs are born in {{34}} |\n| Life Span | Black bears live for about {{35}} in the wild |",
+     "answers": {
+      "31": "forested area",
+      "32": "plant foods",
+      "33": "insects|fish",
+      "34": "the winter",
+      "35": "25 years"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Which characteristics fit black bears and which fit grizzly bears? Write A if it is a characteristic оf black bears. Write В if it is a characteristic of grizzly bears.",
+     "type": "select",
+     "body": "36  Has a patch of light fur on its chest {{36}}\n\n37  Weighs 225 kilos {{37}}\n\n38  Has a shoulder hump {{38}}\n\n39  Has pointed ears {{39}}\n\n40  Has shorter claws {{40}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answers": {
+      "36": "A",
+      "37": "B",
+      "38": "B",
+      "39": "A",
+      "40": "A"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "11_we.mp3"
+}

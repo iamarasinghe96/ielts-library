@@ -1,0 +1,222 @@
+{
+ "id": "ppo-listening-122",
+ "module": "listening",
+ "title": "Listening Test 122",
+ "source": "https://practicepteonline.com/ielts-listening-test-122/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the table below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "Name of new tenant – Anders\n\n|  | Good points about him | Bad points about him |\n| Behaviour | he is {{1}} | he is {{2}} |\n| His friends | his friends visit {{3}} | they {{4}} |\n| Other | he pays rent {{5}} | he does not {{6}} |",
+     "answers": {
+      "1": "quiet",
+      "2": "impolite",
+      "3": "rarely",
+      "4": "smoke",
+      "5": "promptly",
+      "6": "cooperate"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Issues to discuss\n\nCommunication: {{7}}\n\nFriends: {{8}}\n\nCigarettes: {{9}}\n\nCleaning: must {{10}}",
+     "answers": {
+      "7": "attend meeting",
+      "8": "follow rules",
+      "9": "strictly forbidden",
+      "10": "be done"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–17",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "11  It is important for everyone to know simple first aid {{11}}\n\n12  After an accident, one must firstly be aware of {{12}}\n\n13  After that, the first aider must {{13}}\n\n14  Clearing of airways may not happen when patients are {{14}}\n\n15  The mouth must be checked for {{15}}\n\n16  CPR must be done if breathing is absent or {{16}}\n\n17  CPR must be done up to the arrival of {{17}}",
+     "answers": {
+      "11": "steps",
+      "12": "danger",
+      "13": "respond",
+      "14": "unconscious",
+      "15": "blockages",
+      "16": "irregular",
+      "17": "medics"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 18–20",
+     "instructions": "Choose **THREE** answers from the list, and write correct letter A-G next to questions 18-20. Which **THREE** pieces of advice does the first-aid office say are most important?",
+     "n": [
+      18,
+      19,
+      20
+     ],
+     "q": "________",
+     "options": [
+      "have proper equipment",
+      "give regular first-aid training",
+      "have a safety officer",
+      "instill safe behavior",
+      "put posters on walls",
+      "have safety meetings",
+      "have first-aid boxes"
+     ],
+     "a": [
+      "C",
+      "D",
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Nicole received the best information from",
+       "options": [
+        "staff",
+        "students",
+        "cleaners"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "The product used most wastefully was",
+       "options": [
+        "copying paper",
+        "plastic",
+        "paper plates and cups"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "The proportion of interviewed people who expressed concern over waste was",
+       "options": [
+        "30%",
+        "45%",
+        "55%"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "The proportion who claim they take action over this problem was",
+       "options": [
+        "10%",
+        "one third",
+        "one half"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 25,
+       "q": "Nicole thinks many people do nothing because they are",
+       "options": [
+        "lazy",
+        "uncaring",
+        "uninformed"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the flow chart below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Procedure to reduce copying waste\n\n{{26}} staff to double-sided copying\n\n{{27}} unwanted copies into a special recycling tray\n\n{{28}} these clearly, for easy re-use\n\nStack them in a special copying tray each morning\n\n{{29}} codes which allow each user to access this way\n\nGive highest users a {{30}} (e.g. cinema tickets)",
+     "answers": {
+      "26": "ensure",
+      "27": "deposit",
+      "28": "display",
+      "29": "distribute",
+      "30": "reward"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Society cannot",
+       "options": [
+        "find more coal and oil",
+        "reduce more carbon dioxide",
+        "take carbon dioxide from power stations"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 32,
+       "q": "Turning carbon dioxide into a solid",
+       "options": [
+        "is slow but practical",
+        "can be made faster",
+        "cannot happen naturally"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 33,
+       "q": "Sea water",
+       "options": [
+        "has lots of carbon acid",
+        "has closely connected types of life",
+        "is highly acidic"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Three Problems of Geo-sequestration\n\n| Risk of leaks | Cost | {{34}} still not proven |\n| Gas would become {{35}} / Risk of widespread {{36}} | expensive, particularly the {{37}} / price of electricity could {{38}} | needs {{39}} more of the energy / release of more sulphur, ash and {{40}} |",
+     "answers": {
+      "34": "effectiveness",
+      "35": "liquid",
+      "36": "suffocation",
+      "37": "pipework",
+      "38": "almost double",
+      "39": "one quarter",
+      "40": "heavy metals"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "122_we.mp3"
+}

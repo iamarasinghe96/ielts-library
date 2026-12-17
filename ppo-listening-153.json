@@ -1,0 +1,238 @@
+{
+ "id": "ppo-listening-153",
+ "module": "listening",
+ "title": "Listening Test 153",
+ "source": "https://practicepteonline.com/ielts-listening-test-153/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS**.",
+     "type": "gap",
+     "body": "Transport from Airport to Milton\n\nDistance: 147 miles\n\nOptions:\n\n- Car hire – don’t want to drive\n- {{1}} – expensive\n- Greyhound Bus\n\no $15 single, $27.50 return\n\no Direct to the {{2}}\n\no Long {{3}}\n\n- Airport Shuttle\n\no {{4}} service\n\no Every 2 hours\n\no $35 single, $65 return\n\no Need to {{5}}",
+     "answers": {
+      "1": "taxi",
+      "2": "city centre",
+      "3": "wait",
+      "4": "door to door",
+      "5": "reserve (a seat)"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Complete the booking form below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "Airport Shuttle Booking Form\n\nTo: Milton\n\n| Date: {{6}} | No. of passengers: 1 |\n| Bus time: {{7}} pm | Type of ticket: single |\n\nName: Jane {{8}}\n\n| Flight No: {{9}} | From: London Heathrow |\n\nAddress in Milton: Vacation Motel, 24 Kitchener Street\n\nFare: $ 35\n\nCredit card number: (Visa) {{10}}",
+     "answers": {
+      "6": "17 of October",
+      "7": "12.30",
+      "8": "Thomson",
+      "9": "AC936",
+      "10": "3303 8450 2045 6837"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "PS Camping has been organising holidays for",
+       "options": [
+        "15 years",
+        "20 years",
+        "25 years"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "The company has most camping sites in",
+       "options": [
+        "France",
+        "Italy",
+        "Switzerland"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "Which organised activity can children do every day of the week?",
+       "options": [
+        "football",
+        "drama",
+        "model making"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 14,
+       "q": "Some areas of the sites have a ‘no noise’ rule after",
+       "options": [
+        "9.30 p.m",
+        "10.00 p.m",
+        "10.30 p.m"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 15,
+       "q": "The holiday insurance that is offered by PS Camping",
+       "options": [
+        "can be charged on an annual basis",
+        "is included in the price of the holiday",
+        "must be taken out at the time of booking"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 16,
+       "q": "Customers who recommend PS Camping to friends will receive",
+       "options": [
+        "a free gift",
+        "an upgrade to a luxury tent",
+        "a discount"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 17–20",
+     "type": "select",
+     "body": "What does the speaker say about the following items?\n\nWrite the correct letter A, B or C next to questions 17-20\n\n17  barbeques {{17}}\n\n18  toys {{18}}\n\n19  cool boxes {{19}}\n\n20  mops and buckets {{20}}\n\n- **A**  They are provided in all tents.\n- **B**  They are found in central areas of the campsite.\n- **C**  They are available on requests.",
+     "options": [
+      "A  They are provided in all tents.",
+      "B  They are found in central areas of the campsite.",
+      "C  They are available on requests."
+     ],
+     "answers": {
+      "17": "C",
+      "18": "A",
+      "19": "C",
+      "20": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "DIFFERENCES BETWEEN INDIVIDUALS IN THE WORKPLACE\n\nIndividuals bring different:\n\n- Ideas\n- {{21}}\n- Learning experiences\n\nWork behavior differences are due to:\n\n- Personality\n- {{22}}\n\nEffects of diversity on companies:\n\n- Advantage: diversity develops {{23}}\n- Disadvantages: diversity can cause conflict",
+     "answers": {
+      "21": "attitudes",
+      "22": "gender",
+      "23": "creativity"
+     }
+    },
+    {
+     "title": "Questions 24–27",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 24,
+       "q": "Janice thinks that employers should encourage workers who are",
+       "options": [
+        "potential leaders",
+        "open to new ideas",
+        "good at teamwork"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "Janice suggests that managers may find it difficult to",
+       "options": [
+        "form successful groups",
+        "balance conflicting needs",
+        "deal with uncooperative workers"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 26,
+       "q": "Janice believes employers should look for job applicants who",
+       "options": [
+        "can think independently",
+        "will obey the system",
+        "can solve problems"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 27,
+       "q": "Janice believes managers should",
+       "options": [
+        "demonstrate good behavior",
+        "encourage co-operation early on",
+        "increase financial incentives"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 28–30",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "28  All managers need to understand their employees and recognise their company’s {{28}}\n\n29  When managing change, increasing the company’s {{29}} may be more important than employee satisfaction.\n\n30  During periods of change, managers may have to cope with increased amounts of {{30}}",
+     "answers": {
+      "28": "culture",
+      "29": "profits",
+      "30": "stress"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "SEMINAR ON ROCK ART\n\nPreparation for fieldwork trip to Namibia in {{31}}\n\nRock art in Namibia may be\n\n- Paintings\n- Engravings\n\nEarliest explanation of engravings of animal footprints\n\nThey were used to help {{32}} learn about tracking.\n\nBut:\n\n- Why are the tracks usually {{33}} ?\n- Why are some engravings realistic and other realistic?\n- Why are the unrealistic animals sometimes half {{34}} ?\n\nMore recent explanation\n\nWise men may have been trying to control wild animals with {{35}}",
+     "answers": {
+      "31": "april",
+      "32": "children",
+      "33": "repeated",
+      "34": "human",
+      "35": "magic"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "36  If you look at a site from a {{36}} , you reduce visitor pressure.\n\n37  To camp on a site may be disrespectful to people from that {{37}}\n\n38  Undiscovered material may be damaged by {{38}}\n\n39  You should avoid {{39}} or tracing rock art as it is so fragile.\n\n40  In general, your aim is to leave the site {{40}}",
+     "answers": {
+      "36": "distance",
+      "37": "culture",
+      "38": "fires",
+      "39": "touching",
+      "40": "intact"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "153_we.mp3"
+}

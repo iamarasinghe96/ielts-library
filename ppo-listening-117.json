@@ -1,0 +1,206 @@
+{
+ "id": "ppo-listening-117",
+ "module": "listening",
+ "title": "Listening Test 117",
+ "source": "https://practicepteonline.com/ielts-listening-test-117/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Architecture 21 conference\n\nConference dates: {{1}}\n\nConference venue: {{2}}\n\nReservations phone no.: {{3}}\n\nStudent rate per day: {{4}}\n\nContact person: {{5}}\n\nMust act fast:\n\nClosing date for talks: {{6}}\n\nSummary should have: {{7}}\n\nMaximum length: {{8}}\n\nAlso send: {{9}}\n\nEmail address: {{10}} @uniconf.edu.au",
+     "answers": {
+      "1": "18-20 October",
+      "2": "the pacific hotel",
+      "3": "0793332266",
+      "4": "$60",
+      "5": "professor burt",
+      "6": "last friday",
+      "7": "an interesting title",
+      "8": "300 words",
+      "9": "brief CV",
+      "10": "info"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Question 11",
+     "instructions": "Complete the sentence below. Write **NO MORE THAN FOUR WORDS AND/ OR A NUMBER** for the answer.",
+     "type": "gap",
+     "body": "11  The house was built between {{11}}",
+     "answers": {
+      "11": "1771-1778"
+     }
+    },
+    {
+     "title": "Question 12",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 12,
+       "q": "It was originally constructed as a/ an:",
+       "options": [
+        "family home",
+        "office",
+        "public house"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 13–15",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN FOUR WORDS** for each answer.",
+     "type": "gap",
+     "body": "13  The house contains art from {{13}}\n\n14  Until recently, the art gallery was {{14}}\n\n15  Tomorrow’s talk will be on {{15}}",
+     "answers": {
+      "13": "all over Europe",
+      "14": "closed to public",
+      "15": "the art gallery"
+     }
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN FOUR WORDS** for each answer.",
+     "type": "gap",
+     "body": "16  Breakfast is served in the cafeteria or {{16}}\n\n17  You can choose between English breakfast or {{17}}\n\n18  A car park was built because of an increase in {{18}}\n\n19  The garden contains many {{19}}\n\n20  The animals at Apsley House are all {{20}}",
+     "answers": {
+      "16": "your room",
+      "17": "vegetarian food",
+      "18": "visitors",
+      "19": "animals",
+      "20": "very friendly"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Which college does Chris suggest would be best?",
+       "options": [
+        "Lees Conservatory of Contemporary Music",
+        "The Henry Music Institute",
+        "The Academy in London"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "What entry requirements are common to all the colleges?",
+       "options": [
+        "an audition",
+        "an essay",
+        "an interview"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "How much does the course at Leeds Conservatory of Contemporary Music cost?",
+       "options": [
+        "£6000 a year",
+        "£7000 a year",
+        "£8000 a year"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "What other expenses are payable to the colleges?",
+       "options": [
+        "application fee",
+        "insurance",
+        "train fare"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "When is the deadline for Leeds Conservatory of Contemporary Music?",
+       "options": [
+        "January 9th",
+        "January 19th",
+        "January 30th"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Which facilities do the colleges have? Choose **FIVE** answers from the list below and write the correct letter A-G next to questions 26-30.",
+     "type": "select",
+     "body": "- **A**  large gardens\n- **B**  multiple sites\n- **C**  practice rooms\n- **D**  recording studio\n- **E**  research facility\n- **F**  student canteen\n- **G**  technology suite\n\nFacilities\n\nColleges\n\n26  Northdown College {{26}}\n\n27  The Academy in London {{27}}\n\n28  Leeds Conservatory of Contemporary Music {{28}}\n\n29  The Henry Music Institute {{29}}\n\n30  The James Academy of Music {{30}}",
+     "options": [
+      "A  large gardens",
+      "B  multiple sites",
+      "C  practice rooms",
+      "D  recording studio",
+      "E  research facility",
+      "F  student canteen",
+      "G  technology suite"
+     ],
+     "answers": {
+      "26": "E",
+      "27": "B",
+      "28": "C",
+      "29": "G",
+      "30": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "The health benefits of art and music\n\n31  According to the speaker, art and music can benefit patients’ emotional {{31}} and physical well-being.\n\n32  Florence Nightingale first noted the improvements in the year {{32}}\n\n33  The results of many did not prove a link between health and art as they were rarely {{33}}\n\n34  The American study looked at the effects of architecture on patients’ {{34}}\n\n35  The patients who were in a ward with a {{35}} were not in hospital for as long and needed less medication.",
+     "answers": {
+      "31": "social",
+      "32": "1860",
+      "33": "strictly controlled",
+      "34": "recovery time",
+      "35": "nice view"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Recent Research Projects\n\n| Type of patient | Type of art/ music | Effects on patients | Other improvements |\n| Unborn babies | {{36}} | heart rate increased | mother felt relaxed |\n| Cancer patients | {{37}} | {{38}} | improvements in well-being |\n| Hip replacement (elderly) | {{39}} | eased anxiety | staff {{40}} |",
+     "answers": {
+      "36": "live music",
+      "37": "artistic pictures",
+      "38": "less pain",
+      "39": "classical (music)",
+      "40": "(felt) happier"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "117_we.mp3"
+}

@@ -1,0 +1,221 @@
+{
+ "id": "ppo-reading-6",
+ "module": "reading",
+ "title": "GT Reading Test 6",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-6/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Reading\n\nMAIL ORDER BROCHURE\n\nWant some great clothing ideas for your family?\n\nOur key for clothing specials in July:\n\nM for men W for women C for children\n\nFor under $10\n\nCotton socks C – made of pure cotton for long wearing\n\nWoollen socks C – to keep young feet warm in winter\n\nSports socks M – to go with jeans and other casual clothes\n\nPatterned belts W – to go with jeans and other casual clothes\n\nFor under $25\n\nCotton shirts W – for day and evening wear\n\nSilk shirts M – five sizes, in designer colours, for that special social occasion\n\nT-shirts C – hard-wearing, white with a variety of animal motifs\n\nColour T-shirts M W – cotton and polyester blend, plain colours, no ironing\n\nFor under $50\n\nBlue jeans M W – non-shrink, colourfast, small sizes only\n\nSilk shirts M W – plain and patterned, all sizes\n\nHooded jacket C – protects from the wind, 4 sizes, large strong pockets\n\njacket W – waterproof with zipper front, all sizes\n\nOr you can buy a gift voucher so that someone else can choose. These come in $10, $20 and $50 amounts.\n\nAdditional monthly specials for July to September\n\nJuly – $10 voucher with any purchase over $60\n\nAugust – Travel alarm clock worth $19.95 free with purchases of $80 or more!\n\nSeptember – Children’s backpacks. Free with any credit card purchase over $75!\n\nNote: Postage and packing charges\n\nThese are applied to each order as follows:\n\nWithin Australia:\n\n$7.95 per address, regular post\n\n$17.95 for Express Delivery Service (overnight)\n\nOverseas:\n\nSurface Mail (allow a minimum of two months for delivery)\n\nAirmail (allow around two weeks delivery to most destinations)\n\nExample Book I vii\n\nNew Book Releases\n\n[A] This book describes the creativity of Aboriginal people living in the driest parts of Australia. Stunning reproductions of paintings, beautiful photography and informative text.\n\n[B] Pocket-sized maps and illustrations with detailed information on the nesting sites and migration patterns of Australia. This is a classic booklet suitable for both beginner and expert.\n\n[C] Packed full of information for the avid hiker, this book is a must. Photographs, maps and practical advice will guide your journeys on foot through the forests of the southern continent.\n\n[D] More than-an atlas – this book contains maps, photographs and an abundance of information on the land and climate of countries from around the globe.\n\n[E] Australia’s premier mountain biking guidebook – taking you through a host of national parks and state forests.\n\n[F] Here’s the A-Z of Australian native animals – take an in-depth look at their lives and characteristics, through fantastic photographs and informative text.\n\n[G] Graphic artists have worked with researchers and scientists to illustrate how these prehistoric animals lived and died on the Australian continent.\n\n[H] A definitive handbook on outdoor safety – with a specific focus on equipment, nutrition, first aid, special clothing and bush skills.\n\n[I] Detailed guides to 15 scenic car tours that will take you onto fascinating wilderness tracks and along routes that you could otherwise have missed.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 1-7 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "Women’s cotton socks cost less than men’s.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 2,
+       "q": "Men’s silk shirts are available in more than five colours.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 3,
+       "q": "Children’s 7-shirts come in a variety of colours.",
+       "a": "FALSE"
+      },
+      {
+       "n": 4,
+       "q": "The child’s jacket has four pockets.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 5,
+       "q": "If you buy clothes worth $80 in August, you will receive a free alarm clock.",
+       "a": "TRUE"
+      },
+      {
+       "n": 6,
+       "q": "The charge for special next-day delivery in Australia is $7.95.",
+       "a": "FALSE"
+      },
+      {
+       "n": 7,
+       "q": "All clothing is guaranteed to arrive within two months.",
+       "a": "FALSE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 8–14",
+     "type": "select",
+     "body": "- **i**  Field Guide to Native Birds of Australia\n- **ii**  The Bush on Two Wheels: 100 Top Rides\n- **iii**  Bush Foods of Australian Aborigines\n- **iv**  A Pictorial History of the Dinosaur in Australia\n- **v**  Bushwalking in Australia\n- **vi**  World Geographica\n- **vii**  Driving Adventures for 4-wheel-drive Vehicles\n- **viii**  Survival Techniques in the Wild\n- **ix**  Encyclopaedia of Australian Wildlife\n- **x**  Guide to the Art of the Australian Desert\n- **xi**  Field Guide to Animals of the World\n\nThe list of New Book Releases on the following page has nine book descriptions A-I.\n\nChoose the correct title for each book from the list of book titles below.\n\nWrite the correct number i-xi in boxes 8-14 on your answer sheet.\n\nList of Book Titles\n\n8  Book A {{8}}\n\n9  Book B {{9}}\n\n10  Book C {{10}}\n\nExample Book D vi\n\n11  Book E {{11}}\n\n12  Book F {{12}}\n\n13  Book G {{13}}\n\n14  Book H {{14}}",
+     "options": [
+      "i  Field Guide to Native Birds of Australia",
+      "ii  The Bush on Two Wheels: 100 Top Rides",
+      "iii  Bush Foods of Australian Aborigines",
+      "iv  A Pictorial History of the Dinosaur in Australia",
+      "v  Bushwalking in Australia",
+      "vi  World Geographica",
+      "vii  Driving Adventures for 4-wheel-drive Vehicles",
+      "viii  Survival Techniques in the Wild",
+      "ix  Encyclopaedia of Australian Wildlife",
+      "x  Guide to the Art of the Australian Desert",
+      "xi  Field Guide to Animals of the World"
+     ],
+     "answers": {
+      "8": "J",
+      "9": "A",
+      "10": "E",
+      "11": "B",
+      "12": "I",
+      "13": "D",
+      "14": "H"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Read the advertisement below and answer questions 15-20.\n\nWORK & TRAVEL USA\n\nDo you want to have the best summer holiday ever?\n\nHave you just graduated and want to escape for a unique experience abroad?\n\nOnly $1950 will make It all happen!\n\nThis unbeatable program fee includes:\n\n- return flight from Sydney to Los Angeles (onward travel in USA not included)\n- 3 months’ insurance cover\n- 2 nights’ accommodation on arrival plus meet and greet and airport transfer\n- arrival orientation by experienced InterExchange staff\n- visa application fees\n\nYou also have:\n\n- access to a J-l visa enabling you to work in the USA\n- an extensive directory of employers\n- InterExchange support throughout the program\n- 24-hour emergency support throughout the length of the program\n\nCall toll-free 1800 678 738\n\nInterExchange has 50 yeors’ experience in international student exchange programs. 18,000 students from around the world travel yearly to the USA on this very program. InterExchange con also offer you work opportunities in other countries.\n\nWHAT IS INTEREXCHANGE?\n\nInterExchange, one of the world’s leading operators of international exchange programs and related services:\n\n- is a non-profit, non-governmental organisation\n- has 700 professional staff in 30 countries worldwide\n- was founded in 1947\n\nInterExchange operates these programs for students all around the world. It offers you trained and travelled staff, plus full support during the application process. You can choose any job that interests you anywhere in the USA, whether that is working in a law firm in Boston, a famous ski resort in Colorado or serving coffee and doughnuts in the buzzing streets of New York. You can select the period you work and the period you travel; you may want to work for 1 month and travel for 3, or work the entire duration of your stay. The choice is yours.\n\nYOU CAN TAKE UP THIS OPPORTUNITY IF YOU ARE:\n\n- a full-time student at an Australian university or TAFE college\n- presently enrolled, or finishing this year, or you have deferred a year of study\n- over 18 years old by November in the academic year in which you apply to InterExchange\n- enthusiastic about the experience of a lifetime\n\n![picture](data:image/png;base64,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)",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Do the following statements agree with the information given in the advertisement. In boxes 15-20 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 15,
+       "q": "The program cost includes internal flights within the USA.",
+       "a": "FALSE"
+      },
+      {
+       "n": 16,
+       "q": "Emergency assistance offered in the program includes legal advice.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 17,
+       "q": "InterExchange offers similar programs in countries other than the USA.",
+       "a": "TRUE"
+      },
+      {
+       "n": 18,
+       "q": "InterExchange is part of a government program.",
+       "a": "FALSE"
+      },
+      {
+       "n": 19,
+       "q": "There are no restrictions on the type of job you can do.",
+       "a": "TRUE"
+      },
+      {
+       "n": 20,
+       "q": "There is an upper age limit for applicants.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "title": "Questions 21–27",
+     "type": "select",
+     "body": "Each of the short paragraphs below (21-27) gives information about Arthur Phillip College.\n\nRead each paragraph and choose which of the linked sections of the website, A-L, would contain this information.\n\nWrite the correct letter A-L in boxes 21-17 on your answer sheet.\n\n21  All students receive a transcript of results and relevant award documentation when they end their studies with the College. {{21}}\n\n22  On enrolment, all students receive automatic membership to the Social Club and Public Speaking Club. Students may choose to participate in any arranged activities. The College encourages and promotes interaction between students and teaching and non-teaching staff. {{22}}\n\n23  Successful completion and the achievement of an A or B result in some courses will enable students to achieve advanced standing in these subjects if they proceed to university study. For a list of the courses acceptable to a particular university, e-mail us your request with the name of the university and the course you are interested in. {{23}}\n\n24  Arthur Phillip College is one of the top business colleges in Sydney, Australia. The College offers a wide range of educational and training programs in business and related areas. Its accredited vocational training courses are designed to meet the needs of individual students and industry. {{24}}\n\n25  At Arthur Phillip College you will learn from lectures, seminars, case studies, group projects, individual assignments and class workshops. Lectures and seminars present concepts and ideas and provide for question-and-answer sessions. Students are expected to take an active role in the learning process through class participation, presentations and projects. {{25}}\n\n26  Courses at Arthur Phillip College involve an average of 25 hours per week of tuition time, with supervised group study accounting for a further 5 hours per week. At least 10 hours per week of individual study is also recommended for most courses. {{26}}\n\n27  During this program, you will meet the Director of Studies, teachers and key administrative staff such as the Accommodation Officer and Student Counsellor so that, right from your first day, you will know how each of them can help you during your time at the College. {{27}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+     ],
+     "answers": {
+      "21": "J",
+      "22": "K",
+      "23": "E",
+      "24": "A",
+      "25": "G",
+      "26": "I",
+      "27": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "The Lack Of Sleep\n\nSection A\n\nIt is estimated that the average man or woman needs between seven-and-a-half and eight hours’ sleep a night. Some can manage on a lot less. Baroness Thatcher, for example, was reported to be able to get by on four hours’ sleep a night when she was Prime Minister of Britain. Dr Jill Wilkinson, senior lecturer in psychology at Surrey University and co-author of ‘Psychology in Counselling and Therapeutic Practice’, states that healthy individuals sleeping less than five hours or even as little as two hours in every 24 hours are rare, but represent a sizeable minority.\n\nSection B\n\nThe latest beliefs are that the main purposes of sleep are to enable the body to rest and replenish, allowing time for repairs to take place and for tissue to be regenerated. One supporting piece of evidence for this rest-and-repair theory is that production of the growth hormone somatotropin, which helps tissue to regenerate, peaks while we are asleep. Lack of sleep, however, can compromise the immune system, muddle thinking, cause depression, promote anxiety and encourage irritability.\n\nSection C\n\nResearchers in San Diego deprived a group of men of sleep between Sam and lam on just one night, and found that levels of their bodies’ natural defences against viral infections had fallen significantly when measured the following morning. ‘Sleep is essential for our physical and emotional well-being and there are few aspects of daily living that are not disrupted by the lack of it’, says Professor William Regelson of Virginia University, a specialist in insomnia. ‘Because it can seriously undermine the functioning of the immune system, sufferers are vulnerable to infection.’\n\nSection D\n\nFor many people, lack of sleep is rarely a matter of choice. Some have problems getting to sleep, others with staying asleep until the morning. Despite popular belief that sleep is one long event, research shows that, in an average night, there are five stages of sleep and four cycles, during which the sequence of stages is repeated. In the first light phase, the heart rate and blood pressure go down and the muscles relax. In the next two stages, sleep gets progressively deeper. In stage four, usually reached after an hour, the slumber is so deep that, if awoken, the sleeper would be confused and disorientated. It is in this phase that sleep-walking can occur, with an average episode lasting no more than 15 minutes.\n\nIn the fifth stage, the rapid eye movement (REM) stage, the heartbeat quickly gets back to normal levels, brain activity accelerates to daytime heights and above and the eyes move constantly beneath closed lids as if the sleeper is looking at something. During this stage, the body is almost paralysed. This REM phase is also the time when we dream.\n\nSection E\n\nSleeping patterns change with age, which is why many people over 60 develop insomnia. In America, that age group consumes almost half the sleep medication on the market. One theory for the age-related change is that it is due to hormonal changes. The temperature General Training: Reading and Writing rise occurs at daybreak in the young, but at three or four in the morning in the elderly. Age aside, it is estimated that roughly one in three people suffer some kind of sleep disturbance. Causes can be anything from pregnancy and stress to alcohol and heart disease. Smoking is a known handicap to sleep, with one survey showing that ex-smokers got to sleep in 18 minutes rather than their earlier average of 52 minutes.\n\nSection F\n\nApart from self-help therapy such as regular exercise, there are psychological treatments, including relaxation training and therapy aimed at getting rid of pre-sleep worries and anxieties. There is also sleep reduction therapy, where the aim is to improve sleep quality by strictly regulating the time people go to bed and when they get up. Medication is regarded by many as a last resort and often takes the form of sleeping pills, normally benzodiazepines, which are minor tranquillizers.\n\nSection G\n\nProfessor Regelson advocates the use of melatonin for treating sleep disorders. Melatonin is a naturally secreted hormone, located in the pineal gland deep inside the brain. The main function of the hormone is to control the body’s biological clock, so we know when to sleep and when to wake. The gland detects light reaching it through the eye; when there is no light, it secretes the melatonin into the bloodstream, lowering the body temperature and helping to induce sleep. Melatonin pills contain a synthetic version of the hormone and are commonly used for jet lag as well as for sleep disturbance. John Nicholls, sales manager of one of America’s largest health food shops, claims that sales of the pill have increased dramatically. He explains that it is sold in capsules, tablets, lozenges and mixed with herbs. It is not effective for all insomniacs, but many users have weaned themselves off sleeping tablets as a result of its application.",
+   "groups": [
+    {
+     "title": "Questions 28–35",
+     "instructions": "The passage has seven sections labelled A-G. Which section contains the following information? Write the correct letter A-G in boxes 28-35 on your answer sheet. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "28 the different amounts of sleep that people require\n\n29 an investigation into the results of sleep deprivation\n\n30 some reasons why people may suffer from sleep disorders\n\n31 lifestyle changes which can help overcome sleep-related problems\n\n32 a process by which sleep helps us to remain mentally and physically healthy\n\n33 claims about a commercialised man-made product for sleeplessness\n\n34 the role of physical changes in sleeping habits\n\n35 the processes involved during sleep\n\n28  {{28}}\n\n29  {{29}}\n\n30  {{30}}\n\n31  {{31}}\n\n32  {{32}}\n\n33  {{33}}\n\n34  {{34}}\n\n35  {{35}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "28": "A",
+      "29": "C",
+      "30": "E",
+      "31": "F",
+      "32": "B",
+      "33": "G",
+      "34": "E",
+      "35": "D"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Do the following statements agree with the information given in the passage? In boxes 36-40 on your answer sheet, write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 36,
+       "q": "Sleep can cure some illnesses.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 37,
+       "q": "The various stages of sleep occur more than once a night.",
+       "a": "TRUE"
+      },
+      {
+       "n": 38,
+       "q": "Dreaming and sleep-walking occur at similar stages of sleep.",
+       "a": "FALSE"
+      },
+      {
+       "n": 39,
+       "q": "Sleepers move around a lot during the REM stage of sleep.",
+       "a": "FALSE"
+      },
+      {
+       "n": 40,
+       "q": "The body temperature rises relatively early in elderly people.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

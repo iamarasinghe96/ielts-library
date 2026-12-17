@@ -1,0 +1,201 @@
+{
+ "id": "ppo-listening-192",
+ "module": "listening",
+ "title": "Listening Test 192",
+ "source": "https://practicepteonline.com/ielts-listening-test-192/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Easy life cleaning services\n\nBasic cleaning package offered\n\n- Cleaning all surfaces\n- Cleaning the {{1}} throughout the apartment\n- Cleaning shower, sinks toilets etc.\n\nAdditional service agreed\n\n- Every week\n\no Cleaning the {{2}}\n\no Ironing clothes – {{3}} only\n\n- Every month\n\no Cleaning all the {{4}} from the inside\n\no Washing down the {{5}}\n\nOther possibilities\n\n- They can organise a plumber or an {{6}} if necessary\n- A special cleaning service is available for customers who are allergic to {{7}}\n\nInformation on the cleaners\n\n- Before being hired, all cleaners have a background check carried out by the {{8}}\n- References are required\n- All cleaners are given {{9}} for two weeks\n- Customers send a {{10}} after each visit",
+     "answers": {
+      "1": "Floor(s)",
+      "2": "Fridge",
+      "3": "Shirts",
+      "4": "Windows",
+      "5": "Balcony",
+      "6": "Electrician",
+      "7": "Dust",
+      "8": "Police",
+      "9": "Training",
+      "10": "Review"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Many hotel managers are unaware that their staff often",
+       "options": [
+        "a lack of training.",
+        "long hours.",
+        "low pay."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "What is the impact of high staff turnover on managers?",
+       "options": [
+        "an increased workload",
+        "low morale",
+        "an inability to meet targets"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "What mistake should managers always avoid?",
+       "options": [
+        "failing to treat staff equally",
+        "reorganising shifts without warning",
+        "neglecting to have enough staff during busy periods"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "What unexpected benefit did Dunwich hotel notice after improving staff retention rates?",
+       "options": [
+        "a fall in customer complaints",
+        "an increase in loyalty club membership",
+        "a rise in spending per customer"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Which way of reducing staff turnover was used in each of the following hotels? Write the correct letter, A, B or C, next to Questions 15-20.",
+     "type": "select",
+     "body": "- **A**  improving relationships and teamwork\n- **B**  offering incentives and financial benefits\n- **C**  providing career opportunities\n\nWays of reducing staff turnover\n\nHotels\n\n15  The Sun Club {{15}}\n\n16  The Portland {{16}}\n\n17  Bluewater Hotels {{17}}\n\n18  Pentlow Hotels {{18}}\n\n19  Green Planet {{19}}\n\n20  The Amesbury {{20}}",
+     "options": [
+      "A  improving relationships and teamwork",
+      "B  offering incentives and financial benefits",
+      "C  providing career opportunities"
+     ],
+     "answers": {
+      "15": "A",
+      "16": "C",
+      "17": "B",
+      "18": "C",
+      "19": "B",
+      "20": "A"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** points do Thomas and Jeanne make about Thomas’s sporting activities at school?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "He should have felt more positive about them.",
+      "The training was too challenging for him.",
+      "He could have worked harder at them.",
+      "His parents were disappointed in him.",
+      "His fellow students admired him."
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** feelings did Thomas experience when he was in Kenya?",
+     "n": [
+      23,
+      24
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "disbelief",
+      "relief",
+      "stress",
+      "gratitude",
+      "homesickness"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "type": "select",
+     "body": "- **A**  It could cause excessive sweating.\n- **B**  The material was being mass produced for another purpose.\n- **C**  People often needed to make their own.\n- **D**  It often had to be replaced.\n- **E**  The material was expensive.\n- **F**  It was unpopular among spectators.\n- **G**  It caused injuries.\n- **H**  No one using it liked it at first.\n\nWhat comment do the students make about the development of each of the following items of sporting equipment? Choose SIX answers from the box and write the correct letter, A-H, next to Questions 25-30.\n\nComments about the development of the equipment\n\nItems of sporting equipment\n\n25  the table tennis bat {{25}}\n\n26  the cricket helmet {{26}}\n\n27  the cycle helmet {{27}}\n\n28  the golf club {{28}}\n\n29  the hockey stick {{29}}\n\n30  the football {{30}}",
+     "options": [
+      "A  It could cause excessive sweating.",
+      "B  The material was being mass produced for another purpose.",
+      "C  People often needed to make their own.",
+      "D  It often had to be replaced.",
+      "E  The material was expensive.",
+      "F  It was unpopular among spectators.",
+      "G  It caused injuries.",
+      "H  No one using it liked it at first."
+     ],
+     "answers": {
+      "25": "B",
+      "26": "F",
+      "27": "A",
+      "28": "D",
+      "29": "C",
+      "30": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Maple Syrup\n\nWhat is maple syrup\n\n- Made from the sap of the maple tree\n- Color described as {{31}}\n- Added to food or used in cooking\n- Very {{32}} compared to refined sugar\n\nThe maple tree\n\n- Has many species\n- Needs sunny days and cool nights\n- Best growing conditions and {{33}} are in Canada and North America\n\nEarly maple sugar producers\n\n- Made holes in tree trunks\n- Used hot {{34}} to heat the sap\n\nToday’s maple syrup\n\n- The trees\n\no Tree trunks may not have the correct {{35}} until they have been growing for 40 years\n\n- The production\n\no A tap is drilled into the trunk and a {{36}} carries the sap into a bucket\n\no Large pens of sap called evaporators are heated by means of a {{37}}\n\no A lot of {{38}} is produced during the evaporation process\n\no Sugar sand is removed because it makes the syrup look {{39}} and affects the taste\n\no A huge quantity of sap is needed to make a {{40}} of maple syrup",
+     "answers": {
+      "31": "Golden",
+      "32": "Healthy",
+      "33": "Climate",
+      "34": "Rock(s)",
+      "35": "Diameter",
+      "36": "Tube",
+      "37": "Fire",
+      "38": "Stream",
+      "39": "Cloudy",
+      "40": "Litre|liter"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "192_we.mp3"
+}

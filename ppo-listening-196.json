@@ -1,0 +1,220 @@
+{
+ "id": "ppo-listening-196",
+ "module": "listening",
+ "title": "Listening Test 196",
+ "source": "https://practicepteonline.com/ielts-listening-test-196/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER ONLY for each answer.",
+     "type": "gap",
+     "body": "Job details from employment agency\n\nRole: {{1}}\n\nLocation: Fordham {{2}} Centre, {{3}} Road, Fordham\n\nWork involves\n\n- dealing with enquiries\n- making {{4}} and reorganising them\n- maintaining the internal {{5}}\n- general administration\n\nRequirements\n\n- {{6}} (essential)\n- a calm and {{7}} manner\n- good IT skills\n\nOther information\n\n- a {{8}} job – further opportunities may be available\n- hours: 7.45 am to {{9}} p.m. Monday to Friday\n- {{10}} is available onsite",
+     "answers": {
+      "1": "Receptionist",
+      "2": "Medical",
+      "3": "Chastens",
+      "4": "Appointments",
+      "5": "Database",
+      "6": "Experience",
+      "7": "Confident",
+      "8": "Temporary",
+      "9": "1.15",
+      "10": "Parking"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "The museum building was originally",
+       "options": [
+        "a factory.",
+        "a private home.",
+        "a hall of residence."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "The university uses part of the museum building as",
+       "options": [
+        "teaching rooms.",
+        "a research library.",
+        "administration offices."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "What does the guide say about the entrance fee?",
+       "options": [
+        "Visitors decide whether or not they wish to pay.",
+        "Only children and students receive a discount.",
+        "The museum charges extra for special exhibitions."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "What are visitors advised to leave in the cloakroom?",
+       "options": [
+        "cameras",
+        "coats",
+        "bags"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "type": "select",
+     "body": "- **A**  Parents must supervise their children.\n- **B**  There are new things to see.\n- **C**  It is closed today.\n- **D**  This is only for school groups.\n- **E**  There is a quiz for visitors.\n- **F**  It features something created by students.\n- **G**  An expert is here today.\n- **H**  There is a one-way system.\n\nWhat information does the speaker give about each of the following areas of the museum? Choose SIX answers from the box and write the correct letter, A-H, next to Questions 15-20.\n\nInformation\n\nAreas of museum\n\n15  Four Seasons {{15}}\n\n16  Farmhouse Kitchen {{16}}\n\n17  A Year on the Farm {{17}}\n\n18  Wagon Walk {{18}}\n\n19  Bees are Magic {{19}}\n\n20  The Pond {{20}}",
+     "options": [
+      "A  Parents must supervise their children.",
+      "B  There are new things to see.",
+      "C  It is closed today.",
+      "D  This is only for school groups.",
+      "E  There is a quiz for visitors.",
+      "F  It features something created by students.",
+      "G  An expert is here today.",
+      "H  There is a one-way system."
+     ],
+     "answers": {
+      "15": "F",
+      "16": "G",
+      "17": "E",
+      "18": "A",
+      "19": "C",
+      "20": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** educational skills were shown in the video of children doing origami?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "solving problems",
+      "following instructions",
+      "working cooperatively",
+      "learning through play",
+      "developing hand-eye coordination"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 23–27",
+     "instructions": "Which comment do the students make about each of the following children in the video? Choose **FIVE** answers from the box and write the correct letter, A-G, next to Questions 23-27.",
+     "type": "select",
+     "body": "- **A**  demonstrated independence\n- **B**  asked for teacher support\n- **C**  developed a competitive attitude\n- **D**  seemed to find the activity calming\n- **E**  seemed pleased with the results\n- **F**  seemed confused\n- **G**  seemed to find the activity easy\n\nComments\n\nChildren\n\n23  Sid {{23}}\n\n24  Jack {{24}}\n\n25  Naomi {{25}}\n\n26  Anya {{26}}\n\n27  Zara {{27}}",
+     "options": [
+      "A  demonstrated independence",
+      "B  asked for teacher support",
+      "C  developed a competitive attitude",
+      "D  seemed to find the activity calming",
+      "E  seemed pleased with the results",
+      "F  seemed confused",
+      "G  seemed to find the activity easy"
+     ],
+     "answers": {
+      "23": "D",
+      "24": "A",
+      "25": "C",
+      "26": "G",
+      "27": "F"
+     }
+    },
+    {
+     "title": "Questions 28–30",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 28,
+       "q": "Before starting an origami activity in class, the students think it is important for the teacher to",
+       "options": [
+        "make models that demonstrate the different stages.",
+        "check children understand the terminology involved.",
+        "tell children not to worry if they find the activity difficult."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 29,
+       "q": "The students agree that some teachers might be unwilling to use origami in class because",
+       "options": [
+        "they may not think that crafts are important.",
+        "they may not have the necessary skills.",
+        "they may worry that it will take up too much time."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 30,
+       "q": "Why do the students decide to use origami in their maths teaching practice?",
+       "options": [
+        "to correct a particular misunderstanding",
+        "to set a challenge",
+        "to introduce a new concept"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Victor Hugo\n\nHis novel, Les Miserables\n\n- It has been adapted for theatre and cinema.\n- We know more about its overall {{31}} than about its author.\n\nHis early career\n\n- In Paris, his career was successful and he led the Romantic movement.\n- He spoke publicly about social issues, such as {{32}} and education.\n- Napoleon III disliked his views and exiled him.\n\nHis exile from France\n\n- Victor Hugo had to live elsewhere in {{33}}\n- He used his income from the sale of some {{34}} he had written to buy a house on Guernsey.\n\nHis house on Guernsey\n\n- Victor Hugo lived in this house until the end of the Empire in France.\n- The ground floor contains portraits, {{35}} and tapestries that he valued.\n- He bought cheap {{36}} made of wood and turned this into beautiful wall carvings.\n- The first floor consists of furnished areas with wallpaper and {{37}} that have a Chinese design.\n- The library still contains many of his favourite books.\n- He wrote in a room at the top of the house that had a view of the {{38}}\n- He entertained other writers as well as poor {{39}} in his house.\n- Victor Hugo’s {{40}} gave ownership of the house to the city of Paris in 1927. ‘",
+     "answers": {
+      "31": "Plot",
+      "32": "Poverty",
+      "33": "Europe",
+      "34": "Poetry",
+      "35": "Drawings",
+      "36": "Furniture",
+      "37": "Lamps",
+      "38": "Harbour|harbor",
+      "39": "Children",
+      "40": "Relatives"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "196_we.mp3"
+}

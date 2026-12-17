@@ -1,0 +1,183 @@
+{
+ "id": "ppo-listening-157",
+ "module": "listening",
+ "title": "Listening Test 157",
+ "source": "https://practicepteonline.com/ielts-listening-test-157/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "NOTES ON SPORTS CLUB\n\nName of club: Kingswell\n\nFacilities available:\n\n- Golf\n- {{1}}\n- {{2}}\n\nClasses available:\n\n- Kick-boxing\n- {{3}}\n\nAdditional facility:\n\n- {{4}} (restaurant opening soon)",
+     "answers": {
+      "1": "keep-fit",
+      "2": "swimming",
+      "3": "yoga",
+      "4": "salad bar"
+     }
+    },
+    {
+     "title": "Questions 5–8",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO NUMBERS** for each answer.",
+     "type": "gap",
+     "body": "Membership Schemes\n\n| Type | Use of facilities | Cost of classes | Times | Joining fees | Annual subscription fee |\n| Gold | all | free | any time | £ 250 | £{{5}} |\n| Silver | all | £{{6}} | from {{7}} to ______ | £ 225 | £ 300 |\n| Bronze | restricted | £ 3 | from 10.30 to 3.30 weekdays only | £ 50 | £{{8}} |",
+     "answers": {
+      "5": "500",
+      "6": "1|one",
+      "7": "10 to 4.30|ten to 4.30",
+      "8": "180"
+     }
+    },
+    {
+     "title": "Questions 9–10",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "9  To join the centre, you need to book an instructor’s {{9}}\n\n10  To book a trial session, speak to David {{10}} (0458 95311).",
+     "answers": {
+      "9": "assessment",
+      "10": "Kynchley"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "type": "select",
+     "body": "- **A**  doubled in number\n- **B**  given separate entrance\n- **C**  reduced in number\n- **D**  increased in size\n- **E**  replaced\n- **F**  strengthened\n- **G**  temporarily closed\n\nWhat change has been made to each part of the theatre?\n\nChoose SIX answers from the box and write the correct letter, A-G, next to questions 11-16.\n\nRIVENDEN CITY THEATRE\n\n11  box office {{11}}\n\n12  shop {{12}}\n\n13  ordinary seats {{13}}\n\n14  seats for wheelchair users {{14}}\n\n15  lifts {{15}}\n\n16  dressing room {{16}}",
+     "options": [
+      "A  doubled in number",
+      "B  given separate entrance",
+      "C  reduced in number",
+      "D  increased in size",
+      "E  replaced",
+      "F  strengthened",
+      "G  temporarily closed"
+     ],
+     "answers": {
+      "11": "B",
+      "12": "G",
+      "13": "C",
+      "14": "A",
+      "15": "E",
+      "16": "D"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Play | Dates | Starting time | Tickets available | Price |\n| Royal Hunt of the Sun | October 13 to {{17}} | {{18}} pm | for {{19}} and ______ | £{{20}} |",
+     "answers": {
+      "17": "october 19",
+      "18": "7|seven",
+      "19": "monday, thursday",
+      "20": "18"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Question 21",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What is Brian going to do before the course starts?",
+       "options": [
+        "attend a class",
+        "write a report",
+        "read a book"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 22–25",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "| College facility | Information |\n| Refectory | inform them {{22}} about special dietary requirements |\n| {{23}} | long waiting list, apply now |\n| Fitness centre | reduced {{24}} for students |\n| Computers | ask your {{25}} to arrange a password with the technical support team |",
+     "answers": {
+      "22": "in advance",
+      "23": "nursery",
+      "24": "annual fee",
+      "25": "tutor"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the summary below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Business Centre\n\nThis Business Resource Centre contains materials such as books and manuals to be used for training. It is possible to hire {{26}} and {{27}} There are materials for working on study skills (e.g. {{28}} ) and other subjects include finance and {{29}} {{30}} membership costs £50 per year.",
+     "answers": {
+      "26": "laptops",
+      "27": "printers",
+      "28": "report writing",
+      "29": "marketing",
+      "30": "individual"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–37",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "| Period | Situation |\n| 1st – 4th centuries | produce from the area was used to {{31}} the people of London |\n| 5th – 10th centuries | new technology allowed the production of goods made of {{32}} and______ |\n| 11th century | lack of {{33}} in the East end encouraged the growth of buisnesses |\n| 16th century | construction of facilities for the building {{34}} stimulated international trade, agricultural workers came from other parts of {{35}} to look for work |\n| 17th century | marshes were drained to provide land that could be {{36}} on |\n| 19th century | inhabitants lived in conditions of great {{37}} with very poor sanitation |",
+     "answers": {
+      "31": "feed",
+      "32": "metal",
+      "33": "restrictions",
+      "34": "ships",
+      "35": "england",
+      "36": "built",
+      "37": "poverty"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 38–40",
+     "instructions": "Which **THREE** of the following problems are mentioned in connection with 20th century housing in the East End?",
+     "n": [
+      38,
+      39,
+      40
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "unsympathetic landlords",
+      "unclean water",
+      "heating problems",
+      "high rents",
+      "overcrowding",
+      "poor standards of building",
+      "houses catching fire"
+     ],
+     "a": [
+      "C",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "157_we.mp3"
+}

@@ -1,0 +1,245 @@
+{
+ "id": "ppo-listening-95",
+ "module": "listening",
+ "title": "Listening Test 95",
+ "source": "https://practicepteonline.com/ielts-listening-test-95/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the form below. Write **NO MORE THAN THREE WORDS OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Council Youth Scheme\n\nApplication for funding for group project\n\nName: Ralph Pearson\n\nContact address: {{1}} Drayton, DR68AB\n\nTelephone number: 01453 586098\n\nName of group: Community Youth Theatre Group\n\nDescription of group: amateur theatre group ({{2}} members)\n\nInvolved in drama {{3}} and ______\n\nAmount of money requested: £{{4}}\n\nDescription of project: to produce a short {{5}} play for young children\n\nMoney needed for: {{6}} for scenery\n\nCostumes\n\nCost of {{7}}\n\n{{8}}\n\nSundries\n\nHow source of funding will be credited\n\n- Acknowledged in the {{9}} given to audience\n\nOther organisations approached for funding (and outcome)\n\n- National Youth Services – money was {{10}}",
+     "answers": {
+      "1": "230 south road",
+      "2": "18",
+      "3": "activities (and) workshops",
+      "4": "£250",
+      "5": "interactive",
+      "6": "materials",
+      "7": "insurance",
+      "8": "publicity",
+      "9": "programme",
+      "10": "not available|unvailable"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Joanne says that visitors to Darwin are often surprised by",
+       "options": [
+        "the number of young people.",
+        "the casual atmosphere.",
+        "the range of cultures."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "To enjoy cultural activities, the people of Darwin tend to",
+       "options": [
+        "travel to southern Australia.",
+        "bring in artists from other areas.",
+        "involve themselves in production."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 13,
+       "q": "The Chinese temple in Darwin",
+       "options": [
+        "is no longer used for its original purpose.",
+        "was rebuilt after its destruction in a storm.",
+        "was demolished to make room for new buildings."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 14,
+       "q": "The main problem with travelling by bicycle is",
+       "options": [
+        "the climate.",
+        "the traffic.",
+        "the hills"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 15,
+       "q": "What does Joanne say about swimming in the sea?",
+       "options": [
+        "It is essential to wear a protective suit.",
+        "Swimming is only safe during the winter.",
+        "You should stay in certain restricted areas."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 16–20",
+     "type": "select",
+     "body": "- **A**  a flower market\n- **B**  a chance to feed the fish\n- **C**  good nightlife\n- **D**  international arts and crafts\n- **E**  good cheap international food\n- **F**  a trip to catch fish\n- **G**  shops and seafood restaurants\n- **H**  a wide range of different plants\n\nWhat can you find at each of the places below?\n\nChoose your answers from the list and write correct letter A-H next to questions 16-20.\n\n16  ‘Aquascene’ {{16}}\n\n17  Smith Street Mall {{17}}\n\n18  Cullen Bay Marina {{18}}\n\n19  Fannie Bay {{19}}\n\n20  Mitchell Street {{20}}",
+     "options": [
+      "A  a flower market",
+      "B  a chance to feed the fish",
+      "C  good nightlife",
+      "D  international arts and crafts",
+      "E  good cheap international food",
+      "F  a trip to catch fish",
+      "G  shops and seafood restaurants",
+      "H  a wide range of different plants"
+     ],
+     "answers": {
+      "16": "B",
+      "17": "E",
+      "18": "G",
+      "19": "H",
+      "20": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Effects on weather on mood\n\n21  Phil and Stella’s goal is to {{21}} the hypothesis that weather has an effect on a person’s mood.\n\n22  They expect to find that ‘good’ weather (weather which is {{22}} ) has a positive effect on a person’s mood.\n\n23  Stella defines effect on mood’ as a {{23}} in the way a person feels.",
+     "answers": {
+      "21": "investigate",
+      "22": "sunny (and) warm",
+      "23": "change"
+     }
+    },
+    {
+     "title": "Questions 24–27",
+     "type": "select",
+     "body": "- **A**  the benefits of moving to a warmer environment\n- **B**  the type of weather with the worst effect on mood\n- **C**  how past events affect attitudes to weather\n- **D**  the important effect of stress on mood\n- **E**  the important effect of hours of sunshine on mood\n- **F**  psychological problems due to having to cope with bad weather\n\nWhat information was given by each writer?\n\nChoose your answers from the list below and write correct letters A-F next to questions 24-27.\n\n24  Vickers {{24}}\n\n25  Whitebourne {{25}}\n\n26  Haverton {{26}}\n\n27  Stanfield {{27}}",
+     "options": [
+      "A  the benefits of moving to a warmer environment",
+      "B  the type of weather with the worst effect on mood",
+      "C  how past events affect attitudes to weather",
+      "D  the important effect of stress on mood",
+      "E  the important effect of hours of sunshine on mood",
+      "F  psychological problems due to having to cope with bad weather"
+     ],
+     "answers": {
+      "24": "F",
+      "25": "D",
+      "26": "C",
+      "27": "B"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 28–30",
+     "instructions": "Choose **THREE** letters A-H. Which **THREE** things do Phil and Stella still have to decide on?",
+     "n": [
+      28,
+      29,
+      30
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "how to analyse their results",
+      "their methods of presentation",
+      "the design of their questionnaire",
+      "the location of their survey",
+      "weather variables to be measured",
+      "the dates of their survey",
+      "the size of their survey",
+      "the source of data on weather variables"
+     ],
+     "a": [
+      "B",
+      "F",
+      "H"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 31–32",
+     "instructions": "Choose **TWO** letters A-F Which **TWO** of the following problems are causing concern to educational authorities in the USA?",
+     "n": [
+      31,
+      32
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "differences between rich and poor students",
+      "high numbers dropping out of education",
+      "falling standards of students",
+      "poor results compared with other nationalities",
+      "low scores of overseas students",
+      "differences between rural and urban students"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 33–34",
+     "instructions": "Choose **TWO** letters A-F According to the speaker, what are two advantages of reducing class sizes?",
+     "n": [
+      33,
+      34
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "more employment for teachers",
+      "improvement in general health of the population",
+      "reduction in number of days taken off sick by teachers",
+      "better use of existing buildings and resources",
+      "better level of education of workforce",
+      "availability of better qualified teachers"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "USA Research Projects into Class Size\n\n| State | Schools involved | Number of students participating | Key findings | Problems |\n| Tennessee | about 70 schools | in total {{35}} | significant benefit especially for {{36}} pupils | lack of agreement on implications of data |\n| California | {{37}} schools | 1.8 million | very little benefit | – shortage of {{38}} especially in poorer areas / – no proper method for {{39}} of project |\n| Wisconsin | 14 schools with pupils from {{40}} families |  | similar results to Tennessee project |  |",
+     "answers": {
+      "35": "12000",
+      "36": "minority",
+      "37": "all",
+      "38": "teachers",
+      "39": "evaluation",
+      "40": "poor"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "95_we.mp3"
+}

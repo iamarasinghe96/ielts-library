@@ -1,0 +1,187 @@
+{
+ "id": "ppo-listening-136",
+ "module": "listening",
+ "title": "Listening Test 136",
+ "source": "https://practicepteonline.com/ielts-listening-test-136/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 1,
+       "q": "What total discount is Jonathon’s school being offered?",
+       "options": [
+        "25%",
+        "50%",
+        "65%"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 2,
+       "q": "Where did Jonathon first want to take his students?",
+       "options": [
+        "Madrid",
+        "Barcelona",
+        "Sainsbury"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 3,
+       "q": "What is the normal price of this tour?",
+       "options": [
+        "£679",
+        "£1261",
+        "£1940"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 4–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Mcfadden’s Travel\n\nTwo main things the all-inclusive price covers:\n\n- {{4}}\n- {{5}}\n\nExtras also covered by the all-inclusive offer:\n\n- Airport taxis, {{6}}\n- A city tour, {{7}}\n\nClient details:\n\n- Email address of contact person – {{8}} @ ______ com\n- Number of travelers – 49\n- Date of travel – 7th April\n- Departure time – 7 am\n- Arrival time – 10.30 am\n- Credit card number – {{9}}\n- Expiry date – 1 January 2015\n- Total cost of booking – £{{10}}",
+     "answers": {
+      "4": "flights",
+      "5": "(hotel) accommodation",
+      "6": "breakfast",
+      "7": "theatre tickets",
+      "8": "Jonathon.presley@sainsbury.com",
+      "9": "6676 6654 9743 1251",
+      "10": "£31234"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–12",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "What does the word ‘formula’ stand for?",
+       "options": [
+        "the rules drivers must respect",
+        "the type of roads used for the races",
+        "the way they drive"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "When did the first championship race take place?",
+       "options": [
+        "1920",
+        "1955",
+        "1950"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 13–20",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Driver | First title | Last title | Notable records | Interesting fact |\n| Juan Manuel Fanglo | 1951 | {{13}} | won 5 world championships, a record which remained for {{14}} years | was the first {{15}} winner |\n| Ayrton Senna | 1988 | 1991 | won the most races ever at the {{16}} Grand Prix | is regarded as the most {{17}} driver ever |\n| Alain Prost | 1985 | 1993 | won the third {{18}} number of championships | was a {{19}} of Senna |\n| Michael Schumacher | 1994 | 2004 | holds many records including most drivers’ championships, pole positions, race victories and fastest laps | is the {{20}} on paper |",
+     "answers": {
+      "13": "1957",
+      "14": "46",
+      "15": "multiple championship",
+      "16": "Monaco",
+      "17": "naturally gifted",
+      "18": "highest",
+      "19": "great rival",
+      "20": "greatest driver"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–27",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Upsides | Downsides |\n| Has proven track record | wants to remain an independent entity, so this would be a hostile {{25}} |\n| Is an industry {{21}} | is a production based company |\n| Is well-respected and has a great name | is a {{26}} venture |\n| Has generated a lot of goodwill | is in a different market so there will be no synergy and no cost savings |\n\nConsistently has an annual gross profit of {{22}}\n\nHas a clear and ambitious {{23}}\n\nHas very high {{24}} for 2012 and 2013\n\nThe official decision on whether to buy Bizz-Educators will be taken at tomorrow’s {{27}}",
+     "answers": {
+      "21": "leader",
+      "22": "£500,000|£500000",
+      "23": "strategy",
+      "24": "projected profits",
+      "25": "takeover (bid)",
+      "26": "high risk",
+      "27": "board meeting"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 28–30",
+     "instructions": "Choose **THREE** letters A-G.",
+     "n": [
+      28,
+      29,
+      30
+     ],
+     "q": "What THREE requirements are there for the takeover of Bizz Educators to go ahead?",
+     "options": [
+      "Assurances that the management of Bizz Educators won’t oppose the deal",
+      "An independent mediator be used to broker the deal",
+      "An audit of the company’s books",
+      "That a study of the company’s projected profit margin be conducted",
+      "That the deal be kept secret until it is finalized",
+      "That an analysis of the company’s goodwill assets be carried out",
+      "That the asking price be lowered"
+     ],
+     "a": [
+      "A",
+      "B",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Conserving energy at home\n\n- Carbon footprint is: the {{31}} of greenhouse gas emitted into the atmosphere by an individual as a result of his day-to-day activities\n- More than {{32}} of all homes are not insulated\n\nReasons to better insulate your home:\n\n- Fitting adequate insulation in the {{33}} and outer walls of your home can reduce heating costs by as much as 25%.\n- The government offers {{34}} to people who want to reinsulate their homes.\n- You will recoup your investment over a short period of time.\n\nPainting {{35}} walls in dark colors is bad idea because dark colors {{36}} heat.\n\nReplacing a normal light bulb with an energy saving one could save you {{37}} over the lifetime of the bulb.\n\nIf you have large windows in your home, you should close the {{38}}\n\nErect {{39}} to heat your water supply.\n\nPeople should continue recycling and composting their {{40}} to help protect the environment.",
+     "answers": {
+      "31": "amount|volume",
+      "32": "65%",
+      "33": "attic",
+      "34": "grants",
+      "35": "interior",
+      "36": "absorb",
+      "37": "£25",
+      "38": "curtains|blinds",
+      "39": "solar panels",
+      "40": "waste"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "136_we.mp3"
+}

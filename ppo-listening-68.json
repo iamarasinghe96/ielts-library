@@ -1,0 +1,315 @@
+{
+ "id": "ppo-listening-68",
+ "module": "listening",
+ "title": "Listening Test 68",
+ "source": "https://practicepteonline.com/ielts-listening-test-68/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 1,
+       "q": "How much is the life-time membership of the Society?",
+       "options": [
+        "£1,535",
+        "£1,935",
+        "£1,537"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 2,
+       "q": "How much does the ordinary membership cost per year?",
+       "options": [
+        "£293",
+        "£396",
+        "£193"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 3,
+       "q": "What are the opening times on week-days?",
+       "options": [
+        "9 am to 10 pm",
+        "10 am to 9 pm",
+        "10 am to 5 pm"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 4,
+       "q": "What is the arts programme at the Society like?",
+       "options": [
+        "limited",
+        "wide",
+        "interesting"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 5–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/OR A NUMBER**.",
+     "type": "gap",
+     "body": "Name Margaret {{5}}\n\nAddress 55 {{6}}\n\nPostcode {{7}}\n\nWork number 0207 895 2220 Extension {{8}}\n\nPayment terms by {{9}}\n\nGuest restrictions one per {{10}}",
+     "answers": {
+      "5": "Rochester",
+      "6": "stone avenue",
+      "7": "MA7 4PQ",
+      "8": "6633",
+      "9": "(monthly) instalments",
+      "10": "fortnight"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      11,
+      12
+     ],
+     "q": "What TWO changes to the organization of this year’s festival are mentioned?",
+     "options": [
+      "free parking",
+      "free refreshments",
+      "new uniforms",
+      "free concert",
+      "large tents"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 13–15",
+     "instructions": "Complete the table below. Write **NO MORE THAN ONE WORD AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Teams | Purpose | Meeting point | Time |\n| Beach time | pick up litter | beach {{13}} | 8 am |\n| Town team | arrange {{14}} | village hall | {{15}} am |",
+     "answers": {
+      "13": "shop",
+      "14": "seating",
+      "15": "9.30"
+     }
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 16,
+       "q": "What does the speaker say about the judges in the competitions?",
+       "options": [
+        "Most people judging will have some experience",
+        "None of the judges will have experience",
+        "Every judge will be experienced"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 17,
+       "q": "The winner in each of the competitions will",
+       "options": [
+        "be given vouchers",
+        "be awarded a cash prize",
+        "receive book-tokens"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 18,
+       "q": "The profits from the marathon will be given to the Children’s Hospital to help",
+       "options": [
+        "buy new specialist equipment",
+        "decorate the hospital wards",
+        "provide books for the children"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 19,
+       "q": "Wardens will be needed at the car park because",
+       "options": [
+        "they helped organize the parking well last year",
+        "the parking last year was disorganized",
+        "they will be needed to collect parking fees"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 20,
+       "q": "Bags will be provided by the council",
+       "options": [
+        "for all the rubbish",
+        "only for food rubbish",
+        "only for material that can be recycled"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "In the practice exams, the students did",
+       "options": [
+        "two exams altogether",
+        "seven exams in total",
+        "eleven exams in total"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "Adam thinks that essay papers are",
+       "options": [
+        "inappropriate for assessing theoretical medical knowledge",
+        "not good for assessing practical medical knowledge",
+        "suitable for testing theoretical medical knowledge"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "Mary criticizes multiple-choice questions, because",
+       "options": [
+        "they require detailed instructions",
+        "they benefit women more than men",
+        "they favour men rather than women"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 24–25",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** aspects of the role-play examination are mentioned?",
+     "n": [
+      24,
+      25
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "the rest stations",
+      "24 test stations",
+      "the recording",
+      "the examiners",
+      "the simulated patients"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the summary below. Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "In the problem-solving tests, students had to work in groups of four people and {{26}} to solve a problem. As they discussed the problem, {{27}} watched them. As well as assessing the ability to speak, the problem-solving tested if people can {{28}} , organize their thoughts and demonstrate they can be part of a {{29}} Re-sits of the final exams are held in September. After that any problems are dealt with by {{30}}",
+     "answers": {
+      "26": "prioritize",
+      "27": "examiners",
+      "28": "listen",
+      "29": "team",
+      "30": "appeal"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "The Indian Ocean differs from the Atlantic and Pacific Oceans",
+       "options": [
+        "by being closed in to the north",
+        "by being warmer than both",
+        "by extending into cold regions"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 32,
+       "q": "Approximately how much of the world’s total ocean area does the Indian Ocean constitute?",
+       "options": [
+        "7%",
+        "20%",
+        "25%"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 33,
+       "q": "The island of Madagascar is",
+       "options": [
+        "the tip of a submerged ridge",
+        "the result of a volcanic eruption",
+        "structurally part of the continent of Africa"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–35",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "34  Oceanographers and meteorologists are monitoring changes in the Indian ocean’s temperature and {{34}}\n\n35  An assessment is being made of the impact of the changes on low-lying {{35}} and ______",
+     "answers": {
+      "34": "acidity",
+      "35": "habitals, people"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the flow-chart below. Write **NO MORE THAN THREE WORDS** for each answer .",
+     "type": "gap",
+     "body": "Data Processing\n\nStep 1: Ship off Antarctica\n\nStep 2: Buoys anchored at sea\n\nStep 3: Five buoys off Antarctica which are {{36}} and icebergs\n\nStep 4: Satellites recording the {{37}} of icebergs\n\nStep 5: {{38}} data received at institute\n\nStep 6: Constantly processed by a {{39}} of computers\n\nStep 7: Data collated\n\nStep 8: Then analysed by {{40}} around the world",
+     "answers": {
+      "36": "observing ice packs",
+      "37": "size",
+      "38": "raw",
+      "39": "bank",
+      "40": "experts"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "68_we.mp3"
+}

@@ -1,0 +1,241 @@
+{
+ "id": "ppo-listening-200",
+ "module": "listening",
+ "title": "Listening Test 200",
+ "source": "https://practicepteonline.com/ielts-listening-test-200/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER ONLY for each answer.",
+     "type": "gap",
+     "body": "First day at work\n\nName of supervisor: {{1}}\n\nWhere to leave coat and bag: use {{2}} in staffroom\n\nSee Tiffany in HR: to give {{3}} number\n\nto collect {{4}}\n\nLocation of HR office: on {{5}} floor\n\nSupervisor’s mobile number: {{6}}",
+     "answers": {
+      "1": "Kaeden",
+      "2": "Locker(s)",
+      "3": "Passport",
+      "4": "Uniform",
+      "5": "Third|3rd",
+      "6": "0412665903"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the table below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Responsibilities\n\n|  | Task 1 | Task 2 | Notes |\n| Bakery section | Check sell-by dates | Change price labels | Use {{7}} labels |\n| Sushi takeaway counter | Re-stock with {{8}} boxes if needed | Wide preparation area and clean the sink | Do not clean any knives |\n| Meat and fish counters | Clean the serving area including the weighing scales | Collect {{9}} for the fish from the cold room | Must wear special {{10}} |",
+     "answers": {
+      "7": "Yellow",
+      "8": "Plastic",
+      "9": "Ice",
+      "10": "Gloves"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** problems with some training programmes for new runners does Liz mention?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "There is a risk of serious injury.",
+      "They are unsuitable for certain age groups.",
+      "They are unsuitable for people with health issues.",
+      "It is difficult to stay motivated.",
+      "There is a lack of individual support."
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** tips does Liz recommend for new runners?",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "doing two runs a week",
+      "running in the evening",
+      "going on runs with a friend",
+      "listening to music during runs",
+      "running very slowly"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 15–18",
+     "type": "select",
+     "body": "- **A**  a lack of confidence\n- **B**  a dislike of running\n- **C**  a lack of time\n\nWhat reason prevented each of the following members of the Compton Park Runners Club from joining until recently? Write the correct letter, A, B, or C next to Questions 15-18.\n\nReasons\n\nClub members\n\n15  Ceri {{15}}\n\n16  James {{16}}\n\n17  Leo {{17}}\n\n18  Mark {{18}}",
+     "options": [
+      "A  a lack of confidence",
+      "B  a dislike of running",
+      "C  a lack of time"
+     ],
+     "answers": {
+      "15": "A",
+      "16": "B",
+      "17": "C",
+      "18": "A"
+     }
+    },
+    {
+     "title": "Questions 19–20",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 19,
+       "q": "What does Liz say about running her first marathon?",
+       "options": [
+        "It had always been her ambition.",
+        "Her husband persuaded her to do it.",
+        "She nearly gave up before the end."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 20,
+       "q": "Liz says new runners should sign up for a race",
+       "options": [
+        "every six months.",
+        "within a few weeks of taking up running.",
+        "after completing several practice runs."
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Kieran thinks the packing advice given by Jane’s grandfather is",
+       "options": [
+        "common sense.",
+        "hard to follow.",
+        "over-protective."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "How does Jane feel about the books her grandfather has given her?",
+       "options": [
+        "They are not worth keeping.",
+        "They should go to a collector.",
+        "They have sentimental value for her,"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "Jane and Kieran agree that hardback books should be",
+       "options": [
+        "put out on display.",
+        "given as gifts to visitors.",
+        "more attractively designed."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "While talking about taking a book from a shelf, Jane",
+       "options": [
+        "describes the mistakes other people make doing it.",
+        "reflects on a significant childhood experience.",
+        "explains why some books are easier to remove than others."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 25,
+       "q": "What do Jane and Kieran suggest about new books?",
+       "options": [
+        "Their parents liked buying them as presents.",
+        "They would like to buy more of them.",
+        "Not everyone can afford them."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "type": "select",
+     "body": "- **A**  near the entrance\n- **B**  in the attic\n- **C**  at the back of the shop\n- **D**  on a high shelf\n- **E**  near the stairs\n- **F**  in a specially designed space\n- **G**  within the cafe\n\nWhere does Jane’s grandfather keep each of the following types of books in his shop?\n\nChoose FIVE answers from the box and write the correct letter, A-G, next to Questions 26-30.\n\nLocation of books\n\nTypes of books\n\n26  rare books {{26}}\n\n27  children’s books {{27}}\n\n28  unwanted books {{28}}\n\n29  requested books {{29}}\n\n30  coursebooks {{30}}",
+     "options": [
+      "A  near the entrance",
+      "B  in the attic",
+      "C  at the back of the shop",
+      "D  on a high shelf",
+      "E  near the stairs",
+      "F  in a specially designed space",
+      "G  within the cafe"
+     ],
+     "answers": {
+      "26": "D",
+      "27": "F",
+      "28": "A",
+      "29": "C",
+      "30": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Tree planting\n\nReforestation projects should:\n\n- include a range of tree species\n- not include invasive species because of possible {{31}} with native species\n- aim to capture carbon, protect the environment and provide sustainable sources of {{32}} for local people\n- use tree seeds with a high genetic diversity to increase resistance to {{33}} and climate change\n- plant trees on previously forested land which is in a bad condition, not select land which is being used for {{34}}\n\nLarge-scale reforestation projects\n\n- Base planning decisions on information from accurate {{35}}\n- Drones are useful for identifying areas in Brazil which are endangered by keeping {{36}} and illegal logging.\n\nLampang Province, Northern Thailand\n\n- A forest was restored in an area damaged by mining.\n- A variety of native fig trees were planted, which are important for\n\no supporting many wildlife species\n\no increasing the {{37}} of recovery by attracting animals and birds, e.g., {{38}} were soon attracted to the area.\n\nInvolving local communities\n\n- Destruction of mangrove forests in Madagascar made it difficult for people to make a living from {{39}}\n- The mangrove reforestation project:\n\no provided employment for local people\n\no restored a healthy ecosystem\n\no protects against the higher risk of {{40}}",
+     "answers": {
+      "31": "Competition",
+      "32": "Food",
+      "33": "Disease",
+      "34": "Agriculture",
+      "35": "Maps",
+      "36": "Cattle",
+      "37": "Speed",
+      "38": "Monkeys",
+      "39": "Fishing",
+      "40": "Flooding"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "200_we.mp3"
+}

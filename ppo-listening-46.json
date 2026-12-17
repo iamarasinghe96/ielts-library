@@ -1,0 +1,266 @@
+{
+ "id": "ppo-listening-46",
+ "module": "listening",
+ "title": "Listening Test 46",
+ "source": "https://practicepteonline.com/ielts-listening-test-46/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the table below. Write **NO MORE THAN ONE WORD OR A NUMBER**.",
+     "type": "gap",
+     "body": "HOLIDAY RENTALS DATES (EXAMPLE) : 10 – 22 JULY\n\n| Name of property | Location | Features | Disadvantages | Booking details |\n| {{1}} | – Rural / – Surrounded by {{2}} | – Apartment / – Two bedrooms / – Open plan | Distance from {{3}} | www.{{4}} com |\n| Kingfisher | – Rural / – Next to the {{5}} / – Nice views | – House / – Three bedrooms / – {{6}} rooms / – Living room / – Kitchen | Expensive | phone the owner (01752669218) |\n| Sunnybanks | – In a village / – Next to the {{7}} | – House / – Has private {{8}} | No {{9}} | Contact the {{10}} |",
+     "answers": {
+      "1": "moonfleet",
+      "2": "fields",
+      "3": "shops",
+      "4": "summerhouses",
+      "5": "river",
+      "6": "dinning",
+      "7": "sea",
+      "8": "garden",
+      "9": "parking",
+      "10": "agent"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "According to the speaker, why is it a good time for D-I-Y painting?",
+       "options": [
+        "there are better products available now",
+        "materials cost less than they used to",
+        "people have more free time than before"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "What happened in 2009 in the UK?",
+       "options": [
+        "a record volume of paint was sold",
+        "a large amount of paint was wasted",
+        "there was a major project to repaint public buildings"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "What does the speaker say about paint quantity?",
+       "options": [
+        "it is not necessary to have exact room measurements",
+        "it is better to overestimate than to underestimate",
+        "an automatic calculator can be downloaded from the internet"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "What does Community RePaint do?",
+       "options": [
+        "it paints people’s houses without payment",
+        "it collects unwanted paint and gives it away",
+        "it sells unused paint and donates the money to charity"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 15–16",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      15,
+      16
+     ],
+     "q": "What TWO pieces of advice does the speaker give about paint?",
+     "options": [
+      "do not buy expensive paint",
+      "test the color before buying a lot",
+      "choose a light color",
+      "use water-based paint",
+      "buy enough paint for more than one application"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      17,
+      18
+     ],
+     "q": "What TWO pieces of advice does the speaker give about preparation?",
+     "options": [
+      "replace any loose plaster",
+      "don’t spend too long preparing surfaces",
+      "use decorators’ soap to remove grease from walls",
+      "wash dirty walls with warm water",
+      "paint over cracks and small holes"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      19,
+      20
+     ],
+     "q": "What TWO pieces of advice does the speaker give about painting?",
+     "options": [
+      "put a heater in the room",
+      "wash brushes in cold water",
+      "use a roller with a short pile",
+      "apply paint directly from the tin",
+      "open doors and windows"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Why is Matthew considering a student work placement?",
+       "options": [
+        "he was informed about an interesting vacancy",
+        "he needs some extra income",
+        "he want to try out a career option"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "Which part of the application process did Linda find most interesting?",
+       "options": [
+        "the psychometric test",
+        "the group activity",
+        "the individual task"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "During her work placement, Linda helped find ways to",
+       "options": [
+        "speed up car assembly",
+        "process waste materials",
+        "calculate the cost of design faults"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "Why did Linda find her work placement tiring?",
+       "options": [
+        "she was not used to full time work",
+        "the working hours were very long",
+        "she felt she had to prove her worth"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 25,
+       "q": "What did Linda’s employers give her formal feedback on?",
+       "options": [
+        "engineering ability",
+        "organizational skills",
+        "team working"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 26,
+       "q": "What was the main benefit of Linda’s work placement?",
+       "options": [
+        "improved academic skills",
+        "an offer of work",
+        "the opportunity to use new software"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "- **A**  helpful illustrations\n- **B**  easy to understand\n- **C**  up to date\n- **D**  comprehensive\n- **E**  specialized\n- **F**  useful case studies\n\nWhat does Linda think about the books on Matthew’s reading list?\n\nChoose FOUR answers from the list and write next to questions 27-30.\n\nOptions\n\nBooks\n\n27  The Science of Materials {{27}}\n\n28  Materials Engineering {{28}}\n\n29  Engineering Basics {{29}}\n\n30  Evolution of Materials {{30}}",
+     "options": [
+      "A  helpful illustrations",
+      "B  easy to understand",
+      "C  up to date",
+      "D  comprehensive",
+      "E  specialized",
+      "F  useful case studies"
+     ],
+     "answers": {
+      "27": "B",
+      "28": "A",
+      "29": "D",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Animal hides – two types\n\nParchment\n\nSheep skin: white in color and {{31}}\n\nGreasy – writing cannot be erased so often used for {{32}}\n\nVellum\n\nCalf skin: most popular for prestigious work because you can get {{33}} lettering\n\nPreparation of hides:\n\n- Treated in berries of lime – where this was not available skins were {{34}} (removed hair)\n- Stretched tight on a frame\n- Scraped to create same {{35}}\n- Vellum was {{36}} – for correct color\n\nGenetic testing – finding origins\n\nPreviously – analysed handwriting and {{37}} used by the writer\n\nNow – using genetic data from ‘known manuscripts’ to create a {{38}}\n\nUses of new data\n\nGives information on individual books\n\nShows the {{39}} of the book industry\n\nHelps define {{40}} in medieval period",
+     "answers": {
+      "31": "(very) thin",
+      "32": "court documents",
+      "33": "high-quality",
+      "34": "buried",
+      "35": "thickness",
+      "36": "bleached",
+      "37": "dialect",
+      "38": "baseline",
+      "39": "evolution",
+      "40": "trade routes"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "46_we.mp3"
+}

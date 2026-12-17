@@ -1,0 +1,241 @@
+{
+ "id": "ppo-listening-86",
+ "module": "listening",
+ "title": "Listening Test 86",
+ "source": "https://practicepteonline.com/ielts-listening-test-86/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN ONE WORD OR A NUMBER**.",
+     "type": "gap",
+     "body": "Accommodation form : rental properties\n\nName: Jane Ryder\n\nContact phone number: {{1}} 0044 ______\n\nEmail address: {{2}} richard@ ______ co.uk\n\nOccupation: a local {{3}}\n\nType of accommodation: a 2 bedroom apartment wanted (must have its own {{4}} )\n\nNo {{5}} required\n\nA {{6}} in the kitchen is preferable\n\nPreferred location: near a {{7}}\n\nMaximum rent: {{8}} per month\n\nOther requests: the accommodation has to be {{9}} in the daytime\n\nHow did you first hear about us? Through a {{10}}",
+     "answers": {
+      "1": "2086132978",
+      "2": "visiontech",
+      "3": "doctor",
+      "4": "garage",
+      "5": "furniture",
+      "6": "fridge",
+      "7": "school",
+      "8": "950",
+      "9": "quiet",
+      "10": "friend"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "The police officer suggests neighbours give each other their {{11}}\n\nNeighbours should discuss what to do if there’s any kind of {{12}}\n\nIt’s a good idea to leave on the {{13}}\n\nThink carefully about where you put any {{14}}\n\nIt’s a good idea to buy good-quality {{15}}",
+     "answers": {
+      "11": "contact details",
+      "12": "emergency",
+      "13": "radio",
+      "14": "(extra) keys",
+      "15": "(window) locks"
+     }
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Which crime prevention measure is proposed for each area affected by crime? Choose **FIVE** answers from the box and write correct letter A-G next to questions 16-20.",
+     "type": "select",
+     "body": "- **A**  install more lighting\n- **B**  have more police officers on patrol\n- **C**  remove surrounding vegetation\n- **D**  contact local police\n- **E**  fix damage quickly\n- **F**  change road design\n- **G**  use security cameras\n\nProposed crime prevention measures\n\nAreas affected by crime\n\n16  skate park {{16}}\n\n17  local primary schools {{17}}\n\n18  Abbostford street {{18}}\n\n19  shops on Victoria street {{19}}\n\n20  supermarket car park {{20}}",
+     "options": [
+      "A  install more lighting",
+      "B  have more police officers on patrol",
+      "C  remove surrounding vegetation",
+      "D  contact local police",
+      "E  fix damage quickly",
+      "F  change road design",
+      "G  use security cameras"
+     ],
+     "answers": {
+      "16": "C",
+      "17": "D",
+      "18": "F",
+      "19": "G",
+      "20": "E"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Mike suggests they begin their presentation by",
+       "options": [
+        "explaining what kind of harm is caused by fossil fuels.",
+        "pointing out that biofuels were in use before fossil fuels.",
+        "ensuring students know the difference between fossil fuels and biofuels."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "Karina doesn’t want to discuss the production of ethanol because",
+       "options": [
+        "other students will already be familiar with the process.",
+        "there will not be time to cover more important information.",
+        "they may not provide an accurate description."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "Which source of biofuel do the students agree is least environmentally friendly?",
+       "options": [
+        "sugar cane",
+        "corn",
+        "canola"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "What is the main problem facing the development of the biofuel industry in the USA?",
+       "options": [
+        "inadequate infrastructure for transporting ethanol",
+        "not enough farmers growing biofuel crops",
+        "little government support of biofuel development"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "Karina doubts that sugar cane production in Brazil will",
+       "options": [
+        "lead to the loss of wildlife habitats.",
+        "create a large number of jobs in the biofuel sector.",
+        "continue to provide enough energy for the country’s needs."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "Karina and Mike conclude that in order to increase the use of biofuels",
+       "options": [
+        "the price of fossil fuels must go up.",
+        "more machinery must be adapted to use them.",
+        "production methods must be more energy-efficient."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "instructions": "Answer the questions below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "What TWO biofuel-related problems do Mike and Karina decide to focus on in the last section of their presentation?\n\n- {{27}}\n- {{28}}\n\nWhich two sources of biofuel do Mike and Karina say are being tried out?\n\n- {{29}}\n- algae\n- {{30}}",
+     "answers": {
+      "27": "(global) hunger",
+      "28": "pollution",
+      "29": "wood",
+      "30": "grass"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–34",
+     "instructions": "Complete the summary below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "The ‘weak-tie’ theory: how friends-of-friends influence us\n\nIn 1973, Mark Granovetter claimed that the influence of ‘weak-ties’ can affect the behaviour of populations in the fields of information science, politics and {{31}} Although friends-of-friends may be unlike us, they have similar enough {{32}} to have a beneficial effect on our lives. An example of this influence is when we hear about {{33}} Because information about them is provided by weak-ties. Since Granovetter proposed his theory, other studies have shown that weak-tie networks also benefit our {{34}}",
+     "answers": {
+      "31": "marketing",
+      "32": "interests",
+      "33": "jobs",
+      "34": "health"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 35–36",
+     "instructions": "Choose **TWO** letters, A-E. Which does the speaker believe are **TWO** real benefits of online social networking?",
+     "n": [
+      35,
+      36
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "people can gain higher self-esteem",
+      "people can access useful medical information",
+      "people can form relationships more quickly",
+      "people can improve academic performance",
+      "people can be reliably informed about current affairs"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 37–38",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** problems related to online social networking will increase, according to the speaker?",
+     "n": [
+      37,
+      38
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "criminal activity",
+      "poorer grades at school",
+      "a decline in physical fitness",
+      "less work done by employees",
+      "loss of career prospects"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 39–40",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** claims are made by Robin Dunbar about social networking sites?",
+     "n": [
+      39,
+      40
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "They are not helpful for developing certain social skills.",
+      "They cannot fully reveal a person’s real character.",
+      "They are not a good starting point for building new relationships.",
+      "They do not encourage people to widen their social circle.",
+      "They will not retain their popularity with the young generation."
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "86_we.mp3"
+}

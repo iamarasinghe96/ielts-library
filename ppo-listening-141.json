@@ -1,0 +1,185 @@
+{
+ "id": "ppo-listening-141",
+ "module": "listening",
+ "title": "Listening Test 141",
+ "source": "https://practicepteonline.com/ielts-listening-test-141/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "SELF-DRIVE TOURS IN THE USA\n\nName: Andrea Brown\n\nAddress: 24, {{1}} Road\n\nPostcode: BH5 2OP\n\nPhone: 07786643091\n\nHeard about company from: {{2}}\n\nPossible self drive tours:\n\nTrip one:\n\n- Los Angeles: customer wants to visit some {{3}} parks with their children\n- Yosemite Park: customer wants to stay in a lodge, not a {{4}}\n\nTrip two:\n\n- Customer wants to see the {{5}} on the way to Cambria\n- At Santa Monica: not interested in shopping\n- At San Diego: wants to spend time on the {{6}}",
+     "answers": {
+      "1": "Ardleigh",
+      "2": "newspaper",
+      "3": "theme",
+      "4": "tent",
+      "5": "castle",
+      "6": "beach"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the table below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "|  | Number of days | Total distance | Price per person | Includes |\n| Trip one | 12 days | {{7}} km | £ 525 | – accommodation / – car / – one {{8}} |\n| Trip two | 9 days | 980 km | £{{9}} | – accommodation / – car / – one {{10}} |",
+     "answers": {
+      "7": "2020",
+      "8": "flight",
+      "9": "429",
+      "10": "dinner"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** facilities at the leisure club have recently been improved?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "the gym",
+      "the tracks",
+      "the indoor pool",
+      "the outdoor pool",
+      "the sports training for children"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 13–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Joining the leisure club\n\nPersonal Assessment\n\n- New members should describe any {{13}}\n- The {{14}} will be explained to you before you use the equipment.\n- You will be given a six-week {{15}}\n\nTypes of membership\n\n- There is a compulsory £90 {{16}} fee for members.\n- Gold members are given {{17}} to all the LP clubs.\n- Premier members are given priority during {{18}} hours.\n- Premier members can bring some {{19}} every month.\n- Members should always take their {{20}} with them.",
+     "answers": {
+      "13": "health problems",
+      "14": "safety rules",
+      "15": "plan",
+      "16": "joining",
+      "17": "free entry",
+      "18": "peak",
+      "19": "guests",
+      "20": "photo card"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Students entering the design competition have to",
+       "options": [
+        "produce an energy-efficient design",
+        "adapt an existing energy-saving appliance",
+        "develop a new use for current technology."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "John chose a dishwasher because he wanted to make dishwashers",
+       "options": [
+        "more appealing",
+        "more common",
+        "more economical"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "The stone in John’s ‘Rockpool’ design is used",
+       "options": [
+        "for decoration",
+        "to switch it on",
+        "to stop water escaping"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "In the holding chamber, the carbon dioxide",
+       "options": [
+        "changes back to a gas",
+        "dries the dishes",
+        "is allowed to cool"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "At the end of the cleaning process, the carbon dioxide",
+       "options": [
+        "is released into the air",
+        "is disposed of with the waste",
+        "is collected ready to be re-used"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "- John needs help preparing for his {{26}}\n- The professor advises John to make a {{27}} of his design.\n- John’s main problem is getting good quality {{28}}\n- The professor suggests John apply for a {{29}}\n- The professor will check the {{30}} information in John’s written report.",
+     "answers": {
+      "26": "presentation",
+      "27": "model",
+      "28": "materials",
+      "29": "grant",
+      "30": "technical"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "THE SPIRIT BEAR\n\nGeneral facts\n\n- It is a white bear belonging to the black bear family.\n- Its colour comes from an uncommon {{31}}\n- Local people believe that it has unusual {{32}}\n- They protect the bear from {{33}}\n\nHabitat\n\n- The bear’s relationship with the forest is complex.\n- Tree roots stop {{34}} along salmon streams.\n- The bears’ feeding habits provide nutrients for forest vegetation.\n- It is currently found on a small number of {{35}}\n\nThreats\n\n- Habitat is being lost due to deforestation and construction of {{36}} by logging companies.\n- Unrestricted {{37}} is affecting the salmon supply.\n- The bears’ existence is also threatened by their low rate of {{38}}\n\nGoing forward\n\n- Interested parties are working together.\n- Logging companies must improve their {{39}} of logging.\n- Maintenance and {{40}} of the spirit bears’ territory is needed.",
+     "answers": {
+      "31": "gene",
+      "32": "powers",
+      "33": "strangers",
+      "34": "erosion",
+      "35": "islands",
+      "36": "roads",
+      "37": "fishing",
+      "38": "reproduction",
+      "39": "methods",
+      "40": "expansion"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "141_we.mp3"
+}

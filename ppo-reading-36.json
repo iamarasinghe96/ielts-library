@@ -1,0 +1,246 @@
+{
+ "id": "ppo-reading-36",
+ "module": "reading",
+ "title": "GT Reading Test 36",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-36/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Questions 1 – 7\n\nUSE THE RIGHT TYPE OF FIRE EXTINGUISHER!\n\nFire extinguishers come in different types depending on the material combusted.\n\nThe five main types of fire extinguisher are described below.\n\nPressurized water\n\nUsed for Class A fires only.\n\nCarbon-dioxide\n\nUsed for Class E fires because it does not damage electrical equipment such as computers. Limited use for Class B fires because there is a risk of re-ignition due to a lack of cooling.\n\nFoam-filled\n\nUsed for Class B fires. Also used for Class A fires, though not in confined spaces. They are NOT for electrical equipment fires or cooking oil.\n\nDry powder\n\nUsed for Class A, B, C and E fires, with specialist powders for Class D fires. Smothers the fire but does not cool it or penetrate very well so there is a risk of re-ignition.\n\nWet chemical\n\nUsed for Class F fires, especially high temperature deep fat fryers.\n\nThere are six classifications of combustible material as shown below.\n\nClass A: flammable organic solids (eg wood, paper, coal, plastics, textiles)\n\nClass B: flammable liquids (eg gasoline, spirits) but not cooking oil\n\nClass C: flammable gas (eg propane, butane)\n\nClass D: combustible metals (eg magnesium, lithium)\n\nClass E: electrical equipment (eg computers, photocopiers)\n\nClass F: cooking oil and fat\n\nThe above classifications apply to Europe and Australia.\n\ncontract of employment\n\n[A] Macleods is a soft fruit farm, situated approximately 20 km east of Dundee near the village of Muirdrum. The farm is off the Arbroath Road and clearly signposted. Please see the website for a map and travel details.\n\n[B] You must bring all essential paperwork, including your letter of acceptance, your passport, National ID card, and a work permit if you are not an EU citizen. If you are a student please bring proof of this. Two passport photographs are required.\n\n[C] You can stay in our modern and clean caravans. They have two bedrooms, each with a single bed, a fully equipped kitchen, a shower and toilet. There is a fee of £4 per day, which includes gas, electric and laundry use. A breakages deposit of £50 is required which will be returned to you in full when you leave, provided that nothing has been damaged.\n\n[D] The farm consists of 40 hectares of strawberries and 2 hectares of other soft fruits under the cover of polythene tunnels. We use the table-top system so all the fruit is picked at waist level rather than on the ground.\n\n[E] This means that you are paid harvest-worker piece rates. You will earn a fixed amount per kilogram of fruit picked, so the more you pick, the more you earn. A good picker can earn upwards of £300 per week. You will receive your wages in cash at the end of the week together with a payslip.\n\n[F] Our polythene tunnels provide protection from the weather but we can still have problems linked to insects, plant diseases or changes in customer demand, meaning that we cannot promise you any work.\n\n[G] We reserve the legal right to dismiss any employee who is guilty of serious misconduct or who fails to adhere to our health and safety procedures.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Do the following statements agree with the information given in the text? Write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this.",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "Class A fires can be tackled with three types of extinguisher.",
+       "a": "TRUE"
+      },
+      {
+       "n": 2,
+       "q": "A gasoline fire extinguished with carbon-dioxide might ignite again.",
+       "a": "TRUE"
+      },
+      {
+       "n": 3,
+       "q": "Flammable liquids are more likely to reignite than flammable solids.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 4,
+       "q": "Foam-filled extinguishers can be used on fires involving plastics.",
+       "a": "TRUE"
+      },
+      {
+       "n": 5,
+       "q": "Foam-filled extinguishers should NOT be used outdoors.",
+       "a": "FALSE"
+      },
+      {
+       "n": 6,
+       "q": "Cooking oil fires should only be tackled with Class F fire extinguishers.",
+       "a": "TRUE"
+      },
+      {
+       "n": 7,
+       "q": "Only one type of fire extinguisher is suitable for a lithium battery fire.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "The text has seven sections, A to G. Choose the correct heading for the sections A, B, C, D, E, F and G from the list of headings below. List of headings",
+     "type": "select",
+     "body": "- **i**  Accommodation and charges\n- **ii**  No guarantee of employment\n- **iii**  Bad weather\n- **iv**  Sheltered picking\n- **v**  Documents\n- **vi**  Contract terminated\n- **vii**  Hours of work\n- **viii**  Location\n- **ix**  Piece work\n- **x**  Travel information\n\n8  Section A {{8}}\n\n9  Section B {{9}}\n\n10  Section C {{10}}\n\n11  Section D {{11}}\n\n12  Section E {{12}}\n\n13  Section F {{13}}\n\n14  Section G {{14}}",
+     "options": [
+      "i  Accommodation and charges",
+      "ii  No guarantee of employment",
+      "iii  Bad weather",
+      "iv  Sheltered picking",
+      "v  Documents",
+      "vi  Contract terminated",
+      "vii  Hours of work",
+      "viii  Location",
+      "ix  Piece work",
+      "x  Travel information"
+     ],
+     "answers": {
+      "8": "H",
+      "9": "E",
+      "10": "A",
+      "11": "D",
+      "12": "I",
+      "13": "B",
+      "14": "F"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "how to create a blog\n\nA blog is an online journal of your ideas, thoughts or opinions on a topic that interests you. Topics tend to be news orientated to reflect current issues or events. Blogs are often linked to web pages to give a website an up-to-date feel, but you can also create stand-alone blogs. A blogging service will provide you with a free account and a selection of templates that enable you to customize the layout and colours of your blog. Blogs are easier to create than web pages and are more interactive. It is possible to add pictures to your blog and links to other websites that visitors might find useful.\n\nSharing information\n\nBefore you post a blog you need to decide whether it is to be made public or kept private. Public information can be seen be any internet user. Private information is restricted to people you choose; for example, friends and family. You can also password protect your blog so that it can be accessed only by users who have logged in. Guest users are sometimes permitted to see some but not all of the blog articles.\n\nHow to post information\n\n- the blogger’s real name or a blogging name\n- an e-mail address\n- a website address if they have one\n- a title for the article\n- the text that the blogger wishes to post, which is the main part of the blog, usually written in a conversational tone.\n\nThe replies to your blog are date and time stamped with the most recent blog displayed first. You will need to update your blog frequently and to respond to blogger’s comments promptly if you wish to maintain the interest of your visitors. If other bloggers’ comments are not to your liking you can choose to delete them.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Read the text below and answer Questions 15 to 20. Readers are invited to respond to your blog by clicking on a ‘leave a comment’ link. Typically, a series of dialogue boxes appear, inviting the reader to enter the following pieces of information: Choose a (15)……………provider / Decide who can view the blog / – anyone / – family and friends / – (16)…………………………",
+     "type": "gap",
+     "body": "Click on a link to reveal {{17}}\n\nBlogger request to enter: / – name and email address / – title and {{18}} of the blog\n\nUpdate the blog daily / – to hold the visitor, {{19}} / – and you can also {{20}} unfavorable remarks\n\nRead the text below and answer Questions 21 to 27.\n\nPrint, copy and scan\n\nThe library has print, copy and scan provision. A universal swipe card is available from the card vending machine near the check-out desk. The card costs $2 and will show a balance of $1 when swiped through a machine for the first time. There are two laser printers, two photocopiers and one scanner in the Lower library and one laser printer and one photocopier in the Upper library.\n\nLaser printing\n\nYou can print from any PC in the library. The default setting is black and white doublesided printing. If you want color prints or single-sided copies then click on ‘Properties’ to see the drop down menu. Any URL addresses in a document will automatically print in blue. Please note that your document may be held in a queue.\n\nPhotocopying\n\nPlease follow the instructions next to the machine. The default setting is Letter size single-sided black and white copies.\n\nScanning\n\nYou can scan your documents to an e-mail address or a USB stick. Please note that any color in a document is detected automatically and will be charged accordingly.\n\nPrint/ copy/ scan charges\n\n|  | Laser printing | Photocopying (single side) | Photocopying (double side) |\n| Black and white letter size | 10 cents per side | 14 cents | 21 cents |\n| Black and white ledger size | – | 24 cents | 36 cents |\n| Color letter size | 50 cents per side | 70 cents | $1.05 |\n| Color ledger size | – | $1.20 | $1.80 |\n\nSCANNING: 2 cents in black and white, and 4 cents in colour.\n\n15  {{15}}\n\n16  {{16}}",
+     "answers": {
+      "15": "blogging service",
+      "16": "guest users",
+      "17": "dialogue boxes",
+      "18": "text",
+      "19": "interest",
+      "20": "delete"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Classify the following statements as referring to:",
+     "type": "select",
+     "body": "- **A**  Printer\n- **B**  Copier\n- **C**  Scanner\n- **D**  All three machines.\n\n21  It does not take Ledger size paper. {{21}}\n\n22  It is not found in the Upper library. {{22}}\n\n23  Takes a swipe card. {{23}}\n\n24  You may have to wait for your document to appear. {{24}}\n\n25  It is the most expensive per side. {{25}}\n\n26  It cannot automatically print in color. {{26}}\n\n27  It costs twice as much in color as in black and white. {{27}}",
+     "options": [
+      "A  Printer",
+      "B  Copier",
+      "C  Scanner",
+      "D  All three machines."
+     ],
+     "answers": {
+      "21": "D",
+      "22": "C",
+      "23": "D",
+      "24": "A",
+      "25": "B",
+      "26": "A",
+      "27": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Questions 28 to 40\n\nold dogs and new tricks\n\nThe first days of an animal’s life play a major part in shaping its future.\n\nCormorant birds are used in China and Japan to catch fish in a traditional method of river fishing that dates back thousands of years. A cormorant dives under the water catches a fish, and then clings to a bamboo pole that the fisherman swings into the boat. It is easy to train a cormorant to behave like this because the bird has been imprinted on the fisherman instead of its natural mother. The fisherman imprints the cormorant on himself by appearing to the chick when it hatches out of the egg. The young bird mistakes the fisherman for the mother bird and bonds with him, responding to his voice and, later, swimming alongside his boat. This ‘follow response’ is nature’s way of preventing young birds from straying from their mother. The process of imprinting lasts for a period of up to two days after hatching. After this sensitive period the effect of the imprinting remains unchanged for the lifetime of the bird and cannot be reversed.\n\nDogs, cats, sheep, horses and other animals go through a process of imprinting similar to birds. In the case of dogs, the sensitive period lasts for up to 12 weeks. During this time the puppy can imprint on both its natural mother and on humans. Puppies are born blind and deaf, and naturally stay close to their mothers so they do not need an immediate ‘follow response’. The sensitive period lasts from the second week to the fourteenth week of life. It is critical that a dog is socialized with other dogs, family pets and with people within this time frame. If the basic social behaviour is not imprinted in a puppy by the fourteenth week it will lead to behavioural problems later in life that are difficult to change.\n\nA puppy should be left with its natural mother and the litter for several weeks before being socialized with people. If a puppy is taken away from its natural mother too early and handled by people then it sees humans as its natural companions and dogs as complete strangers. Dogs that have only been socialized with people are likely to be aggressive towards another person’s dog or even attack it. Conversely, a dog that has been kept with the mother and litter for too long will not regard humans as companions and is more likely to be aggressive towards people and bite them. Dogs that have not been adequately socialized with both dogs and people can be difficult to control and will not respond to training.\n\nNegative experiences with humans during the imprinting stage can have lasting effects on a dog. It is a cliché, but bad behaviour in a dog is usually the fault of its owner. A rescue dog that was neglected and abused by its owner is likely to remain nervous and fearful of humans. It is possible for a dog to overcome behavioural problems that originate from imprinting but it requires a lot of training and may not be completely successful. Negative behaviours are often reinforced inadvertently when a dog receives more attention for behaving badly than for behaving well.\n\nIn obedience training, the dog is taught to respond to basic commands such as sit, stay, down and release. In one training technique, the owner shouts a command – for example, sit – and if the dog acts accordingly it is rewarded with its favourite toy and is verbally praised. The dog associates the action of sitting with praise from its owner and learns to comply. Punishment and negative experiences are best avoided to ensure a confident, happy and obedient dog. Even an old dog can be taught new tricks, or at least new behaviours, with training every day.\n\nNot all dog behaviour can be explained by imprinting and training. Generations of breeding in captivity has domesticated dogs so that they can live in people’s homes as pets, or as working animals. Dogs have been selectively bred to have their natural abilities enhanced or suppressed to suit the needs of man. For example, Border Collies and Belgian Shepherd dogs are pure-bred to herd sheep and protect them, more so when a dog has been imprinted on the flock. Spaniels and Retrievers are used as gun dogs to retrieve game birds for hunters. Scent hounds like the Beagle and the Fox Hound are used for their extra keen sense of smell when sniffing and tracking prey like rabbits and foxes. Some dogs, like Pit Bull Terriers, have been deliberately bred for fighting and can make dangerous pets. It is worth remembering that all dogs have been domesticated from wolves, so any dog has the potential to ‘bite the hand that feeds it’, no matter how well it has been socialized and trained.",
+   "groups": [
+    {
+     "title": "Questions 28–32",
+     "instructions": "Do the following statements agree with the information given in the text? Write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this.",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 28,
+       "q": "Cormorants imprinted on fishermen are difficult to train.",
+       "a": "FALSE"
+      },
+      {
+       "n": 29,
+       "q": "Imprinting stops young birds from getting separated from their mother.",
+       "a": "TRUE"
+      },
+      {
+       "n": 30,
+       "q": "Chicks are sensitive to imprinting for up to 48 hours after hatching.",
+       "a": "TRUE"
+      },
+      {
+       "n": 31,
+       "q": "Imprinting in birds is temporary.",
+       "a": "FALSE"
+      },
+      {
+       "n": 32,
+       "q": "Puppies can only imprint on other dogs and humans.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "title": "Questions 33–36",
+     "instructions": "Choose the correct letter A, B, C or D for the question based on the General Reading",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 33,
+       "q": "Socialization of puppies is very important",
+       "options": [
+        "because they cannot hear or see anything.",
+        "for developing an immediate follow response.",
+        "for the first twelve weeks of their life.",
+        "between the second and fourteenth weeks."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 34,
+       "q": "Imprinting in puppies",
+       "options": [
+        "is complete by the fourteenth week.",
+        "lasts for twelve weeks from birth.",
+        "is impossible to change.",
+        "occurs only with the natural mother."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 35,
+       "q": "A puppy that is handled and petted too soon will not",
+       "options": [
+        "be happy with people.",
+        "be happy with dogs.",
+        "be happy with dogs and people.",
+        "have behavioural problems."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 36,
+       "q": "Bad behaviour is often",
+       "options": [
+        "a cliché.",
+        "the fault of the dog rather than the owner.",
+        "encouraged by mistake.",
+        "due to insufficient training."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 37–40",
+     "instructions": "Choose **FOUR** letters A to I.",
+     "n": [
+      37,
+      38,
+      39,
+      40
+     ],
+     "q": "The writer describes how a dog can be trained and how its behaviour is instinctive. Which FOUR of the following methods encourage good behaviour in dogs?",
+     "options": [
+      "receiving punishment for bad behaviour",
+      "daily training",
+      "by being made to comply",
+      "using words of approval",
+      "by choosing a suitable breed",
+      "by acknowledging bad behaviour",
+      "by teaching new tricks",
+      "by using the toy it likes most",
+      "by encouraging the wolf instincts"
+     ],
+     "a": [
+      "B",
+      "C",
+      "D",
+      "H"
+     ]
+    }
+   ]
+  }
+ ]
+}

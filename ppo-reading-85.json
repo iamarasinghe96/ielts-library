@@ -1,0 +1,193 @@
+{
+ "id": "ppo-reading-85",
+ "module": "reading",
+ "title": "GT Reading Test 85",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-85/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Read the advertisements given below and answer questions 1-7.\n\n[A] Harbour View Hotel\n\nSpend a night, weekend, week or fortnight with us and experience the luxury and beauty of this newly-opened 5 star hotel. Choose form 3 separate restaurants for your lunch and dinner and work off the delicious food in our gym or one of our heated pools, or just lie on a lounger by the pool or on our private beach. All our rooms have a view of the magnificent harbour below us and you can have a cool drink on the terrace every afternoon or evening, with the same view spread out in front of you.\n\nConsult our website for availability, prices and special offers.\n\n[B] The Oyster – the city’s premier fish and seafood restaurant\n\nNestling on the sea shore, The Oyster offers only locally sourced fish and seafood, freshly caught in a sustainable way and prepared by our expert chefs. Enjoy your food in our a la carte restaurant of informal bistro. Either way you will get an experience to remember.\n\nCall ahead to book, as inclement weather and private functions can affect opening hours.\n\n[C] The Golden Onion\n\nWant budget food without the budget discounts for lunches and weekday dinners. 18 Station Road, Holt, décor? The Golden Onion is famed throughout the city for its no frills and no nonsense menus. Johnnreservations, just turn up. Closed on Tuesdays. Student Y (the owner) has the philosophy to eat well without robbing people’s pockets. No.\n\n[D] Aloha\n\nDiscounted accommodation. Staying in the city and short on cash? The Aloha offers you dormitory style accommodation and shared bathrooms at a fraction of what a hotel would charge. A buffet breakfast is included in the rate. Book online or give us a call on 07463 465 284.\n\n[E] Major city centre hotel requires a smart and multi-skilled person for reception duty. Experience and ability to speak more than one language essential. Send you CV, photo and a covering letter with your reasons why you fit this job to the personnel manager at the Grand Hotel, Holt.\n\n[F] Treetops Camping\n\nSituated 5 miles from the city centre, Treetops offers a place for you to relax in nature away from the hustle and bustle of the city. Bring and pitch your own tent or rent one of our self-catering cabins (capacity 5). Check our website for details: www.treetops.com\n\n[G] Morgan Catering Supplies\n\nWhether you are a hotel or a restaurant, Morgan Catering Supplies will be able to fulfil all your food needs. Fresh and local produce is our specialty, though we also have access to all foodstuffs from around the world. Call one or our salespeople, so we can visit your premises or discuss things on phone at 01742 657 299.\n\nHardley Health Car Boot Sale\n\nThe Hardley Health Car Boot Sale is one of the largest in the area. Join us on every Sunday morning of the year to buy or sell at Hardley Health Arena. Surrounded by beautiful terraced amphitheatres and extensive areas of secure car parking, the multi-functional and all weather Hardley Health Arena is the all purpose open air arena complex. The Hardley Health Arena has easy access from different roads for drivers and the number 76 bus stops right outside.\n\nFor the uninitiated, a car boot sale is when ordinary people clear out things they don’t want any more, put them in the car boot and then sell the contents to the public. It is a great way to get rid of things and make money as a seller and to find bargains if you are a buyer.\n\nOpen every Sunday, from 15th March to 15th December, rain, shine or snow!\n\nFor sellers\n\nOpen for setting up from 5 am\n\nTry and be with us by 6.30 am\n\n£10 per car\n\n£15 per van\n\nNo lorries, please\n\nNo reservation required\n\nHot food and drinks available from 5.30 am\n\nFor buyers/ borrowers\n\nOpen from 7 am\n\nParking for 5000 cars (50p per car/ motorbike)\n\nOn foot no charge\n\nHot food and drinks available all day\n\nSupervised fun and games area for kids\n\nA recent review from our website: “Great, great, great! Would not miss it – every Sunday I am there without fail and always come away with a bargain”.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "type": "select",
+     "body": "There are 7 advertisements given A-G. which advertisement mentions the following information?\n\n1  Bookings are not possible {{1}}\n\n2  Sleeping takes place with other people in the room {{2}}\n\n3  Working in the city centre is necessary {{3}}\n\n4  Check the website for deals {{4}}\n\n5  A representative can visit {{5}}\n\n6  Guests can cook themselves {{6}}\n\n7  Dining takes place next to the water’s edge {{7}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "1": "C",
+      "2": "D",
+      "3": "E",
+      "4": "A",
+      "5": "G",
+      "6": "F",
+      "7": "B"
+     }
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "Do the following statements agree with the information given in the text? Write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 8,
+       "q": "The car boot sale is easily reached by public transport.",
+       "a": "TRUE"
+      },
+      {
+       "n": 9,
+       "q": "The car boot sale is cancelled in bad weather.",
+       "a": "FALSE"
+      },
+      {
+       "n": 10,
+       "q": "Sellers must finish and leave by 2.30 pm.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 11,
+       "q": "Sellers with a lot to sell can bring a truck at extra charge.",
+       "a": "FALSE"
+      },
+      {
+       "n": 12,
+       "q": "The website provides any latest news regarding the car boot sale.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 13,
+       "q": "People who walk to the car boot sale will not be charged for entry.",
+       "a": "TRUE"
+      },
+      {
+       "n": 14,
+       "q": "Activities for children are available.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Eastways Courier Services\n\nEastways offers the most flexible and cost-effective courier service on the market today. We can pick up a package from your premises or you can drop things off at any of our centres, which are manned 24 hours a day. You can prepare and pay for any of the parcels that you want to send at your offices or at home. All you need to do is to log in to our website and fill in the package and receiver details. The fee is calculated automatically and charged to your account. You can pay by credit card if you don’t have an account yet. You then just need to print out the label and stick it on the package. The bar code on the label will be scanned every time your package is moved and in this way you can track your package 24 hours a day and know exactly where it is and what its status is.\n\nBronze Service\n\n20 letters or packages free of charge of weight up to 20 kilograms; discounts on national and international pick-ups and deliveries when 20 letters or packages are passed.\n\nSilver Service\n\n50 letters or packages free of charge of weight up to 20 kilograms (discounts on weights over this); considerable discounts on national and international pick-ups and deliveries when 50 letters or packages are passed.\n\nGold Service\n\nUnlimited numbers of letter and packages of weight up to 20 kilograms (considerable discounts on weights over this); at pick-ups and deliveries free of charge for national and international deliveries.\n\nOnline Trader Service\n\nSuccessful business that sell online require a specialised, efficient and cost-effective service. To receive a bespoke service, call 0300 654 112 to discuss your requirements with a sales executive on our team. Our service can include dedicated daily pick-ups, weekend pickups and specialised bulk discounts.\n\nPlease consult our website for current details of our price lists. Prices vary considerably due to fuel price fluctuations and our costs and charges are updated regularly to reflect rises and drops.\n\nCheck our website for recommendations from hundreds of satisfied businesses in your area.\n\nMediaWork PLC – Security for New Staff\n\nWelcome to your new job at MediaWork. In order to ensure your personal security and the security of the company, we ask you to read, take note of, and act on the information below.\n\nFirst, we require a passport sized digital photo for your company ID card. Please email us one as soon as possible. If you have to pay for one, please retain the receipt so that you can be reimbursed.\n\nWhen you arrive for your first day at work, please go to reception. They will be expecting you and will issue you with your ID card. The card has a long green cord attached to it. Please wear the ID card around your neck at all tunes whilst In the company building.\n\nIn this way it’s easy to spot anyone who should not be in the building. After you receive your ID card and every time you enter or leave the company building, please swipe your card on the reader at the entrance. The reader is at chest level for people who already have the cards around their necks. The swiping of your card allows the company to track your working hours, so that they can correctly assess any overtime or flexitime that you do. It also allows the company to know who is in the building at any one time, in case there is a fire practice or emergency.\n\nAfter you have reported to your department, your first day induction well begin with a security briefing. This will let you know about various security procedures that are necessary in our company. This will take place in the meeting room on the 10th floor. During it, you will be asked to endorse a waiver, allowing us to monitor your movements around the building on our CCTV system and your movements on the Internet. Our systems are designed to cover all people’s movements around the building for security purposes and they are not designed to single out you or any other individual.\n\nAfter your security briefing, please go to the IT department on the 3rd floor. The IT people will assign you all the passwords that you will need to operate our systems. Please commit these to memory as soon as you can. If you feel that any of your passwords are compromised, let the IT department know as soon as possible, so that they can cancel them and issue new ones.\n\nFinally, on return to your department, you will be asked to read and initial our visitors’ policy. We all have visitors from time to time and your visitors must be met at reception by you, so that you can sign them in. Visitors will be issued a visitors’ card which has a bright blue cord that must be worn around their necks for easy identification.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Answer the questions below. Write **NO MORE THAN THREE WORDS** from the tut for each answer.",
+     "type": "gap",
+     "body": "15  What features of the Eastways package Label allows a package or letter to be tracked? {{15}}\n\n16  What is offered to sliver customers if they pass their monthly limit? {{16}}\n\n17  How many letters can be delivered for free with Eastways’ gold service? {{17}}\n\n18  Who will discuss the specialised service offered for online traders? {{18}}\n\n19  What factor influences the changes In Eastways’ prices? {{19}}\n\n20  What are readers advised to find on Eastways’ website? {{20}}",
+     "answers": {
+      "15": "(the) (bar) code",
+      "16": "(considerable) discounts",
+      "17": "Unlimited (numbers)",
+      "18": "(a) sales executive",
+      "19": "Fuel price fluctuations",
+      "20": "Recommendations"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Complete the flow chart below. Write **NO MORE THAN TWO WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "My first day at MediaWork\n\n- Send a digital passport photo for the ID card. Keep the {{21}}\n- Get the ID card from {{22}} and wear it around my neck with its green cord\n- {{23}} the card at the entrance – this keeps track of all employees’ time in the building\n- Report to my department and then attend the {{24}} in the 10th floor meeting room. Sign the {{25}} regarding the company using tracking cameras and software\n- Go to the IT department on the 3rd floor to get the necessary {{26}} call IT if there are ever any problem with these\n- Check and sign the {{27}} in my department",
+     "answers": {
+      "21": "Receipt",
+      "22": "Reception",
+      "23": "Swipe",
+      "24": "(security) briefing",
+      "25": "Waiver",
+      "26": "Passwords",
+      "27": "Visitors’ policy"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "[A] History of Bread\n\n[A] Although bread is not a staple food in all countries around the world, it is in many and in others it is of great importance. As an example, the UK bakery market is worth £3.6 billion annually and is one of the largest markets in the food industry. Total volume at present is approximately just under 4 billion units, the equivalent of almost 11 million loaves and packs sold every single day. There are three principal sectors that make up the UK baking industry. The larger baking companies produce around 80% of bread sold in the UK. In store bakeries within supermarkets produce about 17% and high street retail craft bakers produce the rest. In contrast to the UK, craft bakeries still dominate the market in many mainland European countries. This allows genuine craftspeople to keep alive and indeed develop skills that have been passed on for thousands of years.\n\n[B] Recent evidence indicates that humans processed and consumed wild cereal grains as far back as 23,000 years ago. Archaeologists have discovered simple stone mechanisms that were used for smashing and grinding various cereals to remove the inedible outer husks and to make the resulting grains into palatable and versatile food. As humans evolved, they mixed the resulting cracked and ground grains with water to create a variety of foods from this gruel to a stiffer porridge. By simply leaving the paste to dry out in the sun, a bread like crust would be formed. This early bread was particularly successful, when wild yeast from the air combined with the flour and water. The early Egyptians were curious about the bread ‘rising’ and attempted to isolate the yeast, so that they could introduce it directly into their bread. Bakers experimented with leavened doughs and through these experiments Egyptians were the first to uncover the secret of yeast usage. Hence, the future of bread was assured.\n\n[C] As travellers took bread making techniques and moved out from Egyptian lands, the art began spreading to all parts of Europe. A key civilisation was the Romans, who took their advanced bread techniques with them around Europe. The Romans preferred whiter bread, which was possible with the milling processes that they had refined. This led to white bread being perceived as the most valuable bread of them all, a preference that seems to have stuck with many people. The Romans also invented the first mechanical dough-mixer, powered by horses and donkeys.\n\n[D] Both simple, yet elusive, the art of controlling the various ingredients and developing the skills required to turn grain and water into palatable bread, gave status to individuals and societies for thousands of years. The use of barley and wheat led man to live in communities and made the trade of baker one of the oldest crafts in the world.\n\n[E] Before the Industrial Revolution, millers used windmills and watermills, depending on their locations, to turn the machinery that would grind wheat to flour. The Industrial Revolution really moved the process of bread making forwards. The first commercially successful engine did not appear until 1712, but it wasn’t until the invention of the Boulton and Watt steam engine in 1786 that the process was advanced and refined. The first mill in London using the steam engines was so large and efficient that in one year in could produce more flour than the rest of the mills in London put together. In conjunction with steam power, a Swiss engineer in 1874 invented a new type of mill. He designed rollers made of steel that operated one above the other. It was called the reduction roller milling system, and these machines soon became accepted all over Europe.\n\n[F] Since Egyptian times, yeast has been an essential part of bread making around the world, but yeast was not really understood properly until the 19th century. It was only with the invention of the microscope, followed by the pioneering scientific work of Louis Pasteur in the late 1860s, that yeast was identified as a living organism and agent responsible for dough leavening. Shortly following these discoveries, it became possible to isolate yeast in pure culture form. With this newfound knowledge the stage was set for commercial production of baker’s yeast and this began around the turn of the 20th century. Since that time, bakers, scientists and yeast manufacturers have been working to find and produce pure strains of yeast that meet the exacting and specified needs of the baking industry.\n\n[G] The basics of any bread dough are flour, water and of course yeast. As soon as these ingredients are stirred together, enzymes in the yeast and the flour cause large starch molecules to break down into simple sugars. The yeast metabolises these simple sugars and exudes a liquid that releases carbon dioxide into the dough’s minute cells. As more and more tiny cells are filled, the dough rises and leavened bread is the result.",
+   "groups": [
+    {
+     "title": "Questions 28–34",
+     "instructions": "The passage has 7 paragraphs A-G. Choose the correct heading for each paragraph from the list of headings below.",
+     "type": "select",
+     "body": "- **i**  A key ingredient\n- **ii**  Bread as an industry\n- **iii**  South American influences\n- **iv**  Techniques spread\n- **v**  A time of change\n- **vi**  Taxes affect trade\n- **vii**  The ancient process\n- **viii**  The essential process\n- **ix**  New recipes\n- **x**  Respect for a skill\n\n28  Paragraph A {{28}}\n\n29  Paragraph B {{29}}\n\n30  Paragraph C {{30}}\n\n31  Paragraph D {{31}}\n\n32  Paragraph E {{32}}\n\n33  Paragraph F {{33}}\n\n34  Paragraph G {{34}}",
+     "options": [
+      "i  A key ingredient",
+      "ii  Bread as an industry",
+      "iii  South American influences",
+      "iv  Techniques spread",
+      "v  A time of change",
+      "vi  Taxes affect trade",
+      "vii  The ancient process",
+      "viii  The essential process",
+      "ix  New recipes",
+      "x  Respect for a skill"
+     ],
+     "answers": {
+      "28": "B",
+      "29": "G",
+      "30": "D",
+      "31": "J",
+      "32": "E",
+      "33": "A",
+      "34": "H"
+     }
+    },
+    {
+     "title": "Questions 35–38",
+     "instructions": "Do the following statements agree with the information given in the text? Write **YES** if the statement agrees with the information **NO** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 35,
+       "q": "Few mainland European countries today favour the craft style bread made by independent bakeries.",
+       "a": "NO"
+      },
+      {
+       "n": 36,
+       "q": "The first leavening effects were done accidentally.",
+       "a": "YES"
+      },
+      {
+       "n": 37,
+       "q": "The Romans were responsible for one of today’s favoured types of bread.",
+       "a": "YES"
+      },
+      {
+       "n": 38,
+       "q": "Pasteur’s work in the 19th century allowed bread to be manufactured more cheaply.",
+       "a": "NOT GIVEN"
+      }
+     ],
+     "options": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "title": "Questions 39–40",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** from the passage for each answer.",
+     "type": "gap",
+     "body": "39  Dough made with flour, water and yeast {{39}} in the mixture produce sugars from the starch.\n\n40  Dough rises because of the {{40}} released by the liquid formed.",
+     "answers": {
+      "39": "Enzymes",
+      "40": "Carbon dioxide"
+     }
+    }
+   ]
+  }
+ ]
+}

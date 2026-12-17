@@ -1,0 +1,190 @@
+{
+ "id": "ppo-listening-1",
+ "module": "listening",
+ "title": "Listening Test 1",
+ "source": "https://practicepteonline.com/ielts-listening-test-1/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the table below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "| Apartments | Facilities | Other Information | Cost |\n| Rose Garden Apartments | Studio Flat | Entertainment programme: Greek dancing | £ 219 |\n| Blue Bay Apartments | Large salt water swimming pool | – Just {{1}}meters from beach / – Near shops | £ 275 |\n| {{2}} Apartments | Terrace | Watersports | £ 490 |\n| The Grand | Greek paintings and {{3}} | – Overlooking {{4}} / – Near a supermarket and a disco | £{{5}} |",
+     "answers": {
+      "1": "300",
+      "2": "sunshade",
+      "3": "balcony",
+      "4": "forest(s)",
+      "5": "319"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Complete the table below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "GREEK ISLAND HOLIDAYS\n\n| Insurance Benefits | Maximum Amount |\n| Cancellation | £{{6}} |\n| Hospital | £ 600 additional benefit allows a {{7}} to travel to resort |\n| {{8}} departure | Up to £ 1000 depends on reason |\n| Personal belongings | Up to £ 3000 £ 500 for one {{9}} |\n|  | Name of assistant manager: Ben {{10}} |\n\n.",
+     "answers": {
+      "6": "10,000|10000",
+      "7": "relative",
+      "8": "missed",
+      "9": "item",
+      "10": "Ludlow"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–13",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Simon’s idea for a theme park came from",
+       "options": [
+        "his childhood hobby",
+        "his interest in landscape design",
+        "his visit to another park"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "When they started, the family decided to open the park only when",
+       "options": [
+        "the weather was expected to be good",
+        "the children weren’t at school",
+        "there were fewer farming commitments"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "Since opening, the park has had",
+       "options": [
+        "50,000 visitors",
+        "1,000,000 visitors",
+        "1,500,000 visitors"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 14–18",
+     "type": "select",
+     "body": "What is currently the main area of work of each of the following people?\n\nChoose FIVE answers from the box and write the correct letter A-H next to questions 14-18.\n\nPeople\n\n14  Simon {{14}}\n\n15  Liz {{15}}\n\n16  Sarah {{16}}\n\n17  Duncan {{17}}\n\n18  Judith {{18}}\n\nArea of work\n\n- **A**  advertising\n- **B**  animal care\n- **C**  building\n- **D**  educational links\n- **E**  engine maintenance\n- **F**  food and drink\n- **G**  sales\n- **H**  staffing",
+     "options": [
+      "A  advertising",
+      "B  animal care",
+      "C  building",
+      "D  educational links",
+      "E  engine maintenance",
+      "F  food and drink",
+      "G  sales",
+      "H  staffing"
+     ],
+     "answers": {
+      "14": "E",
+      "15": "H",
+      "16": "F",
+      "17": "C",
+      "18": "G"
+     }
+    },
+    {
+     "title": "Questions 19–20",
+     "instructions": "Complete the table below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "| Feature | Size | Biggest Challenge | Target Age Group |\n| Railway | 1.2 km | Making tunnels |  |\n| Go-kart arena | {{19}} sq mt | Removing mounds on track | {{20}} yaer olds |",
+     "answers": {
+      "19": "120",
+      "20": "5-12"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–30",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "Study Skills Tutorial – Caroline Benning\n\nDissertation topic: the {{21}}\n\nStrengths: {{22}}\n\nComputer modeling\n\nWeaknesses: lack of background information\n\nPoor {{23}}\n\nskills\n\n| Possible strategy | Benefits | Problems |\n| Peer group discussion | Increase {{24}} | Dissertations tend to contain the same {{25}} |\n| Use the {{26}} service | Provides structured programme | Limited {{27}} |\n| Consult study skill books | Are a good source of reference | Can be too {{28}} |\n\nRecommendations: use a card index\n\nRead all notes {{29}}\n\nNext tutorial date: {{30}}\n\nJanuary",
+     "answers": {
+      "21": "fishing industry",
+      "22": "statistics",
+      "23": "note-taking",
+      "24": "confidence",
+      "25": "ideas",
+      "26": "student support",
+      "27": "places",
+      "28": "general",
+      "29": "3 times|three times",
+      "30": "25"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–32",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "The owners of the underground house",
+       "options": [
+        "had no experience of living in a rural area",
+        "were interested in environmental issues",
+        "wanted a professional project manager"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 32,
+       "q": "What does the speaker say about the site of the house?",
+       "options": [
+        "The land was quite cheap",
+        "Stone was being extracted nearby",
+        "It was in a completely unspoilt area"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 33–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER**.",
+     "type": "gap",
+     "body": "THE UNDERGROUND HOUSE\n\nDesign\n\n- Built in the earth, with two floors\n- The south-facing side was constructed of two layers of {{33}}\n- Photovoltaic tiles were attached\n- A layer of foam was used to improve the {{34}}\n\nof the building\n\nSpecial features\n\n- To increase the light, the building has many internal mirrors and {{35}}\n- In future, the house may produce more {{36}}\n\nthan it needs\n\n- Recycled wood was used for the {{37}}\n\nof the house\n\n- The system for processing domestic {{38}}\n\nis organic\n\nEnvironmental issues\n\n- The use of large quantities of {{39}}\n\nin construction was environmentally harmful\n\n- But the house will have paid its ‘environmental debt’ within {{40}}",
+     "answers": {
+      "33": "glass",
+      "34": "insulation",
+      "35": "windows",
+      "36": "electricity",
+      "37": "floor(s)",
+      "38": "waste",
+      "39": "concrete",
+      "40": "15 years|fifteen years"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "1_we.mp3"
+}

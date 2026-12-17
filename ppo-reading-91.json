@@ -1,0 +1,172 @@
+{
+ "id": "ppo-reading-91",
+ "module": "reading",
+ "title": "GT Reading Test 91",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-91/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Mobile Garbage Bins\n\n[A] WEBER only uses special impact-resistant polyethylene (HDPE) from major suppliers for manufacturing mobile garbage bins from plastic. This means that quality variations of the finished products can be avoided. All raw materials have been tested for outdoor use and are sufficiently UV-stabilised. The employment of these high-quality raw materials allows using our mobile waste containers over an extremely wide temperature range from 40°C to +80°C.\n\n[B] Optimised design for many years of use:\n\nSustained quality and ruggedness of the domestic waste bins must prove itself in practice. The manufacturer Weber optimises its products with this intent. Optimally dimensioned wall thicknesses and optimised design of the areas exposes to stresses and louds ensure ruggedness and long service life of the WEBER recycling bins.\n\n[C] Certified two 2 and four 4 wheel mobile garbage bins with guaranteed quality\n\nAll mobile waste containers are certified by an independent testing agency. Certification includes the criteria of the European Mobile garbage bins Standard EN 840 and the additional requirements of the RAL quality mark RAL GZ 951/1. Not only a type sample is certified here but the production of the wheeled refuse bins is regularly monitored, to ensure that series products consistently meet the certified requirements as well.\n\n[D] All mobile two 2 and four 4 wheel wheelie bins have received the German GS symbol for Tested Safety without exception. The regulations of the GS symbol are legally stipulated in the Federal Republic of Germany. For example, it includes compliance with AFPS GS 2014:01. i.e. testing and assessment of polycyclic aromatic hydrocarbon (PAH) when awarded the 6S symbol. The regulation was created by the Committee for Product Safety (AFPS) and specifies limits for these carcinogenic substances.\n\n[E] ISO 9000 and ISO 14000 Certified Company\n\nAbfallbehälter & Container Weber GmbH & Co. KG operates a Quality Management System according to ISO 9001 and Environmental Management System according to ISO 14001. Integrated production checks and product examinations ensure consistent high quality and numerous environmental aspects with the production of our domestic waste bins. Quality and environmental management systems are monitored regularly by external certifying agencies.\n\n[F] Robustness and durability through high-grade materials and solid wall thicknesses. High-quality domestic waste bins and recycling containers from Weber, directly from the manufacturer.\n\nEmployee Annual Leave and Pay\n\nTaking annual leaves\n\nThe Act provides for a basic annual paid leave entitlement of 4 weeks, although an employee’s contract could give greater rights, it is for your employer to decide when annual leave may be taken, but this is subject to a number of conditions. Your employer must take into account your family responsibilities, opportunities for rest and recreation that are available to you and to consult with you (or your union) at least one month before the leave is to be taken. In addition, annual leave should be taken within the appropriate leave year or with your consent, within 6 months of the relevant leave year. Further holding over (also known as carrying-over) of annual leave at your wish is a matter for agreement between you and your employer.\n\nCalculating Annual leaves:\n\nUnder Section 19 (1) of the Act, you are entitled to a basic annual paid leave entitlement of 4 weeks. There are 3 different ways of calculating your annual leave entitlement:\n\n- Based on the employee’s working hours during what is called the leave year, which runs from April to March. An\n- employee who has worked at least 1,365 hours in a leave year is entitled to the maximum of 4 working weeks’ paid annual leave unless it is a leave year in which they change employment. Many employers use the calendar year (January-December) instead of the official leave year to calculate entitlement.\n- By allowing 1/3 of a working week for each calendar month in which the employee has worked at least 117 hours.\n- 8% of the hours worked in the leave year, subject to a maximum of 4 working weeks.\n\nAn employee may use whichever of these methods gives the greater entitlement. When calculating the entitlement, employers should include all hours worked including time spent on annual leave, maternity leave, parental leave, force majeure leave, adoptive leave or the first 13 weeks of carer’s leave.\n\nAn employee who has worked for at least 8 months is entitled to an unbroken period of 2 weeks’ annual leave.\n\nPart-time work: Generally, the annual leave for part-time workers is calculated using the 3rd method, that is, 8% of hours worked. If you work full time for some months and the rest of the year you work part-time, you should calculate the leave for the full-time and the part-time periods of work separately.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Look at the six advertisements above, A-F. For which facts are the following statements true? Write the correct letter, A-F, in boxes 1-7 on your answer sheet. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "1  They have both household bins and recycling receptacles. {{1}}\n\n2  The mobile waste storage bins can withstand a wide range of conditions. {{2}}\n\n3  They have been tested for safety. {{3}}\n\n4  They will last a very long time. {{4}}\n\n5  They are checked by outside agencies. {{5}}\n\n6  They meet many requirements {{6}}\n\n7  They are made from strong materials and are protected from the sun’s rays. {{7}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "1": "F",
+      "2": "A",
+      "3": "D",
+      "4": "B",
+      "5": "E",
+      "6": "C",
+      "7": "A"
+     }
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 8-14, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information present",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 8,
+       "q": "The employer can say when an employee can take their annual leave",
+       "a": "TRUE"
+      },
+      {
+       "n": 9,
+       "q": "You can be paid double for any annual leave you take during quiet work times.",
+       "a": "FALSE"
+      },
+      {
+       "n": 10,
+       "q": "Leave is normally 4 weeks in one year.",
+       "a": "TRUE"
+      },
+      {
+       "n": 11,
+       "q": "You can have more leave if you ask through written permission.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 12,
+       "q": "Any employee who has worked for more than 10 months without a break, can have 3 weeks off uninterrupted.",
+       "a": "FALSE"
+      },
+      {
+       "n": 13,
+       "q": "Part-time employee leave is decided from 8% of the hours worked.",
+       "a": "TRUE"
+      },
+      {
+       "n": 14,
+       "q": "Part-time workers are often invited to work for more hours during the year if they want to have more paid leave.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Rights of Pregnant Women in the Workplace\n\n1. An employer cannot fire a woman because she’s pregnant:\n\nSometimes, employers try to disguise the discrimination behind good intentions. They explain they’re worried about safety, for example. In other cases, the discrimination is more blatant. Either way, it’s illegal. Take this example from a wings restaurant chain in the Houston area. The company had a written policy to lay off female workers after the third month of their pregnancies. A federal investigation showed the company laid off eight pregnant employees. A manager told investigators that keeping pregnant employees at work any longer would be “irresponsible with respect to her child’s safety”. But companies cannot fire employees for this reason. Exceptions are rare, even when a job entails being exposed to toxic chemicals or lifting heavy objects. Courts have ruled that decisions about the safety of the woman and fetus are up to the employee and her doctor, not her boss.\n\n2. A company cannot refuse to hire a woman because she’s pregnant or because she may become pregnant in the future:\n\nPeggy Mastroianni Legal Counsel in the EEOC said this is very common, especially with workers applying for low wage jobs. This problem occurs even at companies that rely on pregnant women as their customers. A Philadelphia based franchise of clothes retailer Motherhood Maternity paid $375,000 to settle a pregnancy discrimination and retaliation suit in 2007 after the company allegedly refused to hire three qualified female applicants because they were pregnant. It’s also illegal to not hire a woman because she may become pregnant in the future. “There is a stigma against hiring younger women for some jobs, where an employer wants to know somebody is going to be on a job for years without interruption,” said Vicki Shabo, vice president at the National Partnership for Women & Families\n\n3. New mothers have the right to pump breast milk at work in a safe place. A company cannot fire or discriminate against a woman because she’s lactating:\n\nYou can thank Obamacare for this protection. The Affordable Care Act requires employers to provide reasonable breaks to new mothers to pump breast milk for up to one year after a child’s birth. Employers are also required to provide a safe and private place other than a bathroom, to do so. But there is an exception for small companies. If a company with fewer than 50 employees can prove that offering breaks or a private space would cause undue hardship to the company, it may not have to offer this accommodation to their employees\n\n4. In some cases, pregnancy related conditions may entitle women to special accommodations:\n\nA normal pregnancy without complications is not considered a disability under federal law, and it does not entitle a worker to special treatment. That said, women who have complications or temporary impairments related to their pregnancy must be treated the same as other workers with medical impairments. If a company has a policy in place that, for example, offers a light duty assignment for a few months to a worker who injured his back, the company is also expected to provide reasonable accommodations to a pregnant woman who requires light duty due to her pregnancy. Other examples of reasonable accommodations may include letting a worker sit on a stool rather than stand during her shift, changing her work schedule she has severe morning sickness, or allowing her to keep a water bottle at her workstation. The worker usually needs to provide a doctor’s note, establishing there’s a medical condition that may temporarily limit her work capabilities. In the case of a pregnancy, common impairments include severe morning sickness, back pain, high blood pressure, gestational diabetes and complications that require bed rest. There are some exceptions, but again, to avoid providing an accommodation, an employer has to prove that doing so would cause undue hardship to the company\n\n5. An employer cannot force you to take time off or change jobs if you’re still able to do your job. Sometimes an employer thinks they’re acting in the best interest of the employee or protecting itself from liabilities when it decides to reassign a pregnant woman or new parent to a less strenuous job. Employers cannot base employment decisions on assumptions about pregnant women’s capabilities and health concerns. For example, a boss cannot prevent a pregnant worker from travelling on business trips, because he’s concerned about her health. A company cannot deny a pregnant woman a promotion, assuming once she returns to work after childbirth, she will be less committed to her job. Employers also cannot reassign workers to less desirable jobs, even temporarily, due to concerns about a pregnancy.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the sentences below. Choose **ONE** WORD ONLY from the text for each answer.",
+     "type": "gap",
+     "body": "15  An employer cannot {{15}} a pregnant worker from the company.\n\n16  It is against the law not to hire a woman because she may become {{16}} in the future.\n\n17  A new mother is able to pump breast {{17}} in a safe place.\n\n18  The worker must provide a {{18}} note if they have complications that impact their daily work activities.\n\n19  An employer cannot give a pregnant woman a less {{19}} job.\n\n20  A company cannot withhold a {{20}} just because the employee is pregnant.",
+     "answers": {
+      "15": "Five",
+      "16": "Pregnant",
+      "17": "Milk",
+      "18": "Doctor’s",
+      "19": "Strenuous",
+      "20": "Promotion"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Answer the questions below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.",
+     "type": "gap",
+     "body": "21  Who decides if the workplace is safe for a pregnant employee? {{21}}\n\n22  What is very common, when pregnant women are applying for low earning roles? {{22}}\n\n23  What can new mothers do in the workplace in a safe place? {{23}}\n\n24  What can a pregnant worker keep at her workstation? {{24}}\n\n25  What does the worker have to provide if they have a medical condition related to pregnancy? {{25}}\n\n26  What do some new mothers have the chance of losing after returning to work? {{26}}\n\n27  What do some employers want to stop pregnant workers from doing? {{27}}",
+     "answers": {
+      "21": "Employee|doctor",
+      "22": "Not hired",
+      "23": "Pump milk",
+      "24": "Water bottle",
+      "25": "Doctor’s note",
+      "26": "A promotion",
+      "27": "Travelling"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Nuthatch Birds\n\n[A] The name nuthatch is derived from nut hacker, reflecting the bird’s method of opening up nuts by jamming them into a crevice then hammering at them. Old country names include mud dabbler and mud stopper, both of which note the bird’s curious habit of plastering mud around the entrance hole to its nest.\n\n[B] Unlike the treecreeper, which only moves up the trunk of a tree, nuthatches will move both up and down. Once a bird restricted largely to south-eastern England, the 20th century witnessed a spread to the north, with breeding in Scotland first confirmed in 1989. Studies have shown that large gardens with oak trees provide the optimum habitat for this species. One of the reasons for the expansion seems to be the nuthatch’s increasing use of bird feeders and bird tables.\n\n[C] As anyone who has nuthatches visiting their feeders will know, they are bold and aggressive, able to stand their ground when larger birds such as starlings attempt to intimidate them. They will take food from the bird table to store elsewhere: this can lead to sunflowers sprouting in expected places. Pairs are strongly territorial throughout the year. The fact that food is stored within the territory strengthens the need to defend it.\n\n[D] Though they will readily adopt nest boxes, they cannot resist plastering mud around the entrance hole, even if the latter is already the right size. The most favoured natural site for a nuthatch is the old nest hole of a great spotted woodpecker. Nuthatches are one of the nosiest woodland birds in the early spring but are relatively silent when breeding.\n\n[E] There are 24 different species of nuthatches in the world: our bird has much the widest distribution, as it breeds continually from Portugal to Korea and Japan. The nuthatch has never been recorded in Ireland. Most nuthatches are highly sedentary, seldom moving far from where they hatched. The average distance travelled by a ringed adult nuthatch is less than a kilometre.\n\n[F] No British-ringed individuals have ever been recovered abroad, while similarly no birds ringed on the Continent have been found here. Individuals breeding in Sweden and Norway have distinctive white underparts, unlike the peachy buff of our birds. Remarkably a red-breasted nuthatch from North America spent nearly seven months at Holkham in Norfolk from October 1989 to May 1990\n\n[G] Perhaps surprisingly, the nuthatch has received little in the way of study in Britain, and most of our knowledge comes from work carried out in Sweden and Belgium. Numbers are known to fluctuate quite widely from year to year, probably reflecting the availability of seed during the winter.",
+   "groups": [
+    {
+     "title": "Questions 28–34",
+     "instructions": "The text has 7 paragraphs A-G. Choose the correct heading for each paragraph from the list of heading given below.",
+     "type": "select",
+     "body": "- **i**  Sightings in Britain\n- **ii**  Origins of the name\n- **iii**  Eating habits\n- **iv**  Dwelling places\n- **v**  Sightings in the world\n- **vi**  Favorite places\n- **vii**  Amount of species\n- **viii**  Food storage facilities\n- **ix**  Appearance and temperament\n\n28  Paragraph A {{28}}\n\n29  Paragraph B {{29}}\n\n30  Paragraph C {{30}}\n\n31  Paragraph D {{31}}\n\n32  Paragraph E {{32}}\n\n33  Paragraph F {{33}}\n\n34  Paragraph G {{34}}",
+     "options": [
+      "i  Sightings in Britain",
+      "ii  Origins of the name",
+      "iii  Eating habits",
+      "iv  Dwelling places",
+      "v  Sightings in the world",
+      "vi  Favorite places",
+      "vii  Amount of species",
+      "viii  Food storage facilities",
+      "ix  Appearance and temperament"
+     ],
+     "answers": {
+      "28": "B",
+      "29": "D",
+      "30": "C",
+      "31": "F",
+      "32": "G",
+      "33": "E",
+      "34": "A"
+     }
+    },
+    {
+     "title": "Questions 35–37",
+     "instructions": "Complete the summary below. Choose **NO MORE THAN TWO WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "As people who regularly see nuthatches will know, they are very confident and can be quite {{35}} so that they are able to defend themselves when larger birds come and try to scare them. They will take food from bird tables and feeders to store, this can lead to many flowers including {{36}} growing in many places. They often travel two together, and are tied to their dwelling place, because their food is housed here they {{37}} their territory.",
+     "answers": {
+      "35": "Aggressive",
+      "36": "Sunflowers",
+      "37": "Defend"
+     }
+    },
+    {
+     "title": "Questions 38–40",
+     "instructions": "Complete the notes below. Choose **ONE** WORD ONLY from the text for each answer.",
+     "type": "gap",
+     "body": "NUTHATCH BIRDS\n\n- The name nuthatch comes from nut hacker, which reflects the bird’s method of opening up nuts by jamming them into a crevice then {{38}} at them.\n- Old country names include mud dabbler and mud stopper, both of which note the bird’s curious habit of plastering mud around the entrance hole to its nest.\n- Unlike the {{39}} which only moves up the trunk of a tree, nuthatches will move both up and down.\n- Studies have shown that large gardens with oak trees provide the best {{40}} for this species.",
+     "answers": {
+      "38": "Hammering",
+      "39": "Tree creeper",
+      "40": "Habitat"
+     }
+    }
+   ]
+  }
+ ]
+}

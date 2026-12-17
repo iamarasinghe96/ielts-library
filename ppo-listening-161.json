@@ -1,0 +1,202 @@
+{
+ "id": "ppo-listening-161",
+ "module": "listening",
+ "title": "Listening Test 161",
+ "source": "https://practicepteonline.com/ielts-listening-test-161/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "DREAMTIME TRAVEL AGENCY\n\nHoliday name: Whale watch experience\n\nHoliday length: 2 days\n\nType of transportation: {{1}}\n\nMaximum group size: {{2}}\n\nNext tour date: {{3}}\n\nHotel name: {{4}} The ______",
+     "answers": {
+      "1": "by minibus",
+      "2": "15|fifteen",
+      "3": "april 18",
+      "4": "palisades"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 5–6",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** things are included in the price of the tour?",
+     "n": [
+      5,
+      6
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "fishing trip",
+      "guided bushwalk",
+      "reptile park entry",
+      "table tennis",
+      "tennis"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "7  The tour costs $ {{7}}\n\n8  Bookings must be made no later than {{8}} days in advance.\n\n9  A {{9}} deposit is required.\n\n10  The customer’s reference number is {{10}}",
+     "answers": {
+      "7": "280",
+      "8": "14",
+      "9": "20%",
+      "10": "39745T"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–19",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS**.",
+     "type": "gap",
+     "body": "| Brand of cot | Good points | Problems | Verdict |\n| Baby safe | easy to {{11}} | – did not have any {{12}} / – babies could trap their {{13}} in the side bar | {{14}} |\n| Choice cots | easy to {{15}} | – side did not drop down / – spaces between the bars were {{16}} | {{17}} |\n| Mother’s choice | best of cot could be moved | – did not have any {{18}} / – pictures could be removed easily | {{19}} |",
+     "answers": {
+      "11": "move around",
+      "12": "brakes",
+      "13": "fingers",
+      "14": "satisfactory",
+      "15": "put together",
+      "16": "too wide",
+      "17": "dangerous",
+      "18": "wheels",
+      "19": "best buy"
+     }
+    },
+    {
+     "title": "Question 20",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for the answer.",
+     "type": "gap",
+     "body": "- Metal should not be rusted or bent\n- Edges of cot should not be {{20}}",
+     "answers": {
+      "20": "sharp"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Choose the correct letter A, B and C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Andrew has worked at the hospital for",
+       "options": [
+        "two years",
+        "three years",
+        "five years"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "During the course Andrew’s employers will pay",
+       "options": [
+        "his fees",
+        "his living costs",
+        "his salary"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "The part-time course lasts for",
+       "options": [
+        "one whole year",
+        "18 months",
+        "two years"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 24–25",
+     "instructions": "Choose **TWO** letters A—E.",
+     "n": [
+      24,
+      25
+     ],
+     "q": "What TWO types of coursework are required each month on the part-time course?",
+     "options": [
+      "a case study",
+      "an essay",
+      "a survey",
+      "a short report",
+      "a study diary"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the summary below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Modular Courses\n\nStudents study {{26}} during each module. A module takes {{27}} and the work is very {{28}} To get a Diploma each student has to study {{29}} and then work on {{30}} in depth.",
+     "answers": {
+      "26": "full-time",
+      "27": "one term",
+      "28": "intensive",
+      "29": "two modules",
+      "30": "one topic"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "31  According to George Bernard Shaw, men are supposed to understand {{31}} economics and finance.\n\n32  However, women are more prepared to {{32}} about them.\n\n33  Women tend to save for {{33}} and a house.\n\n34  Men tend to save for {{34}} and for retirement.\n\n35  Women who are left alone may have to pay for {{35}} when they are old.",
+     "answers": {
+      "31": "politics",
+      "32": "learn",
+      "33": "children’s education",
+      "34": "a car",
+      "35": "nursing care"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the summary below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Saving for the future\n\nResearch indicates that many women only think about their financial future when a {{36}} occurs. This is the worst time to make decisions. It is best for women to start thinking about pensions when they are in their {{37}} A good way for women to develop their {{38}} in dealing with financial affairs would be to attend classes in {{39}} When investing in stocks and shares, it is suggested that women should put a high proportion of their savings in {{40}} In such ways, women can have a comfortable, independent retirement.",
+     "answers": {
+      "36": "crisis",
+      "37": "early twenties",
+      "38": "confidence",
+      "39": "money management",
+      "40": "low-risk investments"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "161_we.mp3"
+}

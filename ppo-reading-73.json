@@ -1,0 +1,275 @@
+{
+ "id": "ppo-reading-73",
+ "module": "reading",
+ "title": "GT Reading Test 73",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-73/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–8.",
+   "passage": "The Earth\n\n[A] The Earth is the third planet from the Sun and it is the only planet known to have life on it. The Earth formed around 4.5 billion years ago. It is one of four rocky planets on the inside of the Solar System. The other three are Mercury, Venus, and Mars.\n\n[B] The large mass of the Sun makes the Earth move around it, just as the mass of the Earth makes the Moon move around it. The Earth also turns round in space, so different parts face the Sun at different times. The Earth goes around the Sun once (one “year”) for every 365¼ times it turns all the way around (one “day”).\n\n[C] The Moon goes around the Earth about every 27⅓ days, and reflects light from the Sun. As the Earth goes round the Sun at the same time, the changing light of the Moon takes about 29½ days to go from dark to bright to dark again. That is where the idea of “month” came from. However, now most months have 30 or 31 days so they fit into one year.\n\n[D] The Earth is the only planet in our Solar System that has a large amount of liquid water. About 71% of the surface of the Earth is covered by oceans. Because of this, it is sometimes called the “Blue Planet”.\n\n[E] Because of its water, the Earth is home to millions of species of plants and animals. The things that live on Earth have changed its surface greatly. For example, early cyanobacteria changed the air and gave it oxygen. The living part of the Earth’s surface is called the “biosphere”.\n\n[F] The Earth is part of the eight planets and many thousands of small bodies that move around the Sun as its Solar System. The Solar System is moving through the Orion Arm of the Milky Way Galaxy now, and will be for about the next 10,000 years.\n\n[G] The Earth is generally 150,000,000 kilometers or 93,000,000 miles away from the Sun (this distance is named an “Astronomical Unit”). The Earth moves along its way at an average speed of about 30 km or 19 mi a second. The Earth turns all the way around about 365¼ times in the time it takes for the Earth to go all the way around the Sun. To make up this extra bit of a day every year, an additional day is used every four years. This is named a “leap year”.\n\n[H] The Moon goes around the Earth at an average distance of 400,000 kilometers (250,000 mi). It is locked to Earth, so that it always has the same half facing the Earth; the other half is called the “dark side of the Moon”. It takes about 27⅓ days for the Moon to go all the way around the Earth but, because the Earth is moving around the Sun at the same time, it takes about 29½ days for the Moon to go from dark to bright to dark again. This is where the word “month” came from, even though most months now have 30 or 31 days.",
+   "groups": [
+    {
+     "title": "Questions 1–8",
+     "type": "select",
+     "body": "1  {{1}}\n\n2  {{2}}\n\n3  {{3}}\n\n4  {{4}}\n\n5  {{5}}\n\n6  {{6}}\n\n7  {{7}}\n\n8  {{8}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "answers": {
+      "1": "H",
+      "2": "G",
+      "3": "A",
+      "4": "F",
+      "5": "C",
+      "6": "D",
+      "7": "E",
+      "8": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 9–28.",
+   "passage": "1. Earth’s natural satellite\n\n2. Distance between Earth and Sun\n\n3. General information about Earth\n\n4. The Solar System\n\n5. Length of most months\n\n6. Another name for Earth\n\n7. The living part of the Earth’s surface\n\n8. The movements of Earth around the Sun\n\nReading Passage Two\n\n1. The Vitamin Shoppe: 1,946 part-time openings\n\nThe Vitamin Shoppe is a New Jersey-based retailer of nutritional supplements. They also operate stores in Canada under the name “VitaPath”. The company provides approximately 8,000 different SKU’s of supplements through its retail stores and over 20,000 different SKU’s of supplements through its online retail websites.\n\nEmployee Review: “Good growth opportunities and stores opening all over the US all year ’round. Company based out of NJ, so more progressive policies on employment and benefits. Good vacation, health, and dental benefits. Payment is above average. Good policies on customer service interaction as well. Focus on Customer service vs. pushing products.”\n\n2. Chipotle: 1,553 part-time openings\n\nChipotle is known for its use of organic meats throughout its more than 1,500 restaurants, which are located in 45 states. Since having been founded in 1993, the chain has since exploded and now counts some 37,000 employees. It is a pioneer in the “fast casual” dining movement.\n\nEmployee Review: “The people I work with are awesome and the food is good. It pays my bills and makes me laugh. The schedule is super flexible but it’s a lot of work. If you’re looking for something easy and laid back, keep looking.”\n\n3. Advantage Sales & Marketing: 1,742 part-time openings\n\nAdvantage Sales & Marketing provides outsourced sales, merchandising, and marketing services to consumer goods and food product manufacturers and suppliers. Owning more than 65 offices in the US and Canada, ASM does merchandising for 1,200 clients — including Johnson & Johnson, Mars, Unilever, Energizer.\n\nEmployee Review: “Long lasting business, able to adapt to changes in market. Well-thought out schedule, and flexible time off for both vacation and illness.”\n\n4. Universal Protection Service: 1,219 part-time openings\n\nUniversal Protection Service is one of the largest providers of security services in the U.S. They offer an expansive range of security solutions for airports, healthcare facilities, office buildings, and more.\n\nEmployee Review: “Good pay depending on where you work. Room for advancement based on availability. Better company than any other I have worked for in security.”\n\n5. PSA Healthcare: 1,295 part-time openings\n\nPSA Healthcare, also known as Paediatric Services of America, provides comprehensive home health services through a branch of office across the United States. The company is headquartered in Atlanta, Ga.\n\nEmployee Review: “I love working one-on-one with the paediatric patient and their families. You have the time needed to give great compassionate care! Office staff and supervisors are very good with both employees and clients. There is a lot of flexibility with staffing. I never received grief for requesting a day off.”",
+   "groups": [
+    {
+     "title": "Questions 9–13",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN THREE WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "Apart from Earth, other rocky planets in our Solar Systems are Venus, Mars and {{9}}\n\nMoon {{10}} from the Sun on Earth.\n\nThere are millions of {{11}} of plants and animals that inhabit Earth.\n\nNow the Solar System is travelling through {{12}}\n\nThe {{13}} side of the Moon is the side, which never faces Earth.",
+     "answers": {
+      "9": "Mercury",
+      "10": "Reflects light",
+      "11": "Species",
+      "12": "The orion arm",
+      "13": "Dark"
+     }
+    },
+    {
+     "title": "Questions 14–22",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 14,
+       "q": "Which offer has the most part-time openings?",
+       "options": [
+        "Chipotle",
+        "PSA Healthcare",
+        "The Vitamin Shoppe",
+        "Advantage Sales & Marketing"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 15,
+       "q": "Which of these companies operate both in USA and Canada?",
+       "options": [
+        "The Vitamin Shoppe and Advantage Sales & Marketing",
+        "PSA Healthcare and Advantage Sales & Marketing",
+        "Chipotle and PSA Healthcare",
+        "PSA Healthcare and The Vitamin Shoppe"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 16,
+       "q": "Review of which company says that it is the best security company he/she worked for?",
+       "options": [
+        "Chipotle",
+        "The Vitamin Shoppe",
+        "Universal Protection Service",
+        "PSA Healthcare"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 17,
+       "q": "Which company was founded in 1993?",
+       "options": [
+        "The Vitamin Shoppe",
+        "Universal Protection Service",
+        "PSA Healthcare",
+        "Chipotle"
+       ],
+       "a": "D"
+      },
+      {
+       "n": 18,
+       "q": "Main office of which company is situated in Atlanta?",
+       "options": [
+        "The Vitamin Shoppe",
+        "PSA Healthcare",
+        "Chipotle",
+        "Advantage Sales & Marketing"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 19,
+       "q": "VitaPath is the other name of which company?",
+       "options": [
+        "PSA Healthcare",
+        "Universal Protection Service",
+        "The Vitamin Shoppe",
+        "Advantage Sales & Marketing"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 20,
+       "q": "Which review doesn’t mention a comfortable timetable?",
+       "options": [
+        "Chipotle",
+        "Advantage Sales & Marketing",
+        "The Vitamin Shoppe",
+        "PSA Healthcare"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 21,
+       "q": "Which company is described as a long lasting business?",
+       "options": [
+        "PSA Healthcare",
+        "Advantage Sales & Marketing",
+        "Universal Protection Service",
+        "Chipotle"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "Organic meat is used by what company?",
+       "options": [
+        "Chipotle",
+        "The Vitamin Shoppe",
+        "Advantage Sales & Marketing",
+        "None of them"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 23–28",
+     "instructions": "Do the following statements agree with the information given in Section 2? **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** If there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 23,
+       "q": "The Vitamin Shoppe has an above average salary, according to the review.",
+       "a": "TRUE"
+      },
+      {
+       "n": 24,
+       "q": "Reviewer of the company Chipotle says that working there is both fun and earns enough money.",
+       "a": "TRUE"
+      },
+      {
+       "n": 25,
+       "q": "Advantage Sales & Marketing owns 65 offices all over the world.",
+       "a": "FALSE"
+      },
+      {
+       "n": 26,
+       "q": "Universal Protection Service offers various security services in the USA.",
+       "a": "TRUE"
+      },
+      {
+       "n": 27,
+       "q": "Reviewer of the PSA Healthcare praises its high wages.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 28,
+       "q": "None of the offers included an approximate salary in the description.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 29–40.",
+   "passage": "What to do in a fire?\n\nFire drills are a big part of being safe in school: They prepare you for what you need to do in case of a fire. But what if there was a fire where you live? Would you know what to do? Talking about fires can be scary because no one likes to think about people getting hurt or their things getting burned. But you can feel less worried if you are prepared.\n\nIt’s a good idea for families to talk about what they would do to escape a fire. Different families will have different strategies. Some kids live in one-story houses and other kids live in tall buildings. You’ll want to talk about escape plans and escape routes, so let’s start there.\n\nKnow Your Way Out\n\nAn escape plan can help every member of a family get out of a burning house. The idea is to get outside quickly and safely. Smoke from a fire can make it hard to see where things are, so it’s important to learn and remember the different ways out of your home. How many exits are there? How do you get to them from your room? It’s a good idea to have your family draw a map of the escape plan. It’s possible one way out could be blocked by fire or smoke, so you’ll want to know where other ones are. And if you live in an apartment building, you’ll want to know the best way to the stairwell or other emergency exits.\n\nSafety Steps\n\nIf you’re in a room with the door closed when the fire breaks out, you need to take a few extra steps:\n\nCheck to see if there’s heat or smoke coming in the cracks around the door. (You’re checking to see if there’s fire on the other side.)\n\nIf you see smoke coming under the door — don’t open the door!\n\nIf you don’t see smoke — touch the door. If the door is hot or very warm — don’t open the door!\n\nIf you don’t see smoke — and the door is not hot — then use your fingers to lightly touch the doorknob. If the doorknob is hot or very warm — don’t open the door!\n\nIf the doorknob feels cool, and you can’t see any smoke around the door, you can open the door very carefully and slowly. When you open the door, if you feel a burst of heat or smoke pours into the room, quickly shut the door and make sure it is really closed. If there’s no smoke or heat when you open the door, go toward your escape route exit.",
+   "groups": [
+    {
+     "title": "Questions 29–34",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN TWO WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "While some might live in tall buildings, others might live in {{29}}\n\nImportant thing is to talk with your kids about escape {{30}} and escape routes .\n\nMaking a {{31}} is a good idea, it can help you escape.\n\nIf you live in an apartment, you have to know the way to the staircase or other {{32}}\n\nYou can only open the door if the {{33}} is not hot and you can’t see smoke around the door.\n\nYou should immediately close the door, if smoke {{34}} into the room",
+     "answers": {
+      "29": "one-story houses",
+      "30": "plans",
+      "31": "map",
+      "32": "emergency exits",
+      "33": "doorknob",
+      "34": "pours"
+     }
+    },
+    {
+     "title": "Questions 35–39",
+     "instructions": "Do the following statements agree with the information given in Reading Section 3? **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** If there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 35,
+       "q": "It is important to have a strategy before escaping the fire.",
+       "a": "TRUE"
+      },
+      {
+       "n": 36,
+       "q": "You should mark different ways out of your home on the map.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 37,
+       "q": "If you’re stuck in a room, and see smoke coming into your room, you should open the door and ran to the exit.",
+       "a": "FALSE"
+      },
+      {
+       "n": 38,
+       "q": "Hot door means you shouldn’t open it to escape.",
+       "a": "TRUE"
+      },
+      {
+       "n": 39,
+       "q": "If you open the door and everything seems fine, go straight to the exit.",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "title": "Question 40",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 40,
+       "q": "This article is mainly aimed at helping:",
+       "options": [
+        "Children",
+        "Children and their parents",
+        "Only parents",
+        "Teachers at schools"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "id": "ppo-reading-100",
+ "module": "reading",
+ "title": "GT Reading Test 100",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-100/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Wonder Plates\n\nWonder Plate is offering you a unique gift opportunity – a personalised ceramic plate! Ceramic plates make wonderful gifts for loved ones and friends. Each plate contains a special message from you to the recipient. Wonder Plates are both practical and individually unique. Why not surprise a special friend or loved one? All you have to do is to follow these three easy steps:\n\nStep 1: On an A4 sheet of paper write a personal message. Write it exactly as you want it to appear on the plate. We recommend a type-written print-out. The message should not be more than 50 words.\n\nStep 2: Select one of our 10 plate colour options and a design from one of our 12 design patterns. Each design is completely different so we are confident that you will find at least one to match your taste (please refer to the attached brochure for colours and plate design options).\n\nStep 3: Sign the attached form, enclose your personal message, and send these to us together with your payment. Please send only money orders or cheques – DO NOT send cash.\n\nCharges: The charge for a standard-sized plate is $20 regardless of the colour you choose. A fixed charge of $100 per plate for the design and printing of the message is also payable.\n\nBulk orders: Your order size can attract a discount! For orders of two to four plates, customers are entitled to a 15% discount. For orders of five to ten plates, the cost per plate reduces to $12 each with message and design printing slashed to $75 per plate.\n\nDelivery: Once we receive your order and payment your plate(s) will be sent via regular mail. Delivery can be expected within 14 business days. If you require a faster delivery time, please fill in the Urgent Form and send an additional $30 (guaranteed 3-day delivery).\n\nWe guarantee your satisfaction, but if for some reason you are not satisfied with our product or service, please fill in the Consumer Feedback Form (included with the brochure) and send it to our Customer Service department. Alternatively, you may call one of our friendly Customer Service Officers on 12 25 23 (toll free).\n\nPlease send your message, form and payment to PO BOX 2350, CYK Phone: 12 25 23 Fax: 0212 125 5624\n\nLook at the advertisements A-L below.\n\n[A] Special Moments\n\nProfessional Family Video\n\nWe do professional video of any and all family occasions – birthdays, weddings, get-togethers or any other memorable events. Professional editing with music tracks as required. Delivery in CD or DVD format. We tailor our service to meet clients’ unique needs. 94, West Church Street. Tel: 541 2548 7121\n\n[B] Peter’s Garage – Richmond\n\nFor all your motorcycle repairs and services\n\nGrade A certification.\n\nEngine servicing, road safety testing\n\nBody repair, dents fixed\n\nFull Breakdown service.\n\n19 Ponds Road, MCT Ring 56 24 87 12 (Hunting line to Richmond and Yarra workshops)\n\n[C] HAD AN ACCIDENT?\n\nIt is important to exercise your legal rights if you are injured and/or your vehicle is damaged in a road accident that was someone else’s fault. Let us explain your rights and help you claim compensation! All our lawyers and solicitors are experts in the field. Free-phone 1900 356 214\n\n[D] Attn: Overseas Visitors!\n\nMoney Matters\n\nReliable Foreign Exchange.\n\nRegistered and listed company, operating for 30 years.\n\nHighest rates, lowest commission.\n\n35/261 Parade Sq.YKS.\n\n021 457 845\n\n[E] Asian Cook Book\n\nA wide collection of cook books from Indonesia, Malaysia, India, Singapore, Thailand and many other Asian countries.\n\nThousands of recipes.\n\n25 Sands St.\n\nCall: 013 652 4587\n\n[F] Dream Holiday\n\nYour Holiday Experts!\n\nAny part of the world -Asia, Europe or the USA.\n\nFrom the flight to the hotel booking – we are here for you!\n\nGive us a call! 066 302 125 99\n\nWest Bank Rd, LM23 CWB\n\n[G] Nutritionist and Chef Dominic Costa’\n\n…is now running cooking classes!\n\n4 Albert Avenue, every Sat and Sun from 10.00 AM until 3.00 PM.\n\nLearn to prepare dishes from around the world.\n\nLimited seats. Enrol now!\n\nCall: 012 344 587\n\n[H] Itantic\n\nItalian restaurant, Fully licensed.\n\nOur superb cuisine with your choice of wine! Relaxing, smokefree environment.\n\nLunch: Tue-Sun. Dinner: Tue-Sat\n\nSpecial occasions welcome – weddings, birthdays or anniversaries.\n\n99 Hill Way Road, CAM.\n\nCall: 251 52 89 65\n\n[I] Fund Transfers Worldwide Ltd.\n\nA name you can trust – since 1994. We legally transfer funds to any country around the world in minutes. Visit one of our many offices and pay the amount you want to transfer with the name and address details of the recipient. It’s that simple! We will supply you with a secret number, just let the recipient know the number and ask to collect the funds from our representative. Call for more information: 010 122 510\n\n[J] Digital Magic\n\nNew and used digital cameras – Serving you for 20 years!\n\nWe have a range of digital cameras – still and video camera.\n\nNew cameras – 3 year warranty\n\nUsed cameras – 6 month warranty\n\nAll accessories – tripod, cover, filters and chargers always at a 20% discounted rate.\n\nWe also buy used cameras – good prices paid, instant cash.\n\nContact – Philip, Store Manager\n\n31 North ST, MCH PH: 012 545 874\n\n[K] Gift Land\n\nLots of gifts at competitive prices.\n\nBirthday gifts, wedding gifts or any gift you are looking for-come and see us.\n\nOpen 7 days\n\n25 Parel Ave., Littleport Tel: 013 256 478\n\n[L] The Riverhouse\n\nSingle & Double Deluxe Suites\n\nFamily accommodation a specialty\n\nAll rooms with TV & hot drink-making facilities\n\nLicensed Bar/Bistro/Restaurant\n\nLarge, versatile function room.\n\nCall to book: 014 521 452\n\nMascot Street, Brown Hall",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Complete the sentences below with words taken from the passage. Use **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "1  The ceramic Wonder Plate is a unique gift because it is {{1}}\n\n2  The personal message must not exceed {{2}}\n\n3  Customers choose from {{3}} designs.\n\n4  Examples of plate designs can be found in the {{4}}\n\n5  Price per plate varies depending upon the {{5}}\n\n6  The {{6}} must be completed for a quick delivery.\n\n7  If a customer is not satisfied they should fill in the feedback form or {{7}}",
+     "answers": {
+      "1": "Personalized",
+      "2": "50 words",
+      "3": "12|twelve",
+      "4": "(attached) brochure",
+      "5": "Order size",
+      "6": "Urgent form",
+      "7": "Call (122523)"
+     }
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "Which business should be contacted in each of the following situations? Write the correct letters A-L in boxes 8-14.",
+     "type": "select",
+     "body": "8  A motorcyclist driving on the wrong side of the road hit my motorcycle and crushed the front wheel and part of the motor. I want to be paid for the loss. {{8}}\n\n9  My friend lives in Malaysia and it is her birthday. I would like to send her some money so that she can buy herself a birthday gift. {{9}}\n\n10  It is my wedding anniversary and I want to give a special present to my wife during dinner at home. {{10}}\n\n11  I have an Italian cookbook but cannot follow it on my own. I need an instructor to help me to understand it. 12. My child’s birthday party will be held at home. I would like to take some of my own video and need to buy the right equipment. {{11}}\n\n13  I am going to take my annual leave from my office next month. I am thinking of spending come leisure time overseas. {{13}}\n\n14  My friends are coming from Italy. I need a place for them to stay for 2 or 3 days. {{14}}\n\n12  {{12}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+     ],
+     "answers": {
+      "8": "C",
+      "9": "I",
+      "10": "K",
+      "11": "G",
+      "12": "J",
+      "13": "F",
+      "14": "L"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Paradise Island Trip Company\n\nBeryl Dickson\n\nI come from a sociology background. After completing my Masters in Sociology from the State University I worked for a research firm for 4 years. I joined the Tourism Department and worked there for 3 more years in the same field of research. Over the years I found research too theoretical so I began looking for other employment opportunities. The change was looking for ended up being the PITC! I am very happy to be working here as the Customer Service Manager, I am even able to use some of my previous research skills. I meet lots of visitors every day and this is a very enjoyable part of my job.\n\nRita Martin\n\nHello, I am Rita! I’ve been working for the PITC for the past 3 years. Currently, I am the Booking Supervisor. I completed a Diploma in Hospitality Management six months ago and this is my first job since graduating! I am delighted to work with Paradise, my role is to ensure a smooth booking process for all our visitors. I usually work in the city office but sometimes need to travel to the island and monitor booking procedures – this is the part of my job I like the best!\n\nJudith Clemons\n\nI was a school teacher before joining PITC. I became interested in a job on the island after staying here for one of my holidays. The natural beauty of the island so impressed me that I decided I had to get a job here! I look after visitor accommodation services on the island. I welcome suggestions from visitors in regards to accommodation services. Part of my job is also to monitor food services. If you have any comment on the food and drinks provided as a part of your stay, do not hesitate to contact me.\n\nShane Moore\n\nI am one of the tour guides. Working five days a week, I guide groups of about 25 visitors around different sites on the island. My job requires me to know a lot about the island and its history. My job and my background are a bit of a mismatch – my background is sports. I was an athlete from my early 20’s to mid 30’s. Once I got married I retired from sports and started a new career at PITC, where I have been working for around 5 years. My wife and I both love travelling.\n\nLesley Albertson\n\nI used to work in the music industry before joining hospitality. I was the store manager for a CD/DVD company before joining PITC as a tour guide. Working part-time, three days a week, I cover the north part of the island. I completed my Diploma of Arts two years ago. I love driving. During my own holidays, I enjoy driving around the island. The days I do not work for Paradise, I work for a Music Recording studio owned by a local businessman. I enjoy humour and meeting people. I love my job as a tour guide – meeting new people is really exciting!\n\nlan Rawnsley\n\nI was working for a competitor company before joining PITC as the Finance Controller. At my previous place of employment, I was a senior accountant. I did my accounting degree at an overseas university. A major part of my job is to invest in facilities that help us attract more visitors. I take careful note of visitors’ feedback and accordingly make new investment plans.\n\nDiana Ford\n\nI have been working here for last 3 months as a front desk officer. As a part of my daily activities, I assist visitors as the receptionist, so I am the initial point of contact when it comes to visiting our establishment. I answer most of the phone calls at the office during normal business hours so chances are we have spoken before! Before this job, I was a model. I have a Bachelor of Science Degree, which was very hard for me (lots of complex mathematics but I finally passed! Last month I was even declared ‘Employee of the Month’!\n\nPhoto Perfect Travel Cameras\n\nThank you for purchasing a Photo Perfect Travel Camera – a camera that will capture all your precious travel moments! We have made every effort to make our cameras robust and features user-friendly so that you get the very best while you are travelling. This Rapid Guide will introduce you to some of the basic components and features of the camera and how to use them. Please read the Extra User Guide carefully for more in-depth instruction before using the camera. Be sure to keep the Rapid Guide handy.\n\nBattery\n\nTo guard against possible leakage, we do not install batteries. To begin operation, insert 4 AA batteries into the battery compartment. Standard batteries will last for up to 12 hours of continuous use. Lithium AA batteries will last for 24 hours continuously.\n\nLens\n\nYour Photo Perfect camera is equipped with an 80x digital zoom wide angle lens with image stabiliser. The camera is also fitted with our patented AirwalkerJJTM technology enabling you to cushion zoom. Avoid touching the lens and always clean with a cotton cloth.\n\nSelf-timer\n\nWith our self-timer technology, you can appear in your own photograph! The camera’s shutter can be delayed by 5 to 10 seconds once the shutter button has been set. Before activating the self-timer make sure the camera is placed on a flat surface. The yellow border in the view finder determines what will appear in your picture.\n\nImage quality and size\n\nImages are stored in your camera’s memory stick in a compressed format, which allows you to store more photographs. Due to compression, the preview of the images on the camera’s display screen may reveal a loss of detail. When the images are printed or transferred to other high-resolution viewing devices (such as a computer), full resolution will be displayed.\n\nSetting the right image size is important to get a perfect printout of your photographs. You can choose from manual and auto settings. The Photo Perfect user-friendly image setting button allows you to select any of the three size setting options. For an actual printout of a 4 x 6 inch photo, set the image button to ‘A’ on the dial. For a printout of a 7 x 9 inch photo, set the button to ‘B’ and for a printout of a 10 x 12 inch photo, turn the dial to ‘C’. Note: A larger image size setting will require more memory.\n\nStorage\n\nIf the camera is not going to be used for more than 2 weeks, please remove the batteries. Store the camera in its supplied case away from magnetic fields created by other electronic equipment (TVs or radios) and within a temperature range of 5°C to 35°C.\n\nAccessories\n\nPhoto Perfect cameras come with a standard 4GB memory card. A range of other accessories are available at a reasonable cost, which can be chosen based on user requirements:\n\nMemory cards of 15GB and 30GB.\n\n4 rechargeable AA batteries and charger.\n\nGenuine leather camera cover, upgrade from standard inclusion cloth cover.\n\nHandy photo printer weighing only 750 g.",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Look at the following statements (Questions 15-21) and the list of people below. Match each of the statements 15-21 with a person in the table below. Write your answers A-G in boxes 15-21. NB You may use one letter more than once.",
+     "type": "select",
+     "body": "15  This person is responsible to ensure guest housing is acceptable. {{15}}\n\n16  This person presently has two employers. {{16}}\n\n17  A dislike for a previous job caused this person to start working for PITC. {{17}}\n\n18  A new PITC guest will likely speak to or see this person first. {{18}}\n\n19  This person’s primary place of employment is NOT on Paradise Island. {{19}}\n\n20  The beautiful environment motivated this person to get a job on Paradise Island. {{20}}\n\n21  This person enjoys spending holiday time on Paradise Island. {{21}}\n\nList of people\n\n- **A**  Beryl Dickson\n- **B**  Rita Martin\n- **C**  Judith Clemons\n- **D**  Shane Moore\n- **E**  Lesley Albertson\n- **F**  lan Rawnsley\n- **G**  Diana Ford",
+     "options": [
+      "A  Beryl Dickson",
+      "B  Rita Martin",
+      "C  Judith Clemons",
+      "D  Shane Moore",
+      "E  Lesley Albertson",
+      "F  lan Rawnsley",
+      "G  Diana Ford"
+     ],
+     "answers": {
+      "15": "C",
+      "16": "E",
+      "17": "A",
+      "18": "G",
+      "19": "B",
+      "20": "C",
+      "21": "E"
+     }
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 22-27 write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 22,
+       "q": "TWO instruction guides are included with the new camera,",
+       "a": "TRUE"
+      },
+      {
+       "n": 23,
+       "q": "In order to protect the camera, batteries are not installed.",
+       "a": "TRUE"
+      },
+      {
+       "n": 24,
+       "q": "Lithium batteries are recommended for the camera.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 25,
+       "q": "The ‘C’ setting on the image dial uses more memory than the ‘A’ setting.",
+       "a": "TRUE"
+      },
+      {
+       "n": 26,
+       "q": "The camera should not be used in a very cold place.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 27,
+       "q": "A camera cloth cover costs extra.",
+       "a": "FALSE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Bicycle: From Push to Pedal\n\n[A] Before they were equipped with pedals and a chain, what we refer to as a ‘bicycle’ today used to be called a Dandy Horse or ‘Pushbike’. German inventor Karl Drais first assembled pushbikes in 1818. They had two wheels, both in-line, and were propelled by the rider pushing along the ground with his feet to rotate the wheels. The front wheel had a handlebar attached that the rider gripped to control the direction. They were speedier than walking and were considered a fast mode of transportation at the time. Unlike today, these first generation bicycles were owned only by the wealthy.\n\n[B] In 1821 an English inventor, Louis Gompertz, added a hand-driven ratchet mechanism, to the front of the bicycle wheel that permitted motion in one direction and created more speed out of every up and down push of the feet. Another significant change to the bicycle occurred in 1839 when Scottish blacksmith Kirkpatrick MacMillan invented a special part for bicycles known as a mechanical crank. The crank was a kind of lever that allowed more force and speed to both front and rear wheels. Six years later in 1845, another English inventor, R. W. Thompson, developed a special kind of pneumatic (air-containing) tyre. When wrapped around the iron-made wheels of the bike, this tyre made the ride much smoother.\n\n[C] A revolutionary change took place in 1850 when Frenchmen Pierre Michaux refined the design of bicycles in such a way that no longer required the rider to push down toward the ground in order to rotate the wheels. He redesigned it by making the front wheel exceptionally large and then placed a seat on top of it. Michaux added pedals to the large front wheel and kept the diminutive rear wheel to help with balance. This addition meant that rather than the operator having to push along the ground as though walking or running, the bicycle could cover longer distances much faster. Up to that point, the design of Michaux’s bicycle most closely resembled the modern bicycles of today. However, these primitive bicycles, known as Boneshakers or penny-farthings, were extremely difficult to ride due to their high-seats and the need for expert balancing skills. In 1885, John Kemp Starley, a British inventor and industrialist, solved most of the problems of the Boneshakers by introducing a chain drive – a device that connected the pedals with the real wheel. He also redesigned the frame of the bicycle and reduced the front wheel diameter ensuring more stability and enabling people with only average balancing skills to ride them. Starley’s Rover Safety Bicycle was warmly welcomed by the masses and was exported to many countries. Many historians define Starley’s Rover as the first modern bicycle.\n\n[D] The next big step forward for the bicycle was the development of an efficient braking mechanism. Prior to the advent of brakes, riders had to use their feet to reduce their speed. However, in 1898 hand-operated cable-pull brakes attached to the handlebars were first introduced by a German inventor, Achim Conrad. During the beginning of 19th-century derailleur gears were invented. They contained a chain and multiple sprockets (1) that could create more speed out of every rotation of the pedals. Gradually, the technology used in making and setting the chain improved. Chains made of stronger metal with small sprockets were introduced as part of the bicycle wheel, which made it easier for the rider to pedal without losing speed. Another important change was in the weight of bicycles. The configuration of two same-sized wheels with rubber tyres and the body of the bicycle made of hollow rods rather than solid metal, considerably reduced the weight and enabled riders to have more control. These design changes also helped to reduce the risk of injury caused by a heavy bicycle.\n\n[E] It was not until the 1930s that bicycles became a popular form of transportation for the working class. This was due to dramatic improvements in the production process of bicycles, which, in turn, led to a fall in their price. The supply of bicycles increased in the market as a lot of manufacturing businesses and individual entrepreneurs started making and selling bicycles in large quantities. The widespread use of the bicycle during that time inspired several manufacturers like Mead, Sears Roebuck, and Montgomery Ward to design bicycles for children who were a new and unexplored segment of the bicycle user market. The design of these bicycles incorporated unique design elements such as bent handlebars for easier manoeuvrability, carriers above the rear wheel for school bags and even a pair of small safety wheels on both sides of the rear wheel for children learning to ride for the first time.\n\n[F] Considered by many to be the most significant innovation in the history of the bicycle after the invention of the Boneshaker almost 100 years earlier, running gear was invented by engineer Glenn Wright in the 1950s. This running gear featured quick-release wheels, derailleur gears and cable-operated brakes. During the 1960s, manufacturers started using aluminium alloy in wheel rims, handlebars and seat posts that made the bicycles even lighter and also more visually appealing. These aluminium alloys helped prevent the body of the bicycles from rusting which also made them last longer.\n\n[G] Since the 1980’s the technological improvements in bicycle manufacturing have reached a new peak. New materials such as titanium and carbon fibre have become widespread. The separate brake and gear systems in bicycles have become one, combined system. New accessories such as front and back lights, drink carriages, tyre pumps and non-slip handlebar covers have become standard parts of most bicycles. In the late 1980s, mountain bikes were formally introduced to the market. These bikes became the focus of a new and adventurous sport, where bikers raced through rugged terrain. For reasons of being environmentally friendly, user-friendly and widely available throughout the world, bicycles will continue to grow in popularity well into the future.\n\n1) a device like a wheel with one or more rows of tooth-like parts sticking out which keep a chain moving on a bicycle",
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instructions": "Look at the following statements 28-33 and the list of people below A-H. Match each statement with the person it refers to. Write your answers A-H in boxes 28-33.",
+     "type": "select",
+     "body": "28  This person encouraged the use of hands rather than feet to stop. {{28}}\n\n29  This person built expensive bikes. {{29}}\n\n30  This person’s invention reached many parts of the world. {{30}}\n\n31  This person’s design involved wheels of different sizes. {{31}}\n\n32  This person’s invention made riding more comfortable for the user. {{32}}\n\n33  This person combined other people’s inventions with his own. {{33}}\n\nList of People\n\n- **A**  Kirkpatrick MacMillan\n- **B**  Karl Drais\n- **C**  John Kemp Starley\n- **D**  Louis Gompertz\n- **E**  Pierre Michaux\n- **F**  Glenn Wright\n- **G**  Achim Conrad\n- **H**  R. W. Thompson",
+     "options": [
+      "A  Kirkpatrick MacMillan",
+      "B  Karl Drais",
+      "C  John Kemp Starley",
+      "D  Louis Gompertz",
+      "E  Pierre Michaux",
+      "F  Glenn Wright",
+      "G  Achim Conrad",
+      "H  R. W. Thompson"
+     ],
+     "answers": {
+      "28": "G",
+      "29": "B",
+      "30": "C",
+      "31": "E",
+      "32": "H",
+      "33": "F"
+     }
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Do the following information agree with the information given in the passage? In boxes 34-40, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts with the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 34,
+       "q": "MacMillan’s mechanical crank divided pedal force equally between the front and rear wheels.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 35,
+       "q": "Michaux’s bicycle looked like today’s bicycles.",
+       "a": "TRUE"
+      },
+      {
+       "n": 36,
+       "q": "Starley’s changes to the boneshaker involved making the front wheel smaller",
+       "a": "TRUE"
+      },
+      {
+       "n": 37,
+       "q": "The sprockets in the derailleur made the bike go faster.",
+       "a": "TRUE"
+      },
+      {
+       "n": 38,
+       "q": "The use of hollow rods made bicycles easier to ride.",
+       "a": "TRUE"
+      },
+      {
+       "n": 39,
+       "q": "Running gear was invented around 100 years prior to the boneshaker.",
+       "a": "FALSE"
+      },
+      {
+       "n": 40,
+       "q": "It is expected that the bicycles of the future will be even more environmentally friendly.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

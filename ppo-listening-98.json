@@ -1,0 +1,207 @@
+{
+ "id": "ppo-listening-98",
+ "module": "listening",
+ "title": "Listening Test 98",
+ "source": "https://practicepteonline.com/ielts-listening-test-98/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 1,
+       "q": "Which is the first recommended transportation by the man?",
+       "options": [
+        "taxi",
+        "underground",
+        "coach"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 2,
+       "q": "What is the reason of the girl for not hiring a private car?",
+       "options": [
+        "bad weather",
+        "having lost her driving licence",
+        "too expensive"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 3,
+       "q": "What is the minimum coach fare?",
+       "options": [
+        "£12",
+        "£14",
+        "£16"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 4,
+       "q": "The disadvantage of taking a coach from airport is",
+       "options": [
+        "unsafe",
+        "too many people",
+        "too long time"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 5–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Shuttle reservation\n\nName: Echo Grey\n\nAge: 21\n\nNationality: {{5}}\n\nFlight number: {{6}}\n\nArrival time: 3.05 pm\n\nHeathrow airport terminal: {{7}}\n\nSeat reservation\n\nTo: Cambridge\n\nTicket: single and {{8}}\n\nDeparture time: 16.10\n\nFare: £18 including {{9}}\n\nPayment: American Express\n\nCredit card number: {{10}}",
+     "answers": {
+      "5": "american",
+      "6": "BA188",
+      "7": "5|five",
+      "8": "super save",
+      "9": "coffee",
+      "10": "3339518377996047"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–18",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Health centre | East centre | West centre |\n| Location | near to {{11}} | out of town |\n| Appointment system | not bad | more {{12}} |\n| {{13}} | modern | {{14}} |\n| Doctor resource | {{15}} doctors / Dr. Sam is good with children | 8 doctors / Dr. Jerry is good with {{16}} |\n| Home visit time | {{17}} | 10 am – 5 pm |\n| Charge | £ 8 | {{18}} |",
+     "answers": {
+      "11": "city hall",
+      "12": "efficient",
+      "13": "medical facilities",
+      "14": "standard",
+      "15": "12|twelve",
+      "16": "leg trouble",
+      "17": "9 am – 5 pm|nine am – 5 pm",
+      "18": "£9.50"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** groups of patients get free medication from health centre?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "children under 10",
+      "UK residents",
+      "overseas students",
+      "pregnant or retired patients",
+      "people over 70 years old"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–30",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Orientation Schedule\n\n21  {{21}}\n\n22  {{22}}\n\n23  {{23}}\n\n24  {{24}}\n\n25  {{25}}\n\n26  {{26}}\n\n27  {{27}}\n\n28  {{28}}\n\n29  {{29}}\n\n30  {{30}}",
+     "answers": {
+      "21": "student union",
+      "22": "library",
+      "23": "username and password",
+      "24": "sports centre",
+      "25": "the morning",
+      "26": "compulsory (courses)",
+      "27": "attendance",
+      "28": "presentation",
+      "29": "curriculum",
+      "30": "common room"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Question 31",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "How many species in oceans are there according to latest search?",
+       "options": [
+        "23,000",
+        "230,000",
+        "2,300,000"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 32–34",
+     "instructions": "Choose your answer from the box and write the letters A-E next to questions 32-34.",
+     "type": "select",
+     "body": "- **A**  2%\n- **B**  10%\n- **C**  20%\n- **D**  50%\n- **E**  5%\n\n32  Crustacean {{32}}\n\n33  Mollusk and fish {{33}}\n\n34  Species for environmental protection {{34}}",
+     "options": [
+      "A  2%",
+      "B  10%",
+      "C  20%",
+      "D  50%",
+      "E  5%"
+     ],
+     "answers": {
+      "32": "C",
+      "33": "D",
+      "34": "A"
+     }
+    },
+    {
+     "title": "Questions 35–36",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "The main threats to marine life are:\n\n- Overfishing\n- {{35}}\n- Pollution\n\nContaminations in enclosed area:\n\n- Chemicals\n- {{36}}\n- Pollution from dense coastal population",
+     "answers": {
+      "35": "degraded habitats",
+      "36": "garbage"
+     }
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "‘The census of marine life’ indicates:\n\n37  There are over {{37}} invasive species in the Mediterranean Sea.\n\n38  The area with {{38}} has a high rate of speciation\n\n39  The two countries, {{39}} have the most marine species in the world.\n\n40  There will be around {{40}} fish species in the world according to the survey.",
+     "answers": {
+      "37": "600",
+      "38": "coral reefs",
+      "39": "australia and japan",
+      "40": "22,000|22000"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "98_we.mp3"
+}

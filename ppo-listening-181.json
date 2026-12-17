@@ -1,0 +1,202 @@
+{
+ "id": "ppo-listening-181",
+ "module": "listening",
+ "title": "Listening Test 181",
+ "source": "https://practicepteonline.com/ielts-listening-test-181/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Bankside Recruitment Agency\n\n- Address of agency: 497 Eastside, Docklands\n- Name of agent: Becky {{1}}\n- Phone number: 07866510333\n- Best to call her in the: {{2}}\n\nTypical jobs\n\n- Clerical and admin roles, mainly in the finance industry\n- Must have good {{3}} skills\n- Jobs are usually for at least one {{4}}\n- Pay is usually £ {{5}} per hour\n\nRegistration process\n\n- Wear a {{6}} to the interview\n- Must bring your {{7}} to the interview\n- They will ask questions about each applicant’s {{8}}\n\nAdvantages of using an agency\n\n- The {{9}} you receive at interview will benefit you\n- Will get access to vacancies which are not advertised\n- Less {{10}} is involved in applying for jobs",
+     "answers": {
+      "1": "Jamieson",
+      "2": "Afternoon",
+      "3": "Communication",
+      "4": "Week",
+      "5": "10|ten",
+      "6": "Suit",
+      "7": "Passport",
+      "8": "Personality",
+      "9": "Feedback",
+      "10": "Time"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter A, B, or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "According to the speaker, the company",
+       "options": [
+        "has been in business for longer than most of its competitors",
+        "arranges holidays to more destinations than its competitors",
+        "has more customers than its competitors"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "Where can customers meet the tour manager before traveling to the Isle of Man?",
+       "options": [
+        "Liverpool",
+        "Heysham",
+        "Luton"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "How many lunches are included in the price of holiday?",
+       "options": [
+        "three",
+        "four",
+        "five"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "Customers have to pay extra for",
+       "options": [
+        "guaranteeing themselves a larger room",
+        "booking at short notice",
+        "transferring to another date"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the table below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Timetable for Isle of Man Holiday\n\n|  | Activity | Notes |\n| Day 1 | Arrive | – introduction by manager / – hotel dining room has view of the {{15}} |\n| Day 2 | Tynwald Exhibition and Peel | Tynwald may have been founded in {{16}} not 1979 |\n| Day 3 | Trip to Snaefell | travel along promenade in a tram; train to Laxey; train to {{17}} of Snaefell |\n| Day 4 | Free day | company provides a {{18}} for local transport and heritage sites |\n| Day 5 | Take the {{19}} railway train from Douglas to Port Erin | free time, then coach to Castledtwn – former {{20}} has old castle |\n| Day 6 | Leave | lease the island by ferry or plane |",
+     "answers": {
+      "15": "River",
+      "16": "1422",
+      "17": "Top",
+      "18": "Pass",
+      "19": "Steam",
+      "20": "Capital"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "type": "select",
+     "body": "- **A**  outgoing\n- **B**  selfish\n- **C**  independent\n- **D**  attention-seeking\n- **E**  introverted\n- **F**  cooperative\n- **G**  caring\n- **H**  competitive\n\nWhat did findings of previous research claim about the personality traits of a child is likely to have because of their position in the family?\n\nChoose SIX answers from the list A-H below.\n\nPersonality traits\n\nPosition in family\n\n21  the eldest child {{21}}\n\n22  a middle child {{22}}\n\n23  the youngest child {{23}}\n\n24  a twin {{24}}\n\n25  an only child {{25}}\n\n26  a child with much older siblings {{26}}",
+     "options": [
+      "A  outgoing",
+      "B  selfish",
+      "C  independent",
+      "D  attention-seeking",
+      "E  introverted",
+      "F  cooperative",
+      "G  caring",
+      "H  competitive"
+     ],
+     "answers": {
+      "21": "G",
+      "22": "F",
+      "23": "A",
+      "24": "E",
+      "25": "B",
+      "26": "C"
+     }
+    },
+    {
+     "title": "Questions 27–28",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 27,
+       "q": "What do the speakers say about the evidence relating to birth order and academic success?",
+       "options": [
+        "There is conflicting evidence about whether oldest children perform best in intelligence tests",
+        "There is little doubt that birth order has less influence on academic achievement than socio-economic status",
+        "Some studies have neglected to include important factors such as family side"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 28,
+       "q": "What does Ruth think is surprising about the difference in oldest children’s academic performance",
+       "options": [
+        "It is mainly thanks to their roles as teachers for their younger siblings",
+        "The advantages they have only lead to a slightly higher level of achievement",
+        "The extra parental attention they receive at a young age makes little difference"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 29–30",
+     "instructions": "Choose **TWO** letter, A-E. Which **TWO** experiences of sibling rivalry do the speakers agree has been valuable for them?",
+     "n": [
+      29,
+      30
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "learning to share",
+      "learning to stand up for oneself",
+      "learning to be a good loser",
+      "learning to be tolerant",
+      "learning to say sorry"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "The Eucalyptus Tree in Australia\n\nImportance\n\n- It provides {{31}} and food for a wide range of species\n- Its leaves provide {{32}} which is used to make a disinfectant\n\nReasons for present decline in number:\n\nDiseases:\n\n- Mundulla Yellows\n\no Cause:\n\n- lime used for making {{33}} was absorbed\n- trees were unable to take in necessary iron through their roots\n- Bell-miner Associated Die-back\n\no Cause:\n\n- {{34}} feed on eucalyptus leaves\n- they secrete a substance containing sugar\n- bell-miner birds are attracted by this and keep away other species\n\nBushfires:\n\nWillian Jackson’s theory:\n\n- High frequency bushfires have impact on vegetation, resulting in the growth of {{35}}\n- Mid frequency bushfires result in the growth of eucalyptus forests, because they:\n\no make more {{36}} available to the trees\n\no maintain the quality of the {{37}}\n\n- Low frequency bushfires result in the growth of {{38}} rainforest which is:\n\no a {{39}} ecosystem\n\no an ideal environment for the {{40}} of the bell-miner",
+     "answers": {
+      "31": "Shelter",
+      "32": "Oil",
+      "33": "Roads",
+      "34": "Insects",
+      "35": "Grass",
+      "36": "Water",
+      "37": "Soil",
+      "38": "Dry",
+      "39": "Simple",
+      "40": "Nests"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "181_we.mp3"
+}

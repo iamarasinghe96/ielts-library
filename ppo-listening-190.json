@@ -1,0 +1,228 @@
+{
+ "id": "ppo-listening-190",
+ "module": "listening",
+ "title": "Listening Test 190",
+ "source": "https://practicepteonline.com/ielts-listening-test-190/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Opportunities for voluntary work in Southoe village\n\nLibrary\n\n- Help with {{1}} books (times to be arranged)\n- Help needed to keep {{2}} of books up to date\n- Library is in the {{3}} Room in the village hall\n\nLunch club\n\n- Help by providing {{4}}\n- Help with hobbies such as {{5}}\n\nHelp for individuals needed next week\n\n- Taking Mrs Carroll to {{6}}\n- Work in the {{7}} at Mr Selsbury’s house",
+     "answers": {
+      "1": "Collecting",
+      "2": "Records",
+      "3": "West",
+      "4": "Transport",
+      "5": "Art",
+      "6": "Hospital",
+      "7": "Garden"
+     }
+    },
+    {
+     "title": "Questions 8–10",
+     "instructions": "Complete the table below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Village Social Events\n\n| Date | Event | Location | Help needed |\n| 19 Oct | {{8}} | village hall | providing refreshments |\n| 18 Nov | Dance | village hall | checking {{9}} |\n| 31 Dec | New year’s eve party | Mountfort Hotel | designing the {{10}} |",
+     "answers": {
+      "8": "Quiz",
+      "9": "Tickets",
+      "10": "Poster"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Many past owners made changes to",
+       "options": [
+        "the gardens.",
+        "the house.",
+        "the farm."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "Sir Edward Downes built Oniton Hall because he wanted",
+       "options": [
+        "a place for discussing politics.",
+        "a place to display his wealth.",
+        "a place for artists and writers."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 13,
+       "q": "Visitors can learn about the work of servants in the past from",
+       "options": [
+        "audio guides.",
+        "photographs.",
+        "people in costume."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "What is new for children at Oniton Hall?",
+       "options": [
+        "clothes for dressing up",
+        "mini tractors",
+        "the adventure playground"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Which activity is offered at each of the following locations on the farm? Choose SIX answers from the box and write the correct letter, A-H, next to Questions 15-20.",
+     "type": "select",
+     "body": "- **A**  shopping\n- **B**  watching cows being milked\n- **C**  seeing old farming equipment\n- **D**  eating and drinking\n- **E**  starting a trip\n- **F**  seeing rare breeds of animals\n- **G**  helping to look after animals H using farming tools\n\nActivities\n\nLocations on the farm\n\n15  diary {{15}}\n\n16  large barn {{16}}\n\n17  small barn {{17}}\n\n18  stables {{18}}\n\n19  shed {{19}}\n\n20  parkland {{20}}",
+     "options": [
+      "A  shopping",
+      "B  watching cows being milked",
+      "C  seeing old farming equipment",
+      "D  eating and drinking",
+      "E  starting a trip",
+      "F  seeing rare breeds of animals",
+      "G  helping to look after animals H using farming tools"
+     ],
+     "answers": {
+      "15": "D",
+      "16": "C",
+      "17": "G",
+      "18": "A",
+      "19": "E",
+      "20": "F"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** things do the students agree they need to include in their reviews of Romeo and Juliet?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "analysis of the text",
+      "a summary of the plot",
+      "a description of the theatre",
+      "a personal reaction",
+      "a reference to particular scenes"
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 23–27",
+     "instructions": "Which opinion do the speakers give about each of the following aspects of The Emporium’s production of Romeo and Juliet? Choose **FIVE** answers from the box and write the correct letter, A-G, next to Questions 23-27.",
+     "type": "select",
+     "body": "- **A**  They both expected this to be more traditional.\n- **B**  They both thought this was original.\n- **C**  They agree this created the right atmosphere.\n- **D**  They agree this was a major strength.\n- **E**  They were both disappointed by this.\n- **F**  They disagree about why this was an issue.\n- **G**  They disagree about how this could be improved.\n\nOpinions\n\nAspects of the production\n\n23  the set {{23}}\n\n24  the lighting {{24}}\n\n25  the costume design {{25}}\n\n26  the music {{26}}\n\n27  the actor’s delivery {{27}}",
+     "options": [
+      "A  They both expected this to be more traditional.",
+      "B  They both thought this was original.",
+      "C  They agree this created the right atmosphere.",
+      "D  They agree this was a major strength.",
+      "E  They were both disappointed by this.",
+      "F  They disagree about why this was an issue.",
+      "G  They disagree about how this could be improved."
+     ],
+     "answers": {
+      "23": "D",
+      "24": "C",
+      "25": "A",
+      "26": "E",
+      "27": "F"
+     }
+    },
+    {
+     "title": "Questions 28–30",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 28,
+       "q": "The students think the story of Romeo and Juliet is still relevant for young people today because",
+       "options": [
+        "it illustrates how easily conflict can start.",
+        "it deals with problems that families experience.",
+        "it teaches them about relationships."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 29,
+       "q": "The students found watching Romeo and Juliet in another language",
+       "options": [
+        "frustrating.",
+        "demanding.",
+        "moving."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 30,
+       "q": "Why do the students think Shakespeare’s plays have such international appeal?",
+       "options": [
+        "The stories are exciting.",
+        "There are recognisable characters.",
+        "They can be interpreted in many ways."
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "The impact of digital technology on the Icelandic language\n\nThe Icelandic language\n\n- has approximately {{31}} speakers\n- has a {{32}} that is still growing\n- has not changed a lot over the last thousand years\n- has its own words for computer-based concepts, such as web browser and {{33}}\n\nYoung speakers\n\n- are big users of digital technology, such as {{34}}\n- are becoming {{35}} very quickly\n- are having discussions using only English while they are in the {{36}} at school\n- are better able to identify the content of a {{37}} in English than Icelandic\n\nTechnology and internet companies\n\n- write very little in Icelandic because of the small number of speakers and because of how complicated its {{38}} is\n\nThe Icelandic government\n\n- has set up a fund to support the production of more digital content in the language\n- believes that Icelandic has a secure future\n- is worried that young Icelanders may lose their {{39}} as Icelanders\n- is worried about the consequences of children not being {{40}} in either Icelandic or English",
+     "answers": {
+      "31": "321000",
+      "32": "Vocabulary",
+      "33": "Podcast",
+      "34": "Smartphones",
+      "35": "Bilingual",
+      "36": "Playground",
+      "37": "Picture",
+      "38": "Grammar",
+      "39": "Identity",
+      "40": "Fluent"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "190_we.mp3"
+}

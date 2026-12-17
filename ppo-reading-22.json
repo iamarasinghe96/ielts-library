@@ -1,0 +1,232 @@
+{
+ "id": "ppo-reading-22",
+ "module": "reading",
+ "title": "GT Reading Test 22",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-22/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–11.",
+   "passage": "Nature’s Gate Sunblock Lotion\n\nAn ideal family lotion for the great outdoors. A non-greasy moisturizing lotion combining Citronella and Cedar Wood oils. These natural oils have long been recognized as effective in outdoor products.\n\nNature’s Gate Sunblock Lotion SPF 30 provides 30 times your natural sunburn protection. The liberal and regular use of this product may help reduce the chance of premature aging of the skin.\n\nNature’s Gate guarantees that you will enjoy the feeling and effect of this product or you can refund your money.\n\nDirections:\n\n1. Keep in a cool dry place, unexposed.\n\n2. Apply liberally 30 minutes before going into the sun.\n\n3. Re-apply after swimming or perspiring heavily.\n\n4. Apply to exposed skin areas every two to three hours.\n\nCaution!\n\n- For external use only.\n- Discontinue use if signs of irritation or rash appear.\n- Avoid contact with the eyes.\n\nWith extracts of Wild Pansy and Coffee\n\nCruelty free\n\nPh Balanced\n\nBiodegradable\n\nWaterproof\n\nCountry Codes, IDD (International Direct Dialing) prefixes, and NDD (National Direct Dialing) prefixes.\n\nCountry Code\n\nThe country code should be used when dialing to that particular country from another country. In some cases, you will also need to dial a city or area code. When a country name appears in the table, there will be additional information regarding city or area codes.\n\nIDD Prefix (International Direct Dialing)\n\nThe IDD prefix is the access code needed to dial a call from the country listed to another country. This is followed by the country code for the country you are calling (see above).\n\nNDD Prefix (National Direct Dialing)\n\nThe NDD prefix is the access code used to make a call within that country from one city to another (when calling another city in the same vicinity, this may not be necessary). The NDD is followed by the city/area code for the place you are calling (city/area codes, where applicable, can be viewed by following the link from the country name on the table below). Phone numbers are often written in this format: +44-(0)1224-XXXX-XXXX. This expresses the numbers used for both international and national long-distance calls. In the example, +44 indicates the country _code, while (0) indicates the NDD. When dialing from outside the country, the NDD would not be used after dialing the country code; when dialing from within that country, the NDD would be used, but the country code would not.\n\n- We sincerely hope you had a great holiday and look forward to your stories over the summer\n- Signing up meeting – Tues 10th Sept (week 2) in JCR, Devonshire House\n- This term’s trips are now listed, but full details won’t be up for a few days. Check the S.U. Bulletin Board for regular postings\n- Come and find us at the Freshers Squash each week (Wed 7pm)….\n- Special meeting for club monitors at the S. U Office\n- Regular outdoor newsfeeds now online. Includes details about regular meetings.\n- We congratulate Mary and Jake Ashton on their marriage over the summer. Jake, as you may know is a long serving member of the Expedition Society and we now hope he still has the energy to join us on those long journeys!\n- Dave James is selling a goretex jacket. Email him for more info….",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Look at the following instructions on Nature’s Gate Sunblock lotion bottle. In boxes 1 – 6 on your answer sheet write **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "The lotion will reduce the chance of premature aging of the skin.",
+       "a": "FALSE"
+      },
+      {
+       "n": 2,
+       "q": "It’s 30 times more powerful as a protector than your own skin can provide.",
+       "a": "TRUE"
+      },
+      {
+       "n": 3,
+       "q": "Apply 30 minutes after going into the sun.",
+       "a": "FALSE"
+      },
+      {
+       "n": 4,
+       "q": "Reapply heavily after swimming and perspiring.",
+       "a": "FALSE"
+      },
+      {
+       "n": 5,
+       "q": "Use less if you are getting a rash.",
+       "a": "FALSE"
+      },
+      {
+       "n": 6,
+       "q": "Cannot reduce aging of the skin but may stop it from happening before it should.",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 7–9",
+     "instructions": "Read the information on the next page and circle the correct answer on questions 7 — 9.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 7,
+       "q": "The IDD Prefix …",
+       "options": [
+        "follows the Country Code.",
+        "is the access code used to call a person within that country.",
+        "may never be used with the NDD.",
+        "may or may not be used with IDD."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 8,
+       "q": "The NDD Prefix …",
+       "options": [
+        "applies to calls from one country to another.",
+        "is before the country code.",
+        "is always used from one city to another.",
+        "cannot be used for international calls."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 9,
+       "q": "The city code …",
+       "options": [
+        "may be used only with calls within the country.",
+        "is used instead of the country code for calls within a country.",
+        "is followed by the NDD.",
+        "is always a one-digit number."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–11",
+     "instructions": "Read the information on this page, and circle the correct answers to questions 10-11.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 10,
+       "q": "You can find the members regularly meeting",
+       "options": [
+        "at JCR Devonshire House.",
+        "the SU office.",
+        "online.",
+        "at Freshers Squash."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 11,
+       "q": "The above posting is",
+       "options": [
+        "an advertisement for events and objects related to a club.",
+        "information relevant to anyone with some interest in the club.",
+        "information for members of the Expedition Club only.",
+        "a notice of upcoming events for new members."
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 12–24.",
+   "passage": "Student Support at Smithwicks University\n\nAustralia\n\nInternational Student Advisers\n\nInternational Student Advisers are available at Smithwicks International Offices on each campus and they manage all the support services for international students on that campus.The ISAs are part of a team of highly skilled people who are committed to helping all international students achieve the greatest rewards from studying at Smithwicks. When you are on campus at Smithwicks you can speak to one of the 1SAs about any matter that you would like. They will assist you directly or refer you to expert help where appropriate.\n\nThe ISAs arrange special support programs including:\n\nEnrolment and Orientation Program\n\nFollow Up Programs\n\nCommunity Links Programs\n\nReturning Home Programs\n\nPeer Support Program Training\n\nAirport Reception\n\nPre-Departure Seminar Resources\n\nAusAID Liaison Officer(ALO)\n\nThe ALO manages the scholarships of AusAID sponsored students. The ALO works with the International Student Advisers (ISAs) to ensure students are given every opportunity to be successful in their studies. Students are made aware of their entitlements and responsibilities from when they arrive.\n\nThe work of the ALO and support services offered include:\n\nAirport reception Assistance with accommodation\n\nDevelopment of macro skills in academic and computing fields\n\nRegular follow up and dialogue with all students to deal with emerging issues\n\nGroup meetings with students to discuss scholarship policy and university administration\n\nLiaison on behalf of students with Faculties and Divisions in the University\n\nArranging academic assistance if required\n\nManaging living allowance payments\n\nArranging health insurance for students and their families\n\nAdvising about assistance from external agencies, schooling for children\n\nCommunity contact opportunities, etc.\n\nLiaising with AusAID about scholarship issues\n\nArranging social functions\n\nSmithwicks University is proud of the many AusAID scholarship graduates who have returned home to over 28 countries after having successfully completed their studies.\n\nCoventry University\n\nHow to Find Us\n\nCoventry University covers 33 acres right in the heart of Coventry City centre, with Coventry University Performing Arts just a few miles away. The campus is easily\n\nreached by road, rail, or air.\n\nCar Parking\n\nCar parking spaces are very limited at the University itself. Ask the member of staff you are visiting whether it is possible to reserve a visitor’s car parking space for you in one of the University car parks. If not, there are a number of public car parks located close to the University.\n\nEmergency\n\nIn an emergency you can call the University Reception on 024 76 838774 during office hours. The main University switchboard number is 024 76 631313 (24 hours).\n\nWhere is Coventry University?\n\nCoventry University’s modern, purpose-built campus covers 33 acres of ground in the centre of Coventry. Improvements are constantly being carried out to ensure that the working environment is as pleasant and as welcoming as possible. The campus’ location at the hub of the City means you can enjoy the benefits of being close to shops, banks, the main bus station and the railway station. Because the University is contained on one campus, you will not have to waste time traveling between lectures, and you will soon start to recognise the same faces every day. It also means cafés, refectories and the Students’ Union are all on hand when you want a break, to meet friends or finish for the day. Before long, you will not only feel part of the University but part of the City, too. But do not just take our word for it—you are welcome to come and take a look around, either on one of the open days or on an informal visit at any time to get a glimpse of campus life.\n\nHistory\n\nCoventry University has a long tradition as a provider of education. It can trace its roots as far back as Coventry College of Design in 1843. It was in 1970 that Coventry College of Art amalgamated with Lanchester College of Technology and Rugby College of Engineering Technology. The resulting institution was called Lanchester Polytechnic: ‘Lanchester’ after the Midlands automotive industry pioneer, Dr Frederick Lanchester, and ‘Polytechnic’ meaning ‘skilled in many sciences and arts’.\n\nIn 1987, the name was changed to Coventry Polytechnic. In 1992, we adopted the title Coventry University. However, the Lanchester name has been preserved in the title of our art gallery, the Lanchester Gallery, as well as in the Lanchester Library and our Lanchester Restaurant.",
+   "groups": [
+    {
+     "title": "Questions 12–18",
+     "instructions": "Look at the following information on student services and decide whether ISA (International Student Adviser), ALO (Australian Aid Liaison Officer), both ISA and ALO, or neither performs the following functions. Answer the questions below in boxes 12 — 18 on your answer sheet.",
+     "type": "gap",
+     "body": "ISA = I\n\nALO = A\n\nBoth = B\n\nNeither = N\n\n12  Picks you up at the airport. {{12}}\n\n13  Helps you to get to know the University and its facilities. {{13}}\n\n14  Helps you to find a place to live. {{14}}\n\n15  Gives the kind of financial advise students need regarding shopping. {{15}}\n\n16  Helps to find you a tutor if you need one. {{16}}\n\n17  Might help you to get in touch with organizations in the local community that can provide assistance with your child’s education. {{17}}\n\n18  Might arrange parties or get-togethers. {{18}}",
+     "answers": {
+      "12": "BOTH",
+      "13": "I",
+      "14": "A",
+      "15": "NEITHER",
+      "16": "A",
+      "17": "A",
+      "18": "A"
+     }
+    },
+    {
+     "title": "Questions 19–24",
+     "instructions": "Look at the information on the following page that informs visitors about Coventry University. Using **NO MORE THAN THREE WORDS** from the passage, answer the questions in boxes 19 -24 on your answer sheet.",
+     "type": "gap",
+     "body": "19  If you can’t park at a University car park, where can you park? {{19}}\n\n20  What kind of college did it first start out as? {{20}}\n\n21  After it amalgamated, what was it called? {{21}}\n\n22  ln which part of Coventry is the University located? {{22}}\n\n23  How many campuses are there? {{23}}\n\n24  How large is the campus? {{24}}",
+     "answers": {
+      "19": "public car park",
+      "20": "college of design",
+      "21": "lanchester polytechnic",
+      "22": "city hub (centre)",
+      "23": "one campus",
+      "24": "33 acres"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 25–40.",
+   "passage": "Questions 25 — 39 apply to the reading passage “Studying in the UK”\n\nStudying in the UK – Why is Britain now home to over a quarter of a million international students?\n\n[A] Students come to study in the UK from all over the world, from over 180 countries–the European Union, Australia and New Zealand, the USA, Asia, Africa, the Middle East, Far East, South America… Some British universities have students from 100 countries. There are currently more than 270,000 international students in the UK. Of that number, about 75 per cent are education courses, with 130,500 (almost equal numbers of men and women) studying full-time undergraduate courses.\n\n[B] Why do they come to UK universities? First, because they gain a high-quality qualification that is recognised worldwide. Thousands of international students have used their UK qualifications to get a good job. Second, if English is not their mother tongue, they will probably be completely fluent by the time they graduate! One other reason for studying in Britain is the ease of the UKIELTS application system. Instead of applying to several different universities or colleges, taking their admissions tests and paying their application fees, students can do -it all on one form. They may choose up to six courses by sending the form to the Universities and Colleges Admissions Service (UCAS) whose staff deals with the applications for them. If the students’ schools, college or nearest British Council offices have access to the system, they can even complete the form electronically through the Internet.\n\n[C] It’s a big decision to study a long way from home. But students can be sure of plenty of support in the UK. Universities and colleges look after their students. There are personal tutors, counsellors, study skills counsellors and financial advisers to help with any problems. There are also chaplains or representatives of major religions. In addition, there are medical services, and if a course lasts for more than six months, students are entitled to free medical care under the National Health Service. All students may use these services. However, many institutions also have international student advisers. Students can contact them with any questions before you come; they will probably arrange a transport service from major airports for arriving students and will organise welcoming events. International students can also go to see them at any time during their courses. For students with families, child-care facilities are often provided at reasonable cost. It’s not compulsory to use any of these services. If a student is independent and has no problems, they won’t come knocking on his or her door! But it can be comforting to know that they are there.\n\n[D] Campuses are safe places to live, as in general are most UK towns. As with anywhere else, there are areas in some cities best avoided after dark but you will be advised on this. Universities and colleges make sure student residences are secure, and at most places transport is provided at night for women students.\n\n[E] Students will be able to take part in a range of social and sporting activities. There are team and individual sports at all levels; and clubs and societies to cover any interest from drama to politics, water sports to backgammon, debating to voluntary social work. The students unions arrange discos and gigs, and run pubs, bars and eating places. Clubs are run by students for students and are always well advertised at the beginning of the academic year. Joining one or two societies is a great way to meet other students from Britain and other countries.\n\n[F] There are thousands of courses to choose from. Some students choose a vocational one. Agriculture and related subjects, engineering, law and business studies are popular with international students. Others choose an academic subject such as history or politics. The choice is virtually unlimited. And what do international students do at the end of their courses? Some stay on to do postgraduate work. (20 per cent of students on UK postgraduate courses are from overseas.) The majority return home, armed with their UK qualifications. If a student’s English is not yet quite good enough to enroll in a degree course, he or she might like to spend some time first on an English language course. There are plenty to choose from–some held in universities and colleges, some in private language schools. The British Council can offer advice on choosing the right one. Some students may need some additional academic qualifications. In such cases a student can consider taking a foundation or IELTS (General Training) IA access course, run by many of Britain’s higher education institutions.\n\n[G] Fees may look high at first, but when one takes the following points into account, costs at UK universities and colleges compare well with costs in other English–speaking countries. Most UK courses are at least one year shorter than those in other countries. Included in the course fee are: All tuition (except books and equipment); normally, free use of computing facilities, e-mail and Internet; language tuition if one wants to learn another language (and English-language support if needed); use of free or cheap sports facilities; and a student would not be paying simply to attend lectures. Much teaching will be done in small groups. In addition, teaching staff is willing to provide extra help if a student needs it and the student can go to see them outside timetabled course hours.\n\n[H] In conclusion, there are several key benefits to studying in the UK. Firstly, standards in UK higher institutions are generally higher than others, and a student will gain an internationally recognised qualification. Secondly, a student will meet students from all over the world, and get a head start in building international connections. Thirdly, most universities and colleges provide accommodation for first-year international students and a variety of other services that are not provided to international students in many other English–speaking countries. Finally, the application system is simple, saving the cumbersome processes required by many other countries.\n\nThe following statements are made by a student in the UK.\n\nFind the paragraph in which the following statements would be supported. You are advised to spend 10 minutes. The first one is done for you as an example. MORE THAN ONE PARAGRAPH MAY BE USED as an answer.",
+   "groups": [
+    {
+     "title": "Questions 25–33",
+     "type": "select",
+     "body": "25  “Expensive? Well maybe it seems that way, but you have to consider the full range of benefits when comparing the costs of UK institutions to those of other universities.” {{25}}\n\n26  “No, it is not complicated at all. In fact, UK universities save you a lot of unnecessary work when applying.” {{26}}\n\n27  “You shouldn’t be surprised that there are so many overseas students in the UK! There are good reasons why that many go there.” {{27}}\n\n28  “Worried about not having an international environment? That is no concern in Britain.” {{28}}\n\n29  “Can you do anything there besides study? Don’t worry there are plenty of opportunities to do other things.” {{29}}\n\n30  “Don’t worry! Finding a suitable course for yourself will be the least of your worries!” {{30}}\n\n31  “At a British university you can always get help and advice when you need it, unlike a lot of places that just leave you alone.” {{31}}\n\n32  “Well that’s the good thing about the UK. They can help you get yourself prepared if you think your English is not yet good enough or you still think you’re not academically ready.” {{32}}\n\n33  “Oh don’t worry about that! You just need to be careful about a few places. UK colleges and universities do a good job of protecting you.” {{33}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "25": "G",
+      "26": "B",
+      "27": "B",
+      "28": "A",
+      "29": "E",
+      "30": "F",
+      "31": "C",
+      "32": "G",
+      "33": "D"
+     }
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Look at the following statements. In boxes 34 — 40 on your answer sheet write **TRUE** if the answer is True **FALSE** if the answer is False **NOT GIVEN** if the answer is Not Given in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 34,
+       "q": "Students must choose 6 courses at a British university.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 35,
+       "q": "There are 270,000 international students studying at universities in Britain.",
+       "a": "FALSE"
+      },
+      {
+       "n": 36,
+       "q": "Most international students return home after they’re finished.",
+       "a": "TRUE"
+      },
+      {
+       "n": 37,
+       "q": "Child-care facilities are provided free, unlike in many other countries.",
+       "a": "FALSE"
+      },
+      {
+       "n": 38,
+       "q": "The crime rate in Britain is lower than in other countries.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 39,
+       "q": "Students can go to see teachers during course hours.",
+       "a": "FALSE"
+      },
+      {
+       "n": 40,
+       "q": "Students unions arrange social events.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

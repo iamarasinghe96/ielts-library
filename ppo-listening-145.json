@@ -1,0 +1,239 @@
+{
+ "id": "ppo-listening-145",
+ "module": "listening",
+ "title": "Listening Test 145",
+ "source": "https://practicepteonline.com/ielts-listening-test-145/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Job Inquiry\n\nWork at: a restaurant\n\nType of work: {{1}} , would need work permit\n\nNumber of hours per week: 12 hours\n\nWork in the: {{2}} branch\n\nNearest bus stop: next to {{3}}\n\nPay: £{{4}}\n\nExtra benefits:\n\n- a free dinner\n- extra pay when you work on {{5}}\n- transport home when you work {{6}}\n\nQualities required:\n\n- {{7}}\n- ability to {{8}}\n\nInterview arranged for : Thursday {{9}} at 6 pm\n\nAsk for: Samira {{10}}",
+     "answers": {
+      "1": "answering the phone",
+      "2": "hillsdunne road",
+      "3": "library",
+      "4": "4.45",
+      "5": "national holidays",
+      "6": "after 11’o clock",
+      "7": "clear voice",
+      "8": "think quickly",
+      "9": "22 october",
+      "10": "Manuja"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "SPORTS WORLD\n\n- a new {{11}} of an international sports goods company\n- located in the shopping centre to the {{12}} of Bradcaster\n- has sports {{13}} and equipment on floors 1 – 3\n- can get you any item within {{14}} days\n- shop specialises in equipment for {{15}}\n- has a special section which just sells {{16}}",
+     "answers": {
+      "11": "branch",
+      "12": "west",
+      "13": "clothing",
+      "14": "10|ten",
+      "15": "running",
+      "16": "bags"
+     }
+    },
+    {
+     "title": "Questions 17–18",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 17,
+       "q": "A champion athlete will be in the shop",
+       "options": [
+        "on Saturday morning only",
+        "all day Saturday",
+        "for the whole weekend"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 18,
+       "q": "The first person to answer 20 quiz questions correctly will win",
+       "options": [
+        "gym membership",
+        "a video",
+        "a calendar"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** pieces of information does the speaker give about the fitness test?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "You need to reserve a place",
+      "It is free to account holders",
+      "You get advice on how to improve your health",
+      "It takes place in a special clinic",
+      "It is cheaper this month"
+     ],
+     "a": [
+      "A",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–30",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "One reason why Spiros felt happy about his marketing presentation was that",
+       "options": [
+        "he was not nervous",
+        "his style was good",
+        "the presentation was the best in his group"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "What surprised Hiroko about the other students’ presentations?",
+       "options": [
+        "Their presentations were not interesting ‘",
+        "They found their presentations stressful",
+        "They didn’t look at the audience enough"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "After she gave her presentation, Hiroko felt",
+       "options": [
+        "delighted",
+        "dissatisfied",
+        "embarrassed"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "How does Spiros feel about his performance in tutorials?",
+       "options": [
+        "not very happy",
+        "really pleased",
+        "fairly confident"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "Why can the other students participate so easily in discussions?",
+       "options": [
+        "They are polite to each other",
+        "They agree to take turns in speaking",
+        "They know each other well"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "Why is Hiroko feeling more positive about tutorials now?",
+       "options": [
+        "She finds the other students’ opinions more interesting",
+        "She is making more of a contribution",
+        "The tutor includes her in the discussion"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 27,
+       "q": "To help her understand lectures, Hiroko",
+       "options": [
+        "consulted reference materials",
+        "had extra tutorials with her lecturers",
+        "borrowed lecture notes from other students"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 28,
+       "q": "What does Spiros think of his reading skills?",
+       "options": [
+        "He reads faster than he used to",
+        "It still takes him a long time to read",
+        "He tends to struggle with new vocabulary"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 29,
+       "q": "What is Hiroko’s subject area?",
+       "options": [
+        "environmental studies",
+        "health education",
+        "engineering"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 30,
+       "q": "Hiroko thinks that in the reading classes the students should",
+       "options": [
+        "learn more vocabulary",
+        "read more in their own subject areas",
+        "develop better reading strategies"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "Mass Strandings of Whales and Dolphins\n\nMass strandings: situations where groups of whales, dolphins, etc. swim onto the beach and die\n\nCommon in areas where the {{31}} can change quickly\n\nSeveral other theories:\n\nParasites\n\ne.g. some parasites can affect marine animals’ {{32}} ,which they depend on for navigation\n\nToxins\n\nPoisons from {{33}} or ______ are commonly consumed by whales\n\ne.g. Cape Cod (1988) – whales were killed by saxitoxin\n\nAccidental Strandings\n\nAnimals may follow prey ashore, e.g. Thurston (1995)\n\nUnlikely because the majority of animals were not {{34}} when they stranded\n\nHuman Activity\n\n{{35}} from military tests are linked to some recent strandings\n\nThe Bahamas (2000) stranding was unusual because the whales\n\n- were all {{36}}\n- were not in a {{37}}\n\nGroup Behaviour\n\n- More standings in the most {{38}} species of whales\n- 1994 dolphin stranding – only the {{39}} was ill\n\nFurther Reading\n\nMarine Mammals Ashore (Connor) – gives information about stranding {{40}}",
+     "answers": {
+      "31": "tides",
+      "32": "hearing|ears",
+      "33": "plants and animals",
+      "34": "feeding",
+      "35": "noises",
+      "36": "healthy",
+      "37": "group",
+      "38": "social",
+      "39": "leader",
+      "40": "networks"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "145_we.mp3"
+}

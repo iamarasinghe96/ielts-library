@@ -1,0 +1,213 @@
+{
+ "id": "ppo-listening-19",
+ "module": "listening",
+ "title": "Listening Test 19",
+ "source": "https://practicepteonline.com/ielts-listening-test-19/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Health club customer research\n\nName: Selina Thompson\n\nOccupation: {{1}}\n\nAge group: {{2}}\n\nType of membership: {{3}}\n\nLength of membership: {{4}} years\n\nWhy joined: recommended by a {{5}}\n\nVisits to club per month: Eight (on average)\n\nFacility used most: {{6}}\n\nFacility not used (if any): tennis courts (because reluctant to {{7}} )\n\nSuggestions for improvements: have more {{8}}\n\nInstall {{9}} in the gym\n\nOpen {{10}} later at weekends",
+     "answers": {
+      "1": "accountant",
+      "2": "over 50",
+      "3": "family",
+      "4": "9|nine",
+      "5": "doctor",
+      "6": "(swimming) pool",
+      "7": "pay (extra)",
+      "8": "social events",
+      "9": "air conditioning",
+      "10": "restaurant"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Complete the flow chart below. Choose SIX answers from the box and write the correct letter A-G next to questions 11-16.",
+     "type": "select",
+     "body": "Making a steam pit\n\n- Dig a pit\n- Arrange a row of {{11}} over the pit\n- Place {{12}} on top\n- Light the wood and let it burn out\n- Remove {{13}}\n- Insert a stick\n- Cover the pit with {{14}}\n- Place wrapped food on top and cover it with {{15}}\n- Remove the stick and put {{16}} into the hole\n\n- **A**  air\n- **B**  ash\n- **C**  earth\n- **D**  grass\n- **E**  sticks\n- **F**  stones\n- **G**  water",
+     "options": [
+      "A  air",
+      "B  ash",
+      "C  earth",
+      "D  grass",
+      "E  sticks",
+      "F  stones",
+      "G  water"
+     ],
+     "answers": {
+      "11": "E",
+      "12": "F",
+      "13": "B",
+      "14": "D",
+      "15": "C",
+      "16": "G"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** characteristics apply to the bamboo oven?",
+     "n": [
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "It’s suitable for windy weather.",
+      "The fire is lit below the bottom end of the bamboo.",
+      "The bamboo is cut into equal lengths.",
+      "The oven hangs from a stick.",
+      "It cooks food by steaming it."
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** pieces of advice does the speaker give about eating wild fungi?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Cooking doesn’t make poisonous fungi edible.",
+      "Edible wild fungi can be eaten without cooking.",
+      "Wild fungi are highly nutritious.",
+      "Some edible fungi look very similar to poisonous varieties.",
+      "Fungi which cannot be identified should only be eaten in small quantities."
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Phoebe’s main reason for choosing her topic was that",
+       "options": [
+        "her classmates had been very interested in it.",
+        "it would help prepare her for her first teaching post.",
+        "she had been inspired by a particular book."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "Phoebe’s main research question related to",
+       "options": [
+        "the effect of teacher discipline.",
+        "the variety of learning activities.",
+        "levels of pupil confidence."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "Phoebe was most surprised by her finding that",
+       "options": [
+        "gender did not influence behaviour significantly.",
+        "girls were more negative about school than boys.",
+        "boys were more talkative than girls in class."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "Regarding teaching, Phoebe says she has learned that",
+       "options": [
+        "teachers should be flexible in their lesson planning.",
+        "brighter children learn from supporting weaker ones.",
+        "children vary from each other in unpredictable ways."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "Tony is particularly impressed by Phoebe’s ability to",
+       "options": [
+        "recognise the limitations of such small-scale research.",
+        "reflect on her own research experience in an interesting way.",
+        "design her research in such a way as to minimise difficulties."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "type": "select",
+     "body": "- **A**  Obtaining permission\n- **B**  Deciding on a suitable focus\n- **C**  Concentrating while gathering data\n- **D**  Working collaboratively\n- **E**  Processing data she had gathered\n- **F**  Finding a suitable time to conduct the research\n- **G**  Getting hold of suitable equipment\n\nWhat did Phoebe find difficult about the different research techniques she used?\n\nChoose FIVE answers from the box and write the correct letter A-G, next to questions 26-30.\n\nDifficulties\n\nResearch techniques\n\n26  Observing lessons {{26}}\n\n27  Interviewing teachers {{27}}\n\n28  Interviewing pupils {{28}}\n\n29  Using questionnaires {{29}}\n\n30  Taking photographs {{30}}",
+     "options": [
+      "A  Obtaining permission",
+      "B  Deciding on a suitable focus",
+      "C  Concentrating while gathering data",
+      "D  Working collaboratively",
+      "E  Processing data she had gathered",
+      "F  Finding a suitable time to conduct the research",
+      "G  Getting hold of suitable equipment"
+     ],
+     "answers": {
+      "26": "E",
+      "27": "G",
+      "28": "A",
+      "29": "D",
+      "30": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Saving the juniper plant\n\nBackground\n\n31  Juniper was one of the first plants to colonise Britain after the last {{31}}\n\n32  Its smoke is virtually {{32}} so juniper wood was used as fuel in illegal activities.\n\n33  Oils from the plant were used to prevent {{33}} spreading.\n\n34  Nowadays, its berries are widely used to {{34}} food and drink\n\nEcology\n\n35  Juniper plants also support several species of insects and {{35}}\n\nProblems\n\n36  In current juniper populations, ratios of the {{36}} are poor.\n\n37  Many of the bushes in each group are of the same age so {{37}} of whole populations is rapid.\n\nSolutions\n\n38  Plantlife is trialling novel techniques across {{38}} areas of England.\n\n39  One measure is to introduce {{39}} for seedlings.\n\n40  A further step is to plant {{40}} from healthy bushes.",
+     "answers": {
+      "31": "ice age",
+      "32": "invisible",
+      "33": "infections",
+      "34": "flavor",
+      "35": "fungi",
+      "36": "sexes",
+      "37": "extinction",
+      "38": "lowland",
+      "39": "shelter",
+      "40": "cuttings"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "19_we.mp3"
+}

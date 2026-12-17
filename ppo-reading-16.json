@@ -1,0 +1,177 @@
+{
+ "id": "ppo-reading-16",
+ "module": "reading",
+ "title": "GT Reading Test 16",
+ "source": "https://practicepteonline.com/ielts-general-reading-16/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Questions 1 -14\n\nHOLIDAY PLUS\n\n(Need a break? Choose from these three wonderful holidays)\n\n| Holiday location | Price | Number of nights | Daily meals included in package | Comments | Transport to/ from airport |\n| [A] Mountain lodge / A unique wilderness retreat on the edge of the World Heritage-listed National Park and only 5km from the sea | $330 | 1 | mountain buffet breakfast plus free soft drinks always available | free canoeing / free talks in the evening / free open air tennis courts / horse-riding optional extra | self-driving auto 1 hour 15 minutes or bus three times/ week approximately 2 hours |\n| [B] Pelican Resort / A true coral island right on the Great Barrier Reef / Swim straight from the beach | $580 | 4 | hot breakfast plus beach picnic lunch plus set 4 course dinner | refurbishment: resort will close for May / free minibus trip around island / plane flights to Wilson Island only $50 | 1/2 hours by minibus |\n| [C] Cedar Lodge / A blend of casual sophistication and rich rainforest ambience for those over 25 | $740 | 4 | tropical breakfast / picnic lunch optional extra | oldest living rainforest / free bikes and tennis courts; horse-riding extra | 10 mins by taxi |\n\nsydney travel college\n\nAt this College we recommend the Multiplan policy.\n\nTravel insurance requirements\n\nAs this course includes a total of three months travel outside Australia, travel insurance is compulsory. If you are sick or have an accident in Australia, your medical bills will be fully covered however, you cannot assume that everything will be covered overseas, so please read the following requirements carefully.\n\n1. Medical\n\nAustralia has reciprocal medical arrangements with the governments of the eight nations you will be visiting. This arrangement will cover all emergency hospital treatment. However, students will have to take out insurance such as Multiplan to cover the costs of all visits to doctors, and other non-emergency medical situations.\n\nIf you have a serious accident or illness, Multiplan insurance will cover the cost of your flight back to Australia, if required. Depending on the circumstances, this may also pay for either medical personnel or a family member to accompany you home. Multiplan insurance may not cover all pre-existing medical conditions so before you leave be sure to check with them about any long-term illnesses or disabilities that you have.\n\nIf you do require medical treatment overseas, and you want to make a claim on your insurance, the claim will not be accepted unless you produce both your student card and your travel insurance card.\n\n2. Belongings\n\nThe Multiplan policy covers most student requirements. In particular, it provides students with luggage insurance. This covers any loss or theft of your everyday belongings. For example, this insurance covers:\n\n- the present value of items that are stolen:-provided that you have purchase receipts for every item; if no receipts, no payment can be made\n- replacement value of your briefcase or backpack and study books\n- portable computers and CD players, if you specifically list them as items in the policy\n\n3. Cancellation\n\nThis insurance covers any non-refundable deposit and other costs you have paid if you have to cancel due to unforeseen or unforeseeable circumstances outside your control. It does not provide cover if you change your study or travel plans for other reasons.",
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "instructions": "Look at the three holidays A, B and C. For which holiday are the following statements true?",
+     "type": "select",
+     "body": "1  This holiday doesn’t cater for young children. {{1}}\n\n2  This holiday provides a tour at no extra cost. {{2}}\n\n3  This holiday involves most travel time from the airport. {{3}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answers": {
+      "1": "C",
+      "2": "B",
+      "3": "A"
+     }
+    },
+    {
+     "title": "Questions 4–6",
+     "instructions": "Answer the questions below. Choose **NO MORE THAN THREE WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "4  When will one of the holiday locations not be open? {{4}}\n\n5  Which two outdoor activities are provided at no extra cost at Mountain Lodge? {{5}}\n\n6  What is the fastest way to travel to Mountain Lodge? {{6}}",
+     "answers": {
+      "4": "(for|in)May",
+      "5": "canoeing (and) tennis",
+      "6": "(by)(self-drive) auto (mobile)"
+     }
+    },
+    {
+     "title": "Questions 7–14",
+     "instructions": "Read the text below and answer questions 7-14 Classify the following events as being",
+     "type": "select",
+     "body": "- **A**  covered by government arrangements\n- **B**  covered by the Multiplan policy\n- **C**  not covered by the Multiplan policy\n- **D**  covered in some situations\n\nWrite the correct letter A, B, C, or D in boxes 7-14 on your answer sheet.\n\n7  A student travelling overseas suddenly needs hospital treatment {{7}}\n\n8  A student consults a doctor regarding a minor problem while abroad {{8}}\n\n9  A parent goes overseas to bring an injured or sick student to Australia. {{9}}\n\n10  A student is treated overseas for an illness he/she had before leaving Australia {{10}}\n\n11  A student who requires medical treatment has lost his/her travel insurance card {{11}}\n\n12  A student’s study books are lost {{12}}\n\n13  A student’s laptop is stolen {{13}}\n\n14  A student changes his/her mind about plans to study and decides not to take the booked flight. {{14}}",
+     "options": [
+      "A  covered by government arrangements",
+      "B  covered by the Multiplan policy",
+      "C  not covered by the Multiplan policy",
+      "D  covered in some situations"
+     ],
+     "answers": {
+      "7": "A",
+      "8": "B",
+      "9": "D",
+      "10": "D",
+      "11": "C",
+      "12": "B",
+      "13": "D",
+      "14": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Questions 15-27\n\nkenichi software security guidelines for staff\n\nGeneral\n\nIt is in everyone’s interest to maintain a high level of security in the workplace. You should immediately challenge any person who appears to be on the premises without proper authorisation, or inform a senior member of staff about any odd or unusual activity.\n\nCompany Property\n\nYou are advised that it is within the company’s legal rights to detain any person on the grounds that they may be involved in the unauthorised removal of company property. The company reserves the right to search staff members leaving or entering the premises and to inspect any article or motor vehicle on company property. It is a condition of employment that you submit to such action if requested.\n\nIt is in your own interest to ensure that you have proper authority before removing any item of company property from a company building. Any member found removing company property from the building without proper authority will be subject to disciplinary action.\n\nIdentity Badges\n\nYou will be issued with an identity badge, which should be worn at all times when you are on company premises. The purpose of these badges is to safeguard our security. Badges are issued by Human Resources, and contractors and people visiting the company on a one-off basis are also obliged to wear them.\n\nConfidential Matters\n\nIn the course of your work you may have access to information relating to the company’s business, or that of a supplier or customer. Such material, even where it appears comparatively trivial, can have a serious effect on the company, supplier or customer if it falls into the wrong hands. It is, therefore, essential that you should at all times be aware of the serious view the company would take of disclosure of such material to outsiders.\n\nYou must treat as confidential all information, data, specifications, drawings and all documents relating to the company’s business and/or its trading activities, and not divulge, use, or employ them except in the company’s service. Before you leave the company, you must hand over to your manager all private notes relevant to the company’s business, activities, prices, accounts, costs etc. Legal proceedings may be initiated for any misuse or unauthorised disclosure of such confidential information, whether during employment or afterwards.\n\nis everyone entitled to paid holidays?\n\nThe Working Time Regulations (WTRs) introduced a new right to paid holidays for most workers. However, some workers were not covered when the WTRs came into force in October 1998. Since the regulations were amended, with effect from 1 August 2003, the majority of these workers have been entitled to paid holidays, and since 1 August 2004the regulations have also applied to junior doctors.\n\nWorkers who qualify are entitled to no fewer than four weeks of paid holiday a year, and public holidays (normally eight days in England and Wales) count towards this. However, workers and employers can agree longer holidays.\n\nFor the first year of work, special accrual rules apply. For each month of employment, workers are entitled to one twelfth of the annual holiday. After the first year of employment, you can take your holiday entitlement at any time, with your employer s approval.\n\nBefore taking holidays, you must give your employer notice of at least twice the length of the holiday you want to take: for instance, to take a five-day holiday, you must give at least ten days notice. If your employer does not want you to take that holiday, they can give you counter-notice equal to the holiday -for example, five days notice not to take a five-day holiday.\n\nIf the employer wants you to take holiday at a given time, e.g. when there is a shutdown at the same time every year, they must give you notice of at least twice the length of the holiday. There is no right for the worker to take that holiday at a different time.\n\nHoliday cannot be carried over to the next year, unless your contract of employment allows this to happen. Nor can you be paid in lieu of your holiday. However, when you leave the job, you are entitled to receive payment for any outstanding holiday, provided your contract specifically allows for this.\n\nIt may be that your contract gives you better rights, or your holiday rights might be specified in a collective agreement. Your union representative can advise you on this.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN TWO WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "15  If you see anything suspicious, you should report it to a {{15}} employee.\n\n16  If the company wants to stop you and {{16}} you, you have to agree to it.\n\n17  If you take things belonging to the company without permission, you will face {{17}}\n\n18  Staff {{18}} and visitors must all wear a badge on company premises.\n\n19  You must not pass on confidential information to {{19}}\n\n20  If you leave the company, you have to hand in any {{20}} you have made on matters concerning the company.",
+     "answers": {
+      "15": "Senior",
+      "16": "(to) Search",
+      "17": "disciplinary action",
+      "18": "contractors",
+      "19": "outsiders",
+      "20": "(private) notes"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Answer the questions below. Choose **NO MORE THAN THREE WORDS** AND OR NUMBER from the text for each answer. Write your answers in boxes 21- 27 on your answer sheet.",
+     "type": "gap",
+     "body": "21  In what year were the regulations extended to cover most of the workers who were originally excluded? {{21}}\n\n22  What is the minimum annual paid holiday which workers are entitled to? {{22}}\n\n23  During a worker’s first year of employment, what proportion of their annual holiday does a month’s work give? {{23}}\n\n24  What can an employer give a worker to stop them taking holiday that they have requested? {{24}}\n\n25  What is given as a possible reason for an employee having to take a holiday at a certain time? {{25}}\n\n26  When an employee leaves their job, what should be given in place of any holiday they have not taken? {{26}}\n\n27  Apart from a contract, what type of document may set out an employee’s holiday rights? {{27}}",
+     "answers": {
+      "21": "(in) 2003",
+      "22": "4 weeks (a year)|four weeks (a year)",
+      "23": "one twelfth|one twelfth of annual holiday|one twelfth of annual holidays",
+      "24": "(equal) counter-notice",
+      "25": "(the)(annual) shutdown|(a) shutdown",
+      "26": "(a) (holiday) payment|outstanding holiday payment",
+      "27": "(a) collective agreement"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "snake oil\n\n[A] Back in the days of America’s Wild West, when cowboys roamed the range and people were getting themselves caught up in gunfights, a new phrase – ‘snake oil’ – entered the language. It was a dismissive term for the patent medicines, often useless, sold by travelling traders who always claimed miraculous cures for everything from baldness to snakebite.\n\nSelling ‘snake oil’ was almost as risky a business as cattle stealing; you might be run out of town if your particular medicine, as you realised it would, failed to live up to its claims. Consequently, the smarter ‘snake oil’ sellers left town before their customers had much chance to evaluate the ‘cure* they had just bought.\n\n[B] The remarkable thing about many of the medicines dismissed then as ‘snake oil’ is not so much that they failed to live up to the outrageous claims made for them – those that weren’t harmless coloured water could be positively dangerous. What’s remarkable is that so many of the claims made for some of these remedies, or at least their ingredients, most of them plant based, have since been found to have at least some basis in fact.\n\nOne, Echinacea, eventually turned out to be far more potent than even its original promoter claimed. Echinacea first appeared in ‘Meyer’s Blood Purifier’, promoted as a cure-all by a Dr H.C.F. Meyer – a lay doctor with no medical qualifications. ‘Meyer’s Blood Purifier’ claimed not only to cure snakebite, but also to eliminate a host of other ailments.\n\n[C] Native to North America, the roots of Echinacea, or purple coneflower, had been used by the Plains Indians for all kinds of ailments long before Meyer came along. They applied poultices of it to wounds and stings, used it for teeth and gum disease and made a tea from it to treat everything from colds and measles to arthritis. They even used it for snakebite.\n\n[D] Settlers quickly picked up on the plant’s usefulness but until Meyer sent samples of his ‘blood purifier* to John Lloyd, a pharmacist, it remained a folk remedy. Initially dismissing Meyer’s claims as nonsense, Lloyd was eventually converted after a colleague, John King, tested the herb and successfully used it to treat bee stings and nasal congestion.\n\nIn fact, he went much further in his claims than Meyer ever did and by the 1890s a bottle of tincture of Echinacea could be found in almost every American home, incidentally making a fortune for Lloyd’s company. Lloyd Brothers Pharmacy.\n\n[E] As modern antibiotics became available, the use of Echinacea products declined and from the 1940s to the 1970s it was pretty much forgotten in the USA. It was a different story in Europe, where both French and German herbalists and homeopaths continued to make extensive use of it. It had been introduced there by Gerhard Madaus, who travelled from Germany to America in 1937, returning with seed to establish commercial plots of Echinacea. His firm conducted extensive research on echinacin, a concentrate they made from the juice of flowering tops of the plants he had brought back. It was put into ointments, liquids for internal and external use, and into products for injections.\n\n[F] There is no evidence that Echinacea is effective against snakebite, but Dr Meyer- who genuinely believed in Echinacea – would probably be quite amused if he could come back and see the uses to which modern science has put .his’ herb. He might not be surprised that science has confirmed Echinacea’s role as a treatment for wounds, or that it has been found to be helpful in relieving arthritis, both claims Meyer made for the herb.\n\nHe might though be surprised to learn how Echinacea is proving to be an effective weapon against all sorts of disease, particularly infections. German researchers had used it successfully to treat a range of infections and found it to be effective against bacteria and protozoa.\n\nThere are many other intriguing medical possibilities for extracts from the herb, but its apparent ability to help with our more common ailments has seen thousands of people become enthusiastic converts. Dozens of packaged products containing extracts of Echinacea can now be found amongst the many herbal remedies and supplements on the shelves of health stores and pharmacies. Many of those might be the modem equivalents of ‘snake oil’ but Echinacea at least does seem to have some practical value.\n\n[G] Echinacea is a dry prairie plant, drought-resistant and pretty tolerant of most soils, although it does best in good soil with plenty of sun. Plants are usually grown from seed but they are sometimes available from nurseries. Echinacea is a distinctive perennial with erect, hairy, spotted stems up to a metre tall. Flower heads look like daisies, with purple rayed florets and a dark brown central cone. The leaves are hairy; the lower leaves are oval to lance-shaped and coarsely and irregularly toothed.\n\n[H] There are nine species of Echinacea in all but only three are generally grown for medicinal use. All have similar medicinal properties. Most European studies have used liquid concentrates extracted from the tops of plants, whereas extraction in the USA has usually been from the roots. Today most manufacturers blend both, sometimes adding flowers and seeds to improve the quality.\n\nFor the home grower, the roots of all species seem equally effective. Dig them up in autumn after the tops have died back after the first frost. Wash and dry them carefully and store them in glass containers. You can harvest the tops throughout the summer and even eat small amounts of leaf straight from the plant.\n\nEven if you don’t make your fortune from this herb, there are few sights more attractive than a field of purple coneflowers in all their glory. And with a few Echinacea plants nearby, you’ll never go short of a cure.",
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instructions": "The text has eight sections, A-H. Choose the correct heading for sections A一H from the list of headings below. Write the correct number, i-xi, in boxes 26-33 on your answer sheet.",
+     "type": "select",
+     "body": "Examples Answers\n\nSection A vi\n\nSection B xi\n\nI.Where to buy the best Echinacea\n\nII.What ‘snake oil’ contained\n\nIII.Growing Echinacea\n\nIV.How to use the Echinacea plant\n\nV.Earlier applications of Echinacea\n\nVI.The origins of the term ‘snake oil’\n\nVII.Early research into the effectiveness of Echinacea\n\nVIII.How ‘snake oil’ was first invented\n\nIX.The use of Echinacea in new locations\n\nX.Modern evidence of the effectiveness of Echinacea\n\nXI.Early kinds of ‘snake oil’\n\n28  Section C {{28}}\n\n29  Section D {{29}}\n\n30  Section E {{30}}\n\n31  Section F {{31}}\n\n32  Section G {{32}}\n\n33  Section H {{33}}",
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii",
+      "ix",
+      "x"
+     ],
+     "answers": {
+      "28": "E",
+      "29": "G",
+      "30": "I",
+      "31": "J",
+      "32": "C",
+      "33": "D"
+     }
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 34-40 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 34,
+       "q": "‘Snake oil’ sellers believed their product was effective.",
+       "a": "FALSE"
+      },
+      {
+       "n": 35,
+       "q": "Most people in the Wild West mistrusted ‘snake oil’.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 36,
+       "q": "Some ‘snake oils’ were mostly water.",
+       "a": "TRUE"
+      },
+      {
+       "n": 37,
+       "q": "All ‘snake oils’ contained Echinacea.",
+       "a": "FALSE"
+      },
+      {
+       "n": 38,
+       "q": "Echinacea has been proven to kill microbes.",
+       "a": "TRUE"
+      },
+      {
+       "n": 39,
+       "q": "The highest quality Echinacea is grown in America.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 40,
+       "q": "More than one part of the Echinacea plant has a medicinal use.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

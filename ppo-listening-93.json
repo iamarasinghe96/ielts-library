@@ -1,0 +1,157 @@
+{
+ "id": "ppo-listening-93",
+ "module": "listening",
+ "title": "Listening Test 93",
+ "source": "https://practicepteonline.com/ielts-listening-test-93/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Cycling club notes\n\nJames is the club secretary\n\nMembership:\n\n- Chance for members to enter {{1}}\n- Extra fee covers meetings with guest speakers and {{2}}\n- New members receive a free {{3}} for their bike\n\nPractical information:\n\n- Club meets in the village of {{4}}\n- Tops with long sleeves and warmers for {{5}} available at a discount\n- Payment for bike hire is on a {{6}} basis or per outing\n\nActivities and events:\n\n- This summer’s camping trip will be to the {{7}}\n- Club runs a yearly {{8}} event for the local community\n\nContact details:\n\n- Cycling shop telephone number – {{9}}\n- Name of website – www. {{10}}com",
+     "answers": {
+      "1": "competitions",
+      "2": "refreshments",
+      "3": "repair kit",
+      "4": "DOUGLEY",
+      "5": "knees",
+      "6": "monthly",
+      "7": "mountains",
+      "8": "charity",
+      "9": "221337",
+      "10": "get outside"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "11  The speaker describes letter writing as a {{11}}\n\n12  Writers used to use {{12}} to exemplify their ideas.\n\n13  Writers could talk about their {{13}} in letters.\n\n14  The speaker keeps her treasured letters in a {{14}}\n\n15  The speaker compares letters to a {{15}}",
+     "answers": {
+      "11": "lost art",
+      "12": "drawings",
+      "13": "secrets",
+      "14": "shoebox",
+      "15": "diary"
+     }
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Tips for letter writing\n\n- Find a {{16}} room\n- Avoid using {{17}} which may not last\n- Letters can act as a {{18}} (e.g. for seeking advice)\n- Word every {{19}} carefully\n- Ensure you use an appropriate {{20}}",
+     "answers": {
+      "16": "quiet",
+      "17": "paper",
+      "18": "tool",
+      "19": "question",
+      "20": "ending"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** reasons do the students give for choosing the university they attend?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "the opportunities to study abroad",
+      "the lower fees",
+      "the wide choice of courses offered",
+      "the location",
+      "the reputation of the teaching staff"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** study groups are both students going to join?",
+     "n": [
+      23,
+      24
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "grammar focus",
+      "conversation practice",
+      "writing skills",
+      "literature analysis",
+      "listening skills"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "instructions": "Write the correct letter A, B or C next to questions 25-30. Which problems do the students agree each online resource has?",
+     "type": "select",
+     "body": "Online resources\n\n25  internet chat room {{25}}\n\n26  translation software {{26}}\n\n27  vocabulary builder {{27}}\n\n28  online dictionary {{28}}\n\n29  language lab {{29}}\n\n30  writing checker {{30}}\n\nProblems\n\n- **A**  operates too slowly\n- **B**  is not accurate enough\n- **C**  has too few features",
+     "options": [
+      "A  operates too slowly",
+      "B  is not accurate enough",
+      "C  has too few features"
+     ],
+     "answers": {
+      "25": "A",
+      "26": "B",
+      "27": "B",
+      "28": "C",
+      "29": "A",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Maths is the real world\n\n31  Students need {{31}} and persistence to succeed in maths.\n\n32  Students also have a need to understand the {{32}} of the subject.\n\n33  It is the teacher’s role to make maths accessible. Maths is in everything we do, from using a {{33}} to decorating a room.\n\n34  Teachers should avoid using techniques involving {{34}} or repetition.\n\n35  People have applied similar {{35}} for many generations.\n\n36  Basic maths skills help us stick to a {{36}} or understand trends.\n\n37  Maths is essential in progressing our careers, much like {{37}} skills.\n\n38  It is also useful in hobbies like music or sailing. Students find it hard to see how maths relates to life outside school: studying risk assessment or {{38}} makes this easier. Maths also helps us to find solutions to difficult life problems.\n\n39  The way to study maths is to start from a {{39}} of simple ideas and build up to more complex ones.\n\n40  What teachers can do to help students see the point of maths; ask them to imagine life without calendars, watches, money or {{40}}",
+     "answers": {
+      "31": "patience",
+      "32": "relevance",
+      "33": "recipe",
+      "34": "memorisation",
+      "35": "principles",
+      "36": "budget",
+      "37": "literacy",
+      "38": "statistics",
+      "39": "foundation",
+      "40": "measurement"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "93_we.mp3"
+}

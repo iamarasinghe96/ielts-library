@@ -1,0 +1,166 @@
+{
+ "id": "ppo-listening-25",
+ "module": "listening",
+ "title": "Listening Test 25",
+ "source": "https://practicepteonline.com/ielts-listening-test-25/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Complete the form below. Write **NO MORE THAN TWO WORDS OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Go-travel booking form\n\nName: {{1}}\n\nSource of enquiry: saw ad in {{2}} magazine\n\nHoliday reference: {{3}}\n\nNumber of people: {{4}}\n\nPreferred departure dates: {{5}}\n\nNumber of nights: {{6}}\n\nType of insurance: {{7}}",
+     "answers": {
+      "1": "Anna Grieves",
+      "2": "holiday world",
+      "3": "FT4551",
+      "4": "3|three",
+      "5": "16 August",
+      "6": "11",
+      "7": "super"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 8–10",
+     "instructions": "Choose **THREE** letters A-H. Which **THREE** options does the woman want to book?",
+     "n": [
+      8,
+      9,
+      10
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "arts demonstration",
+      "dance show",
+      "museums trip",
+      "bus tour at night",
+      "picnic lunches",
+      "river trip",
+      "room with balcony",
+      "trip to mountains"
+     ],
+     "a": [
+      "G",
+      "A",
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–17",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Run-well charity\n\nBackground to Run-Well charity\n\n- Set up in {{11}}\n- Aim: raise money for the {{12}}\n\nRace details\n\n- Teams to supply own {{13}}\n- Teams should {{14}} together\n- Important to bring enough {{15}}\n- Race will finish in the {{16}}\n- Prizes given by the {{17}}",
+     "answers": {
+      "11": "1992",
+      "12": "hospital",
+      "13": "numbers",
+      "14": "train",
+      "15": "food and drink",
+      "16": "main square",
+      "17": "minister for health"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 18–20",
+     "instructions": "Choose **THREE** letters A-H. Which **THREE** ways of raising money for the charity are recommended?",
+     "n": [
+      18,
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "badges",
+      "bread and cake stall",
+      "swimming event",
+      "concert",
+      "door to door collecting",
+      "picnic",
+      "postcards",
+      "quiz",
+      "second hand sale"
+     ],
+     "a": [
+      "C",
+      "A",
+      "H"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Write the correct letter A, B or C next to questions 21-26.",
+     "type": "select",
+     "body": "- **A**  Joe will definitely include this topic\n- **B**  Joe might include this topic\n- **C**  Joe will not include this topic\n\nWhat do the students decide about each topic for Joe’s presentation?\n\n21  cultural aspects of naming people {{21}}\n\n22  similarities across languages in naming practices {{22}}\n\n23  meanings of first names {{23}}\n\n24  place names describing geographic features {{24}}\n\n25 influence of immigration on place names ______\n\n26  origins of names of countries {{26}}\n\n25  {{25}}",
+     "options": [
+      "A  Joe will definitely include this topic",
+      "B  Joe might include this topic",
+      "C  Joe will not include this topic"
+     ],
+     "answers": {
+      "21": "A",
+      "22": "B",
+      "23": "A",
+      "24": "C",
+      "25": "B",
+      "26": "A"
+     }
+    },
+    {
+     "title": "Questions 27–30",
+     "instructions": "Complete the summary below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Researchers showed a group of students many common nouns, brand names and {{27}} Students found it easier to identify brand names when they were shown in {{28}} Researchers think that {{29}} is important in making brand names special within the brain. Brand names create a number of {{30}} within the brain.",
+     "answers": {
+      "27": "meaningless words",
+      "28": "capital letters",
+      "29": "color",
+      "30": "associations"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Gas balloons\n\nUses:\n\n- Instead of {{31}} in the US civil war\n- To make {{32}}\n- To {{33}} for research\n- As part of studies of {{34}}\n\nHot air balloons\n\nCreate less {{35}} than gas balloons\n\nAirships\n\nEarly examples had no {{36}} for crew\n\nTo be efficient needed a {{37}}\n\nDevelopment of large airships stopped because of:\n\n- Success of {{38}}\n- Series of {{39}}\n\nRecent interest in use for carrying {{40}}",
+     "answers": {
+      "31": "spies",
+      "32": "maps",
+      "33": "collect data",
+      "34": "climate",
+      "35": "lift",
+      "36": "weather protection",
+      "37": "framework",
+      "38": "airlines",
+      "39": "crashes",
+      "40": "cargo"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "25_we.mp3"
+}

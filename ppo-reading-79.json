@@ -1,0 +1,209 @@
+{
+ "id": "ppo-reading-79",
+ "module": "reading",
+ "title": "GT Reading Test 79",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-79/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Volunteers\n\nThank you for volunteering to work one-on-one with some of the students at our school who need extra help.\n\nSmoking policy\n\nSmoking is prohibited by law in the classrooms and anywhere on the school grounds.\n\nSafety and Health\n\nVolunteers are responsible for their own personal safety and should notify the school of any pre-existing medical conditions. Prescription and any other medications that you normally carry with you must be handed in to the school nurse on arrival and collected on departure. If you require them, the nurse will dispense them to you in her office.\n\nSign-in\n\nA sign-in book is located at office reception. Please sign this register every time you come to the school. This is important for insurance purposes and emergency situations. After signing the book, collect a Visitor’s badge from the office. This must be worn at all times when you are on school premises. Remember to return the badge afterwards.\n\nMessages\n\nTeachers will communicate with volunteers via telephone, email or messages left at the office. Always ask for messages. You may communicate with teachers in the same way – the preferred method is to leave a memo in the relevant teacher’s pigeonhole. These can be found at the end of the corridor in the staffroom block.\n\nWork hours\n\nWe understand that your time commitment is entirely voluntary and therefore flexible. If your personal schedule should change and this affects your availability, please contact the Co-ordinator for Volunteers at the school on extension 402: alternatively, you could drop in to her office situated in F block.\n\nRole of the Co-ordinator\n\nThe Co-ordinator is responsible for matching volunteer tutors with students, organising tutorial rooms, ensuring student attendance and overseeing volunteer tutor training. If you encounter any problems, contact her as above.\n\nCamping in the bush\n\nMinimal impact bushwalking\n\nResponsible campers observe minimal impact bushwalking practices. This is a code of ethics and behaviour aimed at preserving the natural beauty of bushwalking areas.\n\nPlanning\n\nGood planning is the key to safe and successful camping trips. Obtaining a camping permit in advance of leaving to camp out overnight in a national park is obligatory. Bookings are also compulsory for some parks. There could be limits on group sizes in some parks. Occasionally campsites may be closed owing to bushfire danger or for other reasons. Always obtain permission from the owner prior to crossing private property.\n\nEquipment\n\nAs well as your usual bushwalking gear, you will need the right equipment for camping. A fuel stove and fuel for cooking is essential: not only is it safer, faster and cleaner but it is easier to use in wet weather. It is recommended that you pitch a free-standing tent which requires few pegs and therefore has less ecological impact. Take a sleeping mat, if you have one, to put your sleeping bag on for a more comfortable night’s sleep. You will also need a hand trowel to bury human waste — for proper sanitation and hygiene.\n\nCampfires\n\nThe traditional campfire actually causes a huge amount of environmental damage. If you gather firewood, you are removing the vital habitat of insects, reptiles, birds and small mammals. When campfires lead to bushfires, they create enormous danger to native bush inhabitants and bushwalkers alike and result in destruction of the environment. Under no circumstances should you light a fire in the bush.\n\nCampsites\n\nErect your tent at an existing site if possible; otherwise try to find a spot where you won’t damage vegetation. Never cut branches or move rocks or disturb the soil unnecessarily. Aim to leave your campsite as you found it or even cleaner.\n\nRubbish\n\nRemove all rubbish — carry it out with you. Don’t attempt to burn or bury rubbish because this creates a fire hazard and/or disturbs the soil. Animals can dig up buried rubbish and scatter it about. Never feed the local wildlife — carry out all food scraps as these disturb the natural nutrient balance and can create weed problems.\n\nWalk safely\n\nKeep on the track. Wear footwear suitable for the terrain. Take a map.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Do the following statements agree with the information given in the text? Write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "As a volunteer, you will be helping students individually.",
+       "a": "TRUE"
+      },
+      {
+       "n": 2,
+       "q": "You may smoke in the playground.",
+       "a": "FALSE"
+      },
+      {
+       "n": 3,
+       "q": "You cannot take any medicine while at the school.",
+       "a": "FALSE"
+      },
+      {
+       "n": 4,
+       "q": "If you forget to sign the register, you won’t be insured for accidents.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 5,
+       "q": "The best way of communicating with teachers is in writing.",
+       "a": "TRUE"
+      },
+      {
+       "n": 6,
+       "q": "You can choose your own hours of work.",
+       "a": "TRUE"
+      },
+      {
+       "n": 7,
+       "q": "The co-ordinator keeps student attendance rolls.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "The passage refers to three ways in which campers should behave. Classify the following behaviours as something that campers",
+     "type": "select",
+     "body": "- **A**  Must do\n- **B**  May do\n- **C**  Must not do\n\nWrite the correct letter A, B or C, in boxes 8-14 on your answer sheet.\n\n8  Get the landowner’s consent before walking across his land {{8}}\n\n9  Use a sleeping mat {{9}}\n\n10  Make a campfire in the bush {{10}}\n\n11  Feed the birds {{11}}\n\n12  Use a free-standing tent {{12}}\n\n13  Dig a hole to bury rubbish in {{13}}\n\n14  Get authorisation before setting out to camp in a national park {{14}}",
+     "options": [
+      "A  Must do",
+      "B  May do",
+      "C  Must not do"
+     ],
+     "answers": {
+      "8": "A",
+      "9": "B",
+      "10": "C",
+      "11": "C",
+      "12": "B",
+      "13": "C",
+      "14": "A"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Conditions of employment\n\nWeekly hours of work – 40 hours per week at the ordinary hourly rate of pay for most full-time employees, plus reasonable additional hours (penalty rates apply). Part-time employees work a regular number of hours and days each week, but fewer hours than full-time workers. Casual employees are employed on an hourly or daily, basis.\n\nEntitlements (full-time employees):\n\nParental leave – up to 12 months’ unpaid leave for maternity, paternity and adoption related leave.\n\nSick leave – up to 10 days’ paid sick leave per year: more than 4 continuous days requires a medical certificate.\n\nAnnual leave – 4 weeks’ paid leave per annum, plus an additional week for shift workers.\n\nPublic holidays – a paid day off on a public holiday, except where reasonably requested to work. Employees working on public holidays are entitled to 15% above their normal hourly rate.\n\nNotice of termination – 2 weeks’ notice of termination (3 weeks it’ the employee is more than 55 years old and has at least 2 years of continuous service)\n\nNote: The entitlements you receive will depend on whether you are employed on a full-time, part-time or casual basis. If you work part-time, you should receive all the entitlements of a full-time employee but on a pro-rata or proportional basis. If you are a casual worker, you do not have rights to any of the above entitlements nor penalty payments. Casual workers have no guarantee of hours to be worked and they do not have to be given advance notice of termination.\n\nWriting effective emails\n\n[A] Like a headline in a newspaper it should grab the recipient’s attention and specify what the message is about — use a few well-chosen words. If the email is one of a series e.g. a weekly newsletter, include the date in the subject line. Never leave it blank.\n\n[B] If you need to email someone about several different issues, write a separate email for each subject. This allows the recipient to reply to each one individually in a timely manner. For instance, one subject might be dealt with quickly while another could involve some research. If you have several related points, put them all in the same email but present each point in a numbered or bulleted paragraph.\n\n[C] Your email should be clear and concise. Sentences should be short and to the point. The purpose of the message should he outlined in the first paragraph and the body should contain all of the relevant information.\n\n[D] Be sure to include a ‘call to action’ — a phone call or a follow-up appointment perhaps. To ensure a prompt reply, incorporate your contact information —name, title, company, phone/fax numbers or extensions, even your business address if necessary. Even internal messages must have contact information.\n\n[E] Only use this technique for very short messages or reminders where all the relevant information can fit in the subject line. Write EOM at the end of the line to indicate that the recipient doesn’t have to open the email.\n\n[F] Emails, even internal ones, should not be too informal — after all, they are written forms of communication. Use your spell-check and avoid slang.",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Do the following statements agree with the information given in the text? Write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 15,
+       "q": "Part-time workers are entitled to a higher rate of pay if they work more than their usual number of hours per week.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 16,
+       "q": "Casual workers may be hired by the hour or by the day.",
+       "a": "TRUE"
+      },
+      {
+       "n": 17,
+       "q": "A full-timer who takes a year off to have a baby can return to the same employer.",
+       "a": "TRUE"
+      },
+      {
+       "n": 18,
+       "q": "A full-time worker needs a doctor’s note if he is sick for 4 days in a row.",
+       "a": "FALSE"
+      },
+      {
+       "n": 19,
+       "q": "A full-time night-shift worker is entitled to 5 weeks’ paid holiday each year.",
+       "a": "TRUE"
+      },
+      {
+       "n": 20,
+       "q": "Any workers over 55 are entitled to 3 weeks’ notice of termination.",
+       "a": "FALSE"
+      },
+      {
+       "n": 21,
+       "q": "Casual workers can be dismissed without notice.",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "The text has 6 sections A-F. choose the correct heading for each section A-F from the list of headings below. List of headings",
+     "type": "select",
+     "body": "- **i**  Written communication\n- **ii**  Clarity\n- **iii**  Style\n- **iv**  Research\n- **v**  End of message\n- **vi**  One point per email\n- **vii**  Relevance\n- **viii**  Specify the response you seek\n- **ix**  The subject line\n- **x**  Internal emails\n\n22  Section A {{22}}\n\n23  Section B {{23}}\n\n24  Section C {{24}}\n\n25  Section D {{25}}\n\n26  Section E {{26}}\n\n27  Section F {{27}}",
+     "options": [
+      "i  Written communication",
+      "ii  Clarity",
+      "iii  Style",
+      "iv  Research",
+      "v  End of message",
+      "vi  One point per email",
+      "vii  Relevance",
+      "viii  Specify the response you seek",
+      "ix  The subject line",
+      "x  Internal emails"
+     ],
+     "answers": {
+      "22": "I",
+      "23": "F",
+      "24": "B",
+      "25": "H",
+      "26": "E",
+      "27": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Making the cut\n\nWhen we talk about how films convey meaning we tend to refer to acting, music, dialogue, props and narrative developments, but often forgotten is the visual essence of a film itself, which is the cutting together of moving images – “motion pictures”‘ – each one carefully tailored to meet a particular need or purpose.\n\nMost films and many important scenes within them open with an establishing shot. Typically this shot precedes our introduction to the main characters by presenting us with the locale in which the scene’s action or dialogue is about to occur. Occasionally, however, a director will use an establishing shot with another goal in mind. An opening view of a thousand soldiers parading in synchronised fashion might have little to reveal about the film’s geography, for example, but it does inform the audience that ideas about discipline and conformity are likely to arise in the material that follows. In this way, establishing shots can also introduce a film’s theme.\n\nAfter an establishing shot, most directors choose a long shot in order to progress the narrative. This type of shot displays the entire human physique in relation to its surroundings, so it is ideal for bridging the narrative divide between location and individual activity. A long shot is therefore often used to centre on a pivotal character in the scene. A film might begin with an establishing shot of bleak, snowy mountains and then cut to a long shot of a lone skier, for example, or a sweeping panorama of a – bustling metropolis could segue into a street view of someone entering a building.\n\nFrom here the door is wide open for directors to choose whichever shots will enhance the narration. Close-up shots are popular in suspense sequences – a handgun being loaded, a doorknob being turned, the startled expression of someone freshly roused from sleep. Confining the visual field in this way adds to the viewer’s apprehension. Dramatic films will probably want to emphasise character interaction. The third person shot – in which a third of the frame consists of a rear view of a person’s upper torso and head – can tie effectively utilised here. This shot encourages us to actually slip into the persona of that character, and vicariously live through their experiences.\n\nA number of special-purpose shots are used quite rarely – once, if at all, in most films. One such type is the money shot. A money shot has no specific technical features or content, but is typically the most expensive element of a film’s production values and conies with a cost massively disproportionate to its semen time (which may be limited to just a brief glimpse). Because of its spectacular, extravagant nature. However, the money shot is a major revenue generator and is widely exploited for use in promotional materials. Money shots are most popular amongst – but not limited to – high visual-impact genres such as action, war, thriller and disaster films.\n\nBut more affordable shots can also add an interesting twist to the story. The Dutch tilt can depict a character in a state of psychological unease by shooting them from a jaunty angle. In this way they appear literally and metaphorically unbalanced. A trunk shot often shows a small group of characters peering into the trunk of a vehicle. It is filmed from a perspective within the trunk itself, although frequently to avoid camera damage directors will simply place a detached piece of trunk door in the corner of the frame. This shot was a favourite of Quentin Tarantino and has been used in many crime and gangster films, often as a first-person shot through the eyes of someone who is tied up and lying inside the vehicle. A shot that has gained traction in avant-garde circles is the extreme close-up. This is when a single detail of the subject is to be shown.\n\nNot all types of shots are used in order to enhance the narrative. Sometimes financial restrictions or technical limitations are a more pressing concern, especially for low-budget film makers. In the early murder mysteries of the 1920s and 1930s, the American shot – which acquired its name from French critics who referred to a “plan americain” – was used widely for its ability to present complex dialogue scenes without alterations in camera position. Using the American shot, directors have their cast assemble in single file while discussing key plot points. The result is an efficiently produced scene that conveys all relevant information, but the trade off is a natural tone. Because few people in real life would ever associate in such an awkward manner. American shots tend to result in a hammy, stiff feel to the production.",
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instructions": "Look at the following descriptions from list of terms below. Match each description with the correct term, A-J.",
+     "type": "select",
+     "body": "28  A group of people, full length body shot {{28}}\n\n29  Two people, only one facing camera, head and shoulders shot {{29}}\n\n30  Distance shot of central city, from the air {{30}}\n\n31  A single person, head and shoulders, off-centre angle shot {{31}}\n\n32  Lone pedestrian, walking a city street {{32}}\n\n33  A flaming bus, about to crash {{33}}\n\nList of terms\n\n- **A**  Trunk shot\n- **B**  Dutch tilt\n- **C**  Establishing shot\n- **D**  Money shot\n- **E**  American shot\n- **F**  Long shot\n- **G**  Extreme close-up\n- **H**  Third person shot\n- **I**  First person shot\n- **J**  Close-up",
+     "options": [
+      "A  Trunk shot",
+      "B  Dutch tilt",
+      "C  Establishing shot",
+      "D  Money shot",
+      "E  American shot",
+      "F  Long shot",
+      "G  Extreme close-up",
+      "H  Third person shot",
+      "I  First person shot",
+      "J  Close-up"
+     ],
+     "answers": {
+      "28": "E",
+      "29": "H",
+      "30": "C",
+      "31": "B",
+      "32": "F",
+      "33": "D"
+     }
+    },
+    {
+     "title": "Questions 34–37",
+     "instructions": "Answer the questions below. Choose **NO MORE THAN THREE WORDS** from the passage for each answer.",
+     "type": "gap",
+     "body": "34  Which TWO aspects of story can be shown with an establishing shot? {{34}}\n\n35  What does a long shot focus our attention on? {{35}}\n\n36  What do close-up restrict in order to make audiences nervous? {{36}}\n\n37  What does a third person shot place importance on? {{37}}",
+     "answers": {
+      "34": "LOCALE (AND) THEME",
+      "35": "(A) PIVOTAL CHARACTER|INDIVIDUAL ACTIVITY",
+      "36": "(THE) VISUAL FIELD",
+      "37": "CHARACTER INTERACTION"
+     }
+    },
+    {
+     "title": "Questions 38–40",
+     "instructions": "Complete the summary below. Choose **NO MORE THAN TWO WORDS** from the passage for each answer.",
+     "type": "gap",
+     "body": "Some shots are not used very often. Money shots have a high {{38}} considering that they only last a few seconds. The money shot brings in a lot of money, however, and is an important part of a film’s {{39}} Other less expensive shots can still be fascinating, a character can be made to seem {{40}} in both mind and body when filmed with a Dutch tilt for instance.",
+     "answers": {
+      "38": "COST",
+      "39": "PROMOTIONAL MATERIALS",
+      "40": "UNBALANCED"
+     }
+    }
+   ]
+  }
+ ]
+}

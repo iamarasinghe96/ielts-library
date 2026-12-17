@@ -1,0 +1,195 @@
+{
+ "id": "ppo-listening-35",
+ "module": "listening",
+ "title": "Listening Test 35",
+ "source": "https://practicepteonline.com/ielts-listening-test-35/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Answer the following questions using **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "1  On which day and date does the woman want to fly to Toronto? {{1}}\n\n2  What class does the woman want to fly in? {{2}}\n\n3  What is the lowest price for a ticket on the days the customer has chosen? {{3}}\n\n4  What do the ticket prices include? {{4}}",
+     "answers": {
+      "1": "Thursday 16",
+      "2": "business",
+      "3": "3200",
+      "4": "taxes and surcharges"
+     }
+    },
+    {
+     "title": "Questions 5–8",
+     "instructions": "Complete the table below using **NO MORE THAN ONE WORD OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "{{5}} {{6}}\n\n{{7}} {{8}}",
+     "answers": {
+      "5": "1.45",
+      "6": "vancouver",
+      "7": "6.15",
+      "8": "10.25"
+     },
+     "image": "data:image/png;base64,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",
+     "imageWidth": 630
+    },
+    {
+     "title": "Questions 9–10",
+     "instructions": "Answer the following questions using **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "9  What is the customer’s full name? {{9}}\n\n10  Which company does she work for? {{10}}",
+     "answers": {
+      "9": "mary-anne reece",
+      "10": "ABC stocks"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Complete the following sentences using **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "11  A tenancy agreement is a {{11}} between tenant and the landlord.\n\n12  An assured short hold tenancy means that your landlord cannot ask you to leave without a good reason during the {{12}}\n\n13  Tenants should keep a {{13}} of the tenancy agreement.\n\n{{14}} is a list of all the items in the property.",
+     "answers": {
+      "11": "written legal agreement",
+      "12": "first six months",
+      "13": "copy",
+      "14": "an inventory"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 15–17",
+     "instructions": "Choose **THREE** letters.",
+     "n": [
+      15,
+      16,
+      17
+     ],
+     "q": "Decide which THREE of the following statements about deposits are correct and write the appropriate letters on your answer sheet in any order.",
+     "options": [
+      "They are special to England",
+      "They are generally equal to one month’s rent",
+      "They can be used instead of one month’s rent",
+      "They can cover unpaid bills when you leave accommodation",
+      "They can cover the cost of damage to furniture",
+      "They are not payable when you use an accommodation agency",
+      "They can cover the legal costs of tenancy disputes."
+     ],
+     "a": [
+      "B",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 18–20",
+     "type": "select",
+     "body": "Decide which are THREE ways a landlord can legally evict a tenant (other than an excluded tenant) and write the appropriate letters on your answer sheet in any order.\n\n18  {{18}}\n\n19  {{19}}\n\n20  {{20}}\n\n- **A**  By moving into the property\n- **B**  By moving a member of his family into the property\n- **C**  By applying to your educational institution for your eviction\n- **D**  By waiting until the tenancy agreement expires\n- **E**  By giving you notice that you have to leave\n- **F**  By giving you at least 4 weeks’ notice that you have to leave\n- **G**  By getting a court to issue an order for you to leave\n- **H**  By contacting a law centre or the Citizens’ Advice Bureau",
+     "options": [
+      "A  By moving into the property",
+      "B  By moving a member of his family into the property",
+      "C  By applying to your educational institution for your eviction",
+      "D  By waiting until the tenancy agreement expires",
+      "E  By giving you notice that you have to leave",
+      "F  By giving you at least 4 weeks’ notice that you have to leave",
+      "G  By getting a court to issue an order for you to leave",
+      "H  By contacting a law centre or the Citizens’ Advice Bureau"
+     ],
+     "answers": {
+      "18": "D",
+      "19": "F",
+      "20": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Answer the following questions using **NO MORE THAN THREE WORDS** for an answer.",
+     "type": "gap",
+     "body": "21  What did Klara originally want to do her project on? {{21}}\n\n22  Where can Klara read about housing prices every day? {{22}}\n\n23  Which facilities might influence housing prices? {{23}}\n\n24  What did Klara’s friend suggest including information on? {{24}}\n\n25  Where could Klara get such information from? {{25}}",
+     "answers": {
+      "21": "voting patterns",
+      "22": "newspapers",
+      "23": "schools",
+      "24": "crime rates",
+      "25": "police"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the following sentences using **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "26  In the middle part, Klara needs to use a {{26}}\n\n27  The professor suggests {{27}} of the bibliography\n\n28  The professor suggests that headings are {{28}}\n\n29  How much longer does Klara have to finish the project? {{29}}\n\n30  What’s the last thing Klara needs to do before giving the professor her project? {{30}}",
+     "answers": {
+      "26": "uniform approach",
+      "27": "changing the format",
+      "28": "short",
+      "29": "a month",
+      "30": "proofreading"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Answer the following information about British Education scholarships using **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "British Education Scholarships\n\n- Available to all overseas students\n- For students at {{31}} level\n- 2000 awarded each year\n- Full award {{32}} award or partial award\n- Worth up to £{{33}}",
+     "answers": {
+      "31": "postgraduate",
+      "32": "fees-only",
+      "33": "20000"
+     }
+    },
+    {
+     "title": "Questions 34–35",
+     "instructions": "Answer the following questions about Commonwealth Scholarships using **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "34  Where should you apply for this scholarship? {{34}}\n\n35  How much is each scholarship worth? {{35}}",
+     "answers": {
+      "34": "office",
+      "35": "£5000 to £15000"
+     }
+    },
+    {
+     "title": "Questions 36–38",
+     "instructions": "Complete the following information about Foreign Office Scholarships using **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Foreign Office Scholarships\n\n- Awarded jointly by the Foreign Office and HE Institutions\n- Usually awarded for {{36}}\n- Not employed by government or {{37}}\n- Course must be in field of {{38}}",
+     "answers": {
+      "36": "taught postgraduate courses",
+      "37": "international organisation",
+      "38": "development"
+     }
+    },
+    {
+     "title": "Questions 39–40",
+     "instructions": "Answer the following questions about Overseas Students Research Awards using **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "39  Which cost is covered by these awards? {{39}}\n\n40  Which organization provides these awards? {{40}}",
+     "answers": {
+      "39": "fees",
+      "40": "ministry of education"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "35_we.mp3"
+}

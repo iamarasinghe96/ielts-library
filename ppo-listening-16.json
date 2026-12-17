@@ -1,0 +1,281 @@
+{
+ "id": "ppo-listening-16",
+ "module": "listening",
+ "title": "Listening Test 16",
+ "source": "https://practicepteonline.com/ielts-listening-test-16/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the table below using **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Name of library | Location | Opening times | Other information |\n| Bailey Library | Parkville campus | 8.30 am to {{1}} pm weekdays | Popular with students |\n| Brown Library | Near Stratton Street and {{2}} | 7 am to 2 am daily | Open to {{3}} students only |\n| RMIT Library | Level 5, building 8, {{4}} Swan Street | 10 am – 12 midnight Monday to Friday / 10 am – {{5}} pm Saturdays and Sundays | Good internet facilites |",
+     "answers": {
+      "1": "10|ten",
+      "2": "royal parade",
+      "3": "biomedical",
+      "4": "360",
+      "5": "6|six"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Complete the flow chart below. Write **NO MORE THAN ONE WORD** for each answer.",
+     "type": "gap",
+     "body": "Process of booking a computer\n\n- Step 1: log in to {{6}} using your student number and\n\n{{7}}\n\n- Step 2: choose the resource type you would like to use\n- Step 3: select {{8}} of computer\n- Step 4: select date of booking using {{9}} options\n- Step 5: complete your booking. Your name should appear on the booking\n\n{{10}}",
+     "answers": {
+      "6": "bookit",
+      "7": "password",
+      "8": "location",
+      "9": "view",
+      "10": "schedule"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Question 11",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      11
+     ],
+     "pick": 2,
+     "q": "Doors Open",
+     "options": [
+      "is an annual event",
+      "lasts for one week",
+      "is a free event",
+      "happens in spring",
+      "is more than 100 years old"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Question 12",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      12
+     ],
+     "pick": 2,
+     "q": "The Observatory",
+     "options": [
+      "is situated in Edinburgh",
+      "was built 20 years ago",
+      "regularly participates in the Doors Open event",
+      "is 120 years old",
+      "is open to visitors every day of the year"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Question 13",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      13
+     ],
+     "pick": 2,
+     "q": "Planetarium Shows",
+     "options": [
+      "take place twice a day",
+      "are more popular on Saturday",
+      "run on Saturday and Sunday",
+      "run four times a day",
+      "finish at half past ten"
+     ],
+     "a": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Question 14",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      14
+     ],
+     "pick": 2,
+     "q": "All tickets",
+     "options": [
+      "must be booked in advance",
+      "are already sold out",
+      "are on sale at the information point",
+      "must be booked online",
+      "are available for from midday"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the sentences using **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "15  The tour of the telescope dome includes access to the {{15}} of the building\n\n16  Tour participants are advised to have suitable {{16}}\n\n17  Visitors to the Crawford Collection can see items from the astronomical {{17}} on display\n\n18  The children’s craft workshops take place in the {{18}}\n\n19  During the craft workshops children can construct a model of a {{19}}\n\n20  Children also have the opportunity to colour a {{20}}",
+     "answers": {
+      "15": "roof",
+      "16": "shoes",
+      "17": "library",
+      "18": "visitor centre",
+      "19": "telescope",
+      "20": "planet"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–23",
+     "instructions": "Choose **THREE** letters A-G. Which **THREE** examples of space junk are mentioned by the speaker?",
+     "n": [
+      21,
+      22,
+      23
+     ],
+     "q": "________",
+     "options": [
+      "cans",
+      "cooling tanks",
+      "metal plates",
+      "metal screws",
+      "paint",
+      "satellites",
+      "whole rackets"
+     ],
+     "a": [
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "title": "Questions 24–26",
+     "instructions": "Which country is responsible for depositing the following percentages of space junk?",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 24,
+       "q": "28% ________ (25) 29% ________ (26) 37% ________",
+       "options": [
+        "China",
+        "Europe",
+        "India",
+        "Russia",
+        "United States"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "29% ________ (26) 37% ________",
+       "options": [
+        "China",
+        "Europe",
+        "India",
+        "Russia",
+        "United States"
+       ],
+       "a": "E"
+      },
+      {
+       "n": 26,
+       "q": "37% ________",
+       "options": [
+        "China",
+        "Europe",
+        "India",
+        "Russia",
+        "United States"
+       ],
+       "a": "D"
+      }
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "instructions": "Complete the table below. Choose the answers from the options and write the appropriate letter A-I next to questions 27-30.",
+     "type": "select",
+     "body": "Space Junk – Satellites\n\n| Name of Satellite | Country of origin | Notes |\n| UARS | United States | – Size and weight of {{27}} / – Was in space for two decades |\n| Skylab | United States | – Ended up in {{28}} / – Weight of {{29}} |\n| Mir | Russia | – Larger than UARS / – Ended up in {{30}} |\n\n- **A**  a grown up gorilla\n- **B**  a double decker bus\n- **C**  the desert\n- **D**  Eastern Australia\n- **E**  the 1980s\n- **F**  2001\n- **G**  100 tonnes\n- **H**  the South Pacific",
+     "options": [
+      "A  a grown up gorilla",
+      "B  a double decker bus",
+      "C  the desert",
+      "D  Eastern Australia",
+      "E  the 1980s",
+      "F  2001",
+      "G  100 tonnes",
+      "H  the South Pacific"
+     ],
+     "answers": {
+      "27": "B",
+      "28": "C",
+      "29": "G",
+      "30": "H"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the table below. Use **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Supermarket Layout\n\n| Name of area | Location of area | Purpose of area |\n| Decompression zone (sometimes called the {{31}} zone) | Situated immediately inside the entrance and is generally free of {{32}} | To encourage the customer to {{33}} to the supermarket |\n| {{34}} zone | Situated on the right side near the front door | To encourage customers to relax before they start shopping |\n| Power aisle | The central route through the supermarket | To display {{35}} |",
+     "answers": {
+      "31": "dead",
+      "32": "stock",
+      "33": "adjust",
+      "34": "dwell",
+      "35": "offers"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Which items do the following sentences apply to? Write correct letter A, B, C, D or E next to questions 36-40.",
+     "type": "select",
+     "body": "- **A**  fruit and vegetables\n- **B**  bread and milk\n- **C**  cheap tinned foods\n- **D**  flowers\n- **E**  sunglasses\n\n36  They are referred to as distress goods {{36}}\n\n37  They are always located at the front of the supermarket {{37}}\n\n38  They are referred to as destination goods {{38}}\n\n39  They are normally located below eye level {{39}}\n\n40  They are often located at the check-out {{40}}",
+     "options": [
+      "A  fruit and vegetables",
+      "B  bread and milk",
+      "C  cheap tinned foods",
+      "D  flowers",
+      "E  sunglasses"
+     ],
+     "answers": {
+      "36": "D",
+      "37": "A",
+      "38": "B",
+      "39": "C",
+      "40": "E"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "16_we.mp3"
+}

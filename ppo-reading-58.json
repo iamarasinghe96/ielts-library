@@ -1,0 +1,199 @@
+{
+ "id": "ppo-reading-58",
+ "module": "reading",
+ "title": "GT Reading Test 58",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-58/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "The best travel wallets\n\nKeep all your bank cards, documents, passports and ID in one of these convenient carriers, which have been selected by Becca Meier.\n\n[A] Kipling Travel Doc Travel Document Holder\n\nThis zip-around wallet comes in five different patterns and is made of nylon. It also has a space where users can put a pen, pockets for cards, an ID window and a pocket for change.\n\n[B] Lifeventure Mini Travel Document Wallet\n\nThis is a waterproof wallet, which uses anti-RFID (radio frequency identification) material so your financial details will be safe. It is black with smart sky-blue finishing touches and has a small internal compartment, a smartphone pocket and an external pocket, It can fit two passports.\n\n[C] Cath Kidston Breton Stripe\n\nA wallet so slim it could easily pass for a small notebook. The inside compartment labels identifying each separate section all have silver lettering on them. The wallet has a special coating which makes it easy to wipe anything like sand off.\n\n[D] Ted Baker Voyager’s Travel Wallet\n\nThis wallet comes in smooth black leather, and is no bigger than a passport, but roomy enough for any insurance documents or flight tickets. A small navy-blue pen is supplied inside.\n\n[E] Radley Abbey Travel Wallet\n\nThis plain travel wallet opens up to reveal pockets in various colours labelled ‘cards’, ‘passport’ and ‘tickets’, as well as others left blank for extras. It comes in a handy drawstring bag.\n\n[F] Gotravel Organiser\n\nThe black wallet features seven slip-in card compartments, two small interior zip pockets and a load of other slip-in compartments, it can fit at least four passports.\n\n[G] Gotravel Glo Travel Wallet\n\nThis is a simple, very reasonably priced wallet. It is made of PVC plastic and will suit those who like a wallet that is easy to spot. It comes in a range of bright colours with a white holiday-related design on the front. It has five compartments that can fit a passport with other cards/tickets.\n\nUK rail services – how do l claim for my delayed train?\n\nGenerally, if you have been delayed on a train journey, you may be able to claim compensation, but train companies all have different rules, so it can be confusing to work out what you’re entitled to. The type of delay you can claim for depends on whether the train company runs a Delay Repay scheme or a less generous, older-style scheme.\n\nDelay Repay is a train operator scheme to compensate passengers when trains are late, and the train company will pay out even if it was not responsible for the delay. The scheme varies between companies, but up to 2016 most paid 50 percent of the single ticket cost for 30 minutes’ delay and 100 percent for an hour. On the London Underground, you get a full refund for 15-minute delays.\n\nCompanies that do not use Delay Repay and still use the older scheme will not usually pay compensation if the problem is considered to be out of their control. But it is still worth asking them for compensation, as some may pay out. You are unlikely to get compensation for a delay if any of the following occur:\n\n- Accidents involving people getting onto the line illegally\n- Gas leaks or fires in buildings next to the line which were not caused by a train company\n- Line closures at the request of the emergency services\n- Exceptionally severe weather conditions\n- Strike action\n\nNational Rail Conditions of Travel state that you are entitled to compensation in the same form that you paid for the ticket. Some train companies are still paying using rail vouchers, which they are allowed to do if you do not ask for a cash refund.\n\nSince 2016, rail passengers have acquired further rights for compensation through the Consumer Rights Act. This means that passengers could now be eligible for compensation due to: a severely overcrowded train with too few carriages available; a consistently late running service; and a service that is delayed for less than the time limit that applied under existing compensation schemes.\n\nHowever, in order to exercise their rights beyond the existing compensation schemes, for instance Delay Repay, and where the train operating company refuses to compensate despite letters threatening court action, passengers may need to bring their claims to a court of law.",
+   "groups": [
+    {
+     "title": "Questions 1–8",
+     "instructions": "Look at the seven reviews of travel wallets, A-G, on page 84.",
+     "type": "select",
+     "body": "For which travel wallet are the following statements true?\n\nWrite the correct letter, A-G, in boxes 1-8 on your answer sheet.\n\nNB You may use any letter more than once.\n\n1  This wallet will suit people who prefer natural materials. {{1}}\n\n2  Users of this wallet do not need to worry about taking it out in the rain. {{2}}\n\n3  Parts of the inside of this wallet have categories printed on them in one colour. {{3}}\n\n4  This wallet would suit someone who needs to keep several passports together. {{4}}\n\n5  Something is provided for writing. {{5}}\n\n6  This will suit people who want to be able to find their document wallet easily in their luggage. {{6}}\n\n7  Something to keep this wallet in is provided. {{7}}\n\n8  This wallet has been specially made to prevent people detecting the numbers on any bank cards, etc. inside it. {{8}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "1": "D",
+      "2": "B",
+      "3": "C",
+      "4": "F",
+      "5": "D",
+      "6": "G",
+      "7": "E",
+      "8": "B"
+     }
+    },
+    {
+     "title": "Questions 9–14",
+     "instructions": "Do the following statements agree with the information given in the text on page 86? In boxes 9-14 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 9,
+       "q": "The system for claiming compensation varies from one company to another.",
+       "a": "TRUE"
+      },
+      {
+       "n": 10,
+       "q": "Under Delay Repay, a train company will only provide compensation if it caused the delay.",
+       "a": "FALSE"
+      },
+      {
+       "n": 11,
+       "q": "Under Delay Repay, underground and other train companies give exactly the same amounts of money in compensation.",
+       "a": "FALSE"
+      },
+      {
+       "n": 12,
+       "q": "An increasing number of train companies are willing to pay compensation for problems they are not responsible for.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 13,
+       "q": "It is doubtful whether companies using the older scheme will provide compensation if a delay is caused by a strike.",
+       "a": "TRUE"
+      },
+      {
+       "n": 14,
+       "q": "Passengers may receive compensation in the form of a train voucher if they forget to request cash.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Vacancy for food preparation assistant\n\nDurrant House pic runs restaurants and cafes as concessions in airports, train stations and other busy environments around the country. We currently have a vacancy for a food preparation assistant in our restaurant at Locksley Stadium, serving football fans and concert-goers before, during and after events. In addition, we cater for private parties several times a week. If you have relevant experience and a passion for preparing food to a very high standard, we’ll be delighted to hear from you. You must be able to multitask and to work in a fast-paced environment. It goes without saying that working as an effective and supportive member of a team is essential so you need to be happy in this type of work.\n\nThe role includes the usual responsibilities, such as treating hygiene as your number one priority, cleaning work areas, and doing whatever is required to provide food of excellent quality. The person appointed will carry out a range of tasks, including ensuring all raw food items are fresh, preparing vegetables to be cooked, making sure frozen food products are used in rotation, and throwing away any food products that are near or have passed their expiry date. He or she will be required to familiarise themselves with the storage system, so as to put food product supplies in the proper place and retrieve them in the right order. In particular; we are looking for someone with skill at baking, to play a large role in the production of pies and cakes.\n\nGiven the nature of the venue, working hours vary from week to week, depending on the events being held, and will often involve starting early in the morning or finishing late at night. You can expect to work an average of around 18 hours a week, although this cannot be guaranteed. You will also have the opportunity to work in another of our sites for one or two days a week, or for longer periods, and will be paid for ten days of holidays a year, Training will be provided in food safety.\n\nIf this sounds like the job for you, please contact Jo Simmons at simmons.j@durrant-house.com.\n\n- payment is made for holidays\n\nSetting up a business partnership in the UK\n\nTwo or more people can go into business together by setting up either a limited company or a partnership. A partnership is the easier way to get started, and simply links two or more people together in a simple business structure. Unlike a limited company, a partnership doesn’t have a separate legal status. The partners are usually self-employed individuals, although a limited company counts as a ‘legal person’ and can also be a partner.\n\nIn a partnership, you and your partner or partners personally share responsibility for your business. This means, among other things, that if your business cannot afford to pay its debts, you must pay them yourselves. Again, this is not the case with a limited company. Partners share the business’s profits, and each partner pays tax on their share.\n\nWhen you set up a business partnership you need to choose a name. You can trade under your own names, for example, ‘Smith and Jones’, or you can choose another name for your business. You don’t need to register your name. However, you should register your name as a trademark if you want to stop people from trading under your business name.\n\nBusiness partnership names must not include ‘limited’, ‘Ltd’, ‘limited liability partnership’, ‘LLP’, ‘public limited company’ or ‘pic’, be offensive, or be the same as an existing trademark. Your name also can’t suggest a connection with government or local authorities, unless you get permission. There is no central database of partnership names in the UK, so to avoid using the same name as another business, it is advisable to search on the internet for the name you are considering.\n\nYou must include all the partners’ names and the business name (if you have one) on official paperwork, for example invoices. You must choose a ‘nominated partner’ who is responsible for registering your partnership with HM Revenue and Customs (HMRC), the government department responsible for the collection of taxes. This person is responsible for managing the partnership’s tax returns and keeping business records. Alternatively, you can appoint an agent to deal with HMRC on your behalf.\n\nAll partners need to register with HMRC separately and send their own tax returns as individuals. You must register by 5 October in your business’s second tax year, or you could be charged a penalty. You must also register for VAT if your VAT taxable turnover is more than £85,000. You can choose to register if it’s below this, for example to reclaim VAT on business supplies.",
+   "groups": [
+    {
+     "title": "Questions 15–19",
+     "instructions": "Complete the notes below. Choose **ONE** WORD ONLY from the text for each answer. Write your answers in boxes 15-19 on your answer sheet,",
+     "type": "gap",
+     "body": "Vacancy for food preparation assistant\n\nLocation of restaurant: in a {{15}}\n\nRequirements:\n\n- relevant experience\n- ability to multitask\n- must enjoy working in a {{16}}\n\nResponsibilities include:\n\n- maintaining high standards of {{17}}\n- checking the freshness of raw food\n- ensuring no food is used after its expiry date\n- learning the procedure for the {{18}}\n- doing a considerable amount of the baking\n\nConditions:\n\n- working hours are not {{19}}",
+     "answers": {
+      "15": "Stadium",
+      "16": "Team",
+      "17": "Hygiene",
+      "18": "Storage",
+      "19": "Guaranteed"
+     }
+    },
+    {
+     "title": "Questions 20–27",
+     "instructions": "Complete the sentences below. Choose **ONE** WORD ONLY from the text for each answer. Write your answers in boxes 20-27 on your answer sheet.",
+     "type": "gap",
+     "body": "20  A partnership is different from a limited company in not having its own {{20}} as a legal body.\n\n21  The partners are personally responsible for paying all the partnership’s {{21}}\n\n22  The partnership’s {{22}} are divided between the partners.\n\n23  Registering the partnership’s name prevents others from using that name when {{23}}\n\n24  The best way to find out if a name is already in use is to use the {{24}}\n\n25  The names of the partners and the partnership must appear on {{25}} and other documents.\n\n26  You must have a nominated partner, or someone to act as your {{26}} for all contact with HIVIRC.\n\n27  You will have to pay a {{27}} if you miss the deadline for registering the partnership.",
+     "answers": {
+      "20": "Status",
+      "21": "Debts",
+      "22": "Profits",
+      "23": "Trading",
+      "24": "Internet",
+      "25": "Invoices",
+      "26": "Agent",
+      "27": "Penalty"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "THE ROLE OF THE SWISS POSTBUS\n\nThe Swiss PostBus Limited is the largest of the country’s 78 coach companies. Administered by the Motor Services Department of the Post Office, it carries over 120 million passengers each year and is carefully integrated with other public transport services: trains, boats and mountain cableways. The Swiss transportation system resembles a tree, with the larger branches representing federal and private railways, the smaller branches being the coaches, and the twigs being the urban transit operators running trams, city buses, boats, chairlifts and so on. But the trunk that holds the tree together is the vast postbus network, without which the whole network would not function.\n\nThere isn’t an inhabited place in Switzerland that cannot be reached by some sort of public transport. Federal law and the Swiss Constitution stipulate that every village with a population greater than 40 is entitled to regular bus services. The frequency of these services is directly related to population density. Timetables are put together four years in advance, and seldom change. If a new route is to be introduced, the population of the area affected is invited to vote in a referendum.\n\nAt times, postbuses are the main — sometimes the only — links between settlements. These coaches, often with a trailer in tow to increase their capacity, are a common sight in high-altitude regions, and their signature sound — part of Rossini’s William Tell Overturn, played by the drivers on three-tone post horns with electrical compressors at every road turn — is one of the most familiar Swiss sounds.\n\nThe three-tone horns can still be used to ‘talk’ to post offices (and each other) from a distance. By altering the combination of the tones, a driver can announce ‘departure of post1, ‘arrival of post’, ‘arrival of special post’, and so on – so much more romantic and often more reliable than radio or mobile phones. This musical ‘language’ started in the mid-nineteenth century, when the coach drivers could also blow their horns a certain number of times on approaching the station to indicate the number of horses needing to be fed, giving the stationmaster time to prepare the fodder.\n\nThe postbus history goes back to 1849, when the Swiss postal service was made a monopoly. The role of today’s modern yellow buses was, back then, played by horse-drawn carriages (or in winter by sleighs, in order to travel on snow), which were the same colour. By 1914, eight years after the first motor coaches were introduced, there were still 2,500 horses, 2,231 coaches (or carriages) and 1,059 sleighs in service.\n\nAfter the First World War, Swiss Post bought a fleet of decommissioned military trucks which were converted into postbuses, but it was not until 1961 that the last horse-drawn coach was replaced with a motorised version.\n\nToday, the Swiss Post Office boasts one of the worlds most advanced coach fleets, including fuel-cell models and the world’s first driverless bus. This was launched in 2015 in the town of Sion, the capital of the canton of Valais, one of the 26 cantons, or administrative regions, that make up the country.\n\nPostbuses often go to places that other means of transport cannot reach. Most of the drivers therefore see themselves as educators and tour guides. Although it’s not in their job description, they’re likely to point out the sights — waterfalls, gorges, and so on — and are always ready to pull over for a photo opportunity.\n\nSwitzerland’s longest postbus journey, and one of the highest, crosses four mountain passes – an eight-hour trip undertaken by a single postbus. The route goes through several cantons; two languages (German and Italian); all four seasons – from burning sunshine to showers and heavy snowfalls; and countless places of interest, One of the passes, the Gotthard, is often described as ‘the People’s Road’, probably because it connects the German-speaking canton of Uri with Italian-speaking Ticino. Like Switzerland itself, postbuses ‘speak’ all four state languages: German, French, Italian and Romansh – and by law, their automated intercom announcements are given in the language of whichever canton the bus is currently passing through.\n\nIrrespective of their previous driving experience, drivers undergo lots of training. During the first year, they have, to drive postbuses under the supervision of a more experienced driver. Only after two years of safe driving in the valleys can they be pronounced ready for a mountain bus.\n\nSome routes are not at all busy, with the bus often carrying just two or three passengers at a time. But for most people living in small mountain villages, the postbus is of the utmost importance. It not only carries the villagers to town and back, it takes village children to and from school, delivers mail, transports milk from the village farms down to the valley, collects rubbish from the village (Swiss laws do not allow dumping anywhere in the mountains), and brings building materials to households. It takes elderly villagers to shops and carries their shopping up the hill to their homes. More a friend than just a means of transportation, for the dwellers of mountain villages the postbus is an essential part of life.",
+   "groups": [
+    {
+     "title": "Questions 28–32",
+     "instructions": "Choose the correct letter, A, B, C or D. Write the correct letter in boxes 28-32 on your answer sheet.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 28,
+       "q": "When comparing the Swiss transportation system to a tree, the writer emphasises",
+       "options": [
+        "the size of the postbus system.",
+        "how competitive the postbus system is.",
+        "how important the postbus system is.",
+        "the threat to the postbus system."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 29,
+       "q": "What is said about bus services in the second paragraph?",
+       "options": [
+        "Villages have the chance to request more buses every four years.",
+        "New routes are often introduced to reflect an increase in population.",
+        "Bus timetables tend to change every four years.",
+        "The number of buses that call at a village depends on how many people live there,"
+       ],
+       "a": "D"
+      },
+      {
+       "n": 30,
+       "q": "According to the fourth paragraph, what were three-tone horns first used to indicate?",
+       "options": [
+        "how many coach horses required food",
+        "how long the bus would stay at the station",
+        "how many passengers wanted a meal",
+        "how soon the bus would arrive at the station"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 31,
+       "q": "What point does the writer make about the postbus drivers?",
+       "options": [
+        "Many choose to give passengers information about the surroundings.",
+        "Most are proud of driving buses to places without other forms of transport.",
+        "They are required to inform passengers about the sights seen from the bus.",
+        "They are not allowed to stop for passengers to take photographs."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 32,
+       "q": "What is said about the buses’ automated announcements?",
+       "options": [
+        "They are given in the language of the bus’s starting point.",
+        "The language they are given in depends on where the bus is at the time.",
+        "They are always given in all the four languages of Switzerland.",
+        "The language they are given in depends on the bus’s destination."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 33–40",
+     "instructions": "Do the following statements agree with the information given in the text on pages 92 and 93? in boxes 33-40 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "gap",
+     "body": "33  Some postbuses after the First World War were originally army vehicles. {{33}}\n\n34  The number of driverless buses has increased steadily since 2015. {{34}}\n\n35  On the longest postbus route in Switzerland, passengers have to change buses. {{35}}\n\n36  The weather on the longest postbus route is likely to include extreme weather conditions. {{36}}\n\n37  There is a widely used nickname for part of the longest route used by postbuses. {{37}}\n\n38  Bus drivers’ training can be shortened if they have driven buses before joining Postbus. {{38}}\n\n39  In some villages most passengers are school children. {{39}}\n\n40  Buses carry only rubbish that can be recycled. {{40}}",
+     "answers": {
+      "33": "True",
+      "34": "Not given",
+      "35": "False",
+      "36": "True",
+      "37": "True",
+      "38": "False",
+      "39": "Not give",
+      "40": "Not given"
+     }
+    }
+   ]
+  }
+ ]
+}

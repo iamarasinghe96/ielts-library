@@ -1,0 +1,341 @@
+{
+ "id": "ppo-listening-20",
+ "module": "listening",
+ "title": "Listening Test 20",
+ "source": "https://practicepteonline.com/ielts-listening-test-20/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Question 1",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 1,
+       "q": "Mr. Jones moved to Los Angeles",
+       "options": [
+        "two weeks ago",
+        "three weeks ago",
+        "two days ago"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Question 2",
+     "instructions": "Answer the question with **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "2  When does Mr. Jones have to go to his office? {{2}}",
+     "answers": {
+      "2": "next monday"
+     }
+    },
+    {
+     "title": "Question 3",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 3,
+       "q": "Mr. Jones for a(n)",
+       "options": [
+        "insurance company",
+        "medical company",
+        "real estate company"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 4–5",
+     "instructions": "Complete the following sentences with **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "Mr. Jones’ appointment with the doctor is at {{4}} am on\n\n{{5}}",
+     "answers": {
+      "4": "9|nine",
+      "5": "thursday"
+     }
+    },
+    {
+     "title": "Questions 6–8",
+     "instructions": "Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "List any THREE medical tests that the insurance company requires Mr. Jones to have\n\n{{6}}\n\n{{7}}\n\n{{8}}",
+     "answers": {
+      "6": "blood pressure",
+      "7": "urine",
+      "8": "ECG"
+     }
+    },
+    {
+     "title": "Questions 9–10",
+     "instructions": "Answer the following questions. Write **ONE** WORD OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "9  What is Mr. Jones’ home telephone number including the area code? {{9}}\n\n10  What is secretary’s first name? {{10}}",
+     "answers": {
+      "9": "8055230296",
+      "10": "Rebecca"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–13",
+     "instructions": "Complete the following sentences with **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "11  Mr. Smith manages group tours to Australia, New Zealand and the {{11}}\n\n12  Morning Sun Travel did some {{12}} and developed their new tour.\n\n13  From the Five Seasons Hotel Sydney, one can clearly see a harbor, a bridge and {{13}}",
+     "answers": {
+      "11": "southsea islands",
+      "12": "(market) research",
+      "13": "opera house"
+     }
+    },
+    {
+     "title": "Question 14",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 14,
+       "q": "Mr. Smith says that to get used to the time difference it is best to",
+       "options": [
+        "have a rest",
+        "visit a harbor",
+        "go outside"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Question 15",
+     "instructions": "Complete the following sentence WITH **ONE** WORD only.",
+     "type": "gap",
+     "body": "15  A wombat looks like a {{15}} with two short legs.",
+     "answers": {
+      "15": "bear"
+     }
+    },
+    {
+     "title": "Question 16",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 16,
+       "q": "After the visit to the Sydney Olympic Site the tour group will return to downtown Sydney by",
+       "options": [
+        "bus",
+        "boat",
+        "seaplane"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Question 17",
+     "instructions": "Answer the question with **ONE** WORD OR A NUMBER only.",
+     "type": "gap",
+     "body": "17  How high will the seaplane fly over Bondi Beach? {{17}}",
+     "answers": {
+      "17": "500 feet"
+     }
+    },
+    {
+     "title": "Questions 18–19",
+     "instructions": "Complete the sentence below with **ONE** WORD only.",
+     "type": "gap",
+     "body": "Mr. Smith says that in addition to Italian and Chinese food, in Australian cities one can find\n\n{{18}} and {{19}} cuisine.",
+     "answers": {
+      "18": "greek",
+      "19": "mexican"
+     }
+    },
+    {
+     "title": "Question 20",
+     "instructions": "Answer the question with **ONE** WORD only.",
+     "type": "gap",
+     "body": "20  After Sydney, what is the destination on the tour itinerary? {{20}}",
+     "answers": {
+      "20": "melbourne"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–23",
+     "instructions": "Choose **THREE** letters from A-E.",
+     "n": [
+      21,
+      22,
+      23
+     ],
+     "q": "Why is Ann late preparing her talk?",
+     "options": [
+      "her mother is ill",
+      "the doctor says Ann should do all the cooking and cleaning for her mother",
+      "Ann and her mother cannot pay for extra help",
+      "the neighbours are all too busy to help her mother",
+      "she spends too much time playing computer games"
+     ],
+     "a": [
+      "A",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 24–25",
+     "instructions": "Complete the following sentences with **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "When studying {{24}} in high school, Bill read about an experiment on how wearing a uniform can change people’s {{25}}",
+     "answers": {
+      "24": "social studies",
+      "25": "personalities"
+     }
+    },
+    {
+     "title": "Questions 26–27",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 26,
+       "q": "Bill thinks that the professor is from",
+       "options": [
+        "University of America",
+        "University of California",
+        "University of Los Angeles"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 27,
+       "q": "The police took the students to a",
+       "options": [
+        "school",
+        "prison",
+        "police station"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 28–29",
+     "instructions": "Choose **TWO** letters from A-E.",
+     "n": [
+      28,
+      29
+     ],
+     "q": "Why does Bill say the arrested students did not know the other students?",
+     "options": [
+      "they had not been introduced",
+      "they went to different schools",
+      "to prevent them realizing they were there for the experiment they had signed up for",
+      "the other students were in uniform",
+      "the professor did not want them to know each other"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "title": "Question 30",
+     "instructions": "Complete the following sentence with **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "30  Bill says the ‘prisons’ started having {{30}}",
+     "answers": {
+      "30": "nervous breakdown"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 31–32",
+     "instructions": "Choose **TWO** letter from A-E.",
+     "n": [
+      31,
+      32
+     ],
+     "q": "The lecturer will talk about",
+     "options": [
+      "the media",
+      "the internet",
+      "types of message",
+      "Yahoo",
+      "advertising"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 33–34",
+     "instructions": "Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "The speaker says effective advertising depends on the right {{33}} and the\n\n{{34}}",
+     "answers": {
+      "33": "type",
+      "34": "message"
+     }
+    },
+    {
+     "title": "Question 35",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 35,
+       "q": "Advertisers always want to change people’s",
+       "options": [
+        "buying habits",
+        "life",
+        "working habits"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the sentences with **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "People usually buy {{36}} because they recognize the name of the manufacture. The speaker says that Shell has purchased a {{37}} and marketed a beer they called {{38}} San Fran Video Store handed out cards with a {{39}} and a {{40}} Of the store locations of them.",
+     "answers": {
+      "36": "products",
+      "37": "brewery",
+      "38": "grandads old air",
+      "39": "message",
+      "40": "list"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "20_we.mp3"
+}

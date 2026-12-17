@@ -1,0 +1,289 @@
+{
+ "id": "ppo-listening-201",
+ "module": "listening",
+ "title": "Listening Test 201",
+ "source": "https://practicepteonline.com/ielts-listening-test-201/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "| Name of restaurant | Location | Reason for recommendation | Other comments |\n| The Junction | Greyson Street, near the station | Good for people who are especially keen on {{1}} | Quite expensive / The {{2}} is a good place for a drink |\n| Paloma | In Bow Street next to the cinema | {{3}} food, good for sharing | Staff are very friendly / Need to pay £ 50 deposit / A limited selection of {{4}} / Food on the menu |\n| The {{5}} | At the top of a {{6}} | A famous chef / All the {{7}} are very good / Only uses {{8}} ingredients | Set lunch costs {{9}} per person / Portions probably of {{10}} size |",
+     "answers": {
+      "1": "Fish",
+      "2": "Roof",
+      "3": "Spanish",
+      "4": "Vegetarians",
+      "5": "Audley",
+      "6": "Hotel",
+      "7": "Reviews",
+      "8": "Local",
+      "9": "Thirty",
+      "10": "Average"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Heather says pottery differs from other art forms because",
+       "options": [
+        "it lasts longer in the ground.",
+        "it is practised by more people.",
+        "it can be repaired more easily."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "Archaeologists sometimes identify the use of ancient pottery from",
+       "options": [
+        "the clay it was made with.",
+        "the marks that are on it.",
+        "the basic shape of it."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "Some people join Heather’s pottery class because they want to",
+       "options": [
+        "create an item that looks very old.",
+        "find something that they are good at.",
+        "make something that will outlive them."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "What does Heather value most about being a potter?",
+       "options": [
+        "its calming effect",
+        "its messy nature",
+        "its physical benefits"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 15,
+       "q": "Most of the visitors to Edelman Pottery",
+       "options": [
+        "bring friends to join courses.",
+        "have never made a pot before.",
+        "try to learn techniques too quickly."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 16,
+       "q": "Heather reminds her visitors that they should",
+       "options": [
+        "put on their aprons.",
+        "change their clothes.",
+        "take off their jewellery."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** things does Heather explain about kilns?",
+     "n": [
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "what their function is",
+      "hen they were invented",
+      "ways of keeping them safe",
+      "where to put one in your home",
+      "what some people use instead of one"
+     ],
+     "a": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters, A E. Which **TWO** points does Heather make about a potter’s tools?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Some are hard to hold.",
+      "Some are worth buying.",
+      "Some are essential items.",
+      "Some have memorable names.",
+      "Some are available for use by participants."
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** things do the students both believe are responsible for the increase in loneliness?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "social media",
+      "smaller nuclear families",
+      "urban design",
+      "longer lifespans",
+      "a mobile workforce"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** health risks associated with loneliness do the students agree are based on solid evidence?",
+     "n": [
+      23,
+      24
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "a weakened immune system",
+      "dementia",
+      "cancer",
+      "obesity",
+      "cardiovascular disease"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 25–26",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** opinions do both the students express about the evolutionary theory of loneliness?",
+     "n": [
+      25,
+      26
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "It has little practical relevance.",
+      "It needs further investigation.",
+      "It is misleading.",
+      "It should be more widely accepted.",
+      "It is difficult to understand."
+     ],
+     "a": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 27,
+       "q": "When comparing loneliness to depression, the students",
+       "options": [
+        "doubt that there will ever be a medical cure for loneliness.",
+        "claim that the link between loneliness and mental health is overstated.",
+        "express frustration that loneliness is not taken more seriously."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 28,
+       "q": "Why do the students decide to start their presentation with an example from their own experience?",
+       "options": [
+        "to explain how difficult loneliness can be",
+        "to highlight a situation that most students will recognise",
+        "to emphasise that feeling lonely is more common for men than women"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 29,
+       "q": "The students agree that talking to strangers is a good strategy for dealing with loneliness because",
+       "options": [
+        "it creates a sense of belonging.",
+        "it builds self-confidence.",
+        "it makes people feel more positive."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 30,
+       "q": "The students find it difficult to understand why solitude is considered to be",
+       "options": [
+        "similar to loneliness.",
+        "necessary for mental health.",
+        "an enjoyable experience."
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Reclaiming urban rivers\n\nHistorical background\n\n- Nearly all major cities were built on arriver.\n- Rivers were traditionally used by city dwellers for transport, fishing and recreation.\n- Industrial development and rising populations later led to:\n\no more sewage from houses being discharged into the river\n\no pollution from {{31}} on the river bank.\n\n- In1957, the River Thames in London wasd1:1elared biologically {{32}}\n\nRecent improvements\n\n- Seals and even a {{33}} have been seen in the River Thames.\n- Riverside warehouses are converted to restaurants and {{34}}\n- In Los Angeles, there are plans to:\n\no build a riverside {{35}}\n\no Display {{36}} projects.\n\n- In Paris, {{37}} are created on the 8’desof the river every summer.\n\nTransport possibilities\n\n- Over 2 billion passengers already travel by {{38}} in cities round the world.\n- Changes in shopping habits mean the number of deliveries that are made is increasing.\n- Instead of road transport, goods could be transported by large freight barges and electric {{39}} or, in future, by {{40}}",
+     "answers": {
+      "31": "Factories",
+      "32": "Dead",
+      "33": "Whale",
+      "34": "Apartments",
+      "35": "Park",
+      "36": "Art",
+      "37": "Beaches",
+      "38": "Ferry",
+      "39": "Bikes",
+      "40": "Drone"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "201_we.mp3"
+}

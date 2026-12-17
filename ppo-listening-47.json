@@ -1,0 +1,238 @@
+{
+ "id": "ppo-listening-47",
+ "module": "listening",
+ "title": "Listening Test 47",
+ "source": "https://practicepteonline.com/ielts-listening-test-47/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "Notes for holiday\n\nTravel information: will email the flight number\n\n- Must find out which {{1}} arriving at\n- Best taxi company {{2}}\n- Note: Simon lives in the {{3}} of the city\n- Simon’s cell phone number {{4}}\n\nWhat to pack\n\nTo wear:\n\n- Casual clothes\n- One smart dress – to wear at a {{5}}\n- A good {{6}}\n- Tough {{7}}\n\nTo read:\n\n- Try to find book named {{8}} by Rox Campbell\n\nFor presents:\n\n- For Janice {{9}}\n- For Alec {{10}} (with racing pictures)",
+     "answers": {
+      "1": "terminal",
+      "2": "Pantera",
+      "3": "east",
+      "4": "07765328411",
+      "5": "hotel (restaurant)",
+      "6": "raincoat",
+      "7": "(walking) shoes",
+      "8": "mountain lives",
+      "9": "chocolate(s)",
+      "10": "calendar"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "According to the speaker, in what way is Camber’s different from other theme parks?",
+       "options": [
+        "it is suitable for different age groups",
+        "it offers lots to do in wet weather",
+        "it has a focus on education"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "The park first opened in",
+       "options": [
+        "1980",
+        "1997",
+        "2004"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "What is included in the entrance fee?",
+       "options": [
+        "most rides and parking",
+        "all rides and some exhibits",
+        "parking and all rides"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "Becoming a member of the Adventurers Club means",
+       "options": [
+        "you can avoid queuing so much",
+        "you can enter the park free for a year",
+        "you can visit certain zones closed to other people"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 15,
+       "q": "The Future Farm zone encourages visitors to",
+       "options": [
+        "buy animals as pets",
+        "learn about the care of animals",
+        "get close to the animals"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 16,
+       "q": "When is hot food available in the park?",
+       "options": [
+        "10 am – 5.30 pm",
+        "11 am – 5 pm",
+        "10.30 am – 5 pm"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 17–20",
+     "type": "select",
+     "body": "- **A**  Must be over a certain age\n- **B**  Must use special safety equipment\n- **C**  Must avoid it if they have health problems\n- **D**  Must wear a particular type of clothing\n- **E**  Must be over a certain height\n- **F**  Must be accompanied by an adult if under 16\n\nWhat special conditions apply to the following rides?\n\nChoose FOUR answers from the list below and write correct letter A-F next to the questions 17-20\n\nSpecial conditions for visitors\n\nRides\n\n17  River Adventure {{17}}\n\n18  Jungle Jim Rollercoaster {{18}}\n\n19  Swoop Slide {{19}}\n\n20  Zip Go-carts {{20}}",
+     "options": [
+      "A  Must be over a certain age",
+      "B  Must use special safety equipment",
+      "C  Must avoid it if they have health problems",
+      "D  Must wear a particular type of clothing",
+      "E  Must be over a certain height",
+      "F  Must be accompanied by an adult if under 16"
+     ],
+     "answers": {
+      "17": "F",
+      "18": "B",
+      "19": "D",
+      "20": "E"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      21,
+      22
+     ],
+     "q": "What TWO things do Brad and Helen agree to say about listening in groups?",
+     "options": [
+      "Listening skills are often overlooked in business training",
+      "Learning to listen well is a skill that is easy for most people to learn",
+      "It is sometimes acceptable to argue against speakers",
+      "Body language is very important when listening",
+      "Listeners should avoid interrupting speakers"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      23,
+      24
+     ],
+     "q": "What TWO things does the article say about goal setting?",
+     "options": [
+      "Meetings should start with a clear statement of goals",
+      "It is important for each individual’ goals to be explained",
+      "Everybody in the group should have the same goals",
+      "Goals should be a mix of the realistic and the ideal",
+      "Goals must always to be achievable within a set time"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 25–26",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      25,
+      26
+     ],
+     "q": "What TWO things do Brad and Helen agree are weak points in the article’s section on conflict resolution?",
+     "options": [
+      "It does not explore the topic in enough detail",
+      "It only discusses conservative views",
+      "It says nothing about the potential value of conflict",
+      "It talks too much about winners and losers",
+      "It does not provide definitions of key terms"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "- **A**  Contact the tutor for clarification\n- **B**  Check the assignment specifications\n- **C**  Leave it until the last task\n- **D**  Ask a course-mate to help\n- **E**  Find information on the internet\n- **F**  Look through course handbooks\n\nWhat actions do Brad and Helen agree to do regarding the following preparation tasks?\n\nChoose FOUR answers from the list below and write the correct letter A-F next to questions 27-30.\n\nAction\n\nPreparation tasks\n\n27  Preparing the powerpoint {{27}}\n\n28  Using direct quotations {{28}}\n\n29  Creating a handout {{29}}\n\n30  Drawing up a bibliography {{30}}",
+     "options": [
+      "A  Contact the tutor for clarification",
+      "B  Check the assignment specifications",
+      "C  Leave it until the last task",
+      "D  Ask a course-mate to help",
+      "E  Find information on the internet",
+      "F  Look through course handbooks"
+     ],
+     "answers": {
+      "27": "C",
+      "28": "B",
+      "29": "D",
+      "30": "F"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Engineering for sustainable development\n\nProblem\n\n- Short growing season because of high altitude and low {{31}}\n- Fresh vegetables imported by lorry or by {{32}} , so are expensive\n- Need to use sunlight to prevent local plants from {{33}}\n- Previous programmes to provide greenhouses were {{34}}\n\nNew greenhouse\n\nMeets criteria for sustainability\n\n- Simple and {{35}} to build\n- Made mainly from local materials (mud or stone for the walls, wood and {{36}} for the roof)\n- Building and maintenance done by local craftsmen\n- Runs solely on {{37}} energy\n- Only families who have a suitable {{38}} can own one\n\nDesign\n\n- Long side faces South\n- Strong polythene cover\n- Inner {{39}} are painted black or white\n\nSocial benefits\n\n- Owners’ status is improved\n- Rural {{40}} have greater opportunities\n- More children are educated",
+     "answers": {
+      "31": "rainfall",
+      "32": "air",
+      "33": "freezing",
+      "34": "unsuccessful",
+      "35": "cheap|inexpensive",
+      "36": "grass",
+      "37": "solar",
+      "38": "location",
+      "39": "walls",
+      "40": "women"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "47_we.mp3"
+}

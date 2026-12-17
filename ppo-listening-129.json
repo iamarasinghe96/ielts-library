@@ -1,0 +1,174 @@
+{
+ "id": "ppo-listening-129",
+ "module": "listening",
+ "title": "Listening Test 129",
+ "source": "https://practicepteonline.com/ielts-listening-test-129/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Peter consumes far too much soft drink\n\n1  Peter and Mary’s diet will be both sensible and {{1}}\n\n2  Every two months, they can eat {{2}}\n\n3  On Saturdays, they will go {{3}}\n\n4  This coming Saturday, they will go to {{4}}\n\n5  In every meal, there will be {{5}}",
+     "answers": {
+      "1": "practical",
+      "2": "pizzas",
+      "3": "(light) walking",
+      "4": "pine park",
+      "5": "fruit juice"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Choose the correct letter C, I or B.",
+     "type": "select",
+     "body": "- **C**  Chocolate\n- **I**  Ice-cream\n- **B**  Biscuits\n\n|  | Tuesday | Thursday | Sunday |\n| Peter’s choice | B | {{7}} | {{9}} |\n| Mary’s choice | {{6}} | {{8}} | {{10}} |",
+     "options": [
+      "C  Chocolate",
+      "I  Ice-cream",
+      "B  Biscuits"
+     ],
+     "answers": {
+      "6": "C",
+      "7": "B",
+      "8": "A",
+      "9": "C",
+      "10": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Advantages of Stanfield Childcare Centre\n\n|  | 1 | 2 | 3 |\n| Detail | walls are {{11}} | teachers are able to teach a {{13}} | they {{15}} surfaces daily |\n| Another detail | includes the {{12}} | there are many special {{14}} | procedures to limit the spread of {{16}} |",
+     "answers": {
+      "11": "padded",
+      "12": "corners",
+      "13": "special skill",
+      "14": "learning toys",
+      "15": "disinfect",
+      "16": "germs"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Choose the correct letter A, B or C. NB You may use a letter more than once. Which childcare worker?",
+     "type": "select",
+     "body": "17  has her own children? {{17}}\n\n18  often sleeps at the centre? {{18}}\n\n19  is good with shy children? {{19}}\n\n20  is a good cook? {{20}}\n\n- **A**  Andrea\n- **B**  Bella\n- **C**  Cathy",
+     "options": [
+      "A  Andrea",
+      "B  Bella",
+      "C  Cathy"
+     ],
+     "answers": {
+      "17": "C",
+      "18": "A",
+      "19": "C",
+      "20": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Complete the flow chart below. Write **ONE** WORD only for each answer.",
+     "type": "gap",
+     "body": "Foundation for Essay Writing\n\nStep 1: Decide on {{21}} you like\n\nStep 2: Focus on {{22}} area of interest\n\nStep 3: Write {{23}} statement\n\nStep 4: Create {{24}}\n\nStep 5: Ensure this {{25}} clearly",
+     "answers": {
+      "21": "topic",
+      "22": "current",
+      "23": "thesis",
+      "24": "outline",
+      "25": "progresses"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the summary below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "There are several {{26}} involved in producing a good essay. The writer must think independently, and give {{27}} examples as support, each one with a reference (which is academically {{28}} ). The formatting must follow the {{29}} issued by the university, as well as the word count decided by the lecturer, although it can vary by {{30}}",
+     "answers": {
+      "26": "aspects",
+      "27": "real-life",
+      "28": "necessary",
+      "29": "style-guide",
+      "30": "10%"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Geocentrism",
+       "options": [
+        "has a long history",
+        "is similar to heliocentrism",
+        "took some time to be deduced"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 32,
+       "q": "Heliocentrism",
+       "options": [
+        "was realized only recently",
+        "was not generally accepted",
+        "fitted the views of the church"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 33,
+       "q": "The night sky",
+       "options": [
+        "is relatively simple",
+        "remains basically the same",
+        "was once used for navigation"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "| Nicolaus Copernicus | – started the Copernican {{34}} / – his book published the year he {{35}} / – this book generated little {{36}} |\n| Other Scientists | – Galileo was persecuted / – {{37}} was killed / – even the sun believed to be in {{38}} |\n| Modern Geocentrism | – based on the {{39}} / – believers also support creationism / – {{40}} of Americans believe in this |",
+     "answers": {
+      "34": "revolution",
+      "35": "died",
+      "36": "attention",
+      "37": "Bruno",
+      "38": "motion",
+      "39": "bible",
+      "40": "20%"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "129_we.mp3"
+}

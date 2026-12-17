@@ -1,0 +1,280 @@
+{
+ "id": "ppo-listening-198",
+ "module": "listening",
+ "title": "Listening Test 198",
+ "source": "https://practicepteonline.com/ielts-listening-test-198/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the form below. Write **ONE** WORD AND/OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Guitar Group\n\nCoordinator: Gary {{1}}\n\nLevel: {{2}}\n\nPlace: the {{3}}\n\n{{4}} Street first floor, room T347\n\nTime: Thursday morning at {{5}}\n\nRecommended website: The perfect {{6}}",
+     "answers": {
+      "1": "Matheison",
+      "2": "Beginners",
+      "3": "College",
+      "4": "New",
+      "5": "11|eleven (am)",
+      "6": "Instrument"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the table below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "A typical 45-minute guitar lesson\n\n| Time | Activity | Notes |\n| 5 minutes | tuning guitars | using an app or by {{7}} |\n| 10 minutes | strumming chords using our thumbs | keeping time while the teacher is {{8}} |\n| 15 minutes | playing songs | often listening to a {{9}} of a song |\n| 10 minutes | playing single notes and simple tunes | playing together, then {{10}} |\n| 5 minutes | noting things to practice at home |  |",
+     "answers": {
+      "7": "Ear",
+      "8": "Clapping",
+      "9": "Recording",
+      "10": "Alone"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "What made David leave London and move to Northsea?",
+       "options": [
+        "He was eager to develop a hobby.",
+        "He wanted to work shorter hours.",
+        "He found his job in website design unsatisfying."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "The Lifeboat Institution in Northsea was built with money provided by",
+       "options": [
+        "a local organisation.",
+        "a local resident.",
+        "the local council."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "In his health assessment, the doctor was concerned about the fact that David",
+       "options": [
+        "might be colour blind.",
+        "was rather short-sighted.",
+        "had undergone eye surgery."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "After arriving at the lifeboat station, they aim to launch the boat within",
+       "options": [
+        "five minutes.",
+        "six to eight minutes.",
+        "eight and a half minutes."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 15,
+       "q": "As a ‘helmsman’, David has the responsibility of deciding",
+       "options": [
+        "who will be the members of his crew.",
+        "what equipment it will be necessary to take.",
+        "if the lifeboat should be launched."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 16,
+       "q": "As well as going out on the lifeboat, David",
+       "options": [
+        "gives talks on safety at sea.",
+        "helps with fundraising.",
+        "recruits new volunteers."
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** things does David say about the lifeboat volunteer training?",
+     "n": [
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "The residential course developed his leadership skills.",
+      "The training in use of ropes and knots was quite brief.",
+      "The training exercises have built up his mental strength.",
+      "The casualty care activities were particularly challenging for him.",
+      "The wave tank activities provided practice in survival techniques."
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** things does David find most motivating about the work he does?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "working as part of a team",
+      "experiences when working in winter",
+      "being thanked by those he has helped",
+      "the fact that it keeps him fit",
+      "the chance to develop new equipment"
+     ],
+     "a": [
+      "A",
+      "B"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Choose the correct letter, A, B or C,",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "At first, Don thought the topic of recycling footwear might be too",
+       "options": [
+        "limited in scope.",
+        "hard to research.",
+        "boring for listeners."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "When discussing trainers, Bella and Don disagree about",
+       "options": [
+        "how popular they are among young people.",
+        "how suitable they are for school.",
+        "how quickly they wear out."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "Bella says that she sometimes recycles shoes because",
+       "options": [
+        "they no longer fit.",
+        "she no longer likes them.",
+        "they are no longer in fashion."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "What did the article say that confused Don?",
+       "options": [
+        "Public consumption of footwear has risen.",
+        "Less footwear is recycled now than in the past.",
+        "People dispose of more footwear than they used to."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 25–28",
+     "type": "select",
+     "body": "- **A**  one shoe was missing\n- **B**  the colour of one shoe had faded\n- **C**  one shoe had a hole in it\n- **D**  the shoes were brand new\n- **E**  the shoes were too dirty\n- **F**  the stitching on the shoes was broken\n\nWhat reasons did the recycling manager give for rejecting footwear, according to the students?\n\nChoose FOUR answers from the box and write the correct letter, A-F, next to Questions 25-28.\n\nReasons\n\nFootwear\n\n25  the high-heeled shoes {{25}}\n\n26  the ankle boots {{26}}\n\n27  the baby shoes {{27}}\n\n28  the trainers {{28}}",
+     "options": [
+      "A  one shoe was missing",
+      "B  the colour of one shoe had faded",
+      "C  one shoe had a hole in it",
+      "D  the shoes were brand new",
+      "E  the shoes were too dirty",
+      "F  the stitching on the shoes was broken"
+     ],
+     "answers": {
+      "25": "E",
+      "26": "B",
+      "27": "A",
+      "28": "C"
+     }
+    },
+    {
+     "title": "Questions 29–30",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 29,
+       "q": "Why did the project to make ‘new’ shoes out of old shoes fail?",
+       "options": [
+        "People believed the ‘new’ pairs of shoes were unhygienic.",
+        "There were not enough good parts to use in the old shoes.",
+        "The shoes in the ’new’ pairs were not completely alike."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 30,
+       "q": "Bella and Don agree that they can present their topic",
+       "options": [
+        "from a new angle.",
+        "with relevant images.",
+        "in a straightforward way."
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Tardigrades\n\n- more than 1,000 species, 0.05-1.2 millimetres long\n- also known as water ‘bears’ (due to how they {{31}} ) and ‘moss piglets’\n\nPhysical appearance\n\n- a {{32}} round body and four pairs of legs\n- claws or {{33}} for gripping\n- absence of respiratory organs\n- body filled with a liquid that carries both {{34}} and blood\n- mouth shaped like a {{35}} with teeth called stylets\n\nHabitat\n\n- often found at the bottom of a lake or on plants\n- very resilient and can exist in very low or high {{36}}\n\nCryptobiosis\n\n- In dry conditions, they roll into a ball called a ‘tun’\n- They stay alive with a much lower metabolism than usual.\n- A type of {{37}} ensures their DNA is not damaged.\n- Research is underway to find out how many days they can stay alive in {{38}}\n\nFeeding\n\n- consume liquids, e.g., those found in moss or {{39}}\n- may eat other tardigrades\n\nConservation status\n\n- They are not considered to be {{40}}",
+     "answers": {
+      "31": "Move",
+      "32": "Short",
+      "33": "Discs",
+      "34": "Oxygen",
+      "35": "Tube",
+      "36": "Temperatures",
+      "37": "Protein",
+      "38": "Space",
+      "39": "Seaweed",
+      "40": "Endangered"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "198_we.mp3"
+}

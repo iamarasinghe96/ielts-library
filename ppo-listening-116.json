@@ -1,0 +1,211 @@
+{
+ "id": "ppo-listening-116",
+ "module": "listening",
+ "title": "Listening Test 116",
+ "source": "https://practicepteonline.com/ielts-listening-test-116/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Complete the list of reasons why these people suffer from stress. Choose from the list of possible causes below.",
+     "type": "select",
+     "body": "What did each person say was the principal cause of stress for them?\n\nRamon Team work\n\nKikuko {{1}}\n\nBoris {{2}}\n\nEtienne {{3}}\n\nNagwa {{4}}\n\nPossible causes of stress\n\n- **A**  bad management\n- **B**  dual-career family\n- **C**  fear of unemployment\n- **D**  new technologies\n- **E**  physical surroundings\n- **F**  powerlessness\n- **G**  too much work",
+     "options": [
+      "A  bad management",
+      "B  dual-career family",
+      "C  fear of unemployment",
+      "D  new technologies",
+      "E  physical surroundings",
+      "F  powerlessness",
+      "G  too much work"
+     ],
+     "answers": {
+      "1": "C",
+      "2": "G",
+      "3": "D",
+      "4": "E"
+     }
+    },
+    {
+     "title": "Questions 5–7",
+     "type": "gap",
+     "body": "List THREE parts of one’s daily routine that can help reduce stress. Write NO MORE THAN THREE WORDS for each answer.\n\n{{5}}\n\n{{6}}\n\n{{7}}",
+     "answers": {
+      "5": "balanced diet",
+      "6": "drink less coffee",
+      "7": "take regular exercise"
+     }
+    },
+    {
+     "title": "Questions 8–10",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Strategies for reducing stress from specific causes\n\n| Cause of stress | Strategy for reducing stress |\n| Overwork | {{8}} |\n| Fear of job loss | {{9}} |\n| New technologies | {{10}} |",
+     "answers": {
+      "8": "manage time better",
+      "9": "make plans",
+      "10": "do training courses"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Khufu’s Pyramid\n\nMaterial – 2.3 million stones of {{11}} high and ______ tons\n\nBuilt time – 4,500 years ago\n\nTools – {{12}} and ______ tools\n\nAstronomical significance – arranged to north by using two stars moving around {{13}}\n\nAthens’ Ancient Parthenon\n\nMaterial – made completely of {{14}}\n\nBuilt time – 5th century B.C.\n\nDesign ideals – {{15}} and ______\n\nThe height and width are designed with the logic of {{16}}\n\nSymbolization – {{17}}\n\nThe Roman Colosseum\n\nSignificance – show Romans’ {{18}} nature and ______ thinking\n\nBuilt time – 80 A.D.\n\nFunction – to {{19}} the crowds\n\nSize – stand {{20}} meter high and hold ______ audiences",
+     "answers": {
+      "11": "138 m, 2.5",
+      "12": "stone, copper",
+      "13": "sky polar point",
+      "14": "marble",
+      "15": "logic, reason",
+      "16": "geometry",
+      "17": "democracy",
+      "18": "practical, political",
+      "19": "entertain",
+      "20": "48, 50000"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "The main aim of Dave’s project is to",
+       "options": [
+        "describe a policy",
+        "investigate an assumption",
+        "identify a problem"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "Dave’s project is based on schemes in",
+       "options": [
+        "schools",
+        "colleges",
+        "universities"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "How many academic organisations returned Dave’s questionnaire?",
+       "options": [
+        "15",
+        "50",
+        "150"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "Dave wanted his questionnaires to be completed by company?",
+       "options": [
+        "human resources managers",
+        "line managers",
+        "owners"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 25,
+       "q": "Dr. Green wants Dave to provide a full list of",
+       "options": [
+        "respondents",
+        "appendices",
+        "companies"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Notes on project\n\nIntroduction\n\n- Improve the {{26}} of ideas\n- Include a {{27}} of ‘Work Placement’\n- Have separate sections for literature survey and research {{28}} and methods\n\nFindings\n\n- Preparation stage – add summary\n- {{29}} development – good\n- Constraints on learning – provide better links to the {{30}} from research",
+     "answers": {
+      "26": "organisation",
+      "27": "definition",
+      "28": "aims",
+      "29": "key skills",
+      "30": "evidence"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–32",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "31  Besides sporting injuries, sports medicine doctors deal more with {{31}} problems of common individuals\n\n32  The total care offered by sports medicine doctors includes workouts, instant care and {{32}}",
+     "answers": {
+      "31": "general joints",
+      "32": "surgery"
+     }
+    },
+    {
+     "title": "Questions 33–37",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Injuries and treatment\n\nInjuries of bones, muscles and ligaments\n\n- Problem – the damages of tissues can cause the joints to {{33}} and ______\n- Preventive measures – X-rays to determine potential {{34}}\n\nJoints\n\n- The repetition of motions can cause {{35}} of the soft tissue\n- Losing balance even causes bone fracture\n\nTreatment\n\n- Use ice pack to reduce the swelling and pain\n\nNew treatment\n\n- The injured joints receive the {{36}} of mixture of healing protein and blood\n\nAdvantages\n\n- Convenience\n- Without {{37}}",
+     "answers": {
+      "33": "ache, feel stiff",
+      "34": "trouble spots",
+      "35": "chronic overuse",
+      "36": "injection",
+      "37": "side effects"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 38–40",
+     "instructions": "Choose **THREE** letters.",
+     "n": [
+      38,
+      39,
+      40
+     ],
+     "q": "Circle THREE letters from A-F.",
+     "options": [
+      "lighten the training tenseness",
+      "practice constant fitness-training activities",
+      "perform enough fitness exercises",
+      "do enough preparatory exercises before training",
+      "stop doing exercises when you don’t feel well",
+      "use homemade medicines"
+     ],
+     "a": [
+      "B",
+      "D",
+      "E"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "116_we.mp3"
+}

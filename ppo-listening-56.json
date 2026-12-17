@@ -1,0 +1,280 @@
+{
+ "id": "ppo-listening-56",
+ "module": "listening",
+ "title": "Listening Test 56",
+ "source": "https://practicepteonline.com/ielts-listening-test-56/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the details below using **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Card number: 6992 {{1}} 1147 8921\n\nName: Carlos da Silva\n\nPostcode: {{2}}\n\nAddress: {{3}} Vauxhall Close, London\n\nDate of birth: 13 July {{4}}\n\nMother,s maiden name: {{5}}",
+     "answers": {
+      "1": "3443",
+      "2": "SE18PB",
+      "3": "43",
+      "4": "1963",
+      "5": "Moore"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Choose the correct letter, A, B, or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 6,
+       "q": "The caller has paid",
+       "options": [
+        "less than the computer shows.",
+        "more than the computer shows.",
+        "£500 twice."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 7,
+       "q": "The caller is also worried about",
+       "options": [
+        "a bill that is too high.",
+        "an overpayment to a restaurant.",
+        "a payment that he does not recognize."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 8,
+       "q": "The interest",
+       "options": [
+        "went up in April.",
+        "has not changed.",
+        "has gone down."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 9,
+       "q": "The caller’s number is",
+       "options": [
+        "020 7997 9909.",
+        "020 7989 7182.",
+        "020 8979 7182."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 10,
+       "q": "The operator will ring the caller",
+       "options": [
+        "tomorrow.",
+        "in two hours.",
+        "very soon."
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–13",
+     "instructions": "Choose the correct letter, A, B, C, or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Mr Gold had problems because he",
+       "options": [
+        "hated smoking.",
+        "smoked.",
+        "couldn’t touch his toes.",
+        "was very lazy."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "Mr Gold used to travel across London to",
+       "options": [
+        "get exercise.",
+        "see London at night.",
+        "get cigarettes.",
+        "buy food."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 13,
+       "q": "What did Mr Gold have difficulty with in the past?",
+       "options": [
+        "running",
+        "giving up smoking",
+        "getting to sleep at night",
+        "getting up early in the morning"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 14–20",
+     "instructions": "Write **NO MORE THAN ONE WORD** for each answer.",
+     "type": "gap",
+     "body": "14  Mr Gold stopped smoking on {{14}}\n\n15  Mr Gold said he was {{15}} if people had not seen him smoking.\n\n16  The worst side effects he experienced were {{16}}\n\n17  He saw giving up smoking as an {{17}}\n\n18  It was easier for Mr Gold to stop smoking than he had {{18}}\n\n19  The radio presenter would like to have Mr Gold’s {{19}}\n\n20  The presenter hopes listeners will find their own {{20}} to success.",
+     "answers": {
+      "14": "1 July|one July",
+      "15": "cutting down",
+      "16": "bad headaches",
+      "17": "adventure",
+      "18": "expected",
+      "19": "determination",
+      "20": "road"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Lorraine\n\n- has been with them on the course for {{21}}\n- has left because she has got a {{22}}\n- has returned to {{23}}",
+     "answers": {
+      "21": "3 years|three years",
+      "22": "job",
+      "23": "wales"
+     }
+    },
+    {
+     "title": "Questions 24–30",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 24,
+       "q": "Steve’s mark could have been better if he had",
+       "options": [
+        "not made mistakes in his project.",
+        "done a better book review.",
+        "written more words.",
+        "chosen a different topic for his project."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "Steve’s book review was",
+       "options": [
+        "too long.",
+        "not as good as his project.",
+        "excellent.",
+        "fairly good."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "Steve’s tutor criticizes which aspect of his project?",
+       "options": [
+        "the beginning",
+        "the argument about road pricing",
+        "the end",
+        "the length"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 27,
+       "q": "The tutor recommends that Frances should do",
+       "options": [
+        "a PhD but not an MPhil.",
+        "an MPhil or a PhD.",
+        "another project.",
+        "her work more carefully."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 28,
+       "q": "As regards getting funding, the tutor thinks Frances’s",
+       "options": [
+        "chances are slim.",
+        "chances are greater than many other students’.",
+        "exam results will be decisive.",
+        "chances are better now than in the past."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 29,
+       "q": "The last time a student in the department achieved a first in their exams was",
+       "options": [
+        "three years ago.",
+        "thirty years ago.",
+        "last year.",
+        "in the first three years the college was open."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 30,
+       "q": "Steve does not plan to go on to do research because he wants to",
+       "options": [
+        "stop studying.",
+        "do lots of really exciting things.",
+        "earn some money to do the things he would like to do.",
+        "return to his job."
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Notes:\n\nThe speaker specializes in management {{31}}\n\nBullying in the workplace costs the {{32}} up to £4 billion a year.\n\nBullying is caused by\n\n- insufficient experience,\n- insecurity, or\n- a lack of {{33}} on the part of managers.",
+     "answers": {
+      "31": "techniques and training",
+      "32": "british economy",
+      "33": "awareness"
+     }
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Main methods of bullying\n\n- Setting {{34}} tasks.\n- Constantly moving the goalposts.\n- Stopping individuals {{35}} to criticism.\n- Not {{36}} or replying to e-mails. This means you cannot expect your staff to {{37}} you.\n- Using technology. Companies should develop an {{38}} of practice.\n\nTask\n\nIn groups {{39}} other bullying strategies and ways in which they can be {{40}}",
+     "answers": {
+      "34": "impossible",
+      "35": "replying",
+      "36": "answering the telephone",
+      "37": "respect",
+      "38": "email code",
+      "39": "brainstorm",
+      "40": "countered"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "56_we.mp3"
+}

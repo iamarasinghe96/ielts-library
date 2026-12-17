@@ -1,0 +1,223 @@
+{
+ "id": "ppo-listening-207",
+ "module": "listening",
+ "title": "Listening Test 207",
+ "source": "https://practicepteonline.com/ielts-listening-test-207/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Ferry to Shetland Islands\n\n- Name of ferry company: {{1}} Ferries\n- Ferries depart seven times per {{2}} in summer\n- Cost for four people with car: a little less than £{{3}}\n- Cancellation policy: receive a {{4}} (if cancelled a month in advance)\n\nAdvice\n\n- Cabins:\n\no book one with a {{5}}\n\no luxury cabins have a TV\n\n- Bring snacks and {{6}} for the children\n- A {{7}} is required for the dog kennels\n- Try to see {{8}} in the morning\n- If time, visit {{9}} Castle\n- The {{10}} restaurant in a nearby village is recommended",
+     "answers": {
+      "1": "Northern",
+      "2": "Week",
+      "3": "250|two hundred fifty",
+      "4": "Voucher",
+      "5": "Window",
+      "6": "Books",
+      "7": "Blanket",
+      "8": "Dolphins",
+      "9": "Drum",
+      "10": "Italian"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** explanations for the popularity of street food are given?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "low price",
+      "locally sourced",
+      "freshly made",
+      "convenience",
+      "unusual food"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** places are recommended for new street food businesses?",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "music festivals",
+      "food markets",
+      "weddings",
+      "parties",
+      "parks"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 15–16",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 15,
+       "q": "What does the speaker say about getting equipment for a street food business?",
+       "options": [
+        "High quality equipment is a good investment.",
+        "It’s best to buy second-hand equipment.",
+        "Renting equipment can be cheap."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 16,
+       "q": "What advice is given about creating a product for a street food business?",
+       "options": [
+        "Provide information about the ingredients.",
+        "It is important to have an original product.",
+        "The presentation is an important factor."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 17–20",
+     "type": "select",
+     "body": "- **A**  Some ingredients were too expensive.\n- **B**  The meals took a long time to prepare.\n- **C**  They had no money for marketing.\n- **D**  It was difficult to get a permit to sell food.\n- **E**  A competitor was selling similar food in their area.\n- **F**  They worked very long hours.\n\nWhat problem did the owners of each of the following street food businesses experience? Choose FOUR answers from the box and write the correct letter, A-F, next to Questions 17-20.\n\nProblems\n\nStreet food businesses\n\n17  Thai Basil {{17}}\n\n18  Basque {{18}}\n\n19  Lou’s kitchen {{19}}\n\n20  Chip Chop {{20}}",
+     "options": [
+      "A  Some ingredients were too expensive.",
+      "B  The meals took a long time to prepare.",
+      "C  They had no money for marketing.",
+      "D  It was difficult to get a permit to sell food.",
+      "E  A competitor was selling similar food in their area.",
+      "F  They worked very long hours."
+     ],
+     "answers": {
+      "17": "F",
+      "18": "A",
+      "19": "B",
+      "20": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** points do the speakers make about the terms ‘ethical’ and ‘sustainable’ fashion?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Their definitions keep changing.",
+      "People think they mean the same thing.",
+      "The term ‘eco-friendly’ is preferable.",
+      "They are often used imprecisely.",
+      "Companies should avoid using them on clothing labels."
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** claims about wool production do the speakers disagree with?",
+     "n": [
+      23,
+      24
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Sheep are generally well-treated.",
+      "Wool is easy to recycle.",
+      "Wool is a long-lasting fabric.",
+      "Wool production involves few chemicals.",
+      "Sheep do less environmental damage than other livestock."
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "type": "select",
+     "body": "- **A**  The production process is fuel efficient.\n- **B**  It is the least sustainable of alternative fabrics.\n- **C**  Production costs are high.\n- **D**  It provides additional health benefits.\n- **E**  It is not durable in the long-term.\n- **F**  It needs to be produced in a certain way to be sustainable.\n- **G**  Chemicals required for production can be reused.\n- **H**  This is from a wholly sustainable source.\n\nWhat comment do the speakers make about each of the following semi-synthetic fabrics? Choose SIX answers from the box and write the correct letter, A-H, next to Questions 25-30.\n\nComments\n\nSemi-synthetic fabrics\n\n25  Lyocell {{25}}\n\n26  Cupro {{26}}\n\n27  Bamboo {{27}}\n\n28  EcoVero {{28}}\n\n29  Cork {{29}}\n\n30  Hemp {{30}}",
+     "options": [
+      "A  The production process is fuel efficient.",
+      "B  It is the least sustainable of alternative fabrics.",
+      "C  Production costs are high.",
+      "D  It provides additional health benefits.",
+      "E  It is not durable in the long-term.",
+      "F  It needs to be produced in a certain way to be sustainable.",
+      "G  Chemicals required for production can be reused.",
+      "H  This is from a wholly sustainable source."
+     ],
+     "answers": {
+      "25": "G",
+      "26": "B",
+      "27": "F",
+      "28": "A",
+      "29": "H",
+      "30": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Invasive species\n\nDefinition: an animal or plant that causes harm to an environment after being introduced by humans\n\nAn invasive species can be a problem when it:\n\n- eats native species\n- introduces a new {{31}}\n- takes food from native species\n- threatens an entire {{32}}\n\nHow invasive species spread\n\n- accidentally e.g. via people returning from their {{33}} or on cargo ships\n- intentionally e.g. for pest control, or as {{34}}\n\nExamples of invasive species\n\n- Rhinella marina (toads)\n\no were introduced to Australia from Hawaii in 1935 to eat a type of insect that was damaging the {{35}} plantations.\n\no failed to solve the problem and became widespread in the north of Australia.\n\no are poisonous for any species that eats them and reduce the food available for native frogs.\n\n- Japanese knotweed plants were popular among 19th-century gardeners in the UK.\n- Rhododendron plants prevent {{36}} from reaching native plants.\n- Grey squirrels from N. America reduce sources of food for the UK’s native red squirrels and spread a {{37}} that kills red squirrels.\n\nTackling invasive species\n\n- Monitoring helps us to understand the {{38}} of invasive species and the impact they have.\n- Setting up a national {{39}} makes it easier to track them.\n- Asking the public to {{40}} and report them helps with monitoring.",
+     "answers": {
+      "31": "Disease",
+      "32": "Ecosystem",
+      "33": "Holidays",
+      "34": "Pets",
+      "35": "Sugar",
+      "36": "Light",
+      "37": "Virus",
+      "38": "Behaviour|behavior",
+      "39": "Database",
+      "40": "Photograph"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "207_we.mp3"
+}

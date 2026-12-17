@@ -1,0 +1,265 @@
+{
+ "id": "ppo-listening-108",
+ "module": "listening",
+ "title": "Listening Test 108",
+ "source": "https://practicepteonline.com/ielts-listening-test-108/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "Alex’s Training\n\nAlex completed his training in 2014\n\nAbout the applicant:\n\n- At first Alex did his training in the {{1}} department\n- Alex did not have a qualification from school in {{2}}\n- Alex thinks he should have done the diploma in {{3}} skills\n- Age of other trainees: the youngest was {{4}}\n\nBenefits of doing training at JPNW:\n\n- Lots of opportunities because of the size of the organization\n- Trainees receive the same amount of {{5}} as permanent staff\n- The training experience increases people’s confidence a lot\n- Trainees go to {{6}} one day per month\n- The company is in a convenient {{7}}\n\nAdvice for interview:\n\n- Do not wear {{8}}\n- Do not be {{9}}\n- Make sure you {{10}}",
+     "answers": {
+      "1": "finance",
+      "2": "maths",
+      "3": "business",
+      "4": "17",
+      "5": "holidays|vacations",
+      "6": "college",
+      "7": "location",
+      "8": "jeans",
+      "9": "late",
+      "10": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Annie recommends that when cross-country skiing, the visitors should",
+       "options": [
+        "get away from the regular trails.",
+        "stop to enjoy views of the scenery.",
+        "go at a slow speed at the beginning."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "What does Annie tell the group about this afternoon’s dog-sled trip?",
+       "options": [
+        "Those who want to can take part in a race.",
+        "Anyone has the chance to drive a team of dogs.",
+        "One group member will be chosen to lead the trail."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "What does Annie say about the team relay event?",
+       "options": [
+        "All participants receive a medal.",
+        "The course is 4 km long.",
+        "Each team is led by a teacher."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "On the snow-shoe trip, the visitors will",
+       "options": [
+        "visit an old gold mine.",
+        "learn about unusual flowers.",
+        "climb to the top of a mountain."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 15,
+       "q": "The cost of accommodation in the mountain hut includes",
+       "options": [
+        "a supply of drinking water.",
+        "transport of visitors’ luggage.",
+        "cooked meals."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 16,
+       "q": "If there is a storm while the visitors are in the hut, they should",
+       "options": [
+        "contact the bus driver.",
+        "wait until the weather improves.",
+        "use the emergency locator beacon."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 17–20",
+     "type": "select",
+     "body": "- **A**  it has a good place to stop and rest\n- **B**  it is suitable for all abilities\n- **C**  it involves crossing a river\n- **D**  it demands a lot of skill\n- **E**  it may be closed in bad weather\n- **F**  it has some very narrow sections\n\nWhat information does Annie give about skiing on each of the following mountain trails?\n\nChoose FOUR answers from the options below and write the correct letter A-F next to questions 17-20\n\nInformation\n\nMountain trails\n\n17  Highland trail {{17}}\n\n18  Pine trail {{18}}\n\n19  Stony trail {{19}}\n\n20  Loser’s trail {{20}}",
+     "options": [
+      "A  it has a good place to stop and rest",
+      "B  it is suitable for all abilities",
+      "C  it involves crossing a river",
+      "D  it demands a lot of skill",
+      "E  it may be closed in bad weather",
+      "F  it has some very narrow sections"
+     ],
+     "answers": {
+      "17": "B",
+      "18": "D",
+      "19": "A",
+      "20": "E"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Choose the correct letter A, B or C. Labels giving nutritional information on food packaging",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What was Jack’s attitude to nutritional food labels before this project?",
+       "options": [
+        "He didn’t read everything on them.",
+        "He didn’t think they were important.",
+        "He thought they were too complicated."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "Alice says that before doing this project.",
+       "options": [
+        "she was unaware of what certain foods contained.",
+        "she was too lazy to read food labels.",
+        "she was only interested in the number of calories."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "When discussing supermarket brands of pizza, Jack agrees with Alice that",
+       "options": [
+        "the list of ingredients is shocking.",
+        "he will hesitate before buying pizza again.",
+        "the nutritional label is misleading."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 24,
+       "q": "Jack prefers the daily value system to other labelling systems because it is",
+       "options": [
+        "more accessible.",
+        "more logical.",
+        "more comprehensive."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 25,
+       "q": "What surprised both students about one flavour of crisps?",
+       "options": [
+        "The percentage of artificial additives given was incorrect.",
+        "The products did not contain any meat.",
+        "The labels did not list all the ingredients."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 26,
+       "q": "What do the students think about research into the impact of nutritional food labelling?",
+       "options": [
+        "It did not produce clear results.",
+        "It focused on the wrong people.",
+        "It made unrealistic recommendations"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 27–28",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** things surprised the students about the traffic-light system for nutritional labels?",
+     "n": [
+      27,
+      28
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "its widespread use",
+      "the fact that it is voluntary for supermarkets",
+      "how little research was done before its introduction",
+      "its unpopularity with food manufacturers",
+      "the way that certain colours are used"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 29–30",
+     "instructions": "Choose **TWO** letters, A-E Which **TWO** things are true about the participants in the study on the traffic-light system?",
+     "n": [
+      29,
+      30
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "They had low literacy levels.",
+      "They were regular consumers of packaged food.",
+      "They were selected randomly.",
+      "They were from all socio-economic groups.",
+      "They were interviewed face-to-face."
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "The history of coffee\n\nCoffee in the Arab world\n\n- There was small-scale trade in wild coffee from Ethiopia.\n- 1522: Coffee was approved in the Ottoman court as a type of medicine.\n- 1623: In Constantinople, the ruler ordered the {{31}} of every coffee house.\n\nCoffee arrives in Europe (17th century)\n\n- Coffee shops were compared to {{32}}\n- They played an important part in social and {{33}} changes.\n\nCoffee and European colonisation\n\n- European powers established coffee plantations in their colonies\n- Types of coffee were often named according to the {{34}} they came from.\n- In Brazil and the Caribbean, most cultivation depended on {{35}}\n- In Java, coffee was used as a form of {{36}}\n- Coffee became almost as important as {{37}}\n- The move towards the consumption of {{38}} in Britain did not also take place in the USA.\n\nCoffee in the 19th century\n\n- Prices dropped because of improvements in {{39}}\n- Industrial workers found coffee helped them to work at {{40}}",
+     "answers": {
+      "31": "destruction",
+      "32": "university",
+      "33": "political",
+      "34": "port(s)",
+      "35": "slaves|slavery",
+      "36": "taxation",
+      "37": "sugar",
+      "38": "tea",
+      "39": "transportation",
+      "40": "night"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "108_we.mp3"
+}

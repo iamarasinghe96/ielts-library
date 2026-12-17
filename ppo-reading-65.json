@@ -1,0 +1,199 @@
+{
+ "id": "ppo-reading-65",
+ "module": "reading",
+ "title": "GT Reading Test 65",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-65/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "cornwall\n\nIt’s hard not to fall in love with Cornwall. For some it’s the happy memories of a childhood seaside holiday. For others it’s the brief fling of a teenage summer. For most it’s a passionate affair that lasts a lifetime…so let the affair begin!\n\nWhere is Cornwall?\n\nLocated in the far west of Great Britain, Cornwall is almost completely surrounded by the sea and has a magnificent 300 mile coastline. It is also the location of mainland Great Britain’s most southerly promontory, The Lizard, and one of the UK’s most westerly points, Land’s End.\n\nWhat’s so special about it?\n\nThere are lots of things Cornwall is loved for; the dramatic coastline with its captivating fishing harbours; the spectacular beaches and the pounding surf that provide a natural playground for a variety of water sports; and of course the Cornish pasty and cream teas.\n\nExpect the unexpected\n\nBut there are also lots of things about Cornwall that may surprise you. For instance, the wilderness of Bodmin Moor with its panorama of big skies. There’s also the dynamic art scene found mainly in West Cornwall, inspired by the naturally stunning landscapes. More recently, Cornwall has become known for a food scene to rival London and beyond.\n\nHistory and culture\n\nCornwall also has a tremendous history based on its Celtic roots; its Celtic Cornish culture; the warmth and friendliness of the people; and the Cornish language that can be seen in the village names. Cornwall is truly unique.\n\nWhy not visit some of Cornwall’s most iconic experiences. From towering castles, beautiful gardens and places steeped in legends and history, you’ll be spoilt for choice. Here are a few to get you started.\n\nTrebah Garden – near Falmouth\n\nOne of the great gardens of Cornwall and rated among the 80 finest gardens in the world, discover the magic of this beautiful Cornish valley garden with over four miles of footpath.\n\nLanhydrock – Bodmin\n\nLanhydrock boasts a magnificent late Victorian country house with gardens and wooded estate. Discover two sides of Victorian life: those ‘below stairs’, and those ‘upstairs’.\n\nGeevor Tin Mine – near Penzance\n\nGeevor tin mine is one of the largest preserved mine sites in the country and a Cornish Mining World Heritage Site. Housed in two acres of listed buildings, Geevor’s collections and guides bring the story of Cornwall’s rich industrial past to life.\n\nbees\n\nWorker bees are between 8-19mm in length. They are divided into three distinct parts; head, thorax, abdomen. They have an almost completely black head, a thorax that is golden brown and black with patches of orange, and yellow bands can be easily seen on the abdomen. At the front of the head are two antennae for sensing their environment. They have four single wings. The largest are called forewings and the smallest hindwings. The hind legs are specialized for collecting pollen – each leg is flattened to form a pollen basket near the end of each leg.\n\nLove them or hate them, we need bees to pollinate many important food crops, including most fruit and vegetables. Bee pollinated crops are important sources of vitamins A and C, and minerals like calcium. By pollinating attractive wildflowers like bluebells and poppies, bees also help support the natural environment that people love – benefitting us culturally and economically, as well as ecologically. Calculations from the University of Reading show that £510 million of annual total crop sales in the UK are pollinated by bees and other insects.\n\nWhat would happen if there were suddenly no more bees to pollinate these crops? This is a question being asked by farmers, beekeepers, and scientists because bees are now dying in their millions and they want to know why.\n\nIt’s widely recognised now that changes in agriculture are the main cause of bee decline across Europe. For example, hay meadows, which are full of many different plant species, have declined by 97 per cent since the 1930s, removing an important source of food for bees. This has happened because of the trend towards growing the same crop (monocultures) over large fields. This has reduced the diversity of flowers available and resulted in the removal of hedges. Species that have more specialised food needs, like the Shrill Carder Bee, have been particularly hard hit. It is now listed as an endangered species.\n\nWith less hedges bees find it more difficult to move between feeding and nesting sites. This is because hedges act as corridors for bees to move along, but with less hedges movement becomes more difficult. Pests and diseases are also a major threat to honey bees and other managed bees. The Varroa mite is thought to be one of the main causes of native honey bee loss. The impact on wild bees is harder to assess but ‘spill-over’ of diseases and pests between wild and managed bees has increasingly been observed. Climate change has an affect as it can alter the timing of plant flowering, or the time that bees come out of hibernation, which means bees may emerge before there is enough food available.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN THREE WORDS** from the passage for each answer.",
+     "type": "gap",
+     "body": "Cornwall has stunning coastal views including the most {{1}} point in Great Britain.\n\nApart from the coastal views, the amazing landscapes have inspired an unexpected but thriving {{2}}\n\nCornwall can now be compared to {{3}} for its food and amazing chefs.\n\nOne thing that makes Cornwall different from the rest of England is its {{4}} heritage.\n\nThe perfect place to discover insights into lifestyles from a bygone era is {{5}}\n\nThe perfect place to discover insights into Cornwall’s industrial past is a {{6}}",
+     "answers": {
+      "1": "Southerly",
+      "2": "art scene",
+      "3": "London",
+      "4": "Celtic",
+      "5": "Lanhydrock",
+      "6": "Tin Mine"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 7,
+       "q": "Apart from pollinating crops how else do bees help us?",
+       "options": [
+        "economically",
+        "economically",
+        "ecologically",
+        "all of the above"
+       ],
+       "a": "D"
+      },
+      {
+       "n": 8,
+       "q": "Why have the variety of flowers available for bees to pollinate fallen?",
+       "options": [
+        "conservation measures",
+        "less hedges",
+        "fertilizers",
+        "urban development"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 9,
+       "q": "There are many reasons for the decline in bees but what is one of the major reasons for shrinking numbers of native honey bees?",
+       "options": [
+        "Varroa mites",
+        "spill-over",
+        "managed bees",
+        "hard to assess"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 10,
+       "q": "Why might bees end their hibernation at a different time?",
+       "options": [
+        "to pollinate more flowers",
+        "to get more food",
+        "climate change",
+        "to emerge with other bees"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 11–14",
+     "type": "gap",
+     "body": "The diagram below shows the worker bee. Label the diagram. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\n[IMAGE: images/065 - IELTS General Reading Test 65/01_test-65-min.png]\n\n11  {{11}}\n\n12  {{12}}\n\n13  {{13}}\n\n14  {{14}}",
+     "answers": {
+      "11": "forewing|forewings",
+      "12": "antennae",
+      "13": "hindwing|hindwings",
+      "14": "pollen basket"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "The printing process\n\nThe world entered its first information revolution when the first printing press was built in 1450. Before this, typical ways of recording information were to carve words onto clay tiles and bamboo, or to write on parchment or papyrus. Fast forward to the digital age, the second information revolution, and it has now become possible to self-publish, have books printed in paperback or as an e-book, and some books are even free!\n\nDigital warehouse\n\nLong gone are the days when every book was printed before there was a buyer. Why print thousands of books only to find out that very few people want to buy them? Now it is possible to work with a printer in a process called Print On Demand (POD) and only print a paperback when you have an order. To do this a printer has a digital warehouse with every book stored electronically. Once an order is placed, the printer has all of the electronic data necessary to print and deliver the book to its intended destination. Every month money is sent to all of the authors that have sold books that month.\n\nGiving your book to the printer\n\nOnce written, an author can send his book electronically to the printer in the form of a PDF file or as a hardcopy that can be scanned and digitized by the printer. Processing fees for all services from a printer are minimal but allow you to have access to large distribution networks of not only online bookstores but also the bricks and mortar retailers. These people may not buy your book but your book will be in their catalogues and they will order from the printer if someone asks for it.\n\nTwo Concerns\n\nSpeed is not the only priority for the printer, they are also concerned with quality and have 10 quality control checks on each book before it is shipped. Sharp graphics and crisp text make it virtually impossible to distinguish a POD book from the more traditional offset copies. As technology continues to improve this can only get better. As an author, it is possible to choose the type of book you want; paperback, hardback, or e-book (now the most popular form of book), the size of your book, type of paper, and type of cover (laminated, cloth or jacketed for hardbacks).\n\nyoga\n\nDeveloped more than 5,000 years ago, yoga can be a way of life that benefits you physically, mentally, and spiritually. But where to start? Here is a quick summary of five of the most common yoga styles practiced today.\n\nHatha\n\nOriginated in India in the 15th century. Slow-paced, gentle, and focuses on breathing and meditation.\n\nPurpose – Introduces beginners to yoga with basic poses and relaxation techniques.\n\nBenefits – Relieves stress, provides physical exercise, and improves breathing.\n\nGood for – Beginners wanting to learn the basics of yoga.\n\nVinyasa\n\nSimilar to Hatha, basic poses and breath-synchronized movements. Stresses the Sun Salutation, 12 poses where movement is matched to the breath.\n\nPurpose – Links the breath with movement, builds lean muscle mass throughout the body.\n\nBenefits – Helps improve strength and flexibility, tones the abdominal muscles, and reduces the risk of heart disease, high blood pressure, and type 2 diabetes.\n\nGood for – Beginners and advanced yogis alike seeking to strengthen their bodies.\n\nAshtanga\n\nMetaphorically focuses on eight limbs. Fast-paced, intense with lunges, push-ups.\n\nPurpose – Helps improve one’s spiritual self.\n\nBenefits – Relieves stress, improves coordination, and helps with weight loss.\n\nGood for – Fit people looking to maintain strength, stamina, and spirituality.\n\nIyengar\n\nCovers all eight aspects of Ashtanga yoga and focuses on bodily alignment. Standing poses are emphasized, and are often held for long periods of time.\n\nPurpose – Strengthens and brings the body into alignment.\n\nBenefits – Helps improve balance, speeds up recovery from injury, builds up body strength.\n\nGood for – Beginners who want to learn the correct alignments in each pose and those with injuries, balance issues, and chronic medical conditions like arthritis.\n\nBikram\n\nPracticed in a 95 to 100 degree room. A series of 26 poses that allows for a loosening of tight muscles and sweating.\n\nPurpose – Flushes out toxins and deeply stretches the muscles.\n\nBenefits – Speeds up recovery from an injury, enhances flexibility, and cleanses the body.\n\nGood for – Beginners, advanced yogis who want to push themselves and those with injuries.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN THREE WORDS** from the passage for each answer.",
+     "type": "gap",
+     "body": "We experienced our first information revolution with the development of the {{15}}\n\nIt is no longer necessary to print books in their {{16}}\n\nPrint On Demand works by making sure that the printer has been given all of the relevant {{17}}\n\nIf necessary the printer will scan and digitize your {{18}}\n\nLatest technology makes the difference between offset printing and Print On Demand almost {{19}} to tell.\n\nApart from the traditional hardback and paperback books authors can now publish in {{20}} form.",
+     "answers": {
+      "15": "printing press",
+      "16": "thousands",
+      "17": "electronic data",
+      "18": "hard copy|a PDF file",
+      "19": "impossible",
+      "20": "e-book"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Look at the following statements and the list of yoga styles below. Match each statement with the correct style, A-E. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "- **A**  Hatha\n- **B**  Vinyasa\n- **C**  Ashtanga\n- **D**  Iyengar\n- **E**  Bikram\n\nYoga Styles\n\n21  A style where breathing and movement are in harmony. {{21}}\n\n22  A style that focuses on improving your posture. {{22}}\n\n23  A style for starters wanting to improve their breathing. {{23}}\n\n24  A style that can help recovery from an injury and helps with posture. {{24}}\n\n25  A style for someone hoping to lose weight. {{25}}\n\n26  A style that helps muscles relax. {{26}}\n\n27  A style that helps you to develop your spirituality. {{27}}",
+     "options": [
+      "A  Hatha",
+      "B  Vinyasa",
+      "C  Ashtanga",
+      "D  Iyengar",
+      "E  Bikram"
+     ],
+     "answers": {
+      "21": "B",
+      "22": "D",
+      "23": "A",
+      "24": "D",
+      "25": "C",
+      "26": "E",
+      "27": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "british study centres english language school\n\nEnglish for Life\n\nLanguage courses at British Study Centres are planned and delivered to equip students with the language skills they need to achieve their future dreams. This is achieved through ongoing structured dialogue between the student and teacher involving the use of tutorials, needs analysis questionnaires and so on.\n\nSchool Locations\n\nStudy English in four of the UK’s most exciting cities: London, Oxford, Brighton and Bournemouth.\n\nEnglish Courses\n\nChoose from a range of General English, Exam Preparation (including IELTS) and Business English programmes.\n\nHistory of British Study Centres\n\nBritish Study Centres was founded in the 1930s by Joseph Cleaver, grandfather of current Chairman and Chief Executive, Simon Cleaver. The state-of-the-art Oxford language school is fitted with the very best in language learning facilities, offering students a unique modern learning experience. To this day the Company remains a family firm privately owned and managed by Simon and his family.\n\nIn the early days the Company concentrated on correspondence courses and quickly established offices and examination centres across the entire (then) British Empire and beyond and in the process became the UK’s largest group of correspondence colleges. In the 1970s, the Company, now run by Joseph’s sons, James and Thomas, began to focus on face-to-face tuition with the establishment of vocational colleges in London, Oxford and Brighton.\n\nIn the 1990s the Company established its first English language school in Oxford in 1996 followed by Brighton in 2002 and London in 2004. Since then all of these schools have expanded to cope with increasing demand. In 2008 the Company moved into the young learners market with the acquisition of ICH (International College Holidays) that specialized in vacation courses for 10-15 years olds. They now run these courses in 5 institutes including the University of Brighton. In 2010 the fourth school for adults opened in the south coast town of Bournemouth. In the same year they opened a specialist Teacher Training Facility in Oxford. In 2012 live online lessons were launched with teachers using the latest video conferencing technology.\n\nIn recent years the Company has been honoured to win a number of awards associated with the language school industry, including twice winner of Study Travel Magazine’s coveted ‘Star’ English Language School Europe award in 2010 and 2012, and winner of Study Travel Magazine’s ‘Star’ Junior Courses for under 18s in 2012.\n\nStudy English in Oxford BSC, a City Made for Students!\n\n40,000 students and 39 unique university colleges give Oxford a very special ‘student’ atmosphere – an ideal place to learn English! It has a deserved worldwide reputation for the quality of education. Oxford University is the oldest English speaking university in the world, dating back to 1249. It is consistently ranked in the top three in the world. Oxford is located in the heart of England and benefits from excellent road and rail links to London (50 minutes) and the rest of the UK. The city sits on the banks of the Thames and boasts a variety of world-famous museums, galleries and libraries. Besides the traditional, there are hundreds of modern restaurants, pubs, clubs and riverside cafes to enjoy.\n\nKey Facts for Oxford BSC\n\nNo. of students (peak season) – 325\n\nNo. of students (low season) – 175\n\nAverage age – 25\n\nMinimum age – 16\n\nAverage class size – 11 (max 14)",
+   "groups": [
+    {
+     "title": "Questions 28–34",
+     "instructions": "Complete the table below. Choose **NO MORE THAN THREE WORDS AND/OR A NUMBER** from the passage for each answer.",
+     "type": "gap",
+     "body": "| Year | Events in British Study Centres |\n| 1930s | first established by current owner’s grandfather {{28}} |\n| 1970s | three {{29}} were opened as the new face of the company |\n| 1990s | the first English language school was opened in Oxford |\n| {{30}} | six years after the first school another was opened in Brighton |\n| {{31}} | the third school was then opened in {{32}} |\n| 2008 | the University of Brighton is now one of {{33}} where vacation courses are held for youngsters |\n| 2010 | another school was opened |\n| 2012 | {{34}} made it possible to have lessons online |",
+     "answers": {
+      "28": "Joseph Cleaver",
+      "29": "vocational colleges",
+      "30": "2002",
+      "31": "2004",
+      "32": "London",
+      "33": "5 institutes|five institutes",
+      "34": "video conferencing technology"
+     }
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Do the following statements agree with the information given in the reading passage? In boxes 35-40 on your answer sheet, write **YES** if the statement agrees with the views of the writer **NO** if the statement contradicts the views of the writer **NOT GIVEN** if it is impossible to say what the writer thinks about this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 35,
+       "q": "There is not much interaction between the student and teacher.",
+       "a": "NO"
+      },
+      {
+       "n": 36,
+       "q": "James Cleaver is Simon Cleaver’s father.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 37,
+       "q": "Oxford University is the oldest university in the world.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 38,
+       "q": "There are a few banks by the Thames.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 39,
+       "q": "They never teach students older than 25.",
+       "a": "NO"
+      },
+      {
+       "n": 40,
+       "q": "They never have more than 14 students in the class.",
+       "a": "YES"
+      }
+     ],
+     "options": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ]
+    }
+   ]
+  }
+ ]
+}

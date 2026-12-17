@@ -1,0 +1,265 @@
+{
+ "id": "ppo-listening-57",
+ "module": "listening",
+ "title": "Listening Test 57",
+ "source": "https://practicepteonline.com/ielts-listening-test-57/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 1,
+       "q": "How long did Hannah think it would take her to find a place to live?",
+       "options": [
+        "three weeks",
+        "less than three weeks",
+        "more than three weeks",
+        "more than four weeks"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 2,
+       "q": "There is not enough accommodation to rent because",
+       "options": [
+        "it is the end of the academic year",
+        "Hannah is a new student",
+        "the area has lots of new technology companies",
+        "the town is small"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 3,
+       "q": "£400 a month for rent is",
+       "options": [
+        "higher than Hannah has paid before",
+        "lower than Hannah has paid before",
+        "not cheap for the area",
+        "cheap for the area"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 4,
+       "q": "At the moment Hannah is living",
+       "options": [
+        "in a hostel",
+        "in a suitcase",
+        "in a hotel",
+        "in a flat"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 5,
+       "q": "Hannah’s new flat",
+       "options": [
+        "is a bit noisy",
+        "is on the second floor",
+        "has two bedrooms",
+        "has a large roof terrace"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–7",
+     "instructions": "Complete Dad’s note.",
+     "type": "gap",
+     "body": "Hannah’s address:\n\n{{6}} Whitehart Road\n\n{{7}} 9RJ.",
+     "answers": {
+      "6": "22B",
+      "7": "EX15"
+     }
+    },
+    {
+     "title": "Questions 8–10",
+     "instructions": "Write **NO MORE THAN THREE WORDS** to complete each space.",
+     "type": "gap",
+     "body": "8  Hannah plans to travel to her parents’ house on Friday {{8}}\n\n9  Hannah’s Dad will return the van on {{9}}\n\n10  The journey time is about {{10}}",
+     "answers": {
+      "8": "evening after work",
+      "9": "saturday evening",
+      "10": "3 hours|three hours"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–14",
+     "instructions": "Choose **FOUR** letters.",
+     "n": [
+      11,
+      12,
+      13,
+      14
+     ],
+     "q": "Which FOUR planned developments are mentioned?",
+     "options": [
+      "a village town hall",
+      "a leisure centre",
+      "a play area for children",
+      "a hospital",
+      "an industrial development",
+      "extra houses",
+      "a steel works",
+      "a motorway"
+     ],
+     "a": [
+      "B",
+      "E",
+      "F",
+      "H"
+     ]
+    },
+    {
+     "title": "Questions 15–18",
+     "type": "select",
+     "body": "Tick Column A if the individual is in favour of the proposals. Tick Column B if the individual is against the proposals.\n\n|  | A | B |\n\n15  The Mayor {{15}}\n\n16  The conservation group spokesman {{16}}\n\n17  The local MP {{17}}\n\n18  The local shopkeeper {{18}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answers": {
+      "15": "A",
+      "16": "A",
+      "17": "B",
+      "18": "B"
+     }
+    },
+    {
+     "title": "Questions 19–20",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 19,
+       "q": "Upton is",
+       "options": [
+        "close to Tartlesbury",
+        "far from Tartlesbury",
+        "connected by rail to Tartlesbury",
+        "a town with a university"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 20,
+       "q": "The College has",
+       "options": [
+        "never had a 100% success rate",
+        "had a 100% success rate this year",
+        "always been very successful",
+        "never been successful"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Write **NO MORE THAN FOUR WORDS** or A NUMBER for each answer.",
+     "type": "gap",
+     "body": "21  How many essays do the students have to write? {{21}}\n\n22  What percentage does the written exam account for? {{22}}\n\n23  How many marks did Carl get for his latest essay? {{23}}\n\n24  How many marks did Pamela get for her latest essay? {{24}}\n\n25  When was the marking system explained before? {{25}}",
+     "answers": {
+      "21": "5|five",
+      "22": "50%",
+      "23": "18",
+      "24": "14",
+      "25": "in first tutorial"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "|  | Carl | Pamela |\n| Research | very good, lots of {{26}} examples | very good |\n| Sources | very good | very good |\n| Organization | very good | {{29}} |\n| Writing styles | {{27}} | slightly too informal in some places |\n| Previous essay | disappointing but rewrite {{28}} | {{30}} |",
+     "answers": {
+      "26": "relevant",
+      "27": "elegant",
+      "28": "impossible",
+      "29": "excellent",
+      "30": "much better"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "type": "select",
+     "body": "Circle the correct letters A-D.\n\n31  The total number of lectures mentioned by the lecturer is {{31}}\n\n32  The lunch break of the average British worker is {{32}}\n\nA on the increase\n\nB shorter than it used to be\n\nC 36 minutes\n\nD precisely 30 minutes\n\n33  Which graph shows the change as regards sick leave? {{33}}\n\nA\n\nB\n\nC\n\nD\n\n34  There will be another lecture on stress in work and study {{34}}\n\nA given by Professor Butt\n\nB on the calendar\n\nC in about a fortnight\n\nD in a week’s time\n\n35  Which of the following is mentioned? {{35}}\n\n- **A**  ten\n- **B**  thirteen\n- **C**  six\n- **D**  eight",
+     "options": [
+      "A  ten",
+      "B  thirteen",
+      "C  six",
+      "D  eight"
+     ],
+     "answers": {
+      "31": "B",
+      "32": "B",
+      "33": "A",
+      "34": "C",
+      "35": "B"
+     },
+     "image": "data:image/png;base64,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",
+     "imageWidth": 589
+    },
+    {
+     "title": "Questions 36–39",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Employees now working {{36}} physically and mentally\n\nProductivity up in many {{37}}\n\nIn 2002, local car plant vehicle per employee on rise to {{38}}\n\nCar industry once though to be {{39}}",
+     "answers": {
+      "36": "beyond their limits",
+      "37": "areas of industry",
+      "38": "100",
+      "39": "collapsing"
+     }
+    },
+    {
+     "title": "Question 40",
+     "instructions": "Choose the correct letter A-D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 40,
+       "q": "Dr Butt asks those students to see him who",
+       "options": [
+        "want to work at the plant",
+        "have chosen to do the project",
+        "want to write extra essays",
+        "are new"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "57_we.mp3"
+}

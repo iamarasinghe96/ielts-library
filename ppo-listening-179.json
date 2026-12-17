@@ -1,0 +1,217 @@
+{
+ "id": "ppo-listening-179",
+ "module": "listening",
+ "title": "Listening Test 179",
+ "source": "https://practicepteonline.com/ielts-listening-test-179/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the form below. Write **NO MORE THAN THREE WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "BEST FITNESS CENTER\n\nRegistration form\n\nMembership status: New\n\nMember details:\n\nName: Tom {{1}}\n\nReason for joining: To train for a {{2}}\n\nExtra activities: Tennis {{3}}\n\nHome telephone: {{4}}\n\nDate of birth: {{5}} January 1977",
+     "answers": {
+      "1": "Wintle",
+      "2": "Run|charity run",
+      "3": "Swimming",
+      "4": "3138859",
+      "5": "13|thirteen"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Best Fitness Membership Guide\n\n|  | STARTER | SILVER | GOLD |\n| Cost (monthly) | £ 10 | {{6}} | £ 50 |\n| {{7}} class included | no | yes | yes |\n| Use of {{8}} | no | no | yes |\n| Renew date | every {{9}} months | yearly | yearly |\n| Extras | none | discount at restaurant | discount at restaurant, one free session with {{10}} |",
+     "answers": {
+      "6": "£25|25 pounds",
+      "7": "Dance",
+      "8": "Club lounge",
+      "9": "3|three",
+      "10": "Personal trainer"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "In 1482, Brimley Castel",
+       "options": [
+        "was destroyed by fire",
+        "was rebuilt",
+        "was built for the first time"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "The castle was originally built as",
+       "options": [
+        "a gift",
+        "defence against attacks",
+        "a prison"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "The castle first opened to the public in",
+       "options": [
+        "1944",
+        "1964",
+        "1924"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 14,
+       "q": "The most unusual feature of the castle is",
+       "options": [
+        "the tower",
+        "the water mill",
+        "the window"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "BRIMLEY CASTLE FACTSHEET\n\n|  | KEY FEATURES | FUTURE DEVELOPMENTS | ADDITIONAL INFORMATION |\n| GARDENS | plants shaped like {{15}} | new {{16}} | mill not working |\n| TOWER | {{17}} – sided | building work | created in 1495 |\n| FOREST | different trees and plant varieties | complete {{18}} | {{19}} made by local children |\n| WALLS | highest point: {{20}} meters | tea rooms | created in 1490 |",
+     "answers": {
+      "15": "Animals",
+      "16": "River|river system",
+      "17": "3|three",
+      "18": "Nature survey",
+      "19": "Tree house",
+      "20": "14|fourteen"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Sally and Ben are from the: {{21}}\n\nNew library planning meeting notes – Sally Winter\n\nProjected time until opening: {{22}} months\n\nImprovements:\n\n- {{23}} design\n- Reading rooms with {{24}} Pods for quiet study\n- Over 20% use of {{25}} energy",
+     "answers": {
+      "21": "Student association",
+      "22": "18|eighteen",
+      "23": "Open plan",
+      "24": "Individual",
+      "25": "Wind"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Issue | Response |\n| Enough computers | {{26}} terminals in total; bring own devices |\n| Internet speed | funding from {{27}}; fastest in the UK |\n| Book availability | reduced browsing space; computer booking system |\n| {{28}} library access | greatly increased selection |\n| Seating | {{29}} near to bookshelves; will review later |\n| Disabled access | will address in next meeting; wheelchair ramps |\n\nNext meeting: {{30}} January",
+     "answers": {
+      "26": "30|thirty",
+      "27": "Local council",
+      "28": "Digital",
+      "29": "Benches",
+      "30": "22|twenty-second"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the notes below. Write **NO MORE THAN ONE WORD AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Lecture notes\n\nTopic: Great Pacific Garbage Patch\n\nGeneral info\n\n- A swirl of marine litter {{31}}\n- Located in the North Pacific Ocean\n- Large area, not sure of exact size\n\nDescription\n\n- Made of plastics, chemical {{32}} other litter\n- Low density, hard to see\n- Held together by {{33}} and movement of the water\n\nHistory\n\n- First described in {{34}}\n- Measured plastic in the North Pacific using estimates from Sea of Japan\n- Named by Curtis {{35}}",
+     "answers": {
+      "31": "Particles",
+      "32": "Waste",
+      "33": "Structure",
+      "34": "1968",
+      "35": "Meyer"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Choose the correct letter A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 36,
+       "q": "The Great Pacific Garbage Patch is formed by",
+       "options": [
+        "coastal waters",
+        "wind material",
+        "oceanic currents"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 37,
+       "q": "The scientific information about where ocean plastics come from",
+       "options": [
+        "does not exist",
+        "has been published",
+        "is very definitive"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 38,
+       "q": "How much of the ocean litter consists of fishing gear?",
+       "options": [
+        "less than half",
+        "more than half",
+        "half"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 39,
+       "q": "What is the most surprising thing about the Great Pacific Garbage Patch?",
+       "options": [
+        "how big it is",
+        "how easy it is to clean up",
+        "how there is one identifiable source"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 40,
+       "q": "Why do the size estimates of the Garbage Patch vary so much?",
+       "options": [
+        "the media exaggerates the problem",
+        "concentration standards are too high",
+        "sampling is a complicated process"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "179_we.mp3"
+}

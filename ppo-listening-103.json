@@ -1,0 +1,222 @@
+{
+ "id": "ppo-listening-103",
+ "module": "listening",
+ "title": "Listening Test 103",
+ "source": "https://practicepteonline.com/ielts-listening-test-103/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Job Inquiry\n\nType of job required: part-time\n\n| Position available | Details |\n| {{1}} | Duty: to provide {{2}} service / Working hours: {{3}} / Requirement: receive {{4}} without pay / Day off: one day a week (request in advance) |\n| {{5}} | Requirements: clean and valid license, 6 years experience / Working hours: {{6}} / Duty: to take employees to and from work / – to collect the {{7}} / – to pick up the children / Day off: {{8}} |\n| Cashier in a {{9}} | Working hours: 17.30 – 22.30 / Duty: to sell and dispense tickets / – to provide refreshments / – to make {{10}} / Day off: Mondays |",
+     "answers": {
+      "1": "receptionist",
+      "2": "(quality) customer",
+      "3": "early mornings",
+      "4": "training",
+      "5": "driver",
+      "6": "flexible",
+      "7": "grocery shopping",
+      "8": "weekends",
+      "9": "cinema",
+      "10": "bookings"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "The host families will",
+       "options": [
+        "earn a big money",
+        "receive no pay",
+        "receive stable pay"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "What is the guest expected to overcome when suffering from culture shock?",
+       "options": [
+        "loneliness",
+        "difficulty to make friends",
+        "language barriers"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "What can the guests do if they want to become familiar with host families?",
+       "options": [
+        "talk about personal interests",
+        "clean their rooms",
+        "cook together"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "What is likely to happen to the guests in the long run?",
+       "options": [
+        "they will enhance cultural understanding",
+        "they will gain overseas experience",
+        "they will know more people from different countries"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "How to apply for a homestay\n\n- Visit the website and contact the advisor\n- Keep in touch with the {{15}}\n- Provide two photos one for the host family and other for {{16}}\n- Send in some documents to confirm your {{17}}\n- Receive {{18}} within 7 working days\n- Have an {{19}} in London\n- Pay the extra fee for a fast track service\n- Receive a written {{20}}",
+     "answers": {
+      "15": "registration office",
+      "16": "records",
+      "17": "identity",
+      "18": "acknowledgement",
+      "19": "interview",
+      "20": "decision"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What kind of research method does the professor recommend?",
+       "options": [
+        "interview",
+        "observation",
+        "questionnaire"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "What is the project based on?",
+       "options": [
+        "a study they did before in Australia",
+        "a similar angle someone has done before",
+        "an Australian study"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "What does the professor advise Douglas to do about the formation of the focus groups?",
+       "options": [
+        "strengthen the group in size",
+        "reduce the number of children in each group",
+        "build more than 3 groups"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "To do the project best, the professor suggests the students",
+       "options": [
+        "interview various people or sectors.",
+        "not be too ambitious.",
+        "work hard enough."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 25,
+       "q": "To gather data, the professor asks Jane",
+       "options": [
+        "to replace other people’s advice.",
+        "to simplify the textbook.",
+        "to practice using the date table."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "The reason why Douglas hasn’t read enough reference books is that",
+       "options": [
+        "he doesn’t have enough time.",
+        "he thinks there are too many books to read.",
+        "he hasn’t spent time in the library."
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "- **A**  Jane will do\n- **B**  Douglas will do\n- **C**  They will do together\n\nWhat do the students decide about the following parts of the project?\n\nWrite the correct letter A, B or C next to questions 27-30\n\n27  final report {{27}}\n\n28  sheet preparation {{28}}\n\n29  letter {{29}}\n\n30  transcript {{30}}",
+     "options": [
+      "A  Jane will do",
+      "B  Douglas will do",
+      "C  They will do together"
+     ],
+     "answers": {
+      "27": "C",
+      "28": "B",
+      "29": "A",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–36",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "GRAPHICAL SYMBOL\n\n‘Graphical symbol’\n\n- includes the logographs in Egyptian hieroglyphic writing and ancient Chinese pictograms\n- found in Africa, the Americas, and Oceania\n- still has something to do with {{31}} use today\n\nAncient graphic writing systems\n\n- Researchers obtain a wide range of {{32}} about past civilisations.\n- Rosetta Stone was found in 1799 when members of Napoleon’s expedition got to Egypt.\n- Frenchman Jean-François Champollion determined the phonetic values of the symbols in 1822.\n- In those symbols, {{33}} are used to depict various meanings.\n\nCamera obscura\n\n- {{34}} helps people understand history better.\n- Some charities will {{35}} many endangered species.\n- A camera was tied to one {{36}} of a bird.",
+     "answers": {
+      "31": "commercial",
+      "32": "knowledge",
+      "33": "lines",
+      "34": "photography",
+      "35": "advertise",
+      "36": "foot"
+     }
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "37  More {{37}} will be included in the future with the development of photography.\n\n38  Companies would like to invest a lot to advertise in {{38}}\n\n39  Designing appealing {{39}} is used as a way of effective branding.\n\n40  Graphic writing systems are of great importance in the subject of {{40}}",
+     "answers": {
+      "37": "objects",
+      "38": "newspapers",
+      "39": "packaging",
+      "40": "maths"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "103_we.mp3"
+}

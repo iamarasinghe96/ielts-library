@@ -1,0 +1,330 @@
+{
+ "id": "ppo-listening-42",
+ "module": "listening",
+ "title": "Listening Test 42",
+ "source": "https://practicepteonline.com/ielts-listening-test-42/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 1–2",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      1,
+      2
+     ],
+     "q": "Annie’s mother",
+     "options": [
+      "has arthritis",
+      "is pleased with her new medicine",
+      "can hardly move her fingers",
+      "needs an operation on her leg",
+      "has medical insurance"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "title": "Question 3",
+     "instructions": "Choose the correct letter A-C",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 3,
+       "q": "Bud’s uncle",
+       "options": [
+        "works at a hospital",
+        "will help Annie’s father get a cheap operation",
+        "knows some medical staff"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 4–5",
+     "instructions": "Complete the following sentences with **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Annie’s parents are finding it difficult to pay the {{4}} and her sister has won a {{5}}",
+     "answers": {
+      "4": "mortgage",
+      "5": "beauty competition"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 6–7",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      6,
+      7
+     ],
+     "q": "Bud’s cousin",
+     "options": [
+      "is called Mary",
+      "met Annie at Annie’s party",
+      "works at a hotel",
+      "wants to get promoted",
+      "is nice to people when she first meets them"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 8–9",
+     "instructions": "Complete the following sentences using **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Bud’s father has a {{8}} to build a supermarket and all his workers have to belong to the {{9}}",
+     "answers": {
+      "8": "big contract",
+      "9": "steelworkers unioun"
+     }
+    },
+    {
+     "title": "Question 10",
+     "instructions": "Answer the question in **ONE** WORD AND/ OR A NUMBER.",
+     "type": "gap",
+     "body": "10  How many years have Bud’s parents been married? {{10}}",
+     "answers": {
+      "10": "25 years"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–12",
+     "instructions": "Complete the following sentences with **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "The manager says people want to save money for retirement, children’s education, a {{11}} and a {{12}}",
+     "answers": {
+      "11": "rainy day",
+      "12": "big house"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      13,
+      14
+     ],
+     "q": "The manager says how much money one should spend and how much one should save",
+     "options": [
+      "depends on individual tastes",
+      "is clearer as one gets older",
+      "depends entirely on how many children one has",
+      "should be decided after writing out a budget for daily necessities",
+      "partly depends on one’s health"
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "title": "Question 15",
+     "instructions": "Write **NO MORE THAN THREE WORDS** for your answer.",
+     "type": "gap",
+     "body": "What does the manager say you should do if you have nearly spent your budget for the month? ______\n\n15  {{15}}",
+     "answers": {
+      "15": "stay at home"
+     }
+    },
+    {
+     "title": "Questions 16–17",
+     "instructions": "Complete the following sentences using **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "16  The manager refers to keeping some money in a current account for use in emergencies as a {{16}}\n\n17  This has been described as a voluntary tax on fools {{17}}",
+     "answers": {
+      "16": "safety cushion",
+      "17": "government lottery"
+     }
+    },
+    {
+     "title": "Questions 18–20",
+     "instructions": "Select the correct letter A-F and write next to the questions 18 to 20.",
+     "type": "select",
+     "body": "- **A**  Best spread of risks to meet investors’ objectives\n- **B**  Known, guaranteed returns for fixed period of time\n- **C**  Should be purchased if buyer is optimistic\n- **D**  High risk, potentially high returns\n- **E**  Always mean investment in new, small companies with excellent technologies\n- **F**  Provide steady returns\n\nItem\n\n18  Blue chip stocks {{18}}\n\n19  Balanced portfolios {{19}}\n\n20  Venture capital investments {{20}}",
+     "options": [
+      "A  Best spread of risks to meet investors’ objectives",
+      "B  Known, guaranteed returns for fixed period of time",
+      "C  Should be purchased if buyer is optimistic",
+      "D  High risk, potentially high returns",
+      "E  Always mean investment in new, small companies with excellent technologies",
+      "F  Provide steady returns"
+     ],
+     "answers": {
+      "18": "F",
+      "19": "A",
+      "20": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters A-E. Which statements are correct?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Bill and Jane made a video documentary on homeless people",
+      "Jane made a video on homeless people",
+      "Prof. Edwards is not clear how much his students know about video cameras",
+      "Few students have video cameras",
+      "Bill have made a video documentary on homeless people"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "title": "Question 23",
+     "instructions": "Complete the following sentence with **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "23  Prof. Edwards thinks he should start his video course by explaining the {{23}} of video cameras.",
+     "answers": {
+      "23": "basic"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 24–25",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      24,
+      25
+     ],
+     "q": "Prof. Edwards say",
+     "options": [
+      "his students must each have their own video camera",
+      "his students cannot all afford to buy video cameras",
+      "his students must be creative and plan their video projects properly",
+      "his students need to use 3-CCD video cameras",
+      "the film department has enough video cameras for his students to use"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 26–27",
+     "instructions": "Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "What two uses of wide-angle shots does Prof. Edwards metion?\n\n{{26}}\n\n{{27}}",
+     "answers": {
+      "26": "indoor stuff",
+      "27": "scenery"
+     }
+    },
+    {
+     "title": "Questions 28–30",
+     "instructions": "Complete the following sentences. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "28  Bill says a small hole in one’s pocket is useful for {{28}}\n\n29  Prof. Edwards says filming people without their knowledge raises the question of {{29}}\n\n30  Jane wants to even filming people without their knowledge {{30}}",
+     "answers": {
+      "28": "secret shooting",
+      "29": "privacy",
+      "30": "make good movies"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Prof. Roberts says much of history is concerned with conflict over {{31}} , {{32}} and {{33}}",
+     "answers": {
+      "31": "religion",
+      "32": "economic power",
+      "33": "land"
+     }
+    },
+    {
+     "title": "Questions 34–35",
+     "instructions": "Choose the correct letter A-C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 34,
+       "q": "Prof Roberts implies that the concept of ‘hurting others’",
+       "options": [
+        "is always perfectly clear",
+        "is open to different interpretations",
+        "becomes an issue when there is no control by government"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 35,
+       "q": "Prof. Roberts says",
+       "options": [
+        "some native Americans were thieves",
+        "the concept of personal ownership is universal",
+        "the concept of ownership is now here to stay"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 36–39",
+     "instructions": "Complete the following sentences. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "36  Many classical economists considered private land ownership a {{36}}\n\n37  Keeping land in good condition for the future is the concept of {{37}}\n\n38  The need to protect has led to increased restrictions on landowners’ rights in some countries {{38}}\n\n39  Prof. Roberts believes that is usually the best way to protect natural resources {{39}}",
+     "answers": {
+      "36": "necessary evil",
+      "37": "stewardship",
+      "38": "biodiversity",
+      "39": "local ownership"
+     }
+    },
+    {
+     "title": "Question 40",
+     "instructions": "Choose the correct letter A-C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 40,
+       "q": "The main difference between freehold and leasehold is",
+       "options": [
+        "the duration of effective ownership",
+        "one applies to houses and the other to flats",
+        "leasehold docs not apply to land"
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "42_we.mp3"
+}

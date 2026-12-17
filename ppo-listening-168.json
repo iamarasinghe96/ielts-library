@@ -1,0 +1,238 @@
+{
+ "id": "ppo-listening-168",
+ "module": "listening",
+ "title": "Listening Test 168",
+ "source": "https://practicepteonline.com/ielts-listening-test-168/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "GOODBYE PARTY FOR JOHN\n\nVenue: {{1}}\n\nInvitations (Tony)\n\nWho to invite: John and his wife\n\nDirector\n\nThe {{2}}\n\nAll the teachers\n\nAll the {{3}}\n\nDate for sending invitations: {{4}}\n\nPresent (Lisa)\n\nCollect money during the: {{5}}\n\nSuggested amount per person: {{6}}\n\nCheck prices for: CD Players\n\n{{7}}\n\nCoffee maker\n\nAsk guests to bring: snacks\n\n{{8}}\n\n{{9}}\n\nAsk student representative to prepare a: {{10}}",
+     "answers": {
+      "1": "college dining room",
+      "2": "office staff",
+      "3": "students",
+      "4": "10 december|ten december",
+      "5": "coffee break",
+      "6": "6|six",
+      "7": "set of dictionaries",
+      "8": "music",
+      "9": "photos",
+      "10": "speech"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "To find out how much holidays cost, you should press button",
+       "options": [
+        "one",
+        "two",
+        "three"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "Travelite currently offer walking holidays",
+       "options": [
+        "only in Western Europe",
+        "all over Europe",
+        "outside Europe"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "The walks offered by Travelite",
+       "options": [
+        "cater for a range of walking abilities",
+        "are planned by guides from the local area",
+        "are for people with good fitness levels"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "On Travelite holidays, people holidaying alone pay",
+       "options": [
+        "the same as other clients",
+        "only a little more than other clients",
+        "extra only if they stay in a large room"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 15,
+       "q": "Entertainment is provided",
+       "options": [
+        "when guests request it",
+        "most nights",
+        "every night"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "| Length of holiday | Cost per person | Special offers included in price |\n| 3 days | ${{16}} | pick up from the {{17}} |\n| 7 days | $ 350 | – book of {{18}} / – maps |\n| 14 days | ${{19}} | as above plus membership of a {{20}} |",
+     "answers": {
+      "16": "180",
+      "17": "nearest station",
+      "18": "local history",
+      "19": "690",
+      "20": "walking club"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "| Experiment number | Equipment | Purpose |\n| Experiment 1 | {{21}} and a table | to show how things move on a cushion of air |\n| Experiment 2 | lots of paperclips | to show why we need standard {{22}} |\n| Experiment 3 | {{23}} and a jar of water | to show how {{24}} grow |\n| Experiment 4 | cardboard, colored pens and a {{25}} | to teach children about how {{26}} is made up |\n| Experiment 5 | a drill, an old record, a pin, paper, a bolt | to make a record player in order to learn about recording sound |",
+     "answers": {
+      "21": "20 balloons|twenty balloons",
+      "22": "units of measurement",
+      "23": "rock salt",
+      "24": "crystals",
+      "25": "string",
+      "26": "light"
+     }
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "What problems do the speakers identify for each experiment?\n\nChoose your answers from the box and write the letters A-H next to questions 27-30\n\nExperiment 1: {{27}}\n\nExperiment 2: {{28}}\n\nExperiment 3: {{29}}\n\nExperiment 4: (Example) F\n\nExperiment 5: {{30}}\n\nProblems\n\n- **A**  too messy\n- **B**  too boring\n- **C**  too difficult\n- **D**  too much equipment\n- **E**  too long\n- **F**  too easy\n- **G**  too noisy\n- **H**  too dangerous",
+     "options": [
+      "A  too messy",
+      "B  too boring",
+      "C  too difficult",
+      "D  too much equipment",
+      "E  too long",
+      "F  too easy",
+      "G  too noisy",
+      "H  too dangerous"
+     ],
+     "answers": {
+      "27": "H",
+      "28": "B",
+      "29": "E",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–34",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "SHARKS IN AUSTRALIA\n\nLength largest caught: 16 mts\n\nWeight heaviest: {{31}} kgs\n\nSkeleton cartilage\n\nSkin texture rough barbs\n\nSwimming aide fins and {{32}}\n\nFood gathered from the ocean {{33}}\n\nSharks locate food by using their {{34}}",
+     "answers": {
+      "31": "795",
+      "32": "tail",
+      "33": "floor",
+      "34": "sense of smell"
+     }
+    },
+    {
+     "title": "Questions 35–38",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 35,
+       "q": "Shark meshing uses nets laid",
+       "options": [
+        "along the coastline",
+        "at an angle to the beach",
+        "from the beach to the sea"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 36,
+       "q": "Other places that have taken up shark meshing include",
+       "options": [
+        "South Africa",
+        "New Zealand",
+        "Tahiti"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 37,
+       "q": "The average number of sharks caught in nets each year is",
+       "options": [
+        "15",
+        "150",
+        "1,500"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 38,
+       "q": "Most sharks are caught in",
+       "options": [
+        "spring",
+        "summer",
+        "winter"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 39–40",
+     "instructions": "Which **TWO** factors reduce the benefits of shark nets?",
+     "n": [
+      39,
+      40
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "nets wrongly positioned",
+      "strong waves and currents",
+      "too many fish",
+      "sharks cat holes in nets",
+      "moving sands",
+      "nets too short",
+      "holes in nets scare sharks"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "168_we.mp3"
+}

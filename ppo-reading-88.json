@@ -1,0 +1,169 @@
+{
+ "id": "ppo-reading-88",
+ "module": "reading",
+ "title": "GT Reading Test 88",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-88/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "The Beaver Valley Hotel – Activities for Residents\n\nIn our location in the Beaver Valley we are lucky to have so many possibilities for things to do. Here is a taster of some of our favorites.\n\nFor those of you interested in horse riding, we are in partnership with a local riding club. Just 10 minutes drive away from the hotel, John will give you a wonderful time with his fantastic team of homes. They offer various things. You can get lessons for yourself and/or your child, or you can take a guided trek into the local forests and hills. You’ll be taken for up to four hours around the local area to see the wonderful countryside and hopefully lots of the local animals. There are various sights to take in, such as castles, and John’s guides know the area well and exactly where to go. If you enjoy it, the riding centre has various routes to offer, so, if you are not too stiff, you can do a different trek later in the week. They’re very reasonably priced, so ask us at reception to give John a call to making booking.\n\nAs we are next to the Beaver Run, we decided to buy a range of one-person and two-people kayaks. We’ll take you to a good starting point on the river and give you a map, so you know where you’re going. For safety, there are life vests provided and we’ll give you some hints on kayaking. Then other two, four or in hours, we’ll pick you up at pre-arranged point. The river never flows that fast and is not deep, so this is a safe outing for all the family. This activity is free of charge for residents of hotel, so come to reception again to make a booking. If horses and water are not your thing, there are lots of hiking trails, which range from easy to demanding. We have plenty of maps of the trails and advice on places to pause for refreshments. Hikes vary from a one-hour stroll to all-day walks that will tire you out and sharpen your appetite for dinner.\n\nAbout seven miles from the hotel, you may have seen a modestly-sized conical hill. It’s a local secret that this hill is actually in extinct volcano from millions of years ago. It’s been eroding all that time, so it’s not that difficult a climb and there we well-tended paths with benches on which to take a break. In addition, there are lots of information boards scattered around, so that you can learn about the formation of the volcano and its history. When you reach the top, there is a magnificent view and, on a clear day, you can even see the distant mountain range. Buses leave from outside the hotel every hour, on the hour, and return with the same frequency.\n\nEvery Sunday, the local market town holds a flea market. It begins at 7 am, so get up and get there early to see if you can pick up a bargain. The market square also has lots of cafes and restaurants, so if you’ve done enough browsing, you can make yourself comfortable and sip a tea, coffee a cold drink.\n\nAs you can see, lots of our activities are outside, so make sure you inform yourself regarding the weather forecast to avoid getting too wet (if that bothers you).\n\nUsing your New Electronix Printer\n\n[A] Your new Electronix printer is an electronic device and you should therefore always observe some basic precautions: connect your printer to properly grounded electricity outlets, replace any damaged or frayed cables, don’t open or try and fix your printer yourself, and unplug your printer whilst replacing the ink cartridge.\n\n[B] Do not block or cover the openings in the printer’s cabinet. Keep your new Electronix printer away from excessive direct sunlight and put it on a secure table that will not fall over easily. Put your printer in a place away from children.\n\n[C] When you connect your new Electronix printer to your computer, you should be able to print straight away, as most computers have all common printer software already installed. If you cannot print, you will be able to find the driver software online or on the CD that is provided with your new Electronix printer\n\n[D] Your new Electronix printer will work with all sizes of standard printer paper. Do not use any metallized paper in it, as this will not work. Do not try and print using any plastic sheets or plastic coated paper. Your new Electrona printer uses heat in its printing process, which will melt any plastic used.\n\n[E] Your ink cartridge can be replaced at most reputable high street dealers or you can order one online on our website. Consult your instruction manual or our website for instructions on how to replace your cartridge. Using a different brand of ink in your new Electronix printer will invalidate your warranty.\n\n[F] Your new Electronix printer does not require any servicing, but cleaning it periodically can extend its life and performance – a good time for doing this can be when you’re changing your ink cartridge. Use only soft tissues or a soft brush for cleaning and don’t use any chemicals.\n\n[G] If your printer malfunctions in any way, check our Problems with your Printer guide that is available on our website. Follow the instructions given there. We have found that 80% of customer problems are resolved using our guide. If there are still problems after using our guide, go to one of the recommended repair outlets that are also available on our website.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Complete the notes below with **NO MORE THAN TWO WORDS** from the passage.",
+     "type": "gap",
+     "body": "The Beaver Valley Hotel – Activities for Residents\n\nHorse riding:\n\n- 10 minutes away\n- {{1}} available for adults and children\n- Tours available with experienced {{2}}\n- Different treks available\n- Not too expensive\n- Booking at reception\n\nKayaking:\n\n- Hotel owned kayaks for 1 or more people\n- Maps {{3}} and advice supplied by hotel\n- 3 possible length kayak trips available\n- Set down and pick up supplied\n- Free for residents\n- Booking at reception\n\nHiking:\n\n- Variety of difficulty\n- Maps and advice provided on stops for {{4}}\n- Range from short to whole day\n\nThe Local Volcano:\n\n- 7 miles away\n- Cone-shaped hill is extinct volcano\n- Moderate climb with {{5}} for rests\n- {{6}} provide formation and history details\n- Great view – even the distant mountain can be spotted sometimes\n- Return travel by bus is very easy\n\nFlea market:\n\n- 7 am start\n- Pick up a bargain\n- Plenty of cafes and restaurants\n\nCheck the {{7}} before you go on any outing.",
+     "answers": {
+      "1": "Lessons",
+      "2": "Guides",
+      "3": "Life vests",
+      "4": "Refreshments",
+      "5": "Benches",
+      "6": "(information) boards",
+      "7": "(weather) forecast|weather"
+     }
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "The passage has 7 paragraphs A-G. Choose the correct heading for each paragraph from list of headings below.",
+     "type": "select",
+     "body": "- **i**  Exchanging your old printer\n- **ii**  Running out of ink\n- **iii**  Starting to print\n- **iv**  Troubleshooting\n- **v**  Safety instructions\n- **vi**  Printing materials\n- **vii**  Positioning your new printer\n- **viii**  How to clear blockages\n- **ix**  Printer maintenance\n- **x**  Using colored inks\n\n8  Paragraph A {{8}}\n\n9  Paragraph B {{9}}\n\n10  Paragraph C {{10}}\n\n11  Paragraph D {{11}}\n\n12  Paragraph E {{12}}\n\n13  Paragraph F {{13}}\n\n14  Paragraph G {{14}}",
+     "options": [
+      "i  Exchanging your old printer",
+      "ii  Running out of ink",
+      "iii  Starting to print",
+      "iv  Troubleshooting",
+      "v  Safety instructions",
+      "vi  Printing materials",
+      "vii  Positioning your new printer",
+      "viii  How to clear blockages",
+      "ix  Printer maintenance",
+      "x  Using colored inks"
+     ],
+     "answers": {
+      "8": "E",
+      "9": "H",
+      "10": "C",
+      "11": "F",
+      "12": "B",
+      "13": "I",
+      "14": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Our Employee Appraisal Process\n\nEmployers in our organisation are clearly engaged in their work and doing their best for our organisation. In order to recognise employees’ commitment, we run an annual appraisal program. In a way, the program begins with when an employee is interviewed for his/her job. The job description will have outlined the roles and responsibilities of the employee’s position. The contract will then stipulate these things officially.\n\nThe appraisal process of an employee should begin a year after the employment began with the first annual review, although there will be a 3-month review of the employee at the conclusion of the probation period. The three month review allows both employer and employee to be sure that their commitment to each other is warranted.\n\nBefore the annual meeting, the employee should receive at least two weeks’ notice. The employee should give a self-evaluation statement to the manager(s) conducting the meeting giving his/her views of his/her performance over the year in terms of the roles and responsibilities. He/she should note:\n\n- what things are perceived to have gone well over the year\n- what things should have gone better over the year\n- how things should be improved over the next year\n- potential targets in the coming year for the company and the employee’s personal growth\n\nThere should be plenty of time allocated to the appraisal meeting. It should be reasonably informal, so that the employee is at ease and can discuss his/her performance without any undue pressure. The agenda of the meeting will follow the four points referred to above.\n\nAt the end of the meeting, there will be a rating of the employee’s performance. The employee will give his/her input regarding this, however, awarding it will be the sole responsibility of the manager(s) conducting the appraisal. The employee will be outstanding, standard or unsatisfactory.\n\nAfter the meeting, the manager will write up a moon and present it to the employee within a week. The rating will be included within this report. There will then be a second meeting with the employee to discuss this report to ensure that it is fair and then both the manager and the employee should sign it when they are happy with it. The report will form a basis for the following year’s annual appraisal renting. If there is any conflict over the report, then there is an appeal process for the employee. Employees should consult the company handbook to inform themselves about this process.\n\nUsing social media in companies – a guide for companies, workers and unions\n\nThe impact of social media on the workplace is increasing. Social media is the broad term for internet-based tools used on PCs, laptops, tablets and smart phones to help people make contact, lure’s in touch and interact This trend can affect communications among managers, employees and job applicants, how organisations promote and control their reputation, and how colleagues treat one another. It can also distort what boundaries there are between home and employment.\n\nKey Points:\n\nDevelop a policy: Employers should include what is and what is not acceptable for general behaviour in the use at work of the Internet, emails, smart phones and social media, such as networking websites, blogs and tweets. However, it might prove impractical to have an overly formal policy that also includes rigidly covering the use of social media in recruitment.\n\nRules for recruitment: While a rigid policy on using social media in recruitment could soon become obsolete, because the trend is so dynamic, it is, still advisable for an employer to have at least some rules, or procedures, which managers and employees should follow.\n\nScreening job candidates: In particular when recruiting, employers should be careful if they assess applicants by looking at their social networking pages, as this may be discriminatory.\n\nWho can see profiles? Employees should regularly review the privacy settings on their social networking pages, as they can change. Also, they should consider whether they want or need co-workers to see those profiles.\n\nTalk to staff: Employers should inform and consult their employees if planning to monitor social media activity affecting the workplace.\n\nUpdate other policies: For example, an organisation’s policy on bullying should include references to ‘cyber bullying’.\n\nBe sensitive: Employers should promote a work-life balance – the line between work and home is becoming increasingly blurred by the use of modem technology.",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Complete the flow chart below with **NO MORE THAN THREE WORDS** from the passage.",
+     "type": "gap",
+     "body": "Our Employee Appraisal Process\n\n- The interview: The job description used at the employees’ original interview will outline the roles and responsibilities. These will be formulated in the employees’ {{15}}\n- 3-month review: This ends the employees’ {{16}} and ensures things are going smoothly\n- Before the annual meeting {{17}} of the annual meeting should be given 2 weeks before, so that the employees can prepare and submit a {{18}} covering four key points.\n- The Meeting: Appropriate time should be set aside and it should be fairly {{19}} to create an effective atmosphere. The meeting will discuss what the employee submitted before the meeting.\n- The {{20}} (part of the meeting). Although the employee gives input, the manager only awards this.\n- The Report: This will be written by manager and sent to the employee within a week of the meeting.\n- The Second Meeting: The report is discussed and signed by manager and employee.\n- Appeal: If desired, employees can use the appeal process laid out in the {{21}}",
+     "answers": {
+      "15": "contract",
+      "16": "probation (period)",
+      "17": "(a) notice",
+      "18": "(self-evaluation) statement",
+      "19": "Informal",
+      "20": "Rating",
+      "21": "(company) handbook"
+     }
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Complete the sentences below with **NO MORE THAN THREE WORDS** from the text.",
+     "type": "gap",
+     "body": "22  Domestic and work {{22}} can become unclear due to social media usage.\n\n23  An excessively formal social media policy at work could be an {{23}} step.\n\n24  The {{24}} nature of social media developments means that social media policies can easily become out of date.\n\n25  It can be {{25}} to check the social media pages of potential employees.\n\n26  Anyone in the workplace should often check their social media {{26}} to stop unwanted access to their private life.\n\n27  Employers should consider the {{27}} of their employees when dealing with the sensitive issue of social media in the workplace.",
+     "answers": {
+      "22": "Boundaries",
+      "23": "Impractical",
+      "24": "Dynamic",
+      "25": "Discriminatory",
+      "26": "(privacy) settings",
+      "27": "(work-life) balance"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "The horse used to be an indispensable part of human life and it was used for transport, war, industry and for fun. In order to support society’s dependence on the horse, whole industries grew up around it. There were sectors to breed them, shoe them, saddle them, teach people to ride them, feed them, care for them and finally to dispose of them at the end of their useful lives. The industrial revolution and in particular the invention of the internal combustion engine was the end of the horse’s central role in people’s lives. Today, it seems there is a further threat to the horse that is causing a drop in its numbers. The American Horse Council (AHC) recently addressed this decline at its national issues forum. Leaders from various stakeholders spoke about the decrease in registered horses and the impact on their segment of the horse industry.\n\nThere has been an enthusiastic response to the forum’s discussions. “People have been talking about decline in horse numbers for some time, however, this is the first time the issue has been discussed in a comprehensive fashion” said AHC president Jay Hickey. “It was a very good program and attendees now have a better comprehension of current conditions and what actions are being taken”.\n\nTim Capps, Director of the Equine industry program at the University of Louisville, gave the opening address at the forum and tried to pinpoint the reasons for the drop in today’s numbers of registered horses. The economy was cited by Capps as the single largest factor, but there are probably several other factors as well. Capps believes the horse industry was in a bubble that peaked about six years ago, which was similar to an earlier bubble in 1980s. The bubble burst and caused the resulting damage to the horse industry. Capps also cites the roles of increasing cost of horse ownership and participation in shows, concerns about welfare, and increased competition for leisure and gambling dollars.\n\nIn addition, Capps explained that there has been a decline in the number of young horses and registered horses over the last several years that is impacting all breeds and segments of the industry and the leaders of the industry are aware of this decline and are taking actions.\n\nCapps also noted that this is not the first such decline in the number of horses, and in previous instances there was later a strong rebound in numbers. Examples of this were most notable during the Great Depression and in the mid 1980s. Capps pointed out the horse industry often parallels the wider economy and current situation closely mirrors the impact of Great Depression had on the industry. In the past, the growth following such declines was often propelled by individuals outside the industry becoming interested and investing in the industry, noted Capps. He believes it will again be important to look beyond current horse industry participants to promote growth in the industry now and in the future.\n\nJim Gagliano, Jockey Club President, reported on the effects of the drop in numbers on the horse racing industry. “The thoroughbred foal crop has been declining and is responsible for a drop in number of starts, number of horses in the field, the number of owners, and the number of racing days. This in turn has led to a drop in turnover for all sectors in the industry and makes the industry a less attractive one for new entrants and existing businesses”. Forum attendees also heard what actions are being taken by the racing industry. Gagliano said that organisations are working to promote the best races and make better use of social media and online resources to attract a younger demographic and develop new owners.\n\nFollowing up on the need for more and better marketing, Patti Colbert of PCE Enterprises has come up with the Time to Ride initiative. This ambitious national campaign and contest targets the goal of giving 100,000 new people a horse experience in the following calendar year. Colbert reported that Time to Ride had accomplished its initial goal to sign up 1,000 stables, instructors, new participants and others in the horse community to host events. Colbert enthusiastically explained the next step. “These hosts will now compete for $100,000 in cash and prizes and several have already hosted their first event”.\n\nThe forum also heard from associated service providers who are also being impacted. Jeff Blea, president of the American Association of Equine Practitioners (AAEP) talked about the impact on the veterinarian community and how fewer horses mean less work for horse vets. Blea additionally spoke about the AAEP programs to help veterinarian create long-term and successful relationships with horse owners and support an increase in horse breeding.\n\nThe forum has clearly identified that the problem is not only a decline in the number of registered horses, but also a decline in horse owners and people participating in horse activities. However, there is also good news as industry organisations are taking actions both individually and collectively. Hickey, explains why people are not overly worried just yet. “The industry also has one great advantage: the enduring appeal of the horse. With continued effort on the part of the entire horse community, the industry will come out of the current economic climate even more robust”.",
+   "groups": [
+    {
+     "title": "Questions 28–35",
+     "instructions": "Match the following statements with the correct person.",
+     "type": "select",
+     "body": "28  The poor economic conditions in the horse industry are discouraging the staring of new horse related businesses. {{28}}\n\n29  The strength of the horse industry often reflects the prevalent economic climate. {{29}}\n\n30  Participants at the American Horse Council National Issues Forum now have an improved understanding of the issues challenging today’s horse industries. {{30}}\n\n31  Recent promotion has already led to more people being introduced to horse riding. {{31}}\n\n32  Organisations related to the horse industry are improving their use of modern digital marketing. {{32}}\n\n33  Today’s horse industries will emerge from the slump even stronger than they were before. {{33}}\n\n34  Vets are also involved in helping in movements to increase the number of horses being born. {{34}}\n\n35  The lasting fascination that people have with the horse will be one reason that the industry will recover. {{35}}\n\n- **JH**  Jack Hickey\n- **TC**  Tim Capps\n- **JG**  Jim Gagliano\n- **JB**  Jeff Blea\n- **PC**  Patti Colbert",
+     "options": [
+      "JH  Jack Hickey",
+      "TC  Tim Capps",
+      "JG  Jim Gagliano",
+      "JB  Jeff Blea",
+      "PC  Patti Colbert"
+     ],
+     "answers": {
+      "28": "B",
+      "29": "B",
+      "30": "A",
+      "31": "E",
+      "32": "C",
+      "33": "A",
+      "34": "D",
+      "35": "A"
+     }
+    },
+    {
+     "title": "Questions 36–39",
+     "instructions": "Do the following statements agree with the information given in the passage? Write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is not information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 36,
+       "q": "The industrial revolution led to increase in numbers of horses required in industry and transportation.",
+       "a": "FALSE"
+      },
+      {
+       "n": 37,
+       "q": "The horse industry has reacted well to previous drops in the number of horses.",
+       "a": "TRUE"
+      },
+      {
+       "n": 38,
+       "q": "The current decline in horse industry is still a reaction to the economic slump in the 1980s.",
+       "a": "FALSE"
+      },
+      {
+       "n": 39,
+       "q": "The Time to Ride movement has gained political as well as industry support.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "title": "Question 40",
+     "instructions": "Choose the correct letter.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 40,
+       "q": "What is writer’s purpose in the passage?",
+       "options": [
+        "to explain why American Horse Council is the best organisation to deal with the expansion of the horse industry",
+        "to review initiatives addressing current challenges to the horse industry",
+        "to describe the historical decline of the horse",
+        "to summarise organisations developed for the welfare of the horse industry"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

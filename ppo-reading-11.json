@@ -1,0 +1,235 @@
+{
+ "id": "ppo-reading-11",
+ "module": "reading",
+ "title": "GT Reading Test 11",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-11/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Walk For Charity\n\nDear Friend,\n\nPlease join us for our annual Walk for Charity, starting in Weldown, you and your friends can choose a delightful 10, 20 or 30 km route. The money raised will provide support to help people all over the world. Start collecting your sponsors now and then simply come along on the day. Please read the instructions below carefully especially if you require transport to and from Weldown. See you on Sunday 14 May.\n\nV Jessop, Walk Co-ordinator\n\nP.S. Well done to last years’ walkers for helping to raise a grand total of £ 21,000. The money has already been used to build a children’s playground.\n\nSTART TIMES:\n\n30 km: 8-10 am, 20 km: 8-10.30 am, 10 km: 8-11.30 am\n\nThe organisers reserve the right to refuse late comers.\n\nCLOTHING should be suitable for the weather. If rain is forecast, bring some protection and be prepared for all eventualities. It is better to wear shoes that have been worn in rather than ones that are new.\n\nROUTE MAPS will be available from the registration point. The route will be sign-posted and marshelled. Where the route runs along the road, walkers should keep to one side in single file, facing oncoming traffic at all times. If you need help along the route please inform one of the marshals. Free car parking available in car parks and on streets in Weldown.\n\nBUSES – For the 10 and 20 km routes a bus will be waiting at Fenton to take walkers back to Weldown. The bus will leave every half hour starting at midday. The service is free and there is no need to book.\n\n![picture](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAq0AAAEqCAIAAACwY/4BAABHZUlEQVR4nO3dfVxUZd4/8K/ZktPiaoy6OGxslJj3EIgN4QOIBC/dH7lpsJbOrW1CG6AYuIzrvQs+oYFl4Go+JGbIesMqYZDYqknD8iQIMqIg5IJKkRCrQZqsoyT3/P444zDAMMwTM4dzPu+/DhfnnLnGg+f7Pde5HkaoVCoCAAAAXnrE1hUAAAAAm0EeAAAAwF/IAwAAAPgLeQAAAAB/IQ8AAADgL+QBAAAA/IU8AAAAgL+QBwAAAPAX8gAAAAD+Qh4AAADAX8gDAAAA+At5AAAAAH8hDwAAAOAv5AEAAAD8hTwAAACAv5AHAAAA8BfyAAAAAP5CHgAAAMBfyAMAAAD4C3kAAAAAfyEPAAAA4C/kAQAAAPyFPAAAAIC/kAcAAADwF/IAAAAA/kIeAAAAwF/IAwAAAPgLeQAAAAB/IQ8AAADgL+QBAAAA/IU8AAAAgL+QBwAAAPAX8gAAAAD+Qh4AAADAX8gDAAAA+At5AAAAAH8hDwAAAOAv5AEAAAD8hTwAAACAv5AHAAAA8BfyAAAAAP5CHgAAAMBfyAMAAAD4C3kAAAAAfyEPAAAA4C/kAQAWM2LEiBEjRhheDgBgc8gDAHrRjtkDbQMAcAbyAAAAAP561NYVABiWtNsGVCrVoPsMeixTqFKp+m/0P9VAnwgAYCy0BwD0ojPuaodk7R917qxzn4HKjXrXYNpRAAB6oD0AQDftngH6dwAAGL6QBwAMSP/DNxrnAYAD8F4AoC+dAV5P1LdIw4Am52Aa//u8iQAAGCJoD4BhqbOzs6SkpKGhob6+vq6u7t69ex0dHU1NTcxvXVxcHBwcRo0a5ebmJhaLJ0+ePHv2bHt7e0t9OhOnNeF/oLxB51BDQ44FALCaEbgNwTDS1taWlpZWWlpaWFjo7+/v6urq5ubm7u5uZ2fn4ODg4uLC7NbU1NTR0dHV1VVbW1tXV9fY2Mjs7+vrGxYW5ujoaOvvAQDAFsgDYHgoKCjYs2fP2bNnly9f7u/vHxAQMHLkSMMP7+7uLigoKCwsTE9PnzFjRlRUVEBAwFDWFwBgeEAeAGxXXFy8b9++5ubm1atXBwcHGxX+++vu7s7Nzd2xY4ezs3NkZKSfn5/lagoAMPygnyCwWnx8fEhIyPz580tLSxctWmRmEkBEI0eOXLRoUWlp6fz580NCQuLj4y1UUwCAYQntAcBeMpmsoqIiLy/PwcFhKM7f0dGxYMGC6dOnp6SkDMX5wTTl5eUuLi7oxgFgHWgPAJaKj4+vqKjIz88foiSAiBwcHPLz8ysqKtAqwCpffPHF008/LZPJ2trabF0XLsPymMBAHgBs1NjYmJ6enpeXJxAIDD9qhBYDDxEIBHl5eenp6Y2NjaZWFixPqVRu3759WGQDI3qz+Jmt/KHAQ8gDgI327dsXGxtrVEuA9rz9mnl4DOHg4BAbG7tv3z5TKwtDhf3ZQJ+/OqP+8MyH9SbAItA/ANjo6aeflsvlmvkADGHOBHxNTU2BgYHXrl0z4Vhb4dutXygUfvnll56enrauSC96/uoGXTdS+6j+5fpXmOx/Tv3bRn3EoAfq/yAYdtAeAGzU1tbm5ORktY9zcnJqa2uj3/6W/vEPq32omVTctXHjRu1vKhAIYmNjL126xLYkwBDaQVTPUpOa794/rGrKza+G9qf0+WgDl83kW/bJE8gDgI0cHR1bWlqs9nEtLS2OjzxCK1ZQTAytWUNW/GjQg8kArl27lpKSwv7hAzrf1vcPvTrf6Jv2pl9ziIGJgsmdCXR+LxMqAOyEPADYKDg4OCcnx2ofl5OTE/z739P8+VRbS2PH0pQp9M47Vvt06G94ZQAMA2OhdssHU9Lnmdvin6jnHYThh+tsSwBuQP8AYKPGxsaZM2deunTJ8BjQ/6WmgX/bbW1tzz33XHl5uaurq7qopYViY6mjgyIiaNEiE78DmGoYzR+g81X6QG/NB/oTNfAF/0Cfa9Thxh6o/78VGgO4AXkAsNTmzZuLi4uPHz9u+NDBgTph6aFUKl9++WU/P78NGzb0/Z1cTn/8I82ZQzExNGmSEVUHPtG5pKT+MKy9m86T9O+jpyec64zcOiuj8+QmdDAcqBowTOG9ALDUhg0bpk6dOnfu3I6ODgMPMbb1sqOjY+7cuVOnTtWRBBBRYCBVVdFTT9G0aXhNAAPp389Ru1zPznpO0r9c53l0/qinMoMepefk/auBJIAzkAcAe6WkpMyZM8fd3T0rK8viJ8/KynJ3d3d2dtY3qbCdHclkdPkyXbtGs2dTZqbFqwEAYFt4LwBsp1lvUCaTBQcHm3/C3NzclJSUM2fOMD8mJyfLZLLBDystpZUrac4ciowkNzfzqwEAwAbIA2B4yM/P37N7d01trVQqDQwMDAgIMPYMBQUFcrn88OHD06ZNc3d33717d3t7O/MriUSya9eumTNnDn6W/ftJJqPVq2nLFlO+BrDQlSt0+7Z6+/Jl+s9/1Nu1tdTVpd6uryelUr1dXU1E9MYbFBVFEon16wtgWcgDYDhpbm7OyMgoKCgoKyvz9/d3dXV1c3Nzd3e3s7NzdHTUTD3U0tLS1tbW1dVVW1tbV1fX2NhYWFg4a9asgICAZcuWOTs7E9HNmzffeOONkydPak6elpYWGho6eCXa2ykujhQKCg+n8PAh/LZgOO1Y3tREmj4lDQ105456+9o1+uEH9fa//kV376q3XVxo7Fj19jPP9Gy7u5OdnXpbLCZNf1WmPC2NYmIoJQV/AzDcIQ+AYamzs7OkpKShoaG+vr6uru7evXvfffdda2sr81uhUKiye+opkZ2XxF0sFk+ePHn27Nn29vb9z7N///7Vq1crHz7q+fj47N2718PDY/AaKBQUEUEeHhQZSd7eFv56/NTSQppFBNraemZz+vZbunFDxz7NzfSwRWfAWD55Mo0ePUi5yRQKWryYXnmFkpPNPRWA7SAPAG7ae5Q2fkQrfkd/WkajH9e3Z2Njo1QqVSgUzI8CgeDQoUOLDJw2IC2N/vxnioig9et7nh35rL2dvv5ava0dy2/coG+/VW8PFMuFQnJ2Vm87OpJmYuknn6QJE9TbTk6kmVfgqadIKBzi7zOYO3foD3+gCRMwuBSGL+QBwFn37lPS3+ionDb+gRbP1bdnd3d3YmKi9rT20dHRGzduNGjBwzt3KC6O9u6lnTtp1SqL1NzG7tyhhgb19q1bdPXqIOW3blFTk3p7oFg+YQI9+aR6WzuWa+8zNOrr65n2nu7u7gsXLjz8KncaHn6Xb7/99sbD9gZmZx8fH6lUGhUVZehnpKTQ2rV06BAtXTok3wFgKCEPAI67dI0+Pka1V2nrSnpBrG/PysrK0NDQ+vp65keRSJSenj53rt4MQqOujiIjSSSit98mX1+L1NwsXV1UW6veVirp4ZfqVT5QLH/8cXr2WfX2E0/Q00+rt0ePpsmT1dsODqRZDXLMGCs8Cjc2Nv7444/Mdk1NzU8//cRMA6W5Xt9///0333zDbH/99deaTqAmE4vFH374oZ+fn0F7l5bS8uUklaIDKQw7yAOAF7Ly6aNj9LQTJa2gcWMH3E2pVK5evXr//v2akoSEBN2zDOmUmUkbN9Irr9Bf/mKZJuuHbyuou5sePsv2iuU//UQ1NT3ldXU9x06bpt4QCEj8MAOysyN3dyKiRx+lxx6jKVPU5VaJ5UxPz5s3bzLbly9f/s/Dzvma9zLaT+rafT5sZffu3YY2DLS305IlNGUK/fnPQ93IAWBByAOAR5IzaMcRWr2EVr1Kox4bcLeTJ0/+4Q9/0EQgI0YVMo3n27ZRUhJt20bMtAR1dXTvnvq3Fy/Sgwfqbe1haZp4rxmWxtDEcqKeIWqaWM6E86lT1dujRlltYoObN282Nzcz201NTZo5H5k+m0T0008/1TxMUDo6Opo0jQ1WJxaLNVNTSx7+G9rb2z/7sM3jySefnPCw/8Gzzz5rb2+fmZkZExOjPax079693gb2Bn3nHdq4kbKysDIFDBfIA4Bfrt+gvUep8DzFLaffDtx+f/PmzcjISO01D414LmSGsa1eTcygRDe3ni6EHh70s5+pt7WHpXl60siR6m0rDkm/ffv2lStXmG1msCWz/a9//auzs5PZ1jypazfCW5+Li4umu4aHh8fPfvYzIho1apTbw9Rn/Pjxzg+7JmjvbJqWlpbFixdrJpsiooyMjKUGvv6Xy0kqpehoWrfOnDoAWAfyAOAj+TlKO06dd2n7anrmVwPudvDgwaioKM2oQolEcuDAAU9PT+tV1DDMTAnMtvbD9zfffPP9998z25onde3Qbn3aEXry5MmjHw7e0zyp//znP5/y8G2F9pwQNpGSkrJ+/XrNH4BUKn3//fcNqlJLCy1ZQp6elJRkgQGKAEMJeQDwV9px+p/dFPpbWv/mgGMLm5qaXn/9de3nwuzsbENHFRpP8/r8P//5z+XLl5nCtra2locD8K5evXrr1i1mW9MT3vqEQuFTTz3FbP/6178eN24cs615Uv/Zz36mmYbBwcHBRdOpcLipqamRSqWahhChUJiWlrZgwYLBj+zupk2bqLqaVqyg+fOHvKIApkIeALzW/X+UdJAOn6Y1y+iN+TRS18Jb3d3d77333jvvvKMJuqGhoe+999748eP1n9zAPnE2fH2uHc5/5eT0y4fD+bSf1D09PUeOHMnMrCAW6x1xwVFdXV0JCQlJSUmakri4uHXr1hm0IvY//kFLltCmTWTIGhYAtoA8AIAuXaND/6DSi7TtbfKdqnufPs+FAoFg3ty5TOC0eZ847Qg9duzYZ555htnWflKfMmXKz3/+cyIaOXIkC19tsF9xcfHy5cs1F9fFxSU9Pd2gUYVXrtCSJTRzJu3aNeS1BDAe8gAAtc9L6aPPyP5xem8V/WqCjh2USuW6deu2b98+dHUICQlhBsFr94CbOHGiSCRitidNmjRmzBhmm1lYYegqA310dnaGh4cfPnxYU2LoYpVdXSST0Y0bbJleAkAL8gCAXpixhRHBtFqqu9NAfn7+8uXLDRnXbmCfOC8vL80hAoHg1KlThs5dA7aQm5v71ltvmTKqMDOTIiNp61aOzDsJXIE8AKCvO3fp/Qx9ExLfvn177dq1FuwTN2LECM22UCi8ePGibfvJg34tLS1vvfWWKYtVXrlCISE0bx6WJgL2QB4AoNu5evroGAV6UeAL+qYgtIiWlpa9e/empqYyT5kSiaSkpMSgbmhgO3v27PnTn/5k9GKVSiUtX05jx1J4uDXnigAYCPIAAH3SjtPfvyD3Zyg+dMizgYKCgsDAQGZbKpX+/e9/H9rPA7P1X6zyyJEjBo0q3L+fZDJKSaHw8CGvJYBeuoZJAcBDYS/Tl7vJaTx5LqO9R6nrgQHHmCogICAtLY3ZPnz4cEpKyhB+GFiCq6trWVlZXFwc86NSqVy4cGFMTIxmNsYBhYdTYSFt20br11ujogADQ3sAgEGuXqe/naAvK2lLBAW+MIQfJJPJNEMSTp8+beiCh2BTlZWVS5Ys0R5VmJqaOvi1u3OHpFJycqI//ck66zwB9Ic8AMAIn5fS4dN0usKS53xvFYW93KvE19eXmcFQKBSWl5e7urpa8vNgaHR2dspkMu3FKhMTEzVNBfqkpNDatXToEBm4fgGARSEPALClS9fo/0XTkcRe8xfV1NQEBQUxQxPFYnFZWZlmzgBguby8vLCwMO1RhQYtVllaSiEhWJoIbAL9AwBs6bmnad+fKTyJrl7vKfTw8Dh69CizXV9f/8bvf2+z+oGRFixY8NVXXy182FVQoVDMmjXr4MGDgxzm60tffUVFRfT22/RwLQkA60AeAGBjv/WlVa/S65vozt2ewpkzZx45coTZPpaXt2nTJpvVD4w0fvz4z44dS01N1Yz8DAsL8/LyunDhgr7DhELKz6df/pKWL6eHWSCAFeC9AAArbPmYLn9Dhzb1WusoKSkpPj6e2c7JyQkODrZZ/cB4TU1Nr776qvaowkOHDg2+WKVcTlIp3hGA1SAPAGCLtbto1GO0ufd48t/97nc5OTlMFDl79uzg09QAm/RfrDI8PHzr1q2aCad1a2mhJUvI05O2bSNMJwVDDHkAAFvcu0/R2ynQq9dkxkql0s3NjRmQ5uLiUlVVNUgIAfaprKwMDQ3VLFYpEokOHDgQFBSk75iuLoqLo8uXacUKmj/fShUFXkL/AAC2GPUYvbWQViXTufqeQmaKOma7qanptdde6+7utlkVwSTe3t5VVVXR0dHMj62trS+99NLmzZv1HWNnR8nJtGIFLVlCmFEKhhLyAAAWeUFMu9fQGwl0/UZPobe3N/NqgIjkcnlsbKzN6gemEggEO3fuPHHihGYJ6Y0bN7q5uZWXl+s7bP58qq6mw4dpzRorVRT4B3kAALssnkthL9PyzXTvfk9hcHBw8sMV6j744IPBx6EBKwUFBdXW1oaEhDA/1tfXz5o1a8+ePfqOmTSJSkrozh1avJhKS61UUeAT9A8AYKMN++nqdcrs3XIcERHBTFcnEAgKCwsNWvMeWCkzM/Ott97SdB6USCSpqakS/csPZmZSZCRt3UqrVlmplsAPyAMAWGrtLprwBK1Z1qvQy8uLGYcmEokUCoWjo6PN6gfmaWpqev3115kJpBkZGRlL9U8tXFdHCxfSK6/Qw8YhAPPhvQAAS619naob6PPeLcGa2WlaW1sXLVrU1dVls/qBeVxcXEpLSxMTEzXTDS1btiwsLKxFz3yCbm5UW0vffksREVRXZ726AqchDwBgqXFjacXvKPJdunStp1AikXz66afM9pkzZyIjI21WP7CEuLi4s2fPisVi5seDBw9OnTr15MmTAx4gEFBWFkkk5OFBD1epBjAH8gAA9vKdSikx9Npf6PtbPYVBQUGpqanM9sGDBwfpZQas5+HhUVVVpRkG0t7e/tJLL8XHx+sbIBoeTpWVlJRE69dbr6LAUegfAMB2yRl06iyd2EF2j/YUymSy7du3M30GT5065efnZ8sqgiUUFxdLpVJmnUlmqckPP/xQ35W9c4ekUnJyog0byMnJehUFbkF7AADbrVlG3mJa9X6vwpSUFKZ7uVKpDAkJYSYchGHNz8+vvr5eKpUyP9bX18+ZMydFzyRCo0fT55/Tk0+SszNlZlqvosAtaA8AGB76Dx9QKBS/+c1vmKXuxWJxVVWVAHPRc0JWVlZUVBRzZZlOIXv37tU3TLS0lEJCsDQRmAbtAQDDQ/Rieu9/ew0fkEgkn3zyCbNdX1+/bNmyAQ+GYWXx4sUXL17ULECgUCimT5+eqeeJ39eXqqupqIjefpseZg8ABkIeADA8/GoCHXmn7/CBgICAjIwMZjsnJycpKclm9QOLcnJyOnHiRHJysvaoQl9f3wsXLgx0AJ06RWPH0pIldPSoVesKwxzeCwAMJ2nH6cAxykumcWN7Cjdt2pSQkMBsnzhxYpCF7GBYqa+v//3vf89MHkVEQqEwLS1twYIFAx4gl5NUincEYDjkAQBW1dHR0d7e7urqavIZtnxMVV9R9ru9hg/4+voyM9MJhcLi4mLNeHTggK6uroSEBO3GntjY2HfeeWfA7iAtLbRkCXl60rZthC4jMBi8FwCwqt27d4eGhuqbM24w698kt6fpf3b1Pa2Liwsz+vzVV1+9ffu2BeoK7GBnZ5eYmFhUVMRcYiLavn27m5tbfn6+7gOcnEgup8ceo1dfJbncqnWFYQh5AIBVvf766/fu3XvjjTf0zRIzmKSV9LNHaa/WW2BPT09NPzJm7Jk55wcW8vPzq6mpCQ0NZX5samqaN2/egKMK7ewoOZmWL6dXXiE9Iw8BkAcAWJmLi0tFRcW9e/e2bNliznkigmnjRyQ/11Myc+bM7OxsZvvkyZMbNmwwt67AMvb29mlpaTk5OUKhkClZs2aNl5dXeXm57gMWLaLqajp8mNassWpFYVhBHgBgbSNHjpTJZNu2bTOne/8zv6KD6+mNBLp+o6dw0aJFiYmJzHZSUlJWVpYFqgssExwc/NVXX2mPKpw1a9bBgwd17z1pEpWUUEcHhYVRZaVVKwrDhQoAbOH06dNisfjixYvmnGRPtmrmm6of/9OrUDMhnUAgqK6uNreiwFaaxScZPj4++v6cPv5YZW+v2rXLqlWE4QDjBQBsZuXKlenp6XK5fObMmSafhBk+8Nn7qhEjRjAl3d3dHh4e9fX1mtcQ48ePt1ytgUUaGxulUqlmVKFAIDh06NCiRYt0711XRwsX0iuvUHKyVWsJ7IY8AMCWVq5c2drS8tmxY+acZO0uenQkJa3sKVEoFF5eXsy2j49PQUGBnZ2duXUFVuru7k5MTNy4caOmJDo6euPGjQ4ODjr2vnOH/vAHmjCBIiPJzc2qFQXWsnWDhIWtWLHC1v+ioMOKFSts/afBUtevXxeLxYGBge3t7Saf5P5PqtXbVR/n9So8ceKE5t8/OjraAnUFFquoqNCeNEIkEp0+fXrAvXftUj3yiOrjj61aRWArruUB3MtsuAHXRY/r169LJJIdO3aYc5Laq6px81QlF3oV7t69WxMY0tLSzK0osNvdu3fDw8O18++EhIQB966oUD3zjGrdOqtWEViJa3dnxBt2wnXR79ixYwKBIDk5+cGDByaf5HiJ6r9eU135tlehJjAIBIKysjIL1BXY7cSJEyKRSJMKSCSSAa/799+r5s9XrVqlun7d2rUENuFa/4ARI7j2jbgB12VQmZmZ69ev/+KLL8yZcnjvUco4RV98QKMf7yn08vJi+pGJRKLKykonJyfL1NimOjs7S0pKGhoa6uvr6+rq7t2719HR0dTUxPzWxcXFwcFh1KhRbm5uYrF48uTJs2fPtre3t3WtreTmzZuRkZE5OTmakt27d0dFRene+513aONGysqigXoXAtdx7e6MeMNOuC6GkMlkR44cycvLk0gkJp9kw366ep0ObaKRDycHUSgUs2fPViqVzNNhSUnJgPPSs15bW1taWlppaWlhYaG/v7+rq6ubm5u7u7udnZ2Dg4Nm2t2mpqaOjo6urq7a2tq6urrGxkZmf19f37CwMEdHR1t/D2s4ePBgVFQUc92ZS3/gwAFPT08du2JpIn7j2t0Z8YadcF0M0dHR8dZbbymVSu0ufiZYu4tGP07r3+wpKSgoCAwMZLalUunf//53c+tqdQUFBXv27Dl79uzy5cv9/f0DAgJGjhxp+OHd3d0FBQWFhYXp6ekzZsyIiooKCAgYyvqyQlNT0+uvv84sQMXIzs7WPaqwpYWWL6cpU2jTJno4WSHwha1fTFgY974RN+C6GOju3bsSiSQ0NNSc4QM//kf1VpLqSO/e4mlpaZr/9cnJyRaoq7UUFRVJpVIfH5/s7Gxz+k8wHjx4kJ2d7ePjI5VKi4qKLFRH9nrw4EFiYqJ2C1BoaOiNGzd07qpat041f77q889tUFGwHa7dnRFv2AnXxXBFRUUikcjMUF1Zp3Kar6qs61UYGxurCQb6BpWxSVxcnFAozMjIsPiZMzIyhEJhXFycxc/MQhcvXuwzqvDEiRO6d/38c9X48aotW6xdRbAdrt2dEW/YCdfFKHK5XCQSZWdnm3OSI6dV//Wa6tt/9yr08fFhIoFQKGxoaDC3okMsNjbWx8fHnKYR/drb2318fGJjY4fo/Kxy9+5d7USQiAbMga5fV0kkKplMZXbrCwwLXHtri/fQ7ITrYhSlUvn+++9/8MEHX375pe6OXYZJzqBTZ+nzFBr1mLqkpqYmKCiotbWViMRicUVFBWt70cfHxxcVFeXn5w9pr0alUjl37tw5c+Zo1mfitvz8/OXLlzN/AER0/fp13eNHurpIJqMbNyg8nB72LAGu4trd2SLxBkOSLA55gAlkMllRUVFOTo6zs7PJJ9mwn9raaf9fekqKi4vnzJnDbIeEhHz66acWqKulNTY2+vv719bW6p4cdwCaFRaY9icDj+ro6HB3dy8sLDRnxOYwcvv27RUrVhw+fJiIjhw5snjx4gF3PXqUQkNp0yaSyaxaRbAurt2dzYk3GJI0dJAHmIDp7D1q1KgvvvjCqL7xfazdRROeoDXLekoyMzOXLVP/nJCQsGHDBgtU16JkMplIJJIZE36YJEDzZ2bUn1xKSkpra2tKSopJlWW1lpaWtra2mpqaH3/8sb6+/t9tbddbWurr65nxhAO2B2hcuUIhITRvHpYm4jCu3Z1NizcYkjTUkAeYzNfX18xW6+9vUcx2ks6j3/r2FG7evFmzMk1OTk5wcLAF6mo5Tz/9tFwu1yTfhuiTBxilqakpMDDw2rVrJhzLEgqF4vbt21euXPnmm2++//57hUKhVCqZNScHIpFIqqqqBj+1UklRUeTrS2FhlqwxsAbX7s7Gxpvi4uJ9+/Y1NzevXr06ODjYnKcuJiHIzc3dsWOHs7NzZGSkn5+fOWfjEuQBJsvNzV26dOm6devi4uJMPon8HL2RQKc+oOee7in83e9+x0w5JxAIzp496+HhYZkaW8Ljjz9+69Yto9ZINCcP6OrqGjt27N27d0041pra2tpaWlouX75869atmpqa77///ptvvvn666/b29uNPZVEItm1a5fuBa/v3KGGBrp4kVpb6do1qqmh5mb66ivMK8BVXLs7GxVv4uPjU1NTd+7cuXTpUstWIzMzMyYmJiIigiedjwaFPMAc+fn5q1evzszMNKfPYNpxSs6g4lQaN1ZdolQq3dzcmI4vLi4uVVVVRr2MH1I8bw+4cOHCjz/+ePny5dbW1u+++66uru6HH37Q/3A/EJFINHHiRA8Pj9GjR7u5uTk6Ojo5OT377LPqLk06Q75SSc8+Sx4e5ORELi40dSo99RSSAA7j2t3Z8Hgjk8kqKiry8vKG6N7X0dGxYMGC6dOnc/Klo7GQB5iju7s7Njb2o48+ksvluh/gDMMMHzixg+weVZdUVlZOnz6d2Q4MDDSzI4IFmd8/wCg26R/A9D6+cuXK7du3FQrFnTt3GhoaTHu4Z57vx44d+8wzz/z6178eN26cp6fnE0880avnI0I+DIBrd2cD481wGZJkzq3NnGMtDnmA+WJiYhobG82ccjhuLynv01//2FOSm5sbEhLCbMfGxrIkbW1sbJw5c+alS5cM73hrcj/Btra25557rry8fIjGC9TX19++fbu2tpZp1WeGIDErPxmLebifPHny2LFjPT09x48f7+zsPGnSpDFjxvTaDyEfjMG1u7Mh//nZPCRJ8ynMR9gwDxj0cKPOjzzAfC0tLfPmzZs4ceInn3xiTiPWH/9Krk/SSq055lNSUtasWcNsZ2RkWPw1mWk2b95cXFx8/Phxw5N1E/6TKpXKl19+2c/Pz8xBE0wfvebm5ps3b9bV1d28ebOhoeG7777TjNQ3ikQiYUYmOzk5OTo6TpkyZdy4cdoTAvZAyAezce3ubEi8Ye2QJO1PYT6Cze0ByAOs7+bNm0FBQVKp1Ki/3j6u36Bpr9ORdyjwhZ7CsLCwgwcPMn0GS0pKzFnw0IJY+PKusbHxhx9+uHDhAtNH7+rVq7du3TLt4V4oFD711FOTJ08ePXq0RCIZM2bMpEmTnJ2dx48fr/sAhHwYGly7OxsSb1jbBan/p2g/3/RJRAYt7JNVaBcackL9hwx0Hj1fjWN/abaSl5e3cOHC5OTk1atXm/wunxk+ULSPnvlVT6GXlxcTz0Qi0YULFwaMRtYVHx+fnp6+fft2fdPdmCQrKys2Nnb58uX9X9sxI+6Ykfd1dXV37typqanRnkzMKGKx+IknnnBzc5s4caJIJJoyZcovfvGLQbp8IuSDFXHt7mxIvGHtkKSB8gCdgVlPYZ9jde5v+AkHPdzAf0CO/aXZUFZW1ubNmz/77DNz3menHacDxygvuWf4QGVlpb+/PzO9jI+PT0FBgVH/R4aOZnCvTCazyDwHubm5KSkpzs7O8+fPnzJlChPjGxoavv322xs3bmjm2DEK83DP9NHz8PAYO3bslClTmFb9QY5EyAdb49rdmZPtAfof0PXnAZodBj0h8oBhJCYm5ujRo0ePHjVn+MCWj6nqK8p+t2f4wMmTJ1966SVmOzQ0VHupYpvLz8/fs3t3TW2tVCoNDAw0YaqugoICuVyenp5+//79xx57zLQ392KxWCAQSCSScePG/frXv2ZmGTf0NQpCPrAS1+7O1ukfYBRL9Q/Q8+ivP4dAewD33L59OywsTKlUmj984EE3bXu7p2T//v0RERHM9u7du6Oiosytq0U1NzdnZGQUFBSUlZX1mfybGRnP7MY06feZ/Nvwp3yBQCAWi3/l5PRLR0exWPyLX/zCw8OD6ZxvaEUR8mH44Nrd2cDxAqwdkqRnvED/bY3+hRbvH6Az9veprf7vxbG/NJvr7Oz09/efPHny7t27zelGt3YXTXmKwl7uKZHJZNu3b2fC4alTp9g5LWb/xcC0O+cz4+u0FwN79NFHExISzpw5o30SzdO8vb39s88+++STT06YMIHJKoyoCkI+DHNcuzsbGG+G15AkC7LVpALIA4ZCeXn5okWL1q5dGxMTY/JJLl2jF1dQ7jbyndpTqOkzKBQKz58/b86Ch6xSXl6+fv16uVyuXRgdHb1q1SqDMnWEfOAirt2dMZ+gfsgDOIZZTn779u2vvfZa/44jBvq8lNbuouMpPcMHFArFb37zG2ZiO4lEUlJSMqQzbllZeXn5li1bTp48qV3YNxtAyAf+UHGLUd8oLi5OJBIdOXLE4tU4cuSISCSKi4uz+JmHKe79pbHE/fv3ExMThULhxYsXzTnPnmzVzDdVP/6np0T7oVkqlVqgrixTUVERFBTU534YHR1dV1enUqlUJSWq+fNV7u6qdetUH3+sqqpSff+9rasMMCS4dnc2Nt4UFRVJpVIfH5+cnByLVCAnJ8fHx0cqlRYVFVnkhNyAPGBIxcbGSiSSa9eumXOSzQdU/71e9aC7pyQjI0MTIJOTky1QUfapqqrqnw2sWLFCnVdduqQKDVU98ohqyxbVjz/aurIAQ4Jrd2fT4s3p06dDQkJcXFzi4uLkcrkJZ5DL5XFxcS4uLgsXLDh9+rQJZ+A25AFD6ptvvvHx8QkMDPy///s/c87zpw9U61N7lWgvdnzixAlzK8pWVVVVmkUWdGQD16+rVq1S2dur1q1DqwBwD9fe2przHtqcIUmzZs0KCAhYtmwZZ3pUWRb6B1iBr6/vnDlz3nnnHZM7Cty7T9HbKdCLFs/tdVqmm71AILh48eIQLcbDBhcuXNiyZUtOTo524YoVKyIjIz08PKi9nXbsoNRUWryYIiPJzc12NQWwJK7dnS0Sb4wdkjR79mz1Yt4wAOQBVpCXl7dkyZJ169ZpP8Qb61w9Ba+l3G30wsNFbWpqal555RVmSl2xWFxWVtZ3dTtuqampSUhI6JMNhIaGRkVFSSQSunOH/vY32rGD/PwoMpK8vW1XUwALsXWDhIVx7xtxA66LdcjlcrFYXFFRYc5JjpxW/ddrqm//3VNSVlamuWMEBQU9ePDAAnVlt4sXL0ql0j53y9DQ0KqqKpVKpXrwQPXxxyp3d9X8+arPP7d1ZQHMwrW7M+INO+G6WMeDBw+io6MFAkFZWZk553n/f1Uz31Qp7/WUZGdna8IhfwbC6MwGfHx81NmASqX6/HOVr6/K11eVkWHjugKYimuttWh/ZidcF2uKiYlpbGw0c8rhDfvp6nXK3NxTkpSUFB8fz2xnZ2cvWrTI3IoOE42NjRs3bjx8+LB2oY+Pz/vvv69e36G0lN59l5qbKTycVqwgU9eBBLAJrt2dEW/YCdfFmpqbm4OCgiZOnPjJJ5+YOeXw6Mdp/Zs9Jf/93//NhEOBQHD27FkPDw/L1Hg4aGxs3Lp168GDB7ULe2UDdXWUkkJ/+xslJFBMDI0ebbO6AhjjEVtXAAAszNnZuays7NatW32ClrHWvk7f3qDPS3tK0tPTxWIxM2f2K6+8cvPmTQtUd5hwdXVNS0traGgIDQ3VFJ45c2bWrFleXl7l5eXk5kZpadTcTP/+N4lEtH49tbTYtMoABkEeAMBBY8aM2bBhw/r165OSkkxuiRk3ln7/EkW+S+fq1SV2dnaa3KKpqUkqlXZ1dVms0sMBkw1cu3ZNOxtQKBRMNlBcXExOTrRrF339NT32GE2bRm+/TXV1Nq0ywGBs3UHBwrj3jbgB18UmsrOzxWJxQ0ODOSfpP3zg2LFjmhtIdHS0BSo6PF27di08PLzPygsSiaRnLtG7d1W7dqmeeUYVGqoqKbFxdQEGwLW7M+INO+G62Ep0dLRQKDR/+EBgVK+SHTt2aCJfWlqaubUczgbPBh48UGVkYJAhsBbXem+hPxo74brYSmdnZ3h4+K1bt8wfPtDWTvv/0lMSERGxf/9+ps+gXC5X95Xjq5aWlsTExPT0dKVSqSmUSCRbt26dO/fh7Iz/+Ae9+y4RUWQkLV1qq6oC9MG1uzPiDTvhuthQZ2fn9OnTp06dunv3bjOHD0x4gtYs6ynx8vJSKBTMJJuVlZWaubd5q6WlZdu2bR999JG+bKC0lHbtIoWCVq+m8HCys7NZdQGI0E8QgPvs7e0PHjx49uxZM4cPRC+m6oZewwcOHDjAtIe3trYuXLiQb30G+3Nyctq5c2djYyMzmxNTqFAo5s2b5+XllZ+fT0Tk60tZWXTsGNXWkkBA77xDd+7YuN7Ac7Z+MWFh3PtG3IDrYnNyuVwoFGZkZJgzK/CXlSqn+araq71Oq7mZhIaGWqaunHDjxg3tbIAhkUh6Ldt4/bpKJlOvZHj9ui2rCzzGtbszr+KNlTM5zceZ8Lm8ui7sdP/+/eTkZJFIpF5L11Qf56lmvqm6+UNPSVpamibO7dixwwJ15ZAbN27ExsYOkg38+KNqyxbV+PGq8HDVpUu2rC7wEtfuzhyIN/2j7ECNN8gDwFhxcXHmjyTcfEC1QKa6/1NPSWxsrOavVC6XW6Ci3KIzGxCLxb2yAc0gw9dewyBDsCau9d4a7v3RNCvHa74FU6JSqTQbfXa22vfVUxNDjh3W14UzWlpaFi9ePGrUqC+//NKc88TtJeV9+usfe0p8fX3PnDlDREKhsLy83NXV1QLV5ZaOjo7ExMQPP/xQuxehWCxOTk4OCgrq2S8zk/76V3riCYqIIN4s4gA2xLW7syHxZvxvrFUbLTe/MHTPPlHWwDygz24a2iV9/mX6n7n/CbUP1LPboP/myANYxdfXd/r06du2bRv5cEWc27dvjxkzxqiTrN1FT02klQ/jVE1NTUBAQHt7OxPbKioq7O3tLV/14a+joyMlJSU1NZX5t2LoyAbkctq0iZRKWrmSwsJsU1fgB4wX4IL+wZhp7dEE4P6hfVCaJiM9B1q5QQIsZe3atR9++OF7771HRF1dXVlZWenp6caeJCKYNn5E8nPqHz08PHJycpjt+vr6N954w8KV5goHB4fExMSGhoa4uDihUMgU1tfXv/TSS25ubidPnlTvFxhIJSW0dy998QVNmkS7dxPvh2PAULHR+4ihwoFv1Oe6aH7sf710XkftHwfaHujM/ffXPn+fDaP+fjhwXTimqKhIIpFUVVUdOXJEIpG4uLhcN76/+vESldN81ZVve0oyMjI0fxsJCQkWrjTn3Lp1a+PGjf37DRw7dqzXfo2NqvBw1SOPqLZsUf34o82qCxzFtbszB+KNsXmAgbFfZ9g26kD9ecOgX8qkfwwYQiEhIQKBgFk/0MXFpa6uzoST7MlWzXxT9eN/ekoSEhI0Ia1vPANdbt26lZiYqGkb0GQDOTk5vfbTDDKUyVSNjTarLnAO3guwi6YFvs9Lff0t8CY0++unOaH+c1r8c8FqKisrp06dqlQq6+vriaitre3KlSsmnGflIgqaScs2UPf/qUs2bNgQEhLCbIeFhTHnBz3GjBkTFxd39epV7Wygvr4+JCTEzc0tNzdXvZ+TEyUnU2srTZxIs2ZRRAQpFLasN3AF13pvoT8aO+G6sEp5efmuXbs+++wz7Y7r0dHRO3fuNO2Ea3cREW17W/1jZ2enh4dHU1MT09JQXV1tbCdE3urs7Pzggw+2b9/epxdhQkLCIu2xA0ol/e//0rZtJJHQ22+Tr69tqgucgPYAAD66cePGE088of1mWqFQ3L5927SzbY2inx5Q2nH1j/b29pmZmcx2U1OTVCrt7u62QKV5wN7ePi4u7uuvv05OTtZuG3j11Vfd3NyysrLU+wkEFB5OV67QggW0ejXNnUtHjw5drQZtGhxqI3qzYU04iWtPaXjuZCdcF7ZpbGysrKz8xz/+cfHixX//+9/t7e1CobCgoMDDw8O0E166Ri+uoNxt5DtVXZKbm6t5QRAbG5uSkmKx2vNDZ2dnamrq1q1btdsGXFxctm7dunjx4l67yuX07rv0ww9DNMjQ5iODTBirDEawdQcFC+PeN+IGXBd2unHjRk5OTmxsrI+Pj0gkqqioMOdsx0tU//Var+EDycnJmltNRkaGBWrMP3fv3t2xY0efXoQuLi46/j2rqlSvvaZ65hlVcrLq7l0L1mGgYKEzlGh+7L9h1FEDVUDndv9CPR9qyMArXuHa1+bthWQ5XBc2u3Xrllwuj42NraqqMvNU/YcPhIaGMndYgUBg/vl5i8kGRCLR4NkAM8iQWbvIQoMMzYzNg+6pP07r+W3/csM/S/82r3CttRbtz+yE68J+SqWys7Nz/PjxZp5ny8d0+Rs6tIlGPux95OXlpVAoiEgkEl24cMH8j+AtpVKZlpaWlJTU2tqqKXRxcdmyZcvSpUt77dreTlu3UmoqRURQZCRNmmTO5+psih+ord7wiUoZhrT2D/pZffbUf35D6sMr6CcIAMQ8r1skQq9/k5zGU8KBnpK9e/cyHRJbW1uDg4O7MC+eqQQCQVRUVFNT0+7duzVtA01NTcuWLXNycjp48GDPrkIhmwcZaj+MsuH8Q10flkMeAAAWtv5NamunrHz1j97e3p9++imzfebMmbffflvfwTAYOzs7JhtITU11cXFhCltbW8PCwvpmA6NHk0xG16+TREKLF9PixSSXD3X1+sxobsiD/tAx9vw8HYxglbcP1sO9b8QNuC58U1mncpqvqtSaojA1NVVz20lNTbVl5Tjk/v372tkAQyQSpaWl6dg7O1slkah8fVXZ2UZ9ykCBY6BQ0n+fgc6m85BBK6D/qEH31PkrTgZEA3HtrS3eQ7MTrgsPZeVTwgE6vYt+NUFdEhMT88EHHzDt26dOnfLz87NxFbmiu7v70KFDW7ZsYeZuYgiFwqSkpPDw8L57l5ZSQgL98AOFh1P/3wL/cO3ujHjDTrgu/JScQafO0pe7e0o0fQaFQuH58+ednZ1tWT9uGSgbSEhIiIqK6ru3QkHbtpFCQStW0MqV1HutI+AV9A8AgKGyZhnN8qClG3pKUlNTmaHw7e3tISEh2hMbg5lGjhwZGhra2NiYlpbGLB/F/DuvWrVq3Lhxe/bs6bW3REJZWXTqFH39NU2YQOvX0507tqk32BryAAAYQpvDyWk8JT9cjlgikXzyySfMtkKhePPNN21ZOS5isoG6urqMjAyd2UCvOZ4nTaJdu+jyZSIikYjWrCGTlpuCYQ15AAAMrbWvU3UDfV6q/jEgICAjQ50XHD58GPMND5GlS5fqzAZ++ctfpqSk9GqJcXKiLVtYO8gQhhrX3triPTQ74brwXOlFWhJPpz6g555Wl8THxyclJTHbJ06cCAoKsmX9uC4zMzMpKUl7DWiBQLBly5aVK1cK+vQM6OqijAzasYOcnemPf6TAQBtUF6yLa3dnxBt2wnWBtOOUnEH1WT0lvr6+Z86cYfqylZeXu7q62rJ+PJCVlbV58+b+2UBERIS9vX3fvY8eJWYd6pgY0l7yGDiHa3dnxBt2wnWB/sMHampqgoKCmClyxWJxWVnZmDFjbFxFHsjNzU1MTFRotfwLBIJ169ZFRkY6ODj03Vsup7/+lZqbKTycVqygkSP7n7Czs7OkpKShoaG+vr6uru7evXsdHR2aMQsuLi4ODg6jRo1yc3MTi8WTJ0+ePXu2jrQDbIdrd2fEG3bCdQFG3F76/jbt/4v6x/Ly8lmzZjHbCxcs+OzYMVtWjk+Mywbq6mjzZjp6lLZt0wwybGtrS0tLKy0tLSws9Pf3d3V1dXNzc3d3t7Ozc3Bw0Ext1NTU1NHR0dXVVVtbW1dX19jYyOzv6+sbFhbm6Oho1a8NunDt7ox4w064LqCxdhc9NZFWPmxpzsrKWrJkCbMdFxeXmJhoy8rxTF5e3ubNmxW9ewUmJCSsWLFCx2ITV67Qzp2Unl6wcOEHd+6cq6pavny5v79/QEDASF3tBAPp7u4uKCgoLCxMT0+fMWNGVFRUQECAZb4PmMbWExpaGPe+0UCsfPk0H2fa5/LnusCgvv23atw81fGSnhLt2J9t5JS3YL4TJ05IJJI+oSEuLu769et99iwqKpJKpT4+PtnZ2aoHD8z83AcPHmRnZ/v4+Eil0qKiIjPPBibj2t15WMcbncnZQBkb8gAYvr6sVDnNV9Ve7SmRSqXMn5ZAILh48aItK8dXJ06c8PHx6ZMNaK8EERcXJxQKMzIyLP7RGRkZQqEwLi7O4mcGQ3Cttdag9mcPDyvVRltNjf7fa2qufyVv7f2tuVS2npoYeDjH/tLATGnH6cAxykumcWOJiLq6uqZNm8Z0ZXdxcamoqLDIIshgrPz8/ISEBGYcB4P5nyuTySoqKvLy8nT0HrCEjo6OBQsWTJ8+HfNJWB/mEWILc8LkiBEjmPA8ojftEv2HaG/0OY8hnwtgrLCXKWgmvfmO+kc7OzvNgrlNTU1SqbTXtHdgLXPnzi0tLS0qKtK0DZSXl8fHx1dUVOTn5w9REkBEDg4O+fn5FRUV8fHxQ/QRMBCuPaUN9+fOPk/bhrQH6Gw/0LM90OE6H/T17GZUw8Bwvy4wROL2kvI+/fWP6h/z8vIWLlzIbEdHR+9kxq+DtbS0tNTU1FRUVFyorj5XVcUM6SwrK1u0aFFtba1RSYD2E4Lh//c7Ojrc3d0LCwsxmYQ1ce3uPKzjjYHBXvtXjP55g5l5QJ+n/P679flcQ77a8L0uMKTW7qIpT1HYy+ofd+7cuXr1amY7LS0tNDTUlpXjupaWFoVCcf78+crKyosXLzKBX5uLi0twcLBIJJLJZIaftv/zjOH//VNSUlpbW/F2wJq4dncevvHGwMdx/b8yPA8wcGe0B8BQu3qdZrxJudvId6q6JCIiYv/+/UyfwcLCQm9vbxtXkUOam5sVCkVVVVV1dXVlZWV7e7uenV1cXPbs2RMVFSWXyzXzARjCnN5LTU1NgYGB165dM+FYMA3X7s7DN970fwTvU25IFLdIHmBIe4Ce0w707YbpdQEr+LyUIt+lon30zK/UJV5eXsygdpFIVFlZ6eTkZOMqDltNTU0KhaK6utqQwC8SiaZOnert7f38889LJBKnW7fo1KkRa9bcv3/fzs7O8A81Jw/o6uoaO3bs3bt3TTgWTMO1uzPiDTvhuoB+e49Sxin64gMa/TgxSxLPnj2bWRNPIpGUlZUZFYf4rLGx8fz58+rX/BcuDBr4X/Dyel4ieeGFF6ZNm+bo6EgKBRUW0j//SZWV5OhI8+Y5HT5cWlqK9gAO49rdGfGGnXBdYFBbPqbL39ChTTTyESKikydPvvTSS8yvQkND09LSbFw/tmICP/OCf9DA7+LiMm3aNIlEMm3aNC8vL/XgzMpKOn2azp6loiJ69lny96cXX6QZM0goZEYMmtk/wCjoH2B9XLs7I96wE64LGGLtLnp0JCWtVP948ODBsLAwZnvHjh0xMTG2rBxrNDY2VlZWnj9/vqKi4vz580yryUB0B/7ubiovp8JCdez39CR/f5oxg/z8aPTo/h83c+bMS5cuGb4WgMn9BNva2p577jksPmllXLs7I96wE64LGKLrAf3PLprxHC2eqy6RyWTbt29ntuVyOT8noq+vr6+urjY88M+YMeO555574YUXJBJJz2C/ri4qKaHycioqorNn9cf+PjZv3lxcXHz8+HGBQGBgnU0YWKRUKl9++WU/P78NGzYY+ClgEVy7OyPesBOuCxjo0jV6cUWv4QO+vr7M9HZCofDcuXNGvagepmpqahQKxYULF5hBffoDv1gsnjp1KvPEL5FIeq3drFRSWZn6ub+ggAICaMYM8venWbPI4IjOwHyCHMa1uzPiDTvhuoDhsvIp4QCd3kW/mkBMUAwICGBee4vF4qqqKsOfSocLJvCfO3eupqbG8MD/wgsvPP/88/b29r1+fecOFRfT2bNUWEgXLtCMGTRnDs2cSf7+ZMyqgP3Fx8enp6dv37598eLF5pynv6ysrNjY2OXLl2O1SZvg2t0Z8YadcF3AKH2GDxQUFAQGBjK/CgkJ+fTTT21cP7NduHChurr63LlzlZWVfZb97Y8J/NOnT582bZqOwK8d+0+epH/9i+bMUT/3+/pattrFxcX79u1rbm6WyWTBwcHmnzA3NzclJcXZ2TkyMtLPz88SdQSjce3ujHjDTrguYKwN++nqdcrcrP4xMzNz2bJlzHZiYmJcXJwtK2c8RW/6dxaLxdOnT5dIJO7u7i+88ILu9o/2djp7lv75Tyos7In98+bR0E+7lJ+fv2f37praWqlUGhgYaEKnjYKCArlcfvjw4WnTpkVGRs6dO9eAg2CocO3ujHjDTrguYIK1u2j047T+TfWPmzZtSkhIYLaPHTu2YMECW1ZOr+7ubk07vyGBXyKReHh4MHP4SCSSASdLaG+nf/6TioqoqIja2sjbm158kfz9SSIZkq+hV3Nzc0ZGRkFBQVlZmb+/v6urq5ubm7u7u52dnaOjo2bqp5aWlra2tq6urtra2rq6usbGxsLCwlmzZgUEBCxbtszZ2dn6NYc+uHZ3RrxhJ1wXMMGduyTbSYFePcMHXlm48FheHtNnsLi4WCwW27iKD3V1dTF9+hQKBRP79e8vkUiY2M/06h+p5819S4u6o9/Jk/Tjj/TiizR7Nr34Irm5Wf5rmKSzs7OkpKShoaG+vr6uru7evXvfffedZqkCkUg0ceLEUaNGubm5icXiyZMnz549W8erDbAdrt2dEW/YCdcFTHOunoLXUu42ekFMTMjx8PBoampiBshVV1f36h5vRdqBv6Kior6+Xv/+kt4GOTsT++VyKi5Wx/7AQAoIoEmTLPkdAIiQB4CV4LqAyZjhA/VZ6h/Ly8tnzZrFbAcFBR0/flzfw7TlKJXKc+fOVVdXV1RUXLx40ZDA7+3t7enpaVDgJ6IrV6i4mEpLqbiYOZ5+8xvy80Psh6HGtbsz4g074bqAOZIz6NRZ+nK3+sfc3NyQkBBmOzY2dohGnHd2dp4/f/7cuXMKhWLQwC8QCJ5//nmmnX/atGmenp4GfQYT+7/4gv75T/rFL8jPj3x9EfvByrh2d0a8YSdcFzDThv3U1k77/6L+MSUlZc2aNcz2kSNHLDKi/fbt28zSfIYHfolEwjzxe3h4GPoxV67QqVNUUqKO/YGB5OdH/v6ENRXBRrh2d0a8YSdcFzDf2l004Qlaox48SGFhYQcPHmRCcllZmaGP4Fo6OjqYcfwKheLs2bNMt4OBaAK/t7f3tGnTjOuiWFdHp05RZaU69gcFqef2QewHFuDa3Rnxhp1wXcB812/Q/+wm6Tz6rS8xY/M8PDyYp3YXF5eKigr1IjoD6+joYIbzMc/9hgT+6dOnP//880YHfqL+C/jSjBn04ovMIn4A7MG1uzPiDTvhuoBFyM/RGwl06gN67mkiosrKyunTpzO/8vHxKSgo6DPy/ubNm1VVVcwT/6CBXygUenp6Tp069fnnn/f29jZlybvSUqqoUA/x77eALwA7ce3ujHjDTrguYClpxyk5o2f4wMmTJ1966SVmOzw8PCEhgZmv97xCUVNba2Dg9/b2fv75500J/P0X8J0+nV580ZBF/ABYgmt3Z/7Emz4rfFvt40z7XP5cFzBT/0lpOjo6NOHcxcXFwcFBqVR2jvSNfVM9Kc3f//73iIgIQ07OBH5mon6JRGLi0oVmLOALwEJcuzsP63ijWbFb+yvoLEQeABzT1taWlpZWWlpaWFjYZ5JaBwcHTcBuamrq6OjoP0ntvXv3mLWJ+xAKhUy3Pi8vL09PT9PXLLbcAr4AbMO1u/PwjTeammsHWj3RF3kAcENBQcGePXvOnj27fPlyf3//gIAAo+YF6u7uLigoKCwsTE9PJ6L79+97e3t7e3szK/OaNX39kC3gC8AqXLs7GxJvNE/Y1mT4v7MJeUCf3bQ/dNDmBJ0foX0ePTUxPCdAHgD9aRaxXb16dXBwsJnTAnZ3d+fm5u7YscOsRWyttYAvAHtw7e48rPOA/jHbkDxgoMCsP2DrzwMM2c2ohgHkAdBHfHx8amrqzp07ly5datkzZ2ZmxsTEREREJCYmGnSAZgHf06epqcmaC/gCsAHX7s4ciDdGtQcw+ucNZuYBA7Ur9GlyMKqRY7hfF7AgmUxWUVGRl5fn4OAwFOfv6OhYsGDB9OnTB5xymE0L+ALYFtfuzsM33pjcP8C09gADd0Z7AFhcfHx8UVFRfn6+YCh72CmVyrlz586ZM6enVaClhcrLKT+fysuprY1efJG8ven//T/2LOALYBNcuzsP63hj8ngBo3IC/Wfo86Gaj0b/ALCIxsZGf3//2tpao1oCTGuF6ujocHd3L1qzZtLlyySXqxfwnT2bXnwRsR9Ag2t3Z8QbdsJ1AYZMJhOJRDKZzPBD+iephv8tpaSktB44kPKnP2ERP4CBcO3ujHjDTrguwHj66aflcrlR4/jNGSLb1NQUGBh47do1E44F4Amu3Z0Rb9gJ1wUYjz/++K1bt/qsAqCfOXlAV1fX2LFj7969a8KxADzxiK0rAAA84ujo2NLSYrWPa2lpcXR0tNrHAQxHyAMAwHqCg4NzcnKs9nE5OTnBwcFW+ziA4YhrrbVof2YnXBdgNDY2zpw589KlS4Y/ppvcT7Ctre25554rLy/XLCTYfw4x0/4srTyrN8CQQnsAAFiPq6trdHT0smXLlEqlgYdoBqkyDIy+SqVy2bJl0dHR/VcTVmkx/hsAcA3yAACwqg0bNkydOnXu3LkdHR0GHmJs5O7o6Jg7d+7UqVM3bNhg4EeM0KKzUFOuvdFn25DDAdgGeQAAWFtKSsqcOXPc3d2zsrIsfvKsrCx3d/c5c+YMNKnwQKFdk2f0n0dL58RZ/csNORyAbbj21hbvodkJ1wX606w3KJPJLNKbLzc3NyUlRc96gwO91x+o34CBE3SaPLc3ABtw7e6MeMNOuC4wkPz8/H379lVXV0ul0sDAwICAAGPPUFBQIJfLDx8+7OHuHrVq1dy5cwfaU38eoL8ceQBwFdfuzog37ITrAvo1NzdnZGQUFBSUlZX5+/u7urq6ubm5u7vb2dk5Ojo6OTkxu7W0tLS1tXV1ddXW1tbV1TU2NhYWFs6aNSsgIGDZsmXOzs76P8XAPED/ol/IA4BjuHZ3Xrly5YcffmjrWkBfK1as2Lt3r61rAcNAZ2dnSUlJQ0NDfX19XV3dvXv3vvvuu9bWVua3IpFo4sSJo0aNcnNzE4vFkydPnj17tr29vYEn1xOMjVrIu/8CYMYeDsAeXMsDAAAAwHAYL2A9R48ePXr0qK1rAQAA0AN5gCUZHum5kRNw41sAAPDZo7auAKcsWrTI1lUAAAAwAu/yAOb5ddGiRZba0HlyzTZD5279K6Nz5z6H9Dn/QNv999Qu1JT0/6z+O+uvQJ9PBwCA4QXvBYaEJjQOFIk1G9ophWZ/TZM78yudZ9Ns9wnD2ufpE7w1hQNVTOfO+iugXQ4AAMMO79oDrMmod+d9ntEHfVIfqFli6F7YoysAAAD38C4PYGIn80zc59HWtF/paRg38ClZZ9u7nt00tFvm9b8gGJQhbft46AcA4B7e5QHWockbtEv076BzNz1n6/92QPOWweIP7gN9He1yZAkAAMMR5hECAADgL/QTBAAA4C/kAQAAAPyFPAAAAIC/kAcAAADwF/IAAAAA/kIeAAAAwF/IAwAAAPgLeQAAAAB/IQ8AAADgL+QBAAAA/IU8AAAAgL+QBwAAAPAX8gAAAAD+Qh4AAADAX8gDAAAA+At5AAAAAH8hDwAAAOAv5AEAAAD8hTwAAACAv5AHAAAA8BfyAAAAAP5CHgAAAMBfyAMAAAD4C3kAAAAAfyEPAAAA4C/kAQAAAPyFPAAAAIC/kAcAAADwF/IAAAAA/kIeAAAAwF/IAwAAAPgLeQAAAAB/IQ8AAADgL+QBAAAA/IU8AAAAgL+QBwAAAPAX8gAAAAD+Qh4AAADAX8gDAAAA+At5AAAAAH8hDwAAAOAv5AEAAAD8hTwAAACAv5AHAAAA8BfyAAAAAP5CHgAAAMBfyAMAAAD4C3kAAAAAfyEPAAAA4C/kAQAAAPz1/wEBdCqCQPfblAAAAABJRU5ErkJggg==)\n\nQuestion 8-14\n\nThe Week’s Best\n\n[A] Wild Rose\n\n(Tuesday 19.00)\n\nThis TV drama is about a young private detective employed by a team of New York businessmen who send her to Brazil to look into a series of hotel robberies. When she gets there, she discovers that the hotels, which are owned by the businessmen, have been empty for the last two years and the local authorities have no record of any robberies.\n\n[B] Animal Planet\n\n(Wednesday 23.00)\n\nThis is a classic black-and-white film from the forties in which astronaut Charlie Huston crash-lands on a planet ruled entirely by animals. It is a first-class suspense adventure which also looks at the human condition, although this is not always a successful part of the film.\n\n[C] Strange Encounter\n\n(Saturday 21.00)\n\nSuspense is skilfully built up in this clever, small-scale supernatural story. A young couple view a deserted old house that they are interested in buying. They meet a strange old lady who tells them of the mystical powers of the house and haw previous owners have been able to travel back through the centuries to meet their. ancestors.\n\n[D] The Longest Walk\n\n(Tuesday 21.30)\n\nFfyona Campbell is nearly there. All she has to do now is walk the length of France and Britain and she has succeeded in walking around the world. Tonight she drinks coffee in a tent and tells her story to Janet Street-Porter before she sets off for the Pyrenees mountains.\n\n[E] Rubicon 5\n\n(Thursday 20.30)\n\nThis is a TV film being used to launch a new science fiction series. It has impressive special effects and a strong, believable cast of characters who travel to the twenty-third century. The action takes place in underground cities where the environment is controlled by computers.\n\n[F] New Science\n\n(Friday 19.30)\n\nThis popular half-hour science magazine continues into its twenty-ninth year, proving itself to be a hardy survivor in the television world. Tonight it is presented by Carol Vorderman who introduces five reports, which include computer-driven cars and in-flight ten-pin bowling.\n\n[G] There and Back Again\n\n(Sunday 22.00)\n\nPaul Theroux’s account of his recent journey from London to Japan and back makes ideal material for this evening’s travel slot. Based on his own novel, the progress of his journey on the railways of Europe and Asia (Victoria station, Paris, Istanbul…) acts as a fascinating travelogue as the inhabitants gradually shift from the West to the East.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Look at the information on the given page about a walk for charity. Answer the questions below using **NO MORE THAN THREE WORDS AND/OR A NUMBER** from the text for each answer. Write your answers in boxes 1-7 on your answer sheet.",
+     "type": "gap",
+     "body": "1  What is the starting point for the 30 km walk? {{1}}\n\n2  What is the latest start time for the 20 km walk? {{2}}\n\n3  Regarding footwear, what are you warned against wearing? {{3}}\n\n4  What are the officials who help participants on the route called? {{4}}\n\n5  Where does the 20 km walk finish? {{5}}\n\n6  What is the frequency of the Fenton to Weldown bus? {{6}}\n\n7  Which walk does not pass through Lower Brene? {{7}}",
+     "answers": {
+      "1": "weldown",
+      "2": "10.30 (am)",
+      "3": "new shoes",
+      "4": "(the) marshals",
+      "5": "fenton",
+      "6": "every half hoar",
+      "7": "10 kilometre (walk)|ten kilometre (walk)"
+     }
+    },
+    {
+     "title": "Questions 8, 9, 11, 12, 14",
+     "instructions": "Look at the seven television programmes A-G on the given page and answer Questions 8-14.",
+     "type": "select",
+     "body": "For which programme are the following statements true? Write the correct letter A-G in boxes 8-14 on your answer sheet.\n\nNB You may use any letter more than once.\n\n8  This programme is in the form of a personal interview. {{8}}\n\n9  This programme is a documentary about technological developments. {{9}}\n\n11  This programme is taken from a book. {{11}}\n\n12  This film is the introduction to a set of programmes. {{12}}\n\n14  This programme is about investigating a possible crime. {{14}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "8": "D",
+      "9": "F",
+      "11": "G",
+      "12": "E",
+      "14": "A"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Question 10",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      10
+     ],
+     "pick": 2,
+     "q": "These TWO programmes are about time travel.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Question 13",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      13
+     ],
+     "pick": 2,
+     "q": "These TWO programmes are about present-day travellers.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "a": [
+      "D",
+      "G"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Question 15-27\n\nBINGHAM REGIONAL COLLEGE\n\nInternational Students’ Orientation Programme\n\nWhat is it?\n\nIt is a course which will introduce you to the College and to Bingham. It takes place in the week before term starts, from 24th – 28th September inclusive, but you should plan to arrive in Bingham on the 22nd or 23rd September.\n\nWhy do we think it is important?\n\nWe want you to have the best possible start to your studies and you need to find out about all the opportunities that college life offers. This programme aims to help you do just that. It will enable you to get to know the College, its facilities and services. You will also have the chance to meet staff and students.\n\nHow much will it cost?\n\nInternational students (non-European Union students)\n\nFor those students who do not come from European Union (EU) countries, and who are not used to European culture and customs, the programme is very important and you are strongly advised to attend. Because of this, the cost of the programme, exclusive of accommodation, is built into your tuition fees.\n\nEU students\n\nEU students are welcome to take part in this programme for a fee of £195, exclusive of accommodation. Fees are not refundable.\n\nAccommodation costs (international and EU students)\n\nIf you have booked accommodation for the year ahead (41 weeks) through the College in one of the College residences (Cambourne House, Hanley House, the Student Village or a College shared house), you do not have to pay extra for accommodation during the Orientation programme. If you have not booked accommodation in the College residences, you can ask us to pre-book accommodation for you for one week only (Orientation Programme week) in a hotel with other international students. The cost of accommodation for one week is approximately £165. Alternatively, you can arrange your own accommodation for that week in a flat, with friends or a local family.\n\nWhat is included during the programme?\n\nMeals: lunch and an evening meal are provided as part of the programme, beginning with supper on Sunday 23rd September and finishing with lunch at midday on Friday 28th September. Please note that breakfast is not available.\n\nInformation sessions: including such topics as accommodation, health, religious matters, welfare, immigration, study skills, careers and other ‘essential information’.\n\nSocial activities: including a welcome buffet and a half-day excursion round Bingham.\n\nTransport: between your accommodation and the main College campus, where activities will take place.\n\nStudent Accommodation\n\nThe College offers five basic accommodation options. Here is some information to help you make your choice\n\n[A] CAMBOURNE HOUSE – self-catering, student residence, located in the town centre about 2 miles from the main College campus. Up to 499 students live in 6, 7 and 8 bedroom flats, all with en-suite shower rooms. Rent is £64 per week, including bills (not telephone). Broadband Internet connections and telephones, with communal kitchen/dining and lounge areas. Parking space is available, with permits costing £60 per term.\n\n[B] STUDENT VILLAGE – features 3, 4, 5 and 7 bedroom, self-catering shared houses for 250 students close to the main College campus. Rent is £60 per week inclusive of bills (except telephone). Parking is available with permits costing £90 for the academic year.\n\n[C] HANLEY HOUSE – a second, modern, self-catering residence in the town centre for 152 students. Eighteen rooms per floor with communal kitchens, lounges, bathrooms and toilets. Rent is £53 per week including bills (not telephone). There is no space for parking nearby.\n\n[D] GLENCARRICK HOUSE – a privately-owned and managed student residence in the town centre above a multi-storey car park, close to a major nightclub and housing 120 students. Rooms are allocated by the College Accommodation Service. Rents range from £58.50 to £68.50 for a single en-suite room or larger en-suite room respectively. A small extra charge is made for electricity.\n\n[E] HOUSE SHARES – this recent initiative is a range of shared houses for 140 students, conforming to standards set by us to meet all legal safety requirements. A room in a shared house costs between £45 and £55 per week, exclusive of bills, and will be within a 4-mile radius of both campuses. As with halls of residence, the rent is payable termly.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Do the following statements agree with the information given in the text above. In boxes 15-20 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 15,
+       "q": "Participants are advised to arrive one or two days early.",
+       "a": "TRUE"
+      },
+      {
+       "n": 16,
+       "q": "The cost of the programme for European Union students, excluding accommodation, is £195.",
+       "a": "TRUE"
+      },
+      {
+       "n": 17,
+       "q": "The number of places available is strictly limited.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 18,
+       "q": "Some students are not charged extra for accommodation during the programme.",
+       "a": "TRUE"
+      },
+      {
+       "n": 19,
+       "q": "The College will arrange accommodation with local families.",
+       "a": "FALSE"
+      },
+      {
+       "n": 20,
+       "q": "You can obtain breakfast at the College for an extra charge.",
+       "a": "FALSE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Look at the accommodation options A-E on previous page For which options are the following statements true? Write the correct letter A-E in boxes 21-27 on your answer sheet. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "21  This is possibly inconvenient for car owners. {{21}}\n\n22  This is best if you like surfing the Web. {{22}}\n\n23  Of the College residences, this has the fewest students. {{23}}\n\n24  This is a new option offered by the College. {{24}}\n\n25  You have to organise parking a year at a tim. {{25}}\n\n26  This accommodation does not belong to the College. {{26}}\n\n27  Here you definitely do not have your own bathroom. {{27}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answers": {
+      "21": "C",
+      "22": "A",
+      "23": "D",
+      "24": "E",
+      "25": "B",
+      "26": "D",
+      "27": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "GLOW-WORMS\n\n[A] The glow-worm belongs to a family of beetles known as the Lampyridae or fireflies. The fireflies are a huge group containing over 2000 species, with new ones being discovered all the time. The feature which makes fireflies and glow-worms so appealing is their ability to produce an often dazzling display of light. The light is used by the adult fireflies as a signal to attract a mate, and each species must develop its own ‘call-sign’ to avoid being confused with other species glowing nearby. So within any one area each species will differ from its neighbours in some way, for example in the colour or pattern of its light, how long the pulses of light last, the interval between pulses and whether it displays in flight or from the ground.\n\n[B] The firefly’s almost magical light has attracted human attention for generations. It is described in an ancient Chinese encyclopaedia written over 2000 years ago by a pupil of Confucius. Fireflies often featured in Japanese and Arabian folk medicine. All over the world they have been the inspiration for countless poems, paintings and stories. In Britain, for example, there are plenty of anecdotes describing how glow-worms have been used to read by or used as emergency bicycle lamps when a cyclist’s batteries have failed without warning. Early travellers in the New World came back with similar stories, of how the native people of Central America would collect a type of click beetle and release them indoors to light up their huts. Girls threaded them around their feet to illuminate the forest paths at night.\n\nFireflies very similar to those we see today have been found fossilised in rocks which were formed about 30 million years ago, and their ancestors were probably glowing long before then. It is impossible to be sure exactly when and where the first firefly appeared. The highest concentrations of firefly species today are to be found in the tropics of South America, which may mean either that this is where they first evolved, or simply that they prefer the conditions there.\n\nWherever they first arose, fireflies have since spread to almost every part of the globe. Today members of the firefly family can be found almost anywhere outside the Arctic and Antarctic circles.\n\n[C] As with many insects, the glow-worm’s life is divided into four distinct stages: the egg, the larva (equivalent to the caterpillar of a butterfly), the pupa (or chrysalis) and the adult. The glow-worm begins its life in the autumn as a pale yellow egg. The freshly laid egg is extremely fragile but within a day its surface has hardened into a shell. The egg usually takes about 35 days to hatch, but the exact time varies according to the temperature, from about 27 days in hot weather to more than 45 days in cold weather. By the time it is due to hatch, the glow-worm’s light organ is fully developed, and its glow signals that the egg will soon hatch.\n\nAfter it has left the egg, the larva slowly grows from a few millimetres into the size and shape of a matchstick. The larval stage is the only time the insect can feed. The larva devotes much of its life to feeding and building up its food reserves so that as an adult it will be free to concentrate all its efforts on the task of finding a mate and reproducing. Throughout its time as a larva, approximately 15 months, the glow-worm emits a bright light. The larva’s light is much fainter than the adult female’s but it can still be seen more than five metres away.\n\nIn the final stage of a glow-worm’s life, the larva encases itself in a pupa) skin while it changes from the simple larva to the more complex adult fly. When the adult fly emerges from the pupa the male seeks a female with whom it can mate. After mating, the female lays about 120 eggs. The adult flies have no mouth parts, cannot eat and therefore only live a few days. When people talk of seeing a glow-worm they normally mean the brightly glowing adult female.\n\n[D] In some countries the numbers of glow-worms have been falling. Evidence suggests that there has been a steady decrease in the British glow-worm population since the 1950s and possibly before that. Possible causes for the decline include habitat destruction, pollution and changes in climate. Thousands of acres of grassland have been built upon and glow-worm sites have become increasingly isolated from each other. The widespread use of pesticides and fertilisers may also have endangered the glow-worm. Being at the top of a food chain it is likely to absorb any pollutants eaten by the snails on which it feeds. The effect of global warming on rainfall and other weather patterns may also be playing a part in the disappearance of glow-worms. A lot more research will be needed, however, before the causes of the glow-worm’s gradual decline are clear.\n\n[E] Although glow-worms are found wherever conditions are damp, food is in good supply and there is an over-hanging wall, they are most spectacular in caves. For more than 100 years the glow-worm caves in New Zealand have attracted millions of people from all over the world. The caves were first explored in 1887 by a local Maori chief, Tane Tinorau, and an English surveyor, Fred Mace. They built a raft and, with candles as their only light, they floated into the cave where the stream goes underground. As their eyes adjusted to the darkness they saw myriad lights reflecting off the water. Looking up they discovered that the ceiling was dotted with the lights of thousands of glow-worms. They returned many times to explore further, and on an independent trip Tane discovered the upper level of the cave and an easier access. The authorities were advised and government surveyors mapped the caves. By 1888 Tane Tinorau had opened the cave to tourists.",
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instructions": "The passage has five sections labelled A-E. Which section contains the following information? Write the correct letter A-E in boxes 28-33 on your answer sheet. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "28  threats to the glow-worm {{28}}\n\n29  ways in which glow-worms have been used {{29}}\n\n30  variations in type of glow-worm {{30}}\n\n31  glow-worm distribution {{31}}\n\n32  glow-worms becoming an attraction {{32}}\n\n33  the life-cycle of a glow-worm {{33}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answers": {
+      "28": "D",
+      "29": "B",
+      "30": "A",
+      "31": "B",
+      "32": "E",
+      "33": "C"
+     }
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Do the following statements agree with the information given in the passage. In boxes 34-40 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 34,
+       "q": "Scientists have only recently been able to list the exact number of glow-worm species.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 35,
+       "q": "The first fireflies appeared 30 million years ago.",
+       "a": "FALSE"
+      },
+      {
+       "n": 36,
+       "q": "Glow-worm populations are decreasing faster in some countries than in others.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 37,
+       "q": "Heat affects the production of glow-worm larvae.",
+       "a": "TRUE"
+      },
+      {
+       "n": 38,
+       "q": "Adulthood is the longest stage of a glow-worm’s life.",
+       "a": "FALSE"
+      },
+      {
+       "n": 39,
+       "q": "The exact reason why glow-worm numbers are decreasing is unknown.",
+       "a": "TRUE"
+      },
+      {
+       "n": 40,
+       "q": "Glow-worms are usually found in wet areas.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

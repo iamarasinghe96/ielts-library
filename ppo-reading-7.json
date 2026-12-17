@@ -1,0 +1,183 @@
+{
+ "id": "ppo-reading-7",
+ "module": "reading",
+ "title": "GT Reading Test 7",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-7/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "| [A] / HELP- snack bar serving person / – Bright, friendly, experience not essential / – Energy and enthusiasm an absolute must / – Sat & Sun only / – Call or drop in at Kingway Centre, Melbourne/ Royston / – Tel: 01763 24272 and ask for the manager | B / Granta Hotel / – Requires part time silver service waiter/ waitress / – only applicants with experience and good references need apply / – excellent wages, meals on duty / – Tel: 01223 51468 (office hours) |\n| [C] / WANTED from January till July a nanny/carer for Toby, 2 years / – formal qualifications not as important as a sensible, warm and imaginative approach / – Hours: 8.50 – 5.00 Mon-Fri / – car driver essential, non-smoker / -references required / – for further details phone: 01480 88056 after 6 pm | D / Cleaner required for 12 floor modern office block in the Station road area St. Ives / – 2 hours per day, Mondays to Fridays / – to finish work before the office opens / Wages: $80 per week / Tel: 01223 93292 |\n| [E] / Mature, experienced administrator/ secretary for soft furnishing company, working within hotel industry / Hours: 1 pm – 5 pm, Mon-Fri / Phone: Mr. S Quinn 01353 71251 | F / FULL – TIME COOK for a new and exciting cafe venture / – good conditions / – pay and hours can be negotiated / Apply Red Cafe (01863) 72052 |\n\n[G] / 50 – SEATER REATAURANT TO LET / – ideal for very experienced person looking to start up on their own / – located on busy A10 road / – reply Box No. P762, New Market Newspaper Ltd., 51 Cambridge Road, New Market, CB8 3BN\n\nINTERCITY Sleeper between London and Scotland\n\nMost tickets may be used for travel by Sleeper, subject to availability, and a reservation in a two- berth cabin can be made for £25, except in the case of Solo and Special tickets, which include Sleeper reservations in the fare. The price includes early morning tea or coffee and biscuits. A continental or hot breakfast can be ordered if you wish.\n\nChoose from a range of tickets to suit your journey.\n\nA – SuperApex\n\nOnly available for travel after 9am. Book at least 2 weeks ahead and travel between Edinburgh or Glasgow and London for the unbeatable price of £59 return. This ticket is non-refundable unless the service is cancelled.\n\nB – Apex\n\nAreal bargain fare. Only £69 return between Edinburgh or Glasgow and London. Great value Sleeper travel available by booking at least a week before outward travel. Ticket refundable on payment of a 25% administrative charge.\n\nC – SuperSaver\n\nAvailable right up to the day of travel and valid any day except these peak days: all Fridays, also 18-30 December, 31 March and 28 May. Departures between midnight and 2am count as previous day’s departures. London to Glasgow or Edinburgh £82.\n\nD – Saver\n\nThis flexible ticket is valid every day and can be bought on the day of travel. Your ticket allows standard class travel on any train between 10am and midnight. No seat reservations available. London to Glasgow or Edinburgh £95.\n\nE – Solo\n\nTreat yourself and enjoy exclusive use of a Standard cabin. Solo is an inclusive return travel ticket with Sleeper reservations for one or both directions. Outward and return reservations should be made at the time of booking. The journey must include a Saturday night away. £140-£160 London to Edinburgh/Glasgow return.\n\nF – Special\n\nSpecial is an inclusive return travel package for two people including sleeper reservations for one or both directions. It can mean savings for both of you. Outward and return reservations should be made at the time of booking. From £120.\n\nG – Standard\n\nNot the cheapest option but available up to the time of travel and valid for all trains and at all times. You are advised to turn up early for travel on a Friday.\n\nformal dress code for company employees\n\nAt Transit European, the company’s objective in establishing a formal dress code is to enable our employees to project the professional image that is in keeping with the needs of our clients and customers who seek our guidance, input, and professional services. Because our industry requires the appearance of trusted business professionals and we serve clients at our site on a daily basis, a more formal dress code is necessary for our employees.\n\nFormal Dress Code Guidelines\n\nIn a formal business environment, the standard of dressing for men and women is a suit. Alternatively a jacket may be worn with appropriate accessories. Torn, dirty, or frayed clothing is unacceptable. Clothing should be pressed and never wrinkled. No dress code can cover all contingencies so employees must exert a certain amount of judgement in their choice of clothing to wear to work. If you experience uncertainty, please ask your supervisor for advice.\n\nShoes and Footwear\n\nConservative walking shoes, dress shoes, loafers, boots, flats, dress heels, and backless shoes are acceptable for work. Not wearing stockings or socks is inappropriate. Tennis shoes and any shoe with an open toe are not acceptable in the office.\n\nAccessories and Jewellery\n\nThe wearing of ties, scarves, belts, and jewellery is encouraged, provided they are tasteful. Items which are flashy should be avoided.\n\nMakeup, Perfume, and Cologne\n\nA professional appearance is encouraged and excessive makeup is unprofessional. Remember that some employees may have allergic reactions to the chemicals in perfumes and makeup, so wear these substances in moderation.\n\nHats and Head Covering\n\nHats are not appropriate in the office. Head covers that are required for reasons of faith or to honour cultural tradition are permitted.\n\nDress Down Days\n\nCertain days can be declared dress down days, generally Fridays. On these days, business casual clothing is allowed. Clothing that has our company logo is strongly encouraged. Sports team, university, and fashion brand names on clothing are generally acceptable. However, you may wish to keep a jacket in your office in case a client unexpectedly appears.\n\nViolation of Dress Code\n\nIf clothing fails to meet these standards, as determined by the employee’s supervisor, the employee will be asked not to wear the inappropriate item to work again. If the problem persists, the employee will receive a verbal warning and may be sent home to change clothes.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Look at the seven job advertisements, A-G, and read the descriptions of people below. Which is the most suitable job for each person?",
+     "type": "select",
+     "body": "1  a person with two small children who wants a few hours a week of unskilled work in the early mornings {{1}}\n\n2  a person with no experience or qualifications who is looking for a short term full¬time job, Monday to Friday {{2}}\n\n3  a lively student with no experience, who cannot work on weekdays {{3}}\n\n4  a person with more than 20 years’ experience in catering who would like to run a business {{4}}\n\n5  a catering college graduate who is now looking for his first full-time job {{5}}\n\n6  a person with many years’ experience working in hotels who is now looking for well- paid part-time employment in a hotel {{6}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "1": "D",
+      "2": "C",
+      "3": "A",
+      "4": "G",
+      "5": "F",
+      "6": "B"
+     }
+    },
+    {
+     "title": "Questions 7–14",
+     "instructions": "Look at the seven types of train ticket, A-G, on page 107.",
+     "type": "select",
+     "body": "For which type of train ticket are the following statements true? Write the correct letter, A-G, in boxes 7-14 on your answer sheet.\n\nNB You may use any letter more than once.\n\n7  There are advantages if you book a journey with a friend. {{7}}\n\n8  You cannot use this on a Friday. {{8}}\n\n9  This can be used without restriction. {{9}}\n\n10  This can only be booked up to 7 days before departure. {{10}}\n\n11  It’s the cheapest ticket available but there is a restriction on departure time. {{11}}\n\n12  If you decide not to travel after you have bought the ticket, you cannot get your money back. {{12}}\n\n13  This is not available if you’re travelling out on a Monday and back the next day. {{13}}\n\n14  You cannot use this ticket for departures between midnight and 10am. {{14}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "7": "F",
+      "8": "C",
+      "9": "G",
+      "10": "B",
+      "11": "A",
+      "12": "A",
+      "13": "E",
+      "14": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "jlp retail: staff benefits\n\nWhatever your role, your pay range will be extremely competitive and reviewed in the light of your progress. In addition to your salary, you will enjoy an array of excellent benefits from the moment you join the company.\n\nPaid holiday\n\nThe holiday entitlement is four weeks per year, rising to five weeks after three years (or in the case of IT graduate trainees, after promotion to programmer or trainee analyst). There are further long-service increases for most staff after ten or fifteen years. Managers, including graduate trainees, receive five weeks’ holiday from the outset.\n\nPension scheme\n\nWe offer a non-contributory final salary pension scheme, payable from the age of 60, to most staff who have completed the qualifying period of five years.\n\nLife assurance\n\nOur life assurance scheme pays a sum equivalent to three times your annual salary to your nominated beneficiary.\n\nDiscounts\n\nAfter three months’ service, all staff are entitled to a 12% discount on most purchases from the company’s stores. This rises to 25% after one year’s service.\n\nSubsidised dining room\n\nIn most sites, we provide a dining room where you can enjoy excellent food at very reasonable prices.\n\nHoliday and leisure facilities\n\nThe business owns a number of residential clubs which offer subsidised holiday accommodation for staff with at least three years’ service.\n\nSports clubs\n\nWe support an extensive range of sports activities including football, netball, golf, skiing, sailing, squash, riding and gliding.\n\nTicket subsidies\n\nTicket subsidies of 50% of the cost of plays or concerts are available. Staff may also take advantage of corporate membership to bodies such as the Science Museum.\n\nEducation subsidies\n\nWe give generous financial support to staff who wish to acquire leisure skills or continue their education, e.g. through the Open University or evening classes.\n\nExtended leave\n\nStaff who complete 25 years’ service can enjoy paid sabbatical leave of up to six months.\n\nHealth services\n\nWe have an occupational health service staffed by full-time doctors and health advisers.\n\nFinancial help, benefits and discounted deals\n\nIn cases of particular hardship, we will help staff with a loan. We have also negotiated a range of benefits for staff such as discounted private healthcare and a car purchase scheme, along with a number of one-off deals with hotels and amusement parks.",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Complete the notes below. Choose **NO MORE THAN TWO WORDS** from the text for each answer. Write your answers in boxes 15-21 on your answer sheet.",
+     "type": "gap",
+     "body": "NOTES ON COMPANY DRESS CODE\n\nAim of formal dress code: to present a {{15}} to clients\n\nAcceptable types of formal clothing: jacket or suit\n\nState of clothes: they must be {{16}} and in good condition\n\nFootwear: tennis shoes and open toe shoes are not allowed\n\nAccessories: ties, scarves, belts and jewellery may be worn\n\n-these must be {{17}} and not brightly coloured\n\nMake up: avoid wearing too much make up and perfume.\n\n-these sometimes cause {{18}}\n\nHats: hats should not be worn\n\n-head covers in line with religious reasons or {{19}} are allowed\n\nDressing down: casual clothing is allowed on some Fridays\n\n-clothing with the {{20}} on it is recommended\n\nBreaking the dress code: if advice is repeatedly ignored, a {{21}} is given",
+     "answers": {
+      "15": "Professional IMAGE",
+      "16": "Pressed",
+      "17": "Tasteful",
+      "18": "allergic reactions",
+      "19": "cultural tradition",
+      "20": "company logo",
+      "21": "verbal warning"
+     }
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Complete the sentences below Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer. Write your answers in boxes 22-27 on your answer sheet.",
+     "type": "gap",
+     "body": "22  Pay increases depend on the that each member of staff makes. {{22}}\n\n23  Employees must work a minimum of to be eligible for a pension. {{23}}\n\n24  Staff may take a holiday at one of the provided by the company. {{24}}\n\n25  The company pay half the seat price for and plays. {{25}}\n\n26  The company gives financial assistance for both educational courses and as part of staff development. {{26}}\n\n27  Employees may be entitled to a if they find themselves in difficult circumstances. {{27}}",
+     "answers": {
+      "22": "progress",
+      "23": "five years",
+      "24": "(residential) clubs",
+      "25": "concerts",
+      "26": "leisure skills",
+      "27": "loan"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "[A] On the afternoon of 30th August 1989, fire broke out at Uppark, a large eighteenth- century house in Sussex. For a year builders had been replacing the lead on the roof, and by a stroke of irony, were due to finish the next day, on August 31st. Within fifteen minutes of the alarm being sounded, the fire brigade had arrived on the scene, though nothing was to survive of the priceless collection on the first floor apart from an oil painting of a dog which the firemen swept up as they finally retreated from the blaze. But due to the courage and swift action of the previous owners, the Meade-Featherstonhaugh family, and the staff, stewards and visitors to the house, who formed human chains to pass the precious pieces of porcelain, furniture and paintings out on to the lawn, 95 per cent of the contents from the ground floor and the basement were saved. As the fire continued to rage, the National Trust’s conservators were being mobilised, and that evening local stationers were especially opened to provide the bulk supplies of blotting paper so desperately needed in the salvage operation.\n\n[B] The following morning, Uppark stood open to the sky. A sludge of wet charcoal covered the ground floor and basement, and in every room charred and fallen timbers lay amongst the smoke. It was a scene of utter devastation.\n\n[C] After the initial sense of shock, the days which followed the fire were filled with discoveries. Helped by volunteers, the National Trust’s archaeologists and conservators swung into action, first of all marking the site out into a grid and then salvaging everything down to the last door handle. The position of each fragment was recorded, and all the debris was stored in countless dustbins before being shifted and categorised.\n\n[D] There was great excitement as remnants of the lantern from the Staircase Hall were pulled out from the debris of two fallen floors, and also three weeks later when the Red Room carpet, thought to have been totally lost, was found wrapped around the remains of a piano. There was a lucky reprieve for the State Bed too. Staff who had left the scene at 3am on the night of the fire had thought its loss was inevitable, but when they returned the next morning it had escaped largely undamaged. Firemen, directed by the National Trust’s conservators from outside the Tapestry Room window, dismantled the silk-hung bed and passed it out piece by piece. Twenty minutes later the ceiling fell in.\n\n[E] The scale of the task to repair Uppark was unprecedented in the National Trust. The immediate question was whether it should be done at all. A decision had to be whatever had not been damaged by the fire was exposed to the elements. Within a month, after consulting many experts and with the agreement of the National Trust’s Executive Committee, the restoration programme began. It was undertaken for three main reasons. After the fire it had become apparent just how much remained of the structure with its splendidly decorated interiors; to have pulled the house down, as one commentator suggested, would have been vandalism. Also the property was covered by insurance, so the repairs would not call upon the National Trust’s own funds. Lastly, much had been saved of the fine collection acquired especially for Uppark from 1747 by Sir Matthew Featherstonhaugh and his son Harry. These objects belonged nowhere else, and complete restoration of the house would allow them to be seen and enjoyed again in their original setting.\n\n[F] The search for craftsmen and women capable of doing the intricate restoration work was nation-wide. Once the quality and skill of the individual or company had been ascertained, they had to pass an economic test, as everyjob was competitively tendered. This has had enormous benefits because not only have a number of highly skilled people come to the fore – woodcarvers for example, following in the footsteps of Grinling Gibbons – but many of them, for example plasterers, have relearnt the skills of the seventeenth and eighteenth centuries which can now be of use to other country house owners when the need arises.\n\n[G] In june 1994 the building programme was completed, on time and on budget. The total cost of the work to repair the house and its contents came to be nearly £20 million, largely met from insurance. In addition, it made economic sense for the National Trust to invest time and money in upgrading water and heating systems, installing modern environmental controls, and updating fire and security equipment.\n\n[H] The final stages of restoration and the massive programme of reinstallation took eight months. The family and the room stewards were visibly moved when returning to their old haunts, perhaps the best testament that the spirit of Uppark had not died. But the debate will no doubt continue as to whether or not it was right to repair the house after the fire. The National Trust has done its best to remain true to Uppark; it is for others to judge the success of the project.\n\nNote: The National Trust is a charitable organisation in Britain set up over a hundred years ago to preserve the national heritage.",
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instructions": "The text below has eight paragraphs A-H. Which paragraphs contain the following information? Write the appropriate letters, A-H, in boxes 28-33 on your answer sheet.",
+     "type": "select",
+     "body": "28 the procedure for sorting through the remains of the fire\n\n29 how Uppark looked after the fire\n\n30 improvements made to the rebuilt Uppark\n\n31 the selection of people to carry out the repair work\n\n32 why the National Trust chose to rebuild Uppark\n\n33 how people reacted to the rebuilt Uppark\n\n28  {{28}}\n\n29  {{29}}\n\n30  {{30}}\n\n31  {{31}}\n\n32  {{32}}\n\n33  {{33}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "answers": {
+      "28": "C",
+      "29": "B",
+      "30": "G",
+      "31": "F",
+      "32": "E",
+      "33": "H"
+     }
+    },
+    {
+     "title": "Questions 34–37",
+     "instructions": "Answer the questions below. Choose **NO MORE THAN THREE WORDS** from the text for each answer. Write your answers in boxes 34-37 on your answer sheet.",
+     "type": "gap",
+     "body": "34  On what date in 1989 should the original repairs to the roof have been completed? {{34}}\n\n35  By what method were things rescued immediately from the burning house? {{35}}\n\n36  After the fire, what did the conservators require large quantities of immediately? {{36}}\n\n37  Into what did the conservation put material recovered from the fire? {{37}}",
+     "answers": {
+      "34": "august 31st",
+      "35": "human chain|chains",
+      "36": "blotting paper",
+      "37": "(countless) dustbins"
+     }
+    },
+    {
+     "title": "Questions 38–40",
+     "instructions": "Choose the correct letter, A,B,C or D Write the correct letter in boxes 38-40 on your answer sheet.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 38,
+       "q": "The fire destroyed",
+       "options": [
+        "all the contents of the ground floor.",
+        "most of the contents of the basement.",
+        "the roof of the house.",
+        "all the contents of the first floor."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 39,
+       "q": "One of the reasons the National Trust decided to rebuild Uppark was that",
+       "options": [
+        "the Meade-Featherstonhaugh family wanted them to.",
+        "the building as it stood was unsound.",
+        "they wouldn’t have to pay for the repairs.",
+        "nothing on this scale had been tried before."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 40,
+       "q": "Some of the craftsmen and women employed in the restoration of Uppark have benefited because",
+       "options": [
+        "they were very well paid for doing intricate work.",
+        "their businesses have become more competitive.",
+        "they were able to work with Grinling Gibbons",
+        "they acquired skills they did not have previously."
+       ],
+       "a": "D"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

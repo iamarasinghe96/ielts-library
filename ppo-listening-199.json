@@ -1,0 +1,223 @@
+{
+ "id": "ppo-listening-199",
+ "module": "listening",
+ "title": "Listening Test 199",
+ "source": "https://practicepteonline.com/ielts-listening-test-199/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER ONLY for each answer.",
+     "type": "gap",
+     "body": "Local food shops\n\nWhere to go\n\n- Kite Place – near the {{1}}\n\nFish market\n\n- cross the {{2}} and turn right\n- best to go before {{3}} pm, earlier than closing time\n\nOrganic shop\n\n- called {{4}}\n- below a restaurant in the large, grey building\n- look for the large {{5}} outside\n\nSupermarket\n\n- take a {{6}} minibus, number 289",
+     "answers": {
+      "1": "Harbour|harbor",
+      "2": "Bridge",
+      "3": "3.30|three thirty",
+      "4": "Rose",
+      "5": "Sign",
+      "6": "Purple"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the table below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Shopping\n\n|  | To buy | Other ideas |\n| Fish market | a dozen prawns | a handful of {{7}} (type of seaweed) |\n| Organic shop | beans and a {{8}} for dessert | spices and {{9}} |\n| Bakery | a brown loaf | a {{10}} tart |",
+     "answers": {
+      "7": "Samphire",
+      "8": "Melon",
+      "9": "Coconut",
+      "10": "Strawberry"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "type": "select",
+     "body": "- **A**  involves painting and drawing\n- **B**  will be led by a prize-winning author\n- **C**  is aimed at children with a disability\n- **D**  involves a drama activity\n- **E**  focuses on new relationships\n- **F**  is aimed at a specific age group\n- **G**  explores an unhappy feeling\n- **H**  raises awareness of a particular culture\n\nWhat information is given about each of the following festival workshops?\n\nChoose SIX answers from the box and write the correct letter, A-H, next to Questions 11-16.\n\nInformation\n\nFestival workshops\n\n11  Superheroes {{11}}\n\n12  Just do it {{12}}\n\n13  Count on me {{13}}\n\n14  Speak up {{14}}\n\n15  Jump for joy {{15}}\n\n16  Sticks and stones {{16}}",
+     "options": [
+      "A  involves painting and drawing",
+      "B  will be led by a prize-winning author",
+      "C  is aimed at children with a disability",
+      "D  involves a drama activity",
+      "E  focuses on new relationships",
+      "F  is aimed at a specific age group",
+      "G  explores an unhappy feeling",
+      "H  raises awareness of a particular culture"
+     ],
+     "answers": {
+      "11": "C",
+      "12": "D",
+      "13": "F",
+      "14": "G",
+      "15": "B",
+      "16": "H"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** reasons does the speaker give for recommending Alive and Kicking?",
+     "n": [
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "It will appeal to both boys and girls.",
+      "The author is well known.",
+      "It has colourful illustrations.",
+      "It is funny.",
+      "It deals with an important topic."
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** pieces of advice does the speaker give to parents about reading?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Encourage children to write down new vocabulary.",
+      "Allow children to listen to audio books.",
+      "Get recommendations from librarians.",
+      "Give children a choice about what they read.",
+      "Only read aloud to children until they can read independently."
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "How does Clare feel about the students in her Year 12 science class?",
+       "options": [
+        "worried that they are not making progress",
+        "challenged by their poor behaviour in class",
+        "frustrated at their lack of interest in the subject"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "How does Jake react to Clare’s suggestion about an experiment based on children’s diet?",
+       "options": [
+        "He is concerned that the results might not be meaningful.",
+        "He feels some of the data might be difficult to obtain.",
+        "He suspects that the conclusions might be upsetting."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "What problem do they agree may be involved in an experiment involving animals?",
+       "options": [
+        "Any results may not apply to humans.",
+        "It may be complicated to get permission.",
+        "Students may not be happy about animal experiments."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "What question do they decide the experiment should address?",
+       "options": [
+        "Are mice capable of controlling their food intake?",
+        "Does an increase in sugar lead to health problems?",
+        "How much do supplements of different kinds affect health?"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "Clare might also consider doing another experiment involving",
+       "options": [
+        "other types of food supplement.",
+        "different genetic strains of mice.",
+        "varying amounts of exercise."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the flowchart below. Choose **FIVE** answers from below and write correct letter A-H next to questions 26-30.",
+     "type": "select",
+     "body": "Flowchart\n\n- choose mice which are all the same {{26}}\n- divide the mice into two groups, each with a different {{27}}\n- put each group in a separate cage\n- feed group A commercial mouse food\n- feed group B the same, but also sugar contained in {{28}}\n- take measurements using an electronic scale\n- place them in a weighing chamber to prevent {{29}}\n- do all necessary {{30}}\n\n- **A**  size\n- **B**  escape\n- **C**  age\n- **D**  water\n- **E**  cereal\n- **F**  calculations\n- **G**  changes\n- **H**  colour",
+     "options": [
+      "A  size",
+      "B  escape",
+      "C  age",
+      "D  water",
+      "E  cereal",
+      "F  calculations",
+      "G  changes",
+      "H  colour"
+     ],
+     "answers": {
+      "26": "C",
+      "27": "H",
+      "28": "E",
+      "29": "B",
+      "30": "F"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Microplastics\n\nWhere microplastics come from\n\n- fibres from some {{31}} during washing\n- the breakdown of large pieces of plastic\n- waste from industry\n- the action of vehicle tyres on roads\n\nEffects of microplastics\n\n- They cause injuries to the {{32}} of wildlife and affect their digestive systems.\n- They enter the food chain, e.g., in bottled and tap water, {{33}} and seafood.\n- They may not affect human health, but they are already banned in skin cleaning products and {{34}} in some countries.\n- Microplastics enter the soil through the air, rain and {{35}}\n\nMicroplastics in the soil – a study by Anglia Ruskin University\n\n- Earthworms are important because they add {{36}} to the soil.\n- The study aimed to find whether microplastics in earthworms affect the {{37}} of plants.\n- The study found that microplastics caused:\n\no {{38}} loss in earthworms\n\no fewer seeds to germinate\n\no a rise in the level of {{39}} in the soil.\n\nThe study concluded:\n\n- soil should be seen as an important natural process.\n- changes to soil damage both ecosystems and {{40}}",
+     "answers": {
+      "31": "Clothing",
+      "32": "Mouths",
+      "33": "Salt",
+      "34": "Toothpaste",
+      "35": "Fertilisers|fertilizers",
+      "36": "Nutrients",
+      "37": "Growth",
+      "38": "Weight",
+      "39": "Acid",
+      "40": "Society"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "199_we.mp3"
+}

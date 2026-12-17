@@ -1,0 +1,173 @@
+{
+ "id": "ppo-listening-139",
+ "module": "listening",
+ "title": "Listening Test 139",
+ "source": "https://practicepteonline.com/ielts-listening-test-139/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Type of account: deposit account\n\nName of account decided on: {{1}}\n\nCustomer’s name: {{2}}\n\nDate of birth: {{3}} / ______ / 1970\n\nCurrent address: 10, {{4}} , South Quay\n\nDuration of time living there: about {{5}}\n\nAddress (before): Flat 3 Canada House, {{6}} , Edinburgh\n\nOffice number: 02072356735\n\nHome number: {{7}}\n\nOccupation: {{8}}\n\nIdentity (security): Name of his {{9}} : Monica\n\nThe account opening sum: {{10}}",
+     "answers": {
+      "1": "classic",
+      "2": "Jonathan",
+      "3": "21|01",
+      "4": "island house",
+      "5": "one month",
+      "6": "queen street",
+      "7": "0204 675 1222",
+      "8": "tutor",
+      "9": "mother",
+      "10": "£1000"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Jonathan Owen bought the house in 1965 as it was built in the way of",
+       "options": [
+        "the standard European building style",
+        "the Asian style of Middle Ages in the UK",
+        "the traditional Middle Ages of the Britain"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "Jonathan Owen had been employed at the University of Canterbury as",
+       "options": [
+        "a head master of ceramic",
+        "a head carpenter",
+        "a supervisor of accounting"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "Jonathan Owen succeeded in his business so much, but he suffered from",
+       "options": [
+        "private household affairs",
+        "personal diseases",
+        "public relations"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "Where did he gather his building material from?",
+       "options": [
+        "the local area",
+        "the garden",
+        "the back yard"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–16",
+     "instructions": "Answer the questions below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "15  What did Owen’s brother study in Paris? {{15}}\n\n16  What is the two hundred-year-old tree? {{16}}",
+     "answers": {
+      "15": "gardening art",
+      "16": "pear (tree)"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "17  You can find the shop between the path and {{17}}\n\n18  In the snack bar, you will be able to rest and get {{18}}\n\n19  Through {{19}} there is a beautiful walk.\n\n20  Both {{20}} and ______ are the local products that are promoted and marketed every year with a variety of events and festivals.",
+     "answers": {
+      "17": "watermill",
+      "18": "refreshments",
+      "19": "river cotton",
+      "20": "strawberries, grapes"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| The place to get information about museums and galleries in England | at {{21}} |\n| Research methods | {{22}} questionnaires or emails |\n| Total interviewees | {{23}} |\n| The compared objects of ceramic fair | {{24}} |",
+     "answers": {
+      "21": "London museum",
+      "22": "telephone interviews",
+      "23": "90",
+      "24": "male and female"
+     }
+    },
+    {
+     "title": "Questions 25–30",
+     "instructions": "Complete the summary below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Of the countries chosen, ceramic of {{25}} is a unique kind that the researchers are interested in. On {{26}} of ceramic, the decoration is compared with artwork of the present time.\n\nThe natives made the ceramic from {{27}} , like mountain, basement, and the bottom of the lake. From {{28}} plants, the natives made various colors through a process of {{29}} The tones of ceramic were used by {{30}}",
+     "answers": {
+      "25": "Peru",
+      "26": "surface",
+      "27": "local clay",
+      "28": "dried",
+      "29": "sorting",
+      "30": "the rich|rich people"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–36",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "31  Only {{31}} of people collect waste.\n\n32  By 2012, waste emissions need to be {{32}} lower than in 2000.\n\n33  Local councils are able to aid achievements with two solutions involving the {{33}} and local flea markets.\n\n34  A flea market, sometimes referred to as {{34}} is a local small market where people can buy and sell cheap or second-hand products.\n\n35  One critical problem of carrying out questionnaires is that they are deficient in both {{35}} and ______\n\n36  In England, {{36}} of waste (e.g. electronic and furniture goods) is recycled in the flea markets each year.",
+     "answers": {
+      "31": "15%",
+      "32": "45%",
+      "33": "national green campaign",
+      "34": "swap meet",
+      "35": "information, marketing",
+      "36": "one-fifth|20%"
+     }
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Complete the summary below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Less than 15% of {{37}} are collected in England, where as Europe collects {{38}} and {{39}} collects 80%.\n\nTo protect the quality of the office paper, a union, called {{40}} sells waste paper that has been through sorting process to farmers or gardeners as soil conditioners.",
+     "answers": {
+      "37": "old books",
+      "38": "50%",
+      "39": "Germany",
+      "40": "loving paper"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "139_we.mp3"
+}

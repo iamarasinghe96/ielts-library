@@ -1,0 +1,201 @@
+{
+ "id": "ppo-reading-119",
+ "module": "reading",
+ "title": "GT Reading Test 119",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-119/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Top campsites to visit\n\n[A] Woodside Park\n\nThis campsite, which opens in the summer months only, is in the middle of a country park. The site is next to a large lake and there’s woodland nearby to explore. If you don’t fancy sleeping in a tent, you can book a pod. These are all heated and furnished with beds. Facilities on site include hot showers and a small shop.\n\n[B] Treetops Farm\n\nThis campsite, which is on a working farm, is open all year. The site itself is a car-free zone and you’ll need to park near the farmhouse and carry your belongings and tent to the camping area. The facilities are simple but the washrooms, which are closed daily for an hour from midday for cleaning, have free hot water for showers.\n\n[C] The Downs\n\nThis campsite, which is open from April to November but closed during the coldest months, is surrounded by beautiful countryside that’s perfect for cycling and walking. Facilities on site include a laundry room as well as showers and a small shop. There’s a pub that serves hot food each evening in the nearby village, which is only a ten-minute drive away.\n\n[D] Bluewater Bay\n\nThis perfectly flat grass campsite, which is open in the summer months only, is only a few minutes’ walk from the beach. There’s a shower room on site and also a farm shop (which is open until 8 pm), where you can buy anything you need for a BBQ. If you haven’t got a tent, the site offers pre-pitched ones that can be rented by the day.\n\n[E] Dean Park\n\nThis large campsite, which is open all year, offers a range of facilities. As well as several shower rooms and a cafe serving cooked meals daily, there’s an indoor pool and games room. For anyone keen on countryside walks there are miles of footpaths in the nearby national park.\n\n[F] Rock Harbour\n\nThis small, family-owned campsite has space for 50 tents and is only open in the summer. It’s just a five-minute walk to the sea so is perfect for anyone looking for a beach holiday. There’s a small shop on site and there’s always someone in the campsite office from 9 am-9 pm if you need assistance or have a problem.\n\nCycling in Plymouth\n\nCycling in the city is relatively stress free. As well as providing a growing number of cycle paths that are traffic free, local government has also added dedicated cycle lanes to many routes. A journey in the city by bike is generally quicker than the same journey by car – especially at peak times, and you can travel door to door, which saves additional time. A further benefit of cycling is that it’s cheaper than running a car – even if you include the cost of an occasional taxi, it’s also good for you: you’ll need to cycle for a recommended minimum of twenty minutes a day if you want to improve your overall fitness.\n\nIf you’ve only recently decided to take up cycling, summer is a good time to start. However, the weather is rarely so bad in Plymouth that it will stop you cycling. To get started, you can hire a bike – various apps are available where you are charged by the hour. If you want to buy a bike, you should think first about the size you’ll need and what you plan to use it for – commuting, shopping or recreation. When selecting your bike, it’s helpful to remember that ones with lighter frames and good gears make cycling easier, but are more expensive.\n\nAlthough most train companies allow bikes on their trains, there are peak-time restrictions. Therefore, if you want to take a bike on a local train at peak times, you will need one that folds up. Even outside peak times, most trains have limited space for bikes of any kind so a reservation in advance of your journey is essential.\n\nIf you plan to maintain your bike, you’ll also need to buy certain equipment: a pump, a spare inner tube, and tyre levers for mending punctures. If you get a puncture, see if you can find out the cause, such as a piece of broken glass, and remove it. If you need to replace an inner tube, its size is usually shown on the tyre.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Look at the six reviews of campsites, A-F. For which campsite are the following statements true? Write the correct letter, A-F, in boxes 1-5 on your answer sheet.",
+     "type": "select",
+     "body": "1  You can pay to hire a tent at this campsite. {{1}}\n\n2  There is a short period each day when you cannot use the showers. {{2}}\n\n3  There is a place on site where you can wash clothes. {{3}}\n\n4  A member of staff is available all day to help visitors. {{4}}\n\n5  Visitors to this campsite can go swimming in the winter. {{5}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "1": "D",
+      "2": "B",
+      "3": "C",
+      "4": "F",
+      "5": "E"
+     }
+    },
+    {
+     "title": "Questions 6–14",
+     "instructions": "Do the following statements agree with the information given in the passage? In boxes 6-14 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 6,
+       "q": "The number of traffic-free cycle paths in the city is increasing.",
+       "a": "TRUE"
+      },
+      {
+       "n": 7,
+       "q": "You are likely to reach your destination faster if you drive in the city than if you cycle.",
+       "a": "FALSE"
+      },
+      {
+       "n": 8,
+       "q": "There are numerous days in the winter when the weather prevents you cycling.",
+       "a": "FALSE"
+      },
+      {
+       "n": 9,
+       "q": "Using a bike app to hire a bike is very popular.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 10,
+       "q": "You will have to pay a higher price to buy a bike that is light.",
+       "a": "TRUE"
+      },
+      {
+       "n": 11,
+       "q": "Only folding bikes can be taken on local trains at any time.",
+       "a": "TRUE"
+      },
+      {
+       "n": 12,
+       "q": "You need to book to take a bike on a train at least a week before you travel.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 13,
+       "q": "If you are repairing a puncture, you will need a piece of equipment called a tyre lever.",
+       "a": "TRUE"
+      },
+      {
+       "n": 14,
+       "q": "Broken glass is the most common cause of tyre punctures.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Learning to conduct difficult conversations in the workplace\n\nMany of us struggle to say what we need to at work. Whether it’s asking for a pay rise, or confronting a co-worker over unsatisfactory behaviour, these conversations can be difficult to have without appearing offensive.\n\nThere are several reasons why we don’t raise difficult topics at work. Perhaps we’ve learned not to rock the boat, we fear being responsible for conflict, or we think that nothing will change even if we do pluck up the courage to speak out. So we stay quiet.\n\nHere are some tips on how to tackle your next difficult conversation:\n\nFirst, you need to plan what you’re going to say. Think about how long you need for the conversation and where to have it. The right environment is key – you don’t want somewhere too formal that will intimidate your colleague, or somewhere too casual where you may be overheard.\n\nThe second thing you need to do is write down the key messages you want to get across in the conversation. Practise saying them out loud (I like to record them on my phone and play them back). You are not preparing a script, but this preparation helps you to be brief and clear. If you are particularly nervous, rehearse what you plan to say in front of a friend so you know you are coming across as you wish to.\n\nThe language you use is also important. Consider the difference between these two phrases: ‘Steve, we’re very close to deadline date and you told me you’re a bit behind. I’d like to support you and agree a way to get the deadlines met.’ and ‘Steve, you’re behind again. This has got to stop!’ If you use the first example, you come across as looking for solutions together. That creates trust and openness. The second example is less likely to get a successful outcome.\n\nFinally, put yourself in the other person’s shoes – however frustrating that person might be. The useless boss who never gives you feedback is simply struggling with her own extremely heavy workload. The team member who only has negative comments to make in the team meeting simply doesn’t have the skills to ask for what he wants directly.\n\nTo manage your emotions during a difficult conversation, it helps to calm things down by taking some long breaths. And finally, if you feel under pressure, remember to respond slowly rather than reacting quickly.\n\nMaking a success out of a new business\n\nRunning your own business can be very rewarding, but success is not always guaranteed. Half of small businesses fail in the first couple of years, according to official reports, but there are certain steps you can take to give your business the best chance.\n\nFirst, does your business have a clear mission, yearly goals and a long-term business plan? Ensure your goals are specific, measurable and achievable. Introduce regular reviews of these goals and set new ones when appropriate. Most importantly, communicate your mission and goals to your employees. Their livelihood is tied to the success of your business, so make sure they know what they need to do to keep your business healthy.\n\nA shortage of cash is generally what sinks small businesses, so learning to monitor your cashflow is critical. Check the dates of major outgoings, such as tax and payments for rent and rates, to ensure that you have enough cash for when these need to be paid.\n\nIf you’re setting up a partnership, choosing the right person is vital. Once you have made your choice, put in place an agreement which sets out the rights and responsibilities of each partner in the business. The agreement should also deal with what happens when difficulties arise; for example, does one partner have the ability to buy the other out? Or should the business simply be closed down – which could result in the end of a successful business?\n\nKnowing your market and accurately assessing the potential demand for a product is the key to an idea succeeding or failing. If your product has a very limited market, you won’t be able to sell enough to create a successful business. You should take time to understand who your competitors are and identify what distinguishes your business from theirs. Perhaps you can provide a better service or compete on price. It all boils down to understanding why customers would rather buy from you than other companies in the field.\n\nThere is a lot to think about when starting your own business, but avoiding these common pitfalls will give your business a good chance of success.\n\n- consider if the price of the product could be lowered",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Complete the sentences below. Choose **ONE** WORD ONLY from the text for each answer.",
+     "type": "gap",
+     "body": "15  A lot of people find it hard to challenge colleagues about their poor {{15}}\n\n16  People are often afraid of causing {{16}} with colleagues if they raise tricky issues.\n\n17  It is important to select the most suitable {{17}} for a difficult talk.\n\n18  It may help to consult a {{18}} for feedback on how you are communicating the main points.\n\n19  It often works best if the speaker sounds as if they want to find {{19}} to the problem under discussion.\n\n20  A line manager that fails to communicate may have an excessive {{20}}\n\n21  If colleagues never have anything good to say, they may lack the appropriate to {{21}} make requests appropriately.",
+     "answers": {
+      "15": "Behaviour|behavior",
+      "16": "Conflict",
+      "17": "Environment",
+      "18": "Friend",
+      "19": "Solutions",
+      "20": "Workload",
+      "21": "Skills"
+     }
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Complete the notes below. Choose **ONE** WORD ONLY from the text for each answer.",
+     "type": "gap",
+     "body": "Creating a successful business\n\nStatistically, out of all new business ventures, {{22}} will not survive two years.\n\nTo avoid this possibility:\n\n- set clear targets and\n\no arrange frequent {{23}} to ensure these goals are still practicable\n\no make sure all {{24}} are fully aware of them\n\n- ensure the projected cashflow will be adequate to get through the year by\n\no noting {{25}} for paying tax and other outgoings\n\n- select business partners carefully and draw up a document stating\n\no their {{26}} and what they are responsible for doing in the business\n\no the procedure to follow if the business faces difficulties\n\n- research the market:\n- find out how your product differs from what {{27}} offer",
+     "answers": {
+      "22": "Half",
+      "23": "Reviews",
+      "24": "Employees",
+      "25": "Dates",
+      "26": "Rights",
+      "27": "Competitors"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "[A] A group of excited children are instructing community archaeologist Colin Shepherd when to drop a china mug on the floor so that they can see how it breaks on impact. They will use the results of this experiment to better understand an archaeological find: the broken pieces of an old marmalade jar, last used for breakfast around 100 years ago. The children had recently excavated the jar from woodland as part of an archaeological investigation.\n\n[B] When schoolchildren are invited to visit archaeological excavations, they rarely have much specific knowledge about the site’s history. They are normally given straightforward tasks like washing and sorting finds, that is, any discoveries that are of archaeological interest. What is less common is to find primary school pupils working as partners with an archaeologist. Our project lets primary school children take a joint role in an archaeological investigation, working actively alongside an expert in the field.\n\n[C] The children’s archaeological investigations were part of a larger project initiated by a community group which works to study and preserve the landscape of the Bennachie hills region in Aberdeenshire, Scotland. The main project was developed with a team from the University of Aberdeen and funded by a Community Heritage fund and the National Lottery. It focused on the history and archaeology of an abandoned mid-19th-century settlement, located on common ground on the lower slopes of the Bennachie hills. Colin Shepherd set up two additional archaeological projects with local primary school children and their teachers. Each project investigated the history of the place in which the pupils live and go to school.\n\n[D] At one of the schools, the excavation took place in woodland where pupils usually take part in outdoor learning. Before the archaeology project began, the children viewed the woodland as existing only in the present. Through their work, they became aware of its history and the people who lived and worked on the land near their school in the past. Taking on the role of historians and working with primary source materials, such as maps, census returns and tax payments, the children were able to develop their own lines of enquiry. Their research suggested that there had been a water mill in the area, so their excavations set out to find it. The children, working with the community archaeologist, found evidence for this. They also discovered the remains of a 19th- or 20th-century midden, or rubbish dump, containing many pieces of broken pottery.\n\n[E] My role as a teacher educator specialising in history education was to work alongside pupils and staff to create an exhibition for their families and the general public. Following a visit to the university to see the museum there, the children produced a timeline of everything they had found to show the period in history to which each item belonged. They went on to invent a ‘guess the object’ game to engage visitors in their discoveries. The children were given the use of the museum’s replica of a 17th-century collector’s cabinet for their exhibition. During the identification of the pottery pieces, one was identified as coming from the distinctive Seaton workshop in Aberdeen, so a complete example was borrowed from the museum and included in the cabinet alongside it. Because it used a high-quality display cabinet, the children’s exhibition gained a similar status to that of a real museum for the parents and community members who came to see it.\n\n[F] The project meant the children could lead their own historical investigations and expand their understanding of the places in which they live and the heritage of their family and community. This is a key principle in the Social Studies section of Scotland’s Curriculum for Excellence, the national framework for learning for children between the ages of three and 18. Not only did the children learn the history of the place, they learned to understand the process of creating historical knowledge. Through their museum visit, they learned how to select items for display and to think about how to talk to other people about the history they had created.\n\n[G] Setting up the exhibition and showing it to people aided conversations between children and their community. One of the children discovered that their great-grandfather had once owned the Seaton workshop. The grandmother of another child recounted her memories of making oatmeal porridge in a small bowl decorated with the same floral design as a pottery piece on display. The archaeological investigations carried out by the children created a real-life context for them to play an active part in learning – educating not just themselves but their community too.\n\n[A] She recognised the pattern on some pottery.\n\n[B] She showed the children how to decorate pottery.\n\n[C] She regularly cooked using a pot that was very old.\n\n[D] She offered the children an old pot that she had kept.\n\nThe quality of the display area raised the status of the children’s exhibition for everyone who went to see it.",
+   "groups": [
+    {
+     "title": "Questions 28–32",
+     "instructions": "The passage has seven paragraphs, A-G. Which paragraph mentions the following? Write the correct letter, A-G, in boxes 28-32 on your answer sheet.",
+     "type": "select",
+     "body": "28  how unusual it is for archaeologists and children to have equal responsibilities {{28}}\n\n29  the relevance of the children’s achievements to a country’s educational requirements {{29}}\n\n30  the location of the archaeologists’ main project {{30}}\n\n31  a place where a large amount of archaeological material was found {{31}}\n\n32  a relative’s connection to a local business {{32}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "28": "B",
+      "29": "F",
+      "30": "C",
+      "31": "D",
+      "32": "G"
+     }
+    },
+    {
+     "title": "Questions 33–36",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "type": "select",
+     "body": "33  The experiment described in paragraph A is designed to show {{33}}\n\n34  In paragraph B, what does the writer say most schoolchildren do when they visit archaeological sites? {{34}}\n\nA They meet with experts at the site.\n\nB They talk to people living near the site.\n\nC They are given information about the site.\n\nD They engage in simple activities at the site.\n\n35  The water mill is an example of something that the children A had read about in history lessons. {{35}}\n\nB discovered using written documents.\n\nC had heard about from local people.\n\nD remembered from previous activities.\n\n36  What does the writer say about one child’s grandmother? {{36}}\n\n- **A**  why objects break up when they are left in woodland.\n- **B**  how modern objects differ from those made in the past.\n- **C**  what happens to a breakable object when it hits the ground.\n- **D**  how long it takes to put a broken object back together again.",
+     "options": [
+      "A  why objects break up when they are left in woodland.",
+      "B  how modern objects differ from those made in the past.",
+      "C  what happens to a breakable object when it hits the ground.",
+      "D  how long it takes to put a broken object back together again."
+     ],
+     "answers": {
+      "33": "C",
+      "34": "D",
+      "35": "B",
+      "36": "A"
+     }
+    },
+    {
+     "title": "Questions 37–39",
+     "instructions": "Complete the summary below. Choose **ONE** WORD ONLY from the text for each answer. Write your answers in boxes 37-39 on your answer sheet.",
+     "type": "gap",
+     "body": "The children’s exhibition\n\nThe writer helped the children to exhibit what they had found. First the children went to look at the exhibits on display at the {{37}} museum. After that, they placed their discoveries on a timeline to show the age of the objects. Then they created a {{38}} for visitors to test their knowledge of the items.\n\nThe children were allowed to use a cabinet that belonged to the museum to display all the things they had found. One piece of pottery was recognised as being made at a particular {{39}} It was placed next to an unbroken example of the pottery.",
+     "answers": {
+      "37": "University",
+      "38": "Game",
+      "39": "Workshop"
+     }
+    },
+    {
+     "title": "Question 40",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 40,
+       "q": "What would be a suitable title for the article?",
+       "options": [
+        "Children make an exciting archaeological discovery",
+        "Archaeology is becoming a new hobby for children",
+        "The benefits for children of working with archaeologists",
+        "Communities appreciate the teachings of archaeologists"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

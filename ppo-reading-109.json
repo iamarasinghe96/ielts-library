@@ -1,0 +1,202 @@
+{
+ "id": "ppo-reading-109",
+ "module": "reading",
+ "title": "GT Reading Test 109",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-109/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Local countryside walks\n\n[A] Grove Mill – Take either the yellow path or the blue path – both eventually come out at the Old Water Mill and are at about the same level of difficulty. There is a shallow stream which runs alongside the yellow path. Dogs enjoy a swim here if it’s hot and there are trees to help you cool while you want.\n\n[B] Blackhill Trail – Follow the marker posts carefully as you make your way through some dense forest. If you take a wrong turn as walkers often do your walk could end up being a lot longer than you expected. The sun may be shining but there is plenty of damp undergrowth so wear a tough pair of hiking boots if you don’t want your feet to get wet. It isn’t advisable to take small dogs on this trail.\n\n[C] Fern Way – The route is winding but fairly flat and doesn’t require any special footwear or equipment. It is accessed by a gate with a strong bolt to keep sheep and cows in the field. The path is lined on both sides by firs and some majestic redwoods that date back to the nineteenth century. There are benches along the way where you can rest and admire the beauty of the area.\n\n[D] Bay Red Valley – Be prepared to go up and down a bit on this route. The first section is uphill then the path flattens out but not for long so you need to be fairly fit. The exercise is worth it though as there are some spectacular views across the valley. There is a viewing platform, from which you may be lucky enough to see one of the herds of deer that roam the area.\n\n[E] Brownwater Trail – A circular path will take you past tree and plant species from around the world that are cared for by a dedicated team of volunteers. If you bring your dog keep it on a lead as the smaller shrubs can be easily destroyed. The path itself is open and unprotected so be sure to wear a hat or you could get sunburnt.\n\nPoppi Properties\n\nReview by Sally Hanugoldi\n\nI have had a terrible experience with Poppi Properties and as an ex-tenant I advise you to go elsewhere if you want to rent or buy a property – as I have now done. When I initially viewed my Poppi Properties flat I was accompanied by Lillee Eggerton one of the two staff who run the company. The flat was located close to the office where I have been working for the past year so I went there before the working day had begun. I knew immediately that it was the right property for me because of the convenient location and a few days later I paid the deposit and the first two months’ rent. The flat was on the 12th floor which I admit was a surprise to me as I thought it was lower when I first read about it but Lillee was very encouraging and I felt confident that I was making the right choice. At this point she was professional and kind but once I had moved into the property I discovered that she was far less approachable that she had been during the viewing period and whenever I tried to contact her she was unavailable.\n\nAt the start of my tenancy a number of issues were unsatisfactory in the property. For example as a new tenant you have a right to expect your flat to be clean. In fact carpets should be professionally cleaned but mine had not even been hoovered. I had hoped that this problem would be addressed quickly but nothing happened and so I did the job myself. Similarly, the oven worked when I switched it on, but it was black inside and smelt horrible. The company did nothing so in the end I just avoided using the oven while I lived there. Several times I asked to speak to the landlord directly but was told this was not possible. No one should have to put up with these problems particularly when Poppi Properties charges such high rents.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Look at the five descriptions of walks A-E below. For which walk are the following statements true?",
+     "type": "select",
+     "body": "1  There is very little shade. {{1}}\n\n2  There are some steep sections. {{2}}\n\n3  There is a choice of route on this walk. {{3}}\n\n4  There is a special site for watching wildlife. {{4}}\n\n5  Dogs must not be allowed to run freely {{5}}\n\n6  You can sit down in several places. {{6}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answers": {
+      "1": "E",
+      "2": "D",
+      "3": "A",
+      "4": "D",
+      "5": "E",
+      "6": "C"
+     }
+    },
+    {
+     "title": "Questions 7–14",
+     "instructions": "Do the following statements agree with the information given in the text above? Write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no such information",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 7,
+       "q": "Sally Hanugoldi is still renting a property with Poppi Properties.",
+       "a": "FALSE"
+      },
+      {
+       "n": 8,
+       "q": "Sally Hanugoldi was the first person to view the flat.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 9,
+       "q": "Sally made a quick decision to rent the property.",
+       "a": "TRUE"
+      },
+      {
+       "n": 10,
+       "q": "The flat was on a lower level than Sally changed over time.",
+       "a": "FALSE"
+      },
+      {
+       "n": 11,
+       "q": "Lillee’s behaviour towards Sally changed over time.",
+       "a": "TRUE"
+      },
+      {
+       "n": 12,
+       "q": "The flat that Sally rented from Poppi Properties was unfurnished.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 13,
+       "q": "Sally employed someone to clean her carpets.",
+       "a": "FALSE"
+      },
+      {
+       "n": 14,
+       "q": "The landlord raised Sally’s rent while she was living in the flat.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Procedure for making a complaint at work\n\nIf you have a problem or complaint at work you might want to take this up with your employer. This is called raising a grievance.\n\nOften the best way to sort out a problem is to request an informal meeting with your immediate manager to explain your concerns. You may find it is possible to sort the problem out in this way without having to take any further action. However if you do not feel your problem has been solved you may decided to raise a formal grievance. In this case you should first try to find out your company’s grievance procedure you should be able to find details of this in your Company Handbook, HR or Personnel manual or on your company’ HR internal site.\n\nThe next step will probably be to write to your employer. Explain your problem and if you can think of a possible solution for resolving it give details of this. When you have written your letter check that you have written the date and retain a copy so that you have a record of what you wrote. Your employer should arrange an initial meeting at a reasonable time and place to discuss your grievance. You are entitled to ask either a colleague from work or a trade union representative to go to the meeting with you. After the meeting your employer should write to you telling you what they have decided to do about your grievance.\n\nIf you don’t agree with your employer’s decision you have the right to appeal against it this must be done in writing. A further meeting should then be called which should be led by a more senior manager if possible. If you are still not satisfied with the decision made at this meeting you may consider whether one way to solve the problem might be through mediation. This be done inside the company or by an external agent. Alternatively you can make an employment tribunal claim. You must do this no more then three months after the time when the event you are complaining about happened. If your application is received after this time limit the tribunal will not usually accept it.\n\nDriving a taxi or private hire vehicle\n\nTaxis are an important part of any town of city’s transport system. Taxis have a licence plate and roof sign that states they are taxi. As a taxi driver you might be booked in advance, wait on a taxi rank or pick up passengers while on the move. You could combine normal pick up jobs with prearranged contracts such as regular trips for schoolchildren or those unable to drive. You might also make longer distance trips such as taking people to airports. The other type of passenger transport is a private hire vehicle. As a private hire driver, you can only collect passengers who have pre booked through your operator. You cannot be flagged down in the street.\n\nWhen working in a taxi or private hire vehicle you would:\n\n- Take job details over the radio from the operator at the office or by an in-car computer\n- Help to load and unload passengers’ luggage\n- Assist passengers with any physical conditions that make it difficult for them to get in and out of the vehicle\n- Take payments\n- Keep the vehicle clean and roadworthy\n- Keep accounts and records if self employed\n\nWorking conditions and skills\n\nYou would spend most of your time on the road sometimes in heavy traffic and you would be constantly on the move. The job allows you to choose your hours but you will find more work in the evenings. You would work between 40 and 60 hours a week if full time. In the UK, 17% of taxi drivers are employed full time, 17% are employed part time and 66% are self employed. As well as being a skilled driver you need to be good at communicating with people and helping customers. You must be tactful when dealing with problems and have good time management and numeracy skills.\n\nRequirements\n\nYou will need a special licence from your local authority to be a taxi driver or private care hire driver. For this you usually need to be over 21 years old to have a clean current driving licence and to have been driving for at least 12 months. You may also need to pass a test of knowledge about the local geography. If you are using your own vehicle it will also need a special licence.",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Complete the flowchart below. Choose **ONE** WORD AND/OR A NUMBER from the text for each answer.",
+     "type": "gap",
+     "body": "Raising a grievance at work\n\n- Ask to see your immediate manager on an {{15}} basis\n- If not satisfied find details of your company’s grievance procedure. This may be in a handbook {{16}} or on an internet site\n- Write to your employer with details of your complaint. You may also suggest a {{17}} Make sure there is a date on your letter and keep a copy.\n- Your employer should hold a meeting. You have the right to be accompanied by a {{18}} or a trade union representative.\n- Your employer should then inform you of the decision in writing. If you are not happy with the decision, you can appeal in writing.\n- Your employer should then arrange a further meeting. Where possible this should be led by a manager who is {{19}} to the previous one\n- If you are still not happy with the decision you can\n- think about the possibility of {{20}}\n- make an employment tribunal claim. This must be done within {{21}} of the date of the event.",
+     "answers": {
+      "15": "Informal",
+      "16": "Manual",
+      "17": "Solution",
+      "18": "Colleague",
+      "19": "Senior",
+      "20": "Mediation",
+      "21": "3|three months|three"
+     }
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Complete the sentences below. Choose **ONE** WORD ONLY from the text for the answer.",
+     "type": "gap",
+     "body": "22  Private hire drivers only take passengers by arrangement with an {{22}}\n\n23  A driver’s job may involve helping those with {{23}} problems.\n\n24  Working hours for drivers may vary but the greatest demand is in the {{24}}\n\n25  The majority of drivers are {{25}}\n\n26  A driver needs to be familiar with the {{26}} of the area.\n\n27  It may be useful if a driver has evidence of some {{27}} ability.",
+     "answers": {
+      "22": "Operator",
+      "23": "Physical",
+      "24": "Evenings",
+      "25": "Self-employed",
+      "26": "Geography",
+      "27": "Mechanical"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Forced rhubarb\n\nRhubarb has large fan shaped leaves and long, green edible stalks which are commonly cooked with sugar to make pies and other desserts. One type of rhubarb is grown in the dark to produce longer, rosier stalks and this is called forced rhubarb.\n\n[A] In the north of England, a cold winter is good news for some and not just snowmen and woolly hat makers. According to Yorkshire farmer David Westwood, this year’s forced rhubarb is the best for years. Westwood, a softly spoken Yorkshiremen should know. He’s been growing and selling rhubarb for 62 years since he started picking on the farm aged 11. His son Jonathan works on the farm too, making him the sixth generation of the Westwoods to grow the pink stems of petioles as they are otherwise known.\n\n[B] We meet at his farm a few miles from the city of Wakefield which with the cities of Bradford and Leeds form the three points of the Rhubarb Triangle, the heart of the British rhubarb industry. ‘It doesn’t grow as well anywhere else,’ insists Westwood. He has a number of theories as to why this is. The loam soil on a clay base is perfect for the roots or crowns which rhubarb grows from. In Victorian times – the mid to late 1800s – when rhubarb’s popularity was at its peak the local coal mines provided cheap fuel for heating the sheds a crucial part of the forcing process which involves depriving the plants of light as they develop. At the same time the effluence from the industry enriched the soil for farmers. On top of that according to Westwood the high levels of pollution in the air would have been ideal for the rhubarb as rhubarb loves soot.\n\n[C] Westwood’s farm produces both the greenish outdoor rhubarb the kind that grows well in gardens all over the country and the startingly pink forced rhubarb. It’s this that is the cream of the crop the upper class of the rhubarb family. Forced rhubarb is the one that’s most likely to convert rhubarb haters who’ve been traumatised by harshly flavoured school pies made from green overgrown outdoor stems. The slender magenta spears, with a sherbet-tangy flavour and delicate texture are a far cry from that coarse bitter stuff. It’s also a rare local fruit (although technically a vegetable) at a time when imports dominate and a welcome splash of color in the drab winter months. No wonder chefs and food writers have fallen in love with forced rhubarb al over again. It’s enjoying a remarkable renaissance for only 20 years ago it was in such decline that Westwood one of the last 12 growers left from a peak of 2000, was considering abandoning it.\n\n[D] There are certainly simpler ways to grow food. First the plant roots or crowns are grown outside for more than two years. Then at the start of their third winter they are left in the ground until it is cold enough to break the crown’s dormancy. This is one of the factors that gives British rhubarb the edge over imports from the Netherlands which arrive in the country a scene stealing couple of weeks before the Yorkshire crop. To bring them to market that early the Dutch crowns are fed with gibberellic acid to replace the hormones naturally generated by a period of cold weather. Westwood is relaxed on the subject of the imported rhubarb remarking only. “It’s good looking all right but the flavor’s nowhere near.” Back in Yorkshire sometime around the middle of November the crowns are dug up transferred to shed with earthen floors and watered in. The light is blocked out completely and the heating is turned on. In the warm and dark the shoots appear so quickly that the buds can be heard gently popping. Withing 3 weeks or so the first round of picking or pulling as it’s known can begin.\n\n[E] In Westwood’s 1920s rhubarb sheds it is pitch black. I slip and slide on the narrow troughs that serve as paths between the beds of rhubarb crowns. It’s a relief when a team of pullers arrive all local men some of whom have been working for Westwood for 40 years. Each carries a sturdy candle and their pale flickering light reveals a sea of yellow leaves stretching 40 meters to the far wall. The men walk the beds plucking the satiny stems expertly choosing only the ones that have reached the length of an arm. Then cradling the fuchsia pink bundles in their arms they move on to the next patch. It’s an extraordinary sight in this age of mechanised, computerised agriculture. ‘The pulling’s done much the same way as it always has been’ Westwood says. ‘Electric light spoils the color.’ A labour intensive process it goes some way to explain the admittedly eye-watering price of the best forced rhubarb that and the heating now from oil or propane rather than coal.\n\n[F] So how was this arcane cold dark heat process in use since Victorian times discovered? Westwood’s story is appealingly earthy. A gardener threw an old crown onto the horse stable muck pile the manure was hot, and plant was soon covered. The stable boy must have been puzzled by the startling pink spears that came pushing through the dirt a week or two later but happily he had the good sense to gather them. Where there’s muck there’s money – and good eating indeed.",
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instructions": "The text above has six paragraph A-F. Choose the correct heading for each paragraph from the list of headings below. List of headings",
+     "type": "select",
+     "body": "- **i**  The extra time is worth it\n- **ii**  The preferred rhubarb for consumers\n- **iii**  Yorkshire’s declining air quality\n- **iv**  Observing the selection process\n- **v**  Suggesting a possible beginning\n- **vi**  A long standing family business\n- **vii**  The best region for forces rhubarb\n\n28  Paragraph A {{28}}\n\n29  Paragraph B {{29}}\n\n30  Paragraph C {{30}}\n\n31  Paragraph D {{31}}\n\n32  Paragraph E {{32}}\n\n33  Paragraph F {{33}}",
+     "options": [
+      "i  The extra time is worth it",
+      "ii  The preferred rhubarb for consumers",
+      "iii  Yorkshire’s declining air quality",
+      "iv  Observing the selection process",
+      "v  Suggesting a possible beginning",
+      "vi  A long standing family business",
+      "vii  The best region for forces rhubarb"
+     ],
+     "answers": {
+      "28": "F",
+      "29": "G",
+      "30": "B",
+      "31": "A",
+      "32": "D",
+      "33": "E"
+     }
+    },
+    {
+     "title": "Questions 34–36",
+     "instructions": "Choose the correct letter A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 34,
+       "q": "What aspect of forced rhubarb does the writer praise in paragraph C?",
+       "options": [
+        "its suitability for pies",
+        "the smoothness of its stems",
+        "its superiority over other types of rhubarb",
+        "the number of places it can be successfully grown"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 35,
+       "q": "Why does the writer think forced rhubarb has become more popular among cooking experts?",
+       "options": [
+        "it is cheap and easy to grow",
+        "it is attractive and pleasant to eat",
+        "local farmers are producing more of it",
+        "imported varieties are in limited supply"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 36,
+       "q": "In the final paragraph the writer suggests that forced rhubarb was first produced",
+       "options": [
+        "by accident",
+        "as animal feed",
+        "through trail and error",
+        "while growing something else"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Complete the summary below. Choose **ONE** WORD ONLY from the passage.",
+     "type": "gap",
+     "body": "Growing forced rhubarb\n\nDuring November rhubarb crowns are removed from the soil and replanted in dark sheds that have plenty of heating. These conditions encourage such fast growth that the buds make a {{37}} sound as the pink stalks appear.\n\nThe growing period lasts around three weeks. After that the rhubarb can be picked by a group of people known as {{38}} They use a {{39}} to inspect the stems and to make sure they are as long as a human {{40}}",
+     "answers": {
+      "37": "Popping",
+      "38": "Pullers",
+      "39": "Candle",
+      "40": "Arm"
+     }
+    }
+   ]
+  }
+ ]
+}

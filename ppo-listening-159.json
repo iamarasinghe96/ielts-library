@@ -1,0 +1,213 @@
+{
+ "id": "ppo-listening-159",
+ "module": "listening",
+ "title": "Listening Test 159",
+ "source": "https://practicepteonline.com/ielts-listening-test-159/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the form below. Write **NO MORE THAN ONE WORD OR A NUMBER**.",
+     "type": "gap",
+     "body": "OPENING A BANK ACCOUNT\n\nApplication for a: Current bank account\n\nType of current account: The {{1}} account\n\nFull name of applicant: Pieter Henes\n\nDate of birth: {{2}}\n\nJoint account holders: No\n\nCurrent address: {{3}} Exeter\n\nTime at current address: {{4}}\n\nPrevious address: Rielsdorf 2, Utrecht, Holland\n\nTelephone: work {{5}}\n\nOccupation: {{6}}\n\nIdentity (security): Name of his {{7}} :Siti\n\nOpening sum: £{{8}} to be transferred from Fransen Bank, Utrecht\n\nStatements: Every {{9}}\n\nRequests: Supply information about the bank’s {{10}} service",
+     "answers": {
+      "1": "select",
+      "2": "27-1-1973",
+      "3": "15 riverside|fifteen riverside",
+      "4": "2 weeks|two weeks",
+      "5": "616295",
+      "6": "engineer",
+      "7": "mother",
+      "8": "2,000|2000",
+      "9": "month",
+      "10": "internet"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–13",
+     "instructions": "Choose the correct letter A, B and C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "When the writer Sebastian George first saw Rosewood House, he",
+       "options": [
+        "thought he might rent it",
+        "felt it was too expensive for him",
+        "was unsure whether to buy it"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "Before buying the house. George had",
+       "options": [
+        "experienced severe family problems",
+        "struggled to become a successful author",
+        "suffered a serious illness"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "According to the speaker, George viewed Rosewood House as",
+       "options": [
+        "a rich source of material for his books",
+        "a way to escape from his work",
+        "a typical building of the region"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 14–17",
+     "instructions": "Label the map below. Write correct letters A-J next to questions 14-17.",
+     "type": "select",
+     "body": "{{14}} {{15}}\n\n{{16}} {{17}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+     ],
+     "answers": {
+      "14": "H",
+      "15": "F",
+      "16": "B",
+      "17": "D"
+     },
+     "image": "data:image/png;base64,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",
+     "imageWidth": 609
+    },
+    {
+     "title": "Questions 18–20",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "RIVER WALK\n\n18  You can walk through the {{18}} that goes along the river bank.\n\n19  You can go over the {{19}} and then into a wooded area.\n\n20  On your way back, you could also go up to the {{20}}",
+     "answers": {
+      "18": "field",
+      "19": "footbridge",
+      "20": "viewpoint"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "MARKETING ASSIGNMENT\n\n21  For their assignment, the students must investigate one part of the {{21}}\n\n22  The method the students must use to collect data is {{22}}\n\n23  In total, the students must interview {{23}} people.\n\n24  Jack thinks the music preferences of {{24}} listeners are similar.",
+     "answers": {
+      "21": "entertainment industry",
+      "22": "telephone interviews",
+      "23": "30",
+      "24": "male and female"
+     }
+    },
+    {
+     "title": "Questions 25–30",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "MARKETING SURVEY: MUSIC PREFERENCES\n\nAge group of interviewee\n\n- 25 or under\n- 45 or over\n\nMusic preferences\n\n- Pop\n- {{25}}\n- Folk\n- Easy listening\n- {{26}}\n\nMedium for listening to music\n\n- Radio\n- CD\n- TV\n- {{27}}\n\nSource of music\n\n- Music shops\n- {{28}}\n- Internet\n\nPlaces for listening to music\n\n- Disco\n- Pub\n- {{29}}\n- Concert Hall\n- {{30}}",
+     "answers": {
+      "25": "jazz",
+      "26": "classical",
+      "27": "concerts",
+      "28": "department stores",
+      "29": "club",
+      "30": "opera house"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–34",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "According to the speaker, it is not clear",
+       "options": [
+        "when the farming economy was introduced to Ireland",
+        "why people began to farm in Ireland",
+        "where the early Irish farmers came from"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 32,
+       "q": "What point does the speaker make about breeding animals in Neolithic Ireland?",
+       "options": [
+        "Their numbers must have been above a certain level",
+        "They were under threat from wild animals",
+        "Some species died out during this period"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 33,
+       "q": "What does the speaker say about the transportation of animals?",
+       "options": [
+        "Livestock would have limited the distance the farmers could sail",
+        "Neolithic boats were loo primitive to have been used",
+        "Probably only a few breeding animals were imported"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 34,
+       "q": "What is the main evidence for cereal crops in Neolithic Ireland?",
+       "options": [
+        "the remains of burnt grain in pots",
+        "the marks left on pots by grains",
+        "the patterns painted on the surface of pots"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** each answer.",
+     "type": "gap",
+     "body": "STONE TOOLS\n\n35  Ploughs could either have been pulled by {{35}} or by cattle.\n\n- The farmers needed homes which were permanent dwellings.\n\n36  In the final stages of axe-making {{36}} and ______ were necessary for grinding and polishing.\n\n37  Irish axes were exported from Ireland to {{37}} and England.\n\nPOTTERY MAKING\n\n- The colonisers used clay to make pots.\n\n38  The {{38}} of the pots was often polished to make them watertight.\n\n39  Clay from {{39}} areas was generally used.\n\n40  Decoration was only put around the {{40}} of the earliest pots.",
+     "answers": {
+      "35": "people",
+      "36": "water, sand",
+      "37": "scotland",
+      "38": "outside",
+      "39": "local",
+      "40": "tops"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "159_we.mp3"
+}

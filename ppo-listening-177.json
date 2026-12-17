@@ -1,0 +1,167 @@
+{
+ "id": "ppo-listening-177",
+ "module": "listening",
+ "title": "Listening Test 177",
+ "source": "https://practicepteonline.com/ielts-listening-test-177/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Flanders Conference Hotel\n\nCustomer Services Manager – Angela\n\nDate available\n\n- weekend beginning February 4th\n\nConference facilities\n\n- the {{1}} room for talks, (projector and {{2}} available)\n- area for coffee and an {{3}}\n- free {{4}} throughout\n- a standard buffet lunch costs ${{5}} per head\n\nAccommodation\n\n- Rooms will cost ${{6}} including breakfast.\n\nOther facilities\n\n- The hotel also has a spa and rooftop {{7}}\n- There’s a free shuttle service to the {{8}}\n\nLocation\n\n- Wilby Street (quite near the {{9}} )\n- near to restaurants and many {{10}}",
+     "answers": {
+      "1": "Tesla",
+      "2": "microphone",
+      "3": "exhibition",
+      "4": "wifi",
+      "5": "45",
+      "6": "135",
+      "7": "pool",
+      "8": "airport",
+      "9": "sea",
+      "10": "clubs"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** activities that volunteers do are mentioned?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "decorating",
+      "cleaning",
+      "delivering meals",
+      "shopping",
+      "childcare"
+     ],
+     "a": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** ways that volunteers can benefit from volunteering are mentioned?",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "learning how to be part of a team",
+      "having a sense of purpose",
+      "realising how lucky they are",
+      "improved ability at time management",
+      "boosting their employment prospects"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "type": "select",
+     "body": "- **A**  overcome physical difficulties\n- **B**  rediscover skills not used for a long time\n- **C**  improve their communication skills\n- **D**  solve problems independently\n- **E**  escape isolation\n- **F**  remember past times\n- **G**  start a new hobby\n\nWhat has each of the following volunteers helped someone to do?\n\nChoose SIX answers from the box and write the correct letter, A-G, next to Questions 15-20.\n\nWhat volunteers have helped people to do\n\nVolunteers\n\n15  Habib {{15}}\n\n16  Consuela {{16}}\n\n17  Minh {{17}}\n\n18  Tanya {{18}}\n\n19  Alexei {{19}}\n\n20  Juba {{20}}",
+     "options": [
+      "A  overcome physical difficulties",
+      "B  rediscover skills not used for a long time",
+      "C  improve their communication skills",
+      "D  solve problems independently",
+      "E  escape isolation",
+      "F  remember past times",
+      "G  start a new hobby"
+     ],
+     "answers": {
+      "15": "F",
+      "16": "A",
+      "17": "E",
+      "18": "G",
+      "19": "D",
+      "20": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Background on school marching band\n\nIt consists of around {{21}} students.\n\nIt is due to play in a {{22}} band competition.\n\nIt has been invited to play in the town’s {{23}}\n\nThey have listened to a talk by a {{24}}\n\nJoe will discuss a {{25}} with the band.\n\nJoe hopes the band will attend a {{26}} next month.",
+     "answers": {
+      "21": "50",
+      "22": "regional",
+      "23": "carnival",
+      "24": "drummer",
+      "25": "film",
+      "26": "parade"
+     }
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "- **A**  makes a lot of mistakes in rehearsals\n- **B**  keeps making unhelpful suggestions\n- **C**  has difficulty with rhythm\n- **D**  misses too many rehearsals\n- **E**  has a health problem\n- **F**  doesn’t mix with other students\n\nWhat problem does Joe mention in connection with each of the following band members?\n\nChoose FOUR answers from the box and write the correct letter, A-F, next to Questions 27-30.\n\nProblems\n\nBand members\n\n27  flutist {{27}}\n\n28  trumpeter {{28}}\n\n29  trombonist {{29}}\n\n30  percussionist {{30}}",
+     "options": [
+      "A  makes a lot of mistakes in rehearsals",
+      "B  keeps making unhelpful suggestions",
+      "C  has difficulty with rhythm",
+      "D  misses too many rehearsals",
+      "E  has a health problem",
+      "F  doesn’t mix with other students"
+     ],
+     "answers": {
+      "27": "D",
+      "28": "B",
+      "29": "E",
+      "30": "F"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/OR A NUMBER for each answer",
+     "type": "gap",
+     "body": "Concerts in university arts festival\n\nConcert 1\n\n- Australian composer: Liza Lim\n- studied piano and {{31}} before turning to composition\n- performers and festivals around the world have given her a lot of commissions\n- compositions show a great deal of {{32}} and are drawn from various cultural sources\n- her music is very expressive and also {{33}}\n- festival will include her {{34}} called The Oresteia\n- Lim described the sounds in The Oresteia as {{35}}\n- British composers: Ralph Vaughan Williams, Frederick Delius\n\nConcert 2\n\n- British composers: Benjamin Britten, Judith Weir\n- Australian composer: Ross Edwards\n- festival will include The Tower of Remoteness, inspired by nature\n- The Tower of Remoteness is performed by piano and {{36}}\n- compositions include music for children\n- celebrates Australia’s cultural {{37}}\n\nConcert 3\n\n- Australian composer: Carl Vine\n- played cornet then piano\n- studied {{38}} before studying music\n- worked in Sydney as a pianist and composer\n- became well known as composer of music for {{39}}\n- festival will include his music for the 1996 {{40}}",
+     "answers": {
+      "31": "violin",
+      "32": "energy",
+      "33": "complex",
+      "34": "opera",
+      "35": "disturbing",
+      "36": "clarinet",
+      "37": "diversity",
+      "38": "physics",
+      "39": "dance",
+      "40": "Olympics"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "177_we.mp3"
+}

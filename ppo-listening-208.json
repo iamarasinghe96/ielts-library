@@ -1,191 +1,212 @@
 {
-  "id": "ppo-listening-208",
-  "module": "listening",
-  "title": "Listening 208",
-  "source": "https://practicepteonline.com/ielts-listening-test-208/",
-  "minutes": 30,
-  "parts": [
+ "id": "ppo-listening-208",
+ "module": "listening",
+ "title": "Listening Test 208",
+ "source": "https://practicepteonline.com/ielts-listening-test-208/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
     {
-      "title": "Part 1",
-      "instruction": "Listen and answer questions 1–10.",
-      "groups": [
-        {
-          "type": "gap",
-          "title": "Questions 1-10",
-          "instructions": "Complete the notes below. Write ONE WORD AND/ OR A NUMBER for each answer.",
-          "heading": "Survey about shopping in Broadbeach",
-          "body": "Name: Martyn {{1}}\n\nToday’s journey to Broadbeach town centre: used his {{2}}\n\nPurpose of today’s trip:\n\n- Has visited the {{3}}\n- Looking for a new {{4}}\n- Collecting {{5}} (after repair)\n\nPreferred day for shopping: {{6}}\n\n## Opinions about shopping in the town centre\n\n- Finds the service in shops is excellent\n- Thinks there are too many places selling {{7}}\n- Would like more places to buy {{8}}\n\n## Opinions about new out-of-town Shopping Centre\n\n- Likes the {{9}} best\n- Believes the {{10}} is unnecessary",
-          "answers": {
-            "1": "Leigh",
-            "2": "Motorbike",
-            "3": "Hairdresser",
-            "4": "Suit",
-            "5": "Laptop",
-            "6": "Monday",
-            "7": "Coffee",
-            "8": "Books",
-            "9": "Plants",
-            "10": "Cinema"
-          }
-        }
-      ]
-    },
-    {
-      "title": "Part 2",
-      "instruction": "Listen and answer questions 11–20.",
-      "groups": [
-        {
-          "type": "multi",
-          "title": "Questions 11 and 12",
-          "instructions": "Choose TWO letters, A-E.",
-          "n": [11, 12],
-          "q": "In which TWO areas of the business exhibition did James Craig promote his company last year?",
-          "options": [
-            "the Digital Marketing Centre",
-            "the TalkCon Zone",
-            "the Breakout area",
-            "the Business Village",
-            "the Business Connections Zone"
-          ],
-          "a": ["C", "E"]
-        },
-        {
-          "type": "multi",
-          "title": "Questions 13 and 14",
-          "instructions": "Choose TWO letters, A-E.",
-          "n": [13, 14],
-          "q": "Which TWO facts are given about discounts on popular brands available to exhibitors?",
-          "options": [
-            "They are available to all members of exhibiting companies.",
-            "They can be used for both food and clothing.",
-            "They only apply if people spend at least £400.",
-            "They can be used by family members.",
-            "The percentage saved is always the same."
-          ],
-          "a": ["A", "B"]
-        },
-        {
-          "type": "grid",
-          "title": "Questions 15-20",
-          "instructions": "Which topic will each of the following speakers focus on? Choose SIX answers from the box and write the correct letter, A-G, next to Questions 15-20.",
-          "cols": [
-            {"k": "A", "t": "Supporting job seekers"},
-            {"k": "B", "t": "Dealing with personal problems"},
-            {"k": "C", "t": "Effects of an unexpectedly rapid expansion"},
-            {"k": "D", "t": "A global range of business experiences"},
-            {"k": "E", "t": "Coping with financial set-backs"},
-            {"k": "F", "t": "Developing a company in response to changing markets"},
-            {"k": "G", "t": "Combining business success with contributions to charities"}
-          ],
-          "items": [
-            {"n": 15, "q": "Jim Clowrie"},
-            {"n": 16, "q": "David France"},
-            {"n": 17, "q": "Oliver Stanton"},
-            {"n": 18, "q": "Francesca Heptonstall"},
-            {"n": 19, "q": "Salman Khan"},
-            {"n": 20, "q": "Annie Craven"}
-          ],
-          "answers": {
-            "15": "C",
-            "16": "G",
-            "17": "D",
-            "18": "A",
-            "19": "F",
-            "20": "B"
-          }
-        }
-      ]
-    },
-    {
-      "title": "Part 3",
-      "instruction": "Listen and answer questions 21–30.",
-      "groups": [
-        {
-          "type": "mcq",
-          "title": "Questions 21-23",
-          "instructions": "Choose the correct letter, A, B or C.",
-          "heading": "Presentation on houses of the future",
-          "items": [
-            {
-              "n": 21,
-              "q": "Which aspect of their presentation are Mia and Leo both concerned about?",
-              "options": ["meeting the deadline", "finding suitable examples", "including original ideas"],
-              "a": "B"
-            },
-            {
-              "n": 22,
-              "q": "The students decide to focus their assignment on housing for",
-              "options": ["family groups.", "old people.", "single people."],
-              "a": "A"
-            },
-            {
-              "n": 23,
-              "q": "The students agree that demand for accommodation in urban areas should be met by",
-              "options": ["repurposing offices and factories.", "constructing tall buildings.", "developing creative ideas for smaller homes."],
-              "a": "B"
-            }
-          ]
-        },
-        {
-          "type": "grid",
-          "title": "Questions 24-30",
-          "instructions": "What opinion is given about each of the following developments? Choose SEVEN answers from the box and write the correct letter, A-I, next to Questions 24-30.",
-          "cols": [
-            {"k": "A", "t": "This could cause unnecessary anxiety."},
-            {"k": "B", "t": "This would be especially beneficial for city residents."},
-            {"k": "C", "t": "This would be challenging for young people."},
-            {"k": "D", "t": "This would have environmental benefits."},
-            {"k": "E", "t": "This could encourage creativity."},
-            {"k": "F", "t": "This could lead to social problems."},
-            {"k": "G", "t": "This could enable retired people to share a project."},
-            {"k": "H", "t": "This would help some people but cause problems for others."},
-            {"k": "I", "t": "This would suit both existing and new members of a household."}
-          ],
-          "items": [
-            {"n": 24, "q": "use of roof space for gardens"},
-            {"n": 25, "q": "shared working spaces"},
-            {"n": 26, "q": "moveable internal walls"},
-            {"n": 27, "q": "smart mirrors in bathrooms"},
-            {"n": 28, "q": "bike sheds with charging points"},
-            {"n": 29, "q": "restriction of cars to certain areas"},
-            {"n": 30, "q": "communal vegetable plots"}
-          ],
-          "answers": {
-            "24": "B",
-            "25": "E",
-            "26": "I",
-            "27": "A",
-            "28": "D",
-            "29": "H",
-            "30": "G"
-          }
-        }
-      ]
-    },
-    {
-      "title": "Part 4",
-      "instruction": "Listen and answer questions 31–40.",
-      "groups": [
-        {
-          "type": "gap",
-          "title": "Questions 31-40",
-          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-          "heading": "Music therapy for surgical patients",
-          "body": "## Background\n\n- Surgery impacts patients because they may experience discomfort or unwelcome changes to their {{31}}\n- Current post-surgical strategies focus mainly on pain relief.\n\n## Recent research\n\n- A study reviewed data from about 100 {{32}} and found that listening to music\n  - improved hospital patients’ sense of wellbeing.\n  - reduced the length of their stay.\n- The patients in the study all listened to music with a {{33}} effect.\n- The music was mostly played through music {{34}}\n- Patients reported an absence or low levels of {{35}}\n- Medical records confirmed that patients who were played music in hospital needed less {{36}} than those who weren’t played music.\n- The best results were achieved when patients were played music while they were {{37}}\n- The study concluded that playing music was effective because it served as a {{38}}\n- The researchers recommend playing either music or sounds from {{39}} to all surgical patients.\n- A future study will investigate the best {{40}} for the music.",
-          "answers": {
-            "31": "Routine",
-            "32": "Trials",
-            "33": "Calming",
-            "34": "Pillows",
-            "35": "Anxiety",
-            "36": "Medication",
-            "37": "Awake",
-            "38": "Distraction",
-            "39": "Nature",
-            "40": "Volume"
-          }
-        }
-      ]
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Survey about shopping in Broadbeach\n\nName: Martyn {{1}}\n\nToday’s journey to Broadbeach town centre: used his {{2}}\n\nPurpose of today’s trip:\n\n- Has visited the {{3}}\n- Looking for a new {{4}}\n- Collecting {{5}} (after repair)\n\nPreferred day for shopping: {{6}}\n\nOpinions about shopping in the town centre\n\n- Finds the service in shops is excellent\n- Thinks there are too many places selling {{7}}\n- Would like more places to buy {{8}}\n\nOpinions about new out-of-town Shopping Centre\n\n- Likes the {{9}} best\n- Believes the {{10}} is unnecessary",
+     "answers": {
+      "1": "Leigh",
+      "2": "Motorbike",
+      "3": "Hairdresser",
+      "4": "Suit",
+      "5": "Laptop",
+      "6": "Monday",
+      "7": "Coffee",
+      "8": "Books",
+      "9": "Plants",
+      "10": "Cinema"
+     }
     }
-  ]
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters, A-E.",
+     "n": [
+      11,
+      12
+     ],
+     "q": "In which TWO areas of the business exhibition did James Craig promote his company last year?",
+     "options": [
+      "the Digital Marketing Centre",
+      "the TalkCon Zone",
+      "the Breakout area",
+      "the Business Village",
+      "the Business Connections Zone"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** facts are given about discounts on popular brands available to exhibitors?",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "They are available to all members of exhibiting companies.",
+      "They can be used for both food and clothing.",
+      "They only apply if people spend at least £400.",
+      "They can be used by family members.",
+      "The percentage saved is always the same."
+     ],
+     "a": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "title": "Questions 15–16",
+     "instructions": "Which topic will each of the following speakers focus on? Choose SIX answers from the box and write the correct letter, A-G, next to Questions 15-20.",
+     "type": "select",
+     "body": "Topics\n\nSpeakers\n\n15  {{15}}\n\n16  {{16}}\n\n- **A**  Supporting job seekers\n- **B**  Dealing with personal problems\n- **C**  Effects of an unexpectedly rapid expansion\n- **D**  A global range of business experiences\n- **E**  Coping with financial set-backs\n- **F**  Developing a company in response to changing markets\n- **G**  Combining business success with contributions to charities",
+     "options": [
+      "A  Supporting job seekers",
+      "B  Dealing with personal problems",
+      "C  Effects of an unexpectedly rapid expansion",
+      "D  A global range of business experiences",
+      "E  Coping with financial set-backs",
+      "F  Developing a company in response to changing markets",
+      "G  Combining business success with contributions to charities"
+     ],
+     "answers": {
+      "15": "C",
+      "16": "G"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "type": "select",
+     "body": "16. David France ______\n\n17  Oliver Stanton {{17}}\n\n18  Francesca Heptonstall {{18}}\n\n19  Salman Khan {{19}}\n\n20  Annie Craven {{20}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "17": "D",
+      "18": "A",
+      "19": "F",
+      "20": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Which aspect of their presentation are Mia and Leo both concerned about?",
+       "options": [
+        "meeting the deadline",
+        "finding suitable examples",
+        "including original ideas"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "The students decide to focus their assignment on housing for",
+       "options": [
+        "family groups.",
+        "old people.",
+        "single people."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "The students agree that demand for accommodation in urban areas should be met by",
+       "options": [
+        "repurposing offices and factories.",
+        "constructing tall buildings.",
+        "developing creative ideas for smaller homes."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 24–30",
+     "type": "select",
+     "body": "- **A**  This could cause unnecessary anxiety.\n- **B**  This would be especially beneficial for city residents.\n- **C**  This would be challenging for young people.\n- **D**  This would have environmental benefits.\n- **E**  This could encourage creativity.\n- **F**  This could lead to social problems.\n- **G**  This could enable retired people to share a project.\n- **H**  This would help some people but cause problems for others.\n- **I**  This would suit both existing and new members of a household.\n\nWhat opinion is given about each of the following developments? Choose SEVEN answers from the box and write the correct letter, A-l, next to Questions 24-30.\n\nOpinions\n\nDevelopments\n\n24  use of roof space for gardens {{24}}\n\n25  shared working spaces {{25}}\n\n26  moveable internal wails {{26}}\n\n27  smart mirrors in bathrooms {{27}}\n\n28  bike sheds with charging points {{28}}\n\n29  restriction of cars to certain areas {{29}}\n\n30  communal vegetable plots {{30}}",
+     "options": [
+      "A  This could cause unnecessary anxiety.",
+      "B  This would be especially beneficial for city residents.",
+      "C  This would be challenging for young people.",
+      "D  This would have environmental benefits.",
+      "E  This could encourage creativity.",
+      "F  This could lead to social problems.",
+      "G  This could enable retired people to share a project.",
+      "H  This would help some people but cause problems for others.",
+      "I  This would suit both existing and new members of a household."
+     ],
+     "answers": {
+      "24": "B",
+      "25": "E",
+      "26": "I",
+      "27": "A",
+      "28": "D",
+      "29": "H",
+      "30": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Music therapy for surgical patients\n\nBackground\n\n- Surgery impacts patients because they may experience discomfort or unwelcome changes to their {{31}}\n- Current post-surgical strategies focus mainly on pain relief.\n\nRecent research\n\n- A study reviewed data from about 100 {{32}} and found that listening to music\n\no improved hospital patients’ sense of wellbeing.\n\no reduced the length of their stay.\n\n- The patients in the study all listened to music with a {{33}} effect.\n- The music was mostly played through music {{34}}\n- Patients reported an absence or low levels of {{35}}\n- Medical records confirmed that patients who were played music in hospital needed less {{36}} than those who weren’t played music.\n- The best results were achieved when patients were played music while they were {{37}}\n- The study concluded that playing music was effective because it served as a {{38}}\n- The researchers recommend playing either music or sounds from {{39}} to all surgical patients.\n- A future study will investigate the best {{40}} for the music.",
+     "answers": {
+      "31": "Routine",
+      "32": "Trials",
+      "33": "Calming",
+      "34": "Pillows",
+      "35": "Anxiety",
+      "36": "Medication",
+      "37": "Awake",
+      "38": "Distraction",
+      "39": "Nature",
+      "40": "Volume"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "208_we.mp3"
 }

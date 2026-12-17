@@ -1,0 +1,259 @@
+{
+ "id": "ppo-listening-82",
+ "module": "listening",
+ "title": "Listening Test 82",
+ "source": "https://practicepteonline.com/ielts-listening-test-82/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "instructions": "Complete the form below. Write **NO MORE THAN ONE WORD OR A NUMBER**.",
+     "type": "gap",
+     "body": "University Accommodation Department\n\nCustomer information\n\nThe caller wants accommodation for international students.\n\nStudent name: Maria Teresa {{1}} Vila\n\nStudent number: {{2}}\n\nFaculty: Modern {{3}}\n\nStarting: September 1",
+     "answers": {
+      "1": "GONZALEZ",
+      "2": "SHU300715PG",
+      "3": "languages"
+     }
+    },
+    {
+     "title": "Questions 4–7",
+     "instructions": "Complete the table below. Write **ONE** WORD OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "| Name | Location | Rent |\n| The Trigon | located near {{4}} and main campus | £ {{5}} per week |\n| The Cube | located near {{6}} entrance to campus | {{7}} room option / – 1 bedroom – £ 180 per week / – 2 bedrooms – £ 110 per week / per person |",
+     "answers": {
+      "4": "station",
+      "5": "£99",
+      "6": "west",
+      "7": "2|two"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 8–10",
+     "instructions": "Choose **THREE** letters A-E. Which **THREE** of the following are features of accommodation at the Cube?",
+     "n": [
+      8,
+      9,
+      10
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "parking garage",
+      "laundry room",
+      "ensuite bathroom",
+      "kitchen",
+      "study bedroom"
+     ],
+     "a": [
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Barker’s Country Safaris\n\nEstablished: {{11}} years ago by John and Nancy Barker\n\nAs teens the Barkers enjoyed: Climbing, kayaking, white water rafting, pot-holing, {{12}}\n\nAt university they organized: motor trips, {{13}} tours\n\n5 years ago they {{14}} their regular jobs\n\n{{15}} years later they began running activity tours\n\n1 year ago they started activities for {{16}} groups",
+     "answers": {
+      "11": "10|ten",
+      "12": "walking",
+      "13": "rock climbing",
+      "14": "gave up",
+      "15": "2|two",
+      "16": "school"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Tour Options\n\n| Name | Size | Time |\n| Woodland tour and trail | 10 jeeps {{17}} people per jeep | Morning: 8 am / Afternoon: {{18}} pm to 6 pm / Evening: 7-11 pm |\n| Family {{19}} | 1 jeep/ jeeps if {{20}} party | whole day from 10 am till 11 pm |",
+     "answers": {
+      "17": "8|eight",
+      "18": "2|two",
+      "19": "exclusive",
+      "20": "large"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–27",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Jess wants to start the meeting by",
+       "options": [
+        "organizing his notes",
+        "taking a photo",
+        "reviewing the objectives for the project"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "What are Matt and Jess planning to study?",
+       "options": [
+        "different species of insects",
+        "different species of plants",
+        "old photos"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "How far apart are the plots supposed to be?",
+       "options": [
+        "12 feet",
+        "10 meters",
+        "10 miles"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "Where can the bamboo sticks be purchased?",
+       "options": [
+        "department stores",
+        "toy shops",
+        "gardening centres"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "One person throws the frame and the other person",
+       "options": [
+        "turns on the spot",
+        "smiles and waves",
+        "marks out the squares"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "The instructions sound complicated because",
+       "options": [
+        "they are in writing",
+        "there is so much turning around",
+        "there are so many squares"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 27,
+       "q": "Jess thinks Matt should do the throwing because",
+       "options": [
+        "he has more experience",
+        "he has a stronger arm",
+        "he is more accurate"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 28–30",
+     "type": "select",
+     "body": "- **A**  they will go there\n- **B**  they might go there\n- **C**  they will not go there\n\nWhat do Matt and Jess decide about each of the possible locations?\n\nWrite the correct letter A, B or C next to questions 28-30.\n\nLocations\n\n28  the lowland around the marsh {{28}}\n\n29  behind the beach {{29}}\n\n30  behind the headland near the bay {{30}}",
+     "options": [
+      "A  they will go there",
+      "B  they might go there",
+      "C  they will not go there"
+     ],
+     "answers": {
+      "28": "C",
+      "29": "C",
+      "30": "A"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–34",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Compared to other industries, tourism has",
+       "options": [
+        "the most young customers",
+        "the biggest impact on people",
+        "only indirect impact"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 32,
+       "q": "In global tourism there is a",
+       "options": [
+        "97% economic leakage",
+        "a 9 in 10 chance of failure",
+        "about 9% economic failure"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 33,
+       "q": "Some countries with high levels of tourism still have",
+       "options": [
+        "poor accommodation",
+        "great poverty",
+        "large national debt"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 34,
+       "q": "Geo-tourism is all about",
+       "options": [
+        "reducing pollution from industry",
+        "increasing numbers of travelers",
+        "providing a fair reward for service"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Project with World Bank\n\nDeveloping technology platform\n\n- Brings grassroots products to locals\n- Avoid {{35}} men\n\nVolunteering\n\n- Many teen schedule {{36}} year between school and university\n- Volunteering organisations charge up to £ {{37}}\n\nGeo-tourism\n\n- Customers are looking for organisations that can suggest {{38}} projects\n- Organisers would charge flat {{39}}\n- This would make for a good {{40}} for each customer",
+     "answers": {
+      "35": "middle",
+      "36": "gap",
+      "37": "£3500",
+      "38": "worthwhile",
+      "39": "fee",
+      "40": "commission"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "82_we.mp3"
+}

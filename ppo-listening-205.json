@@ -1,0 +1,226 @@
+{
+ "id": "ppo-listening-205",
+ "module": "listening",
+ "title": "Listening Test 205",
+ "source": "https://practicepteonline.com/ielts-listening-test-205/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the table below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Oyster Bay Sailing Club Courses\n\n| Name of course | What you learn | Cost | Other information |\n| Taster day | introduction to sailing | £120 if booking one place | small groups (max / {{1}} / people) |\n| Level 1 | basic theory e.g. understanding the / {{2}} and tides / basic sailing skills / including {{3}} / information | £200 / {{4}} available / for club members / all inclusive (plus a useful {{5}} ) | a {{6}} at / the end of the course for all participants |",
+     "answers": {
+      "1": "10|ten",
+      "2": "Weather",
+      "3": "Safety",
+      "4": "Discount",
+      "5": "Dictionary",
+      "6": "Certificate"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "General information\n\n- Participants must be able to swim.\n- Bring suitable clothing, a {{7}} and toiletries (e.g. shampoo).\n- There is a {{8}} at the club.\n- Online training {{9}} are recommended.\n- {{10}} are available for course participants.",
+     "answers": {
+      "7": "Towel",
+      "8": "Café",
+      "9": "Videos",
+      "10": "Lockers"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "What should trainees always expect to get when working on low budget short films?",
+       "options": [
+        "travel expenses",
+        "a minimum wage",
+        "meals"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "According to the speaker, on big budget films trainees may get experience of",
+       "options": [
+        "makeup for special effects.",
+        "working with different ethnicities.",
+        "creating a variety of hair styles."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "The speaker says a problem for makeup artists is",
+       "options": [
+        "dealing with difficult directors.",
+        "being shouted at by their supervisor.",
+        "waiting around for hours doing nothing."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "How did the speaker feel when she met famous actors for the first time?",
+       "options": [
+        "very shy",
+        "very proud",
+        "very disappointed"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 15,
+       "q": "What advice does the speaker give about makeup kits?",
+       "options": [
+        "Always carry a basic kit with you.",
+        "Only buy the best products for a makeup kit.",
+        "Ask other makeup artists to check your kit."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 16,
+       "q": "What advice does the speaker give about creating a portfolio?",
+       "options": [
+        "Keep print and digital photos.",
+        "Only include a small selection of photos.",
+        "Get permission to use photos."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 17–20",
+     "type": "select",
+     "body": "- **A**  being well-organised\n- **B**  being flexible\n- **C**  working quickly\n\nWhat ability is required for each of the following duties? Write the correct letter, A, B, or C, next to Questions 17-20.\n\nDuties\n\n17  Prepping an actor {{17}}\n\n18  Continuity {{18}}\n\n19  General {{19}}\n\n20  Applying makeup {{20}}",
+     "options": [
+      "A  being well-organised",
+      "B  being flexible",
+      "C  working quickly"
+     ],
+     "answers": {
+      "17": "C",
+      "18": "A",
+      "19": "B",
+      "20": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** features of the lecture on ocean biodiversity had the greatest impact on the students?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "the references to local problems",
+      "the broad focus of the examples",
+      "the practical suggestions for solutions",
+      "the type of issues discussed",
+      "the implications for government policy"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** details about the research project particularly impressed the students?",
+     "n": [
+      23,
+      24
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "the team’s previous successes",
+      "its wide geographical scale",
+      "the use of new technology",
+      "the extensive statistical evidence",
+      "the large range of specialists involved"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "type": "select",
+     "body": "- **A**  This is aimed at a very specialist audience.\n- **B**  This is now rather outdated.\n- **C**  This was an effective description of a new danger.\n- **D**  This suggests possible ways to improve the situation.\n- **E**  This does not give a balanced account.\n- **F**  This is too predictable to be useful.\n- **G**  This gives insufficient evidence for its claims.\n- **H**  This gives a clear explanation of the problems.\n\nWhat is the students’ opinion of each of the following resources related to ocean biodiversity? Choose SIX answers from the box and write the correct letter, A-H, next to Questions 25-30.\n\nOpinions\n\nResources\n\n25  Article on invasive lionfish {{25}}\n\n26  Documentary on microplastics {{26}}\n\n27  Podcast on ocean pollution {{27}}\n\n28  Book on coastal ecosystems {{28}}\n\n29  Article on metal toxicity {{29}}\n\n30  Podcast on floating marine cities {{30}}",
+     "options": [
+      "A  This is aimed at a very specialist audience.",
+      "B  This is now rather outdated.",
+      "C  This was an effective description of a new danger.",
+      "D  This suggests possible ways to improve the situation.",
+      "E  This does not give a balanced account.",
+      "F  This is too predictable to be useful.",
+      "G  This gives insufficient evidence for its claims.",
+      "H  This gives a clear explanation of the problems."
+     ],
+     "answers": {
+      "25": "G",
+      "26": "B",
+      "27": "F",
+      "28": "H",
+      "29": "A",
+      "30": "E"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Sources of rubber\n\nThree resources which are essential for industrial civilisation\n\n- {{31}}\n- fossil fuels\n- rubber\n\nNatural rubber\n\nThis mainly comes from the Para rubber tree, now cultivated in South-East Asia. The supply is limited because\n\n- the growth of the tree is {{32}}\n- production cannot easily be adjusted because of increasing or decreasing {{33}}\n- the tree only grows near the {{34}}\n- extracting the latex (rubber) is labour-intensive\n- it is very difficult to {{35}} rubber after production.\n\nNew threats include\n\n- lack of genetic diversity, leading to danger of disease caused by a {{36}}\n- a shift to the cultivation of palm oil\n- extreme {{37}} events.\n\nSynthetic rubber\n\n- may be used for engine parts and cooking utensils\n- is less {{38}} than natural rubber\n- is unsuitable for many purposes e.g. the tyres of aircraft.\n\nAn alternative source of natural rubber\n\n- A wild flower (a type of dandelion) has rubber in its {{39}}\n- It can be grown in many locations and does not require good {{40}}",
+     "answers": {
+      "31": "Metal(s)",
+      "32": "Slow",
+      "33": "Demand",
+      "34": "Equator",
+      "35": "Recycle",
+      "36": "Fungus",
+      "37": "Weather",
+      "38": "Strong",
+      "39": "Roots",
+      "40": "Soil"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "205_we.mp3"
+}

@@ -1,0 +1,219 @@
+{
+ "id": "ppo-listening-99",
+ "module": "listening",
+ "title": "Listening Test 99",
+ "source": "https://practicepteonline.com/ielts-listening-test-99/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "Hotel Information\n\nName of accommodation: Carlton Hotel\n\nLength of stay: 3 nights\n\nAges of children: {{1}}\n\nRooms available: Two en-suites at £270\n\nPrice inclusive of: {{2}}\n\nPayment method: credit card\n\nName: Michael {{3}}\n\nDate of birth: {{4}} 1968\n\nAddress: 273, Stanton Court, London.\n\nPost code: {{5}}\n\nTelephone: 08773 {{6}}",
+     "answers": {
+      "1": "9 and 12|nine and 12",
+      "2": "tax",
+      "3": "Fernsby",
+      "4": "15 October|fifteen October",
+      "5": "WC2D5JB",
+      "6": "879456"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "Transport Options\n\n| Mode of transport | Cost | Arrangements | Travel time to town |\n| Taxi | approximately {{7}} | pick up from the hotel | 10 minutes |\n| Bus | £ 2 per person | walk down Oak Tree {{8}} | 15 minutes |\n| Waling |  | walk through {{9}} | {{10}} |",
+     "answers": {
+      "7": "15|fifteen",
+      "8": "avenue",
+      "9": "the (nice) park",
+      "10": "30 minutes"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct option below.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "The company expanded in",
+       "options": [
+        "2000",
+        "2007",
+        "2014"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "The number of permanent staff is",
+       "options": [
+        "75",
+        "90",
+        "150"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 13,
+       "q": "Most volunteers join the program",
+       "options": [
+        "in winter",
+        "in July",
+        "when it is best for them"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "Time Abroad receives all its income from",
+       "options": [
+        "partner organisations",
+        "volunteers",
+        "the government"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "| Volunteering opportunity | Activity | Benefits |\n| English teaching | helping with English {{15}} | significantly improves the {{16}} of many children and adults |\n| Agriculture and farming | promoting sustainable and {{17}} farming | – promote {{18}} farming methods / – educate local communities |\n| Veterinary medicine | – helping the vet with {{19}} / – joining the vet on home visits | – amazing insights into the country / – see a lot of fascinating animals / – gain a greater {{20}} of the difficulties in the country |",
+     "answers": {
+      "15": "conversation",
+      "16": "learning experience",
+      "17": "responsible",
+      "18": "organic",
+      "19": "sick animals",
+      "20": "understanding"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "How long did Louise work at a radio station?",
+       "options": [
+        "2 years",
+        "4 years",
+        "6 years"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "Why does Louise want to do a Masters?",
+       "options": [
+        "to get a promotion in her current job",
+        "to go into TV",
+        "Employers like post-graduate qualifications"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "How long will it take to do the Masters part-time rather than the modular route?",
+       "options": [
+        "18 months",
+        "3 years",
+        "4 years"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 24–25",
+     "instructions": "Choose **TWO** letters A-F. Which two things must Louise have to join the course?",
+     "n": [
+      24,
+      25
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "A bachelor’s degree",
+      "Work experience",
+      "Either a bachelor’s degree or work experience",
+      "Research experience",
+      "A completed thesis",
+      "Motivation"
+     ],
+     "a": [
+      "C",
+      "F"
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Fees and Funding\n\nThe fees are {{26}} per year to do the course part-time. The university has a {{27}} it can use to fund the most suitable students. You must have a {{28}} in place before you can get any funding. The details on funding can be found on the {{29}} That will also have information on eligibility, help available, and {{30}}",
+     "answers": {
+      "26": "pounds 2400",
+      "27": "budget",
+      "28": "firm offer",
+      "29": "university website",
+      "30": "how to apply"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "31  Indian Railways is owned and {{31}} by the government of India.\n\n32  There are more than {{32}} million people working for Indian Railways.\n\n33  The {{33}} of the railways from 1857 occurred under Robert Maitland Brereton.\n\n34  The joining of the East Indian Railway with the Great Indian Peninsula Railway led to a network of {{34}} kilometres.\n\n35  The route from Bombay to Calcutta, opened in 1870, was an {{35}} for the book Around the World in 80 days.",
+     "answers": {
+      "31": "operated",
+      "32": "1.4",
+      "33": "expansion",
+      "34": "6400",
+      "35": "inspiration"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "| Period | Situation |\n| 1875 – 1899 | the network radiated inward from {{36}}, Madras and Calcutta |\n| 1900 – 1906 | it was not long before various independent kingdoms had their own {{37}} |\n| 1907 – 1919 | when the war finished the railways were suffering from {{38}} and______ |\n| 1920 – 1938 | between 1920 and 1929, the railways had a {{39}} of around £ 687 million |\n| 1939 – 1946 | the rolling stock that was moved to the Middle East included locomotives and {{40}} |",
+     "answers": {
+      "36": "Bombay",
+      "37": "rail systems",
+      "38": "disrepair|collapse",
+      "39": "capital value",
+      "40": "coaches"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "99_we.mp3"
+}

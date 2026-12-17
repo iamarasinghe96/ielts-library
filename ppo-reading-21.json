@@ -1,0 +1,225 @@
+{
+ "id": "ppo-reading-21",
+ "module": "reading",
+ "title": "GT Reading Test 21",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-21/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–12.",
+   "passage": "Rules for the St. James Students Residence\n\n1. No illegal substances such as drugs or firearms may be brought into the dormitories. Please respect our need for the safety and security of all students.\n\n2. Cooking can only be done in the shared kitchens on each floor. No portable stoves, toasters, or microwaves may be operated in the dormitory rooms. Such items are a potential fire hazard.\n\n3. Single rooms or shared dormitories are for the living enjoyment of registered tenants only. No unregistered arrangements for living in these quarters, without the expressed authorization of the Student Housing Office will be permitted.\n\n4. Students must extend courtesy to their neighbours and ensure that an environment conducive to study is maintained. Thus, no loud noise is permitted during the evenings and weekends.\n\n5. Students who wish to change location with another dormitory student must first register with the Student Housing Office. This is done to ensure that those living in a dwelling are accountable for the dwelling in which they are registered. Any damage done to a dwelling is the liability of the registered occupant, whether he or she was living there at the time or not.\n\nIf you have any questions please notify the Student Housing Office at 658-9832 from 9:00 am 6:00pm from Monday to Friday\n\nIf you have a flat tyre:\n\nFirst, make sure you are completely off the road, away from the traffic.\n\nSecond, stop your engine and turn on the emergency flashers.\n\nThird, put on the parking brake firmly.\n\nFourth, get everyone out of the car, on the side away from the traffic.\n\nNow follow these instructions:\n\n- Get the tools (car jack, hubcap lever and wheel brace) and the spare tyre out of the car boot.\n- Block the wheel opposite the flat tyre, to keep the car from rolling when it is jacked up.\n- Remove the hubcap with the hubcap lever.\n- Loosen all the wheel nuts with the wheel brace.\n- Place the jack under the car in the correct position.\n- Raise the car just high enough to put on the spare tyre.\n- Remove the wheel nuts and take off the punctured tyre. Put on the new tyre.\n- Put the wheel nuts back on and tighten them by hand.\n- Lower the car completely and take away the jack. Tighten the wheel nuts with the wheel brace.\n- Put the hubcap back on.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Look at the notice on the following page about “Rules for the St. James Students Residence” and answer the following questions. In boxes 1- 6 on your answer sheet write **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "Cooking cannot be done anywhere in the dormitory.",
+       "a": "FALSE"
+      },
+      {
+       "n": 2,
+       "q": "if you damage something from the kitchen, you will be liable.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 3,
+       "q": "No visitors are allowed to stay overnight in the dormitory.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 4,
+       "q": "There is more than one shared kitchen in the dormitory.",
+       "a": "TRUE"
+      },
+      {
+       "n": 5,
+       "q": "If you want to change rooms with another person in the dormitory, the Student Housing Office must approve of the arrangement before you can go ahead with it.",
+       "a": "TRUE"
+      },
+      {
+       "n": 6,
+       "q": "If you want to bring in illegal substances, you must register it first.",
+       "a": "FALSE"
+      },
+      {
+       "n": 7,
+       "q": "No microwaves may be operated in the shared kitchen.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "title": "Questions 8–12",
+     "instructions": "Look at the instructions for “If you have a flat tyre” on the following page. Match each of the following sentences with possible objects A-L mentioned in the instructions and in the box below. Write the appropriate letters A-L in boxes 8 -12 on your answer sheet. Example",
+     "type": "select",
+     "body": "The object used to take the hubcap off J\n\n8  The object that can lower a car after a spare tyre is put on it. {{8}}\n\n9  The object that should be used to tighten the wheel nuts before the car is lowered. {{9}}\n\n10  The only object you should use to take the wheel nuts off before the car is raised. {{10}}\n\n11  The object you immediately turn off before putting on the parking brake. {{11}}\n\n12  The object where you would normally find the tools you need to change a tyre. {{12}}\n\nPossible Endings\n\n- **A**  Wheel Brace\n- **B**  Hand\n- **C**  Engine\n- **D**  Car jack\n- **E**  Flat tyre\n- **F**  Wheel nuts\n- **G**  Spare tyre\n- **H**  Hubcap\n- **I**  Car boot\n- **J**  Hubcap lever\n- **K**  Parking brake\n- **L**  Emergency flashers",
+     "options": [
+      "A  Wheel Brace",
+      "B  Hand",
+      "C  Engine",
+      "D  Car jack",
+      "E  Flat tyre",
+      "F  Wheel nuts",
+      "G  Spare tyre",
+      "H  Hubcap",
+      "I  Car boot",
+      "J  Hubcap lever",
+      "K  Parking brake",
+      "L  Emergency flashers"
+     ],
+     "answers": {
+      "8": "D",
+      "9": "B",
+      "10": "A",
+      "11": "C",
+      "12": "I"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 13–26.",
+   "passage": "university of st. james, societies and groups\n\nUniversity Union\n\nThe job of the University Union is to represent the interests of the students–both to the University and to the outside world–and provide students with cultural, sporting and welfare facilitie. When you arrive at the University, you will be given a Student Guide, explaining in detail what the Union has to offer. All full-time registered students are automatically members of the University Union, which is affiliated to the National Union of Students (although under Section 22(2)(c) of the Education Act 1994, a student has the right not to be a member of the Union if he or she so wishes). The Union is run by students (Sabbatical Officers) elected in cross-campus ballots, who work full-time, taking a year of from their university courses.\n\nInternational students are represented by an Overseas Students Officer, a part-time Union post.\n\nThe Graduate Association\n\nAll postgraduate students at the University of St James are automatically members of the Graduate Association. It plays an important role in representing the interests of all postgraduate students, and also acts as a social club. The Graduate Association elects annually international officers, representing the interests of students from Europe and from outside Europe.\n\nSocieties and Groups\n\n“National and Cultural “Societies\n\nThere are some 18 societies affiliated to the Union with memberships of nationals from those countries and other international and UK students interested in finding out more about their culture and language. The current list of “National and Cultural” societies as of January 2000 can be obtained at the Union office. The presidents of all these societies can be contacted through their pigeonholes in the Union. If there is no society for your nationality, why not start one?\n\nWives International Group\n\nThis group was formed to foster contact amongst the wives of overseas students, Coffee mornings are held every Wednesday morning in the Senior Common Room, Clifton Hill House, where children can play with the many toys provided, and their mothers can enjoy a cup of tea or coffee and chat. Language tuition can also be arranged by qualified teachers at a reduced rate for wives who do not have much knowledge of the English language.\n\nAccommodation at trentford university\n\nUndergraduate students live in University halls of residence during their first year at the University; some live in university student houses. In their second and subsequent years, most live in privately rented accommodation, although it is possible for some second-and third–year students to live in halls of residence or student houses. The application process for places in halls and student houses for the following year takes place during the spring term. The University Accommodation Office does its best to offer university accommodation to all those who apply by the closing date, but it is unfortunately not usually possible to accommodate everyone who applies.\n\nPostgraduate students live in university student houses or in private sector accommodation. University accommodation is guaranteed, subject to certain conditions, to all new undergraduate students and to new postgraduate students paying fees at the overseas rate. It is necessary for the Accommodation Office to have received your application form by the stipulated closing date in order to qualify for the guarantee–read the Accommodation booklets carefully for the conditions. It is essential that you complete and return an accommodation form if the Accommodation Office is to be able to plan for your arrival.\n\nUniversity accommodation is provided for one academic year only, with no guarantee of accommodation for the second and subsequent years. Therefore, financial plans must include the possibility of moving into the privately rented sector at a higher cost.\n\nBefore renting any accommodation you will have to sign a contract committing you to that accommodation for the period stated. Read the conditions carefully before signing. If you do not understand any part of the contract, ask the staff at the Accommodation Office: they will be happy to explain it to you. If you leave university accommodation before the end of your contract a severance fee will be charged, (one-fifth of the year’s rent in self-catered accommodation, one-eighth in catered accommodation) unless there are extenuating circumstances.\n\nIf it is not possible for you to move into permanent accommodation as soon as you arrive in Trentford, you will need to arrange temporary accommodation for the first few days. The University will have a limited number of rooms available in a Hall of Residence from, approximately, mid-September until the Friday before the start of term. If all University temporary accommodation is taken, you may need to stay in a guesthouse or the Trentford Youth Hostel. Guesthouses cost from about 25 pounds per night for bed and breakfast. The Youth Hostel costs 15 pounds per night.\n\nA list of hotel and guesthouses and details of charges can be obtained from the University Accommodation Office.\n\nSuitcases can safely be left in the International Students Advisory Service’s office until your permanent accommodation has been arranged.",
+   "groups": [
+    {
+     "title": "Questions 13–19",
+     "instructions": "Look at the following notice regarding societies and groups at St James. In boxes ’13-19 on your answer sheet write **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 13,
+       "q": "Full-time students should register to be members of the University Union.",
+       "a": "FALSE"
+      },
+      {
+       "n": 14,
+       "q": "The people who run the University Union do not study at the same time as they work.",
+       "a": "TRUE"
+      },
+      {
+       "n": 15,
+       "q": "As with the University Union, all students are automatic members of the Graduate Society.",
+       "a": "FALSE"
+      },
+      {
+       "n": 16,
+       "q": "The representative of the international students studies as well as works.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 17,
+       "q": "The wives of Wives International Group are able to receive free language instruction.",
+       "a": "FALSE"
+      },
+      {
+       "n": 18,
+       "q": "All students must be members of the Union.",
+       "a": "FALSE"
+      },
+      {
+       "n": 19,
+       "q": "“National and Cultural” clubs may be started by student",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 20–26",
+     "instructions": "Look at the information below on “Accommodation at Trentford University”. Using **NO MORE THAN THREE WORDS** from the passage, answer the following questions on the answer sheet in boxes 20-26.",
+     "type": "gap",
+     "body": "THE SAME ANSWER MAY BE USED TWICE IF NECESSARY.\n\n20  After a student lives at a University hall of residence for a year he or she often then move to {{20}}\n\n21  Students are required to sign a contract which means they must stay at the accommodation for {{21}}\n\n22  It is important to get your application for accommodation in before {{22}}\n\n23  The unit you should always consult in case you are worried that you don’t understand the wording in a contract is {{23}}\n\n24  If you are a self-catering student and you leave before the contract date you will be charged a fifth of the rent as {{24}}\n\n25  The only postgraduate and undergraduate overseas students guaranteed first year accommodation are {{25}}\n\n26  If you are unlucky enough even to miss out on temporary accommodation then you can stay at a {{26}}",
+     "answers": {
+      "20": "privately (rented) accommodation",
+      "21": "(the) period stated",
+      "22": "the closing date",
+      "23": "Accommodation office",
+      "24": "severance fee",
+      "25": "new students",
+      "26": "guesthouse"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 27–42.",
+   "passage": "In Edinburgh, each place has something important to see. Where does the following information apply? Note – There are 6 statements, so not all places below can be used, and one cannot be used twice.\n\nRoyal Botanic Gardens\n\n“An oasis packed with a range of unusual trees, shrubs and flowers, as well as a great hothouse,” says Jamie Byng. These 72 acres of horticultural heaven are home to more than 2,000 species of plants, tropical glasshouses, a bijoux art gallery (Inverleith House), and a. well-appointed tearoom with outside tables offering superb views of the city. If the festival has started to make use of the Botanics (last year saw several glitzy film premieres, plus Dannii Minogue giving her infamous Lady Macbeth), th e gardens remain a haven in the city. “Still the best part of Edinburgh to chill out in,” Kevin Williamson says.\n\nWhere: Inverleith Row, 3km from Princes Street (0131 -552 7171). When: Daily 10am-4pm, open to 8pm during May -Aug\n\nPrinces Street Gardens\n\nEarlier in the 20th century, this area was the infamous Nor Loch, an open sewer replenished each day by slops thrown down from the slum dwellings of the Old Town above it. Now, however, it’s the green heart of Edinburgh, positioned where the river would normally be, and divided into East and West by the Mound –home to the National Gallery and the Royal Scottish Academy. “Louts with lager, senior citizens on benches, Italian teens with daft wee backpacks–all our life is here,” says Pete Irvine. “It’s the place I go to for a bit of peace and quiet,” says Mark Cousins. “And I love the old -fashioned merry-go-round in the children’s area.”\n\nWhere: Parallel to Princes Street. The most popular entrance is by Waverley Bridge, near the Scott Memorial. When: Dawn to dusk.\n\nArthur’s Seat\n\nThis is a place where the legendary British king is said to have rested his backside, this volcano, extinct for 350 million years, towers over the city. The easiest way up should take an averagely fit person no more than 40 minutes. The summit offers great views south towards the Borders and north towards Fife. “It’s an awesome place to watch the sunrise or sunset,” says Jamie Byng. On the way down, thirsty walkers should visit the wonderful Sheep Heid pub in Duddingston village, once frequented by both Mary Queen of Scots and Bonnie Prince Charlie (though not at the same time). The name comes from a ram’s head given to the publican by King James VI of Scotland–that’s James I of England\n\nWhere: West of city centre. Best approach is through Holyrood Park, at the foot of the Royal Mile. When: Any time, elements permitting.\n\nKlownz\n\nThe Edinburgh Festival can be an endurance test: small, hot, dark rooms, sleep deprivation, and (frequently) lack of food-there’s not that much difference, it seems, between a festival goer and a hostage. Which is why Kelly Cooper-Barr recommends a day at Klownz in Stockbridge. “This place is pampering heaven. Basically, there is everything you could want–a multitude of beauty treatments, a great hairdressers, San Tropez tan while you relax, right down to the freshly-squeezed orange juice. They will fulfill any request. Spoiling yourself is certainly the order of the day here.”\n\nWhere: 1 NW Circus Place, EH3 6ST (0131-226 4565). When: Mon, Tues, Fri 9am-6pm, Wed & Thur 9am-8pm, Sat 9am-4pm. Closed Sundays.\n\nCalton Hill\n\nFor those too lazy to climb Arthur’s Seat, Calton Hill fills the breach. It’s this place that gave Edinburgh its nickname of the Athens of the North, thanks to the temple that is William Playfair’s National Monument (dedicated to the dead of the Napoleonic Wars), and his City Observatory (based on the Temple of the Winds in Athens). There’s a small visitors’ center– the Edinburgh Experience–but the main attraction is the view. Kevin Williamson says: “Stand tall and proud on top of the hill, looking northwards over Leith, God’s own country, with The Proclaimers jangling away on your Walkman. There is no more moving panorama anywhere in the world. And what’s more, you can be back on Princes Street within five minutes or sitting in one of the bars on Broughton Street.\n\nWhere: Entrance on Princes Street by Waterloo Place.\n\nPortobello Beach\n\nJokingly referred to as Edinburgh’s Riviera, the former artists’ colony is now a bit tatty round the edges. But as the only bit of sea and sand within walking distance of the city, it’s a welcome haven when the sun comes out. “The romantic in you can’t help liking the penny arcades and the miniature fairground,” Mark Cousins says. “It’s got a Brighton Rock quality, a bit of faded, end-of-the-pier charisma.” Leave room for beer, fish and chips, and ice cream. “Luca’s ice cream shop in Musselburgh high street is probably the best on Scotland’s east coast,” says Sarah Smith.\n\nWhere: 8km from city centre via London Road. When: Preferably when it’s sunny.\n\nShort-Hole Course in the Meadows\n\nIt may look like a raggedy throw -and-putt course, but don’t say that to the regulars: the 36-hole golf course on Bruntsfield Links is more than 100 years old. The mounds have been there for more than three centuries, ever since Edinburgh needed a mass -burial ground for plague victims. A round of golf is free (scorecards, with rules, are attached to a piece of string on the greenkeeper’s hut), but you will need your own clubs. There are no b unkers, but obstacles include sunbathers, dogs, cyclists and small children. If golf’s not your game there’s a funfair too, and during the festival this is where big circus acts tend to perform. It’s generally safe but, as those who have read Trainspotting will know, the area’s best avoided on your own after dark.\n\nWhere: The Meadows. When: Dawn to dusk, when no one is sitting on the holes.\n\nThe Commonwealth Pool\n\nThis Olympic-sized pool, which was commissioned for the 1970 Commonwealth Games, has kept very busy over the last 30 years, and has undoubtedly seen better days. However, the recent addition of flumes has given it a new lease of life. Central enough for office workers to nip out to in their lunch breaks –or for stressed-out festival-goers to cool their heels. “Standing on the top board, you forget all the stresses and strains of city life. I think it’s a life-saver,” says Sarah Smith .\n\nWhere: Dalkeith Road, EH 16 5BB (0131 -667 7211). When: Mon -Fri 9am-9pm, Sat & Sun 10am-4pm. Early bird slots 6arn-9pm Mon-Sat. Opens 10am Wed.\n\nWater Of Leith\n\nThe river runs 21 miles from its source in the Pentland Hills to discharge into the Forth of Firth at Leith. A walk along here takes you past the Botanical Gardens, the neo -classical St Bernard’s Well, through the leafy gorge that contains Dean Village, and westwards towards Belford Road–home of the National Gallery of Modern Art and the recently -opened Dean Gallery. 4`Walking there from Leith up the Dean River is a great way to spend an hour or so,” says Jamie Byng. “Make sure you stop off for pastries in Patisserie Florentine,” says Sarah Smith.\n\nWhere: The waterway can be entered from various points. Call the Tourist Board on 0131-473 3800 for information.",
+   "groups": [
+    {
+     "title": "Questions 27–32",
+     "type": "select",
+     "body": "- **RB**  If it is the case at Royal Botanic Gardens\n- **PB**  If true at Portobello Beach\n- **AS**  If true at Arthur’s Seat\n- **PS**  If true at Princes Gardens\n- **SH**  If true at Short-Hole Course in the Meadows\n- **K**  If true at Klownz\n- **CH**  If true at Calton Hill\n- **WL**  If true at Water of Leith\n- **CP**  If true at the Commonwealth Pool\n\n27  A volcano that you can climb to get a good view of Edinburgh. {{27}}\n\n28  If you follow it, you will got past a garden and an art gallery but it is not a garden. {{28}}\n\n29  A scenic climb that you start from at Princes Street. {{29}}\n\n30  You might need to take a bus to this place since it is a fairly long distance from the city centre (over 5 km). {{30}}\n\n31  A place that has a gallery and an academy in the middle of it. {{31}}\n\n32  A place you can go to if you want to look more beautiful. {{32}}",
+     "options": [
+      "RB  If it is the case at Royal Botanic Gardens",
+      "PB  If true at Portobello Beach",
+      "AS  If true at Arthur’s Seat",
+      "PS  If true at Princes Gardens",
+      "SH  If true at Short-Hole Course in the Meadows",
+      "K  If true at Klownz",
+      "CH  If true at Calton Hill",
+      "WL  If true at Water of Leith",
+      "CP  If true at the Commonwealth Pool"
+     ],
+     "answers": {
+      "27": "C",
+      "28": "H",
+      "29": "G",
+      "30": "B",
+      "31": "D",
+      "32": "F"
+     }
+    },
+    {
+     "title": "Questions 33–37",
+     "instructions": "Complete the table below by writing **NO MORE THAN THREE WORDS** in boxes 33 —37 on your answer sheet.",
+     "type": "gap",
+     "body": "| Place | Location | Times | Special attraction |\n| Example Klownz | Circus Place | closed Sundays | place to make you beautiful |\n| {{33}} | Near Princes Street | anytime | wide and beautiful view and not too difficult to climb |\n| {{34}} | Near Princes Street | {{35}} | peace and quiet and an old fashioned merry go round |\n| {{36}} | {{37}} | dawn to dusk | an old fashioned style of a modern game can be played |",
+     "answers": {
+      "33": "Calton Hill",
+      "34": "princes street garden",
+      "35": "dawn to dusk",
+      "36": "short hole course",
+      "37": "the meadows"
+     }
+    },
+    {
+     "title": "Questions 38–42",
+     "instructions": "Do the statements below agree with the information given in the text “Best Getaways at Edinburgh”? In boxes 38 – 42 on your answer sheet write **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 38,
+       "q": "Princes Gardens is on Princes street.",
+       "a": "FALSE"
+      },
+      {
+       "n": 39,
+       "q": "The Meadows Golf Course may not be entirely safe at night.",
+       "a": "TRUE"
+      },
+      {
+       "n": 40,
+       "q": "Arthur’s Seat is 350 million years old.",
+       "a": "FALSE"
+      },
+      {
+       "n": 41,
+       "q": "The Commonwealth Pool is not in very good condition.",
+       "a": "TRUE"
+      },
+      {
+       "n": 42,
+       "q": "The Commonwealth pool was used for the Olympics.",
+       "a": "FALSE"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

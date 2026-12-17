@@ -1,0 +1,231 @@
+{
+ "id": "ppo-listening-91",
+ "module": "listening",
+ "title": "Listening Test 91",
+ "source": "https://practicepteonline.com/ielts-listening-test-91/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN ONE WORD OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Public Library\n\nThe library re-opened last month\n\nThe library now has\n\n- A seating area with magazines\n- An expanded section for books on {{1}}\n- A new section on local {{2}}\n- A community room for meetings (also possible to {{3}} there)\n- A new section of books for {{4}}\n\nFor younger children\n\n- The next Science club meeting: experiments using things from your {{5}}\n- Reading challenge: read six books during the holidays\n\nFor adults\n\n- This Friday: a local author talks about a novel based on a real {{6}}\n- IT support is available on Tuesday-no {{7}} is necessary\n- Free check of blood {{8}} and cholesterol levels\n\nOther information\n\n- The library shop sells wall charts, cards and {{9}}\n- Evenings and weekends: free {{10}} is available",
+     "answers": {
+      "1": "travel",
+      "2": "history",
+      "3": "study",
+      "4": "teenagers",
+      "5": "kitchen",
+      "6": "crime",
+      "7": "appointment|booking",
+      "8": "sugar",
+      "9": "stamps",
+      "10": "parking"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** age groups are taking increasing numbers of holidays with BC Travel?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "16-30 years",
+      "31-42 years",
+      "43-54 years",
+      "55-64 years",
+      "over 65 years"
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** are the main reasons given for the popularity of activity holidays?",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "clients make new friends",
+      "clients learn a useful skill",
+      "clients learn about a different culture",
+      "clients are excited by the risk involved",
+      "clients find them good value for money"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 15–17",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 15,
+       "q": "How does BC Travel plan to expand the painting holidays?",
+       "options": [
+        "by adding to the number of locations",
+        "by increasing the range of levels",
+        "by employing more teachers"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 16,
+       "q": "Why are BC Travel’s cooking holidays unusual?",
+       "options": [
+        "they only use organic foods",
+        "they have an international focus",
+        "they mainly involve vegetarian dishes"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 17,
+       "q": "What does the speaker say about the photography holidays?",
+       "options": [
+        "clients receive individual tuition",
+        "the tutors are also trained guides",
+        "advice is given on selling photographs"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 18–20",
+     "instructions": "Complete the table below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Fitness Holiday\n\n| Location | Main focus | Other comments |\n| Ireland and Italy | General fitness | – personally designed programme / – also reduces {{18}} |\n| Greece | {{19}} control | – includes exercise on the beach |\n| Morocco | Mountain biking | – wide variety of levels / – one holiday that is specially designed for {{20}} |",
+     "answers": {
+      "18": "stress",
+      "19": "weight",
+      "20": "families"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Complete the flow chart below. Choose SIX answers from the options A-H given below.",
+     "type": "select",
+     "body": "STAGES IN DOING A TOURISM CASE STUDY\n\nRESEARCH\n\n- Locate and read relevant articles, noting key information and also {{21}} identify a problem or need\n- Select interviewees – these may be site {{22}} , visitors for city {{23}}\n- Prepare and carry out interview. If possible collect statistics.\n- Check whether {{24}} of interviewees can be used\n\nANALYSIS\n\n- Select relevant information and try to identify {{25}}\n- Decide on the best form of visuals\n\nWRITING THE CASE STUDY\n\n- Give some background writing the main sections\n- Do not end with {{26}}\n\n- **A**  Patterns\n- **B**  Names\n- **C**  Sources\n- **D**  Questions\n- **E**  Employees\n- **F**  Solutions\n- **G**  Headings\n- **H**  Officials",
+     "options": [
+      "A  Patterns",
+      "B  Names",
+      "C  Sources",
+      "D  Questions",
+      "E  Employees",
+      "F  Solutions",
+      "G  Headings",
+      "H  Officials"
+     ],
+     "answers": {
+      "21": "C",
+      "22": "E",
+      "23": "H",
+      "24": "B",
+      "25": "A",
+      "26": "F"
+     }
+    },
+    {
+     "title": "Questions 27–30",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 27,
+       "q": "Natalie and Dave agree one reason why so few people visit Horton Castle is that",
+       "options": [
+        "the publicity is poor",
+        "it is difficult to get to",
+        "there is little there of interest"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 28,
+       "q": "Natalie and Dave agree that the greatest problem with a visitor centre could be",
+       "options": [
+        "covering the investment costs",
+        "finding a big enough space for it",
+        "dealing with planning restrictions"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 29,
+       "q": "What does Dave say about conditions in the town of Horton?",
+       "options": [
+        "there is a lot of unemployment",
+        "there are few people of working age",
+        "there are opportunities for skilled worker"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 30,
+       "q": "According to Natalie, one way to prevent damage to the castle site would be to",
+       "options": [
+        "insist visitors have a guide",
+        "make visitors keep to the paths",
+        "limit visitor numbers"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "The effects of environmental change on birds\n\nMercury (Hg)\n\n- Highly toxic\n- Released into the atmosphere from coal\n- In water it may be consumed by fish\n- It has also recently been found to affect birds which feed on {{31}}\n\nResearch on effects of mercury on birds\n\n- Claire Varian Ramos is investigating:\n\no The effects on birds’ {{32}} or mental processes e.g. memory\n\no The effects on bird song (usually learned from a bird’s {{33}} )\n\n- Findings:\n\no Songs learned by birds exposed to mercury are less {{34}}\n\no This may have a negative effect on birds’ {{35}}\n\n- Lab based studies:\n\no Allow more {{36}} for the experimenter\n\nImplications for humans\n\n- Migrating birds such as {{37}} containing mercury may be eaten by humans\n- Mercury also causes problems in learning {{38}}\n- Mercury in a mother’s body from {{39}} may affect the unborn child\n- New regulations for mercury emissions will affect everyone’s energy {{40}}",
+     "answers": {
+      "31": "insects",
+      "32": "behaviour",
+      "33": "father",
+      "34": "complex",
+      "35": "reproduction",
+      "36": "control",
+      "37": "ducks",
+      "38": "language",
+      "39": "food",
+      "40": "cost|price"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "91_we.mp3"
+}

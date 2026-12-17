@@ -1,0 +1,226 @@
+{
+ "id": "ppo-listening-191",
+ "module": "listening",
+ "title": "Listening Test 191",
+ "source": "https://practicepteonline.com/ielts-listening-test-191/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Advice on surfing holidays\n\nJack’s advice\n\n- Recommends surfing for {{1}} holidays in summer\n- Need to be quite {{2}}\n\nIrish surfing locations\n\n- County Clare\n\no Lahinch has some good quality {{3}} and surf schools\n\no There are famous cliffs nearby\n\n- County Mayo\n\no Good surf school at {{4}} beach\n\no Surf camp lasts for one {{5}}\n\no Can also explore the local {{6}} by kayak\n\n7  {{7}}",
+     "answers": {
+      "1": "Family",
+      "2": "Fits",
+      "3": "Hotels",
+      "4": "Carrowniskey",
+      "5": "Week",
+      "6": "Bay",
+      "7": "September"
+     }
+    },
+    {
+     "title": "Questions 8–10",
+     "type": "gap",
+     "body": "- Best month to go (7) ______\n- Average temperature in summer – approx. {{8}} degrees\n\nCosts\n\n- Equipment\n\no Wetsuit and surfboard – {{9}} euros per day\n\no Also available to hire {{10}} for warmth",
+     "answers": {
+      "8": "19|nineteen",
+      "9": "30|thirty",
+      "10": "Boots"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** facts are given about the school’s extended hours childcare service?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "It started recently.",
+      "More children attend after school than before school.",
+      "An average of 50 children attend in the mornings.",
+      "A child cannot attend both the before and after school sessions.",
+      "The maximum number of children who can attend is 70."
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 13–15",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 13,
+       "q": "How much does childcare cost for a complete afternoon session per child?",
+       "options": [
+        "£3.50",
+        "£5.70",
+        "£7.20"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "What does the manager say about food?",
+       "options": [
+        "Children with allergies should bring their own food.",
+        "Children may bring healthy snacks with them.",
+        "Children are given a proper meal at 5 p.m."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 15,
+       "q": "What is different abo t arrangements in the school holidays?",
+       "options": [
+        "Children from other schools can attend.",
+        "Older children can attend.",
+        "A greater number of children can attend."
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 16–20",
+     "type": "select",
+     "body": "- **A**  has limited availability\n- **B**  is no longer available\n- **C**  is for over 8s only\n- **D**  requires help from parents\n- **E**  involves an additional fee\n- **F**  is a new activity\n- **G**  was requested by children\n\nWhat information is given about each of the following activities on offer? Choose FIVE answers from the box and write the correct letter, A-G, next to Questions 16-20.\n\nInformation\n\nActivities\n\n16  Spanish {{16}}\n\n17  Music {{17}}\n\n18  Painting {{18}}\n\n19  Yoga {{19}}\n\n20  Cooking {{20}}",
+     "options": [
+      "A  has limited availability",
+      "B  is no longer available",
+      "C  is for over 8s only",
+      "D  requires help from parents",
+      "E  involves an additional fee",
+      "F  is a new activity",
+      "G  was requested by children"
+     ],
+     "answers": {
+      "16": "E",
+      "17": "D",
+      "18": "G",
+      "19": "F",
+      "20": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Holly has chosen the Orion Stadium placement because",
+       "options": [
+        "it involves children.",
+        "it is outdoors.",
+        "it sounds like fun."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "Which aspect of safety does Dr Green emphasise most?",
+       "options": [
+        "ensuring children stay in the stadium",
+        "checking the equipment children will use",
+        "removing obstacles in changing rooms"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "What does Dr Green say about the spectators?",
+       "options": [
+        "They can be hard to manage.",
+        "They make useful volunteers.",
+        "They shouldn’t take photographs."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "What has affected the schedule in the past?",
+       "options": [
+        "bad weather",
+        "an injury",
+        "extra time"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "type": "select",
+     "body": "- **A**  being flexible\n- **B**  focusing on details\n- **C**  having a smart appearance\n- **D**  hiding your emotions\n- **E**  relying on experts\n- **F**  trusting your own views\n- **G**  doing one thing at a time\n- **H**  thinking of the future\n\nWhat do Holly and her tutor agree is an important aspect of each of the following events management skills?\n\nChoose SIX answers from the box and write the correct letter, A-H, next to Questions 25-30.\n\nImportant Aspects\n\nEvents management skills\n\n25  Communication {{25}}\n\n26  Organisation {{26}}\n\n27  Time management {{27}}\n\n28  Creativity {{28}}\n\n29  Leadership {{29}}\n\n30  Networking {{30}}",
+     "options": [
+      "A  being flexible",
+      "B  focusing on details",
+      "C  having a smart appearance",
+      "D  hiding your emotions",
+      "E  relying on experts",
+      "F  trusting your own views",
+      "G  doing one thing at a time",
+      "H  thinking of the future"
+     ],
+     "answers": {
+      "25": "C",
+      "26": "A",
+      "27": "D",
+      "28": "B",
+      "29": "F",
+      "30": "H"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Bird Migration Theory\n\nMost birds are believed to migrate seasonally.\n\nHibernation theory\n\n- It was believed that birds hibernated underwater or buried themselves in {{31}}\n- This theory was later disproved by experiments on caged birds.\n\nTransmutation theory\n\n- Aristotle believed birds changed from one species into another in summer and winter.\n- In autumn he observed that redstart’s experience the loss of {{32}} and thought that they turned into robins.\n- Aristotle’s assumptions were logical because the two species of birds had a similar {{33}}\n\n17th century\n\n- Charles Morton popularised the idea that birds fly to the {{34}} in winter.\n\nScientific developments\n\n- In 1822, a stork was killed in Germany which had an African spear in its {{35}}\n- previously there had been no {{36}} that storks migrate to Africa\n- Little was known about the {{37}} and journeys of migrating birds until the practice of ringing was established.\n- It was thought large birds carried small birds on some journeys because they were considered incapable of travelling across huge {{38}}\n- Ringing depended on what is called the {{39}} of dead birds.\n- In 1931, the first {{40}} to show the migration of European birds was printed.",
+     "answers": {
+      "31": "Mud",
+      "32": "Feathers",
+      "33": "Shape",
+      "34": "Moon",
+      "35": "Neck",
+      "36": "Evidence",
+      "37": "Destinations",
+      "38": "Oceans",
+      "39": "Recovery",
+      "40": "Atlas"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "191_we.mp3"
+}

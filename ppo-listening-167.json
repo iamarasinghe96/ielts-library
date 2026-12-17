@@ -1,0 +1,346 @@
+{
+ "id": "ppo-listening-167",
+ "module": "listening",
+ "title": "Listening Test 167",
+ "source": "https://practicepteonline.com/ielts-listening-test-167/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Complete the form below. Write **NO MORE THAN THREE WORDS OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "ACCOMMODATION REQUEST FORM\n\nName: Sara Lim\n\nAge: 23\n\nLength of time in Australia: {{1}}\n\nPresent address: Flat 1, 539, {{2}} Road Canterbury 2036\n\nPresent course: {{3}} English\n\nAccommodation required from: {{4}} 7th September",
+     "answers": {
+      "1": "1.5 year",
+      "2": "forest",
+      "3": "academic",
+      "4": "thursday"
+     }
+    },
+    {
+     "title": "Questions 5–7",
+     "instructions": "Choose the correct letter, A, B or C",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 5,
+       "q": "Sara requires a",
+       "options": [
+        "single room",
+        "twin room",
+        "triple room"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 6,
+       "q": "She would prefer to live with a",
+       "options": [
+        "family",
+        "single person",
+        "couple"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 7,
+       "q": "She would like to live in a",
+       "options": [
+        "flat",
+        "house",
+        "studio apartment"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 8–10",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN ONE WORD** for each answer.",
+     "type": "gap",
+     "body": "8  The {{8}} will be $320.\n\n9  She needs to pay the rent by cash or cheque on a {{9}} basis.\n\n10  She needs to pay her part of the {{10}} bill",
+     "answers": {
+      "8": "deposit",
+      "9": "monthly",
+      "10": "telephone"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "When is this year’s festival being held?",
+       "options": [
+        "1-13 January",
+        "5-17 January",
+        "25-31 January"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "What will the reviewer concentrate on today?",
+       "options": [
+        "theatre",
+        "dance",
+        "exhibitions"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "How many circuses are there in the festival?",
+       "options": [
+        "one",
+        "two",
+        "several"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "Where does Circus Romano perform?",
+       "options": [
+        "in a theatre",
+        "in a tent",
+        "in a stadium"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "|  | Where | Type of performance | Highlights | Type of audience |\n| Circus Romano |  | clowns and acrobats | music and {{15}} | {{16}} |\n| Circus Electrica | {{17}} | dancers and magicians | aerial displays | {{18}} |\n| Mekong Water Puppets | {{19}} | puppets | seeing the puppeteers at end | {{20}} |",
+     "answers": {
+      "15": "lights",
+      "16": "adults",
+      "17": "studio theatre",
+      "18": "whole family",
+      "19": "city gardens",
+      "20": "young children"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–30",
+     "instructions": "Choose the correct letter, A. B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "The man wants information on courses for",
+       "options": [
+        "people going back to college",
+        "postgraduate students",
+        "business executives"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "The ‘Study for Success’ seminar lasts for",
+       "options": [
+        "one day",
+        "two days",
+        "three days"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "In the seminar the work on writing aims to improve",
+       "options": [
+        "confidence",
+        "speed",
+        "clarity"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 24,
+       "q": "Reading sessions help students to read",
+       "options": [
+        "analytically",
+        "as fast as possible",
+        "thoroughly"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "The seminar tries to",
+       "options": [
+        "prepare learners physically",
+        "encourage interest in learning",
+        "develop literacy skills"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 26,
+       "q": "A key component of the course is learning how to",
+       "options": [
+        "use time effectively",
+        "stay healthy",
+        "select appropriate materials"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 27,
+       "q": "Students who want to do the ‘Study for Success’ seminar should",
+       "options": [
+        "register with the Faculty Office",
+        "contact their Course Convenor",
+        "reserve a place in advance"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 28,
+       "q": "The ‘Learning Skills for University Study’ course takes place on",
+       "options": [
+        "Monday, Wednesday and Friday",
+        "Monday, Tuesday and Wednesday",
+        "Monday, Thursday and Friday"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 29,
+       "q": "A feature of this course is",
+       "options": [
+        "a physical training component",
+        "advice on coping with stress",
+        "a detailed weekly planner"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 30,
+       "q": "The man chooses the ‘Study for Success’ seminar because",
+       "options": [
+        "he is over forty",
+        "he wants to start at the beginning",
+        "he seeks to revise his skills"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–32",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "New Union Building\n\nProcedures to establish student opinion:\n\n- students were asked to give written suggestions on the building’s design\n- these points informed the design of A {{31}}\n- (there were {{32}} respondents)\n- results collated and report produced by Union Committee",
+     "answers": {
+      "31": "questionnaire",
+      "32": "about 2000"
+     }
+    },
+    {
+     "title": "Questions 33–37",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Choice of Site\n\n|  | Site One | Site Two | Site Three |\n| Location | city centre near faculty of {{33}} | outskirts near park | out of town near the {{34}} |\n| Advantages and/ or disadvantages | problems with {{35}} and. ______ | close to {{36}} | access to living quarters, large site so more {{37}} |",
+     "answers": {
+      "33": "education",
+      "34": "halls of residence",
+      "35": "traffic and parking",
+      "36": "lecture rooms",
+      "37": "facilities"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Question 38",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      38
+     ],
+     "pick": 2,
+     "q": "Which TWO facilities did the students request in the new Union building?",
+     "options": [
+      "a library",
+      "a games room",
+      "a student health centre",
+      "a mini fitness centre",
+      "a large swimming pool",
+      "a travel agency",
+      "a lecture theatre"
+     ],
+     "a": [
+      "D",
+      "F"
+     ]
+    },
+    {
+     "title": "Question 39",
+     "instructions": "Choose the correct letters A, B and C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 39,
+       "q": "Which argument was used AGAINST having a drama theatre?",
+       "options": [
+        "It would be expensive and no students would use it",
+        "It would be a poor use of resources because only a minority would use it",
+        "It could not accommodate large production of plays"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Question 40",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      40
+     ],
+     "pick": 2,
+     "q": "Which TWO security measures have been requested?",
+     "options": [
+      "closed circuit TV",
+      "show Union card on entering the building",
+      "show Union card when asked",
+      "sport searched of bags",
+      "permanent security office on site"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "167_we.mp3"
+}

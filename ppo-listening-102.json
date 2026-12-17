@@ -1,0 +1,184 @@
+{
+ "id": "ppo-listening-102",
+ "module": "listening",
+ "title": "Listening Test 102",
+ "source": "https://practicepteonline.com/ielts-listening-test-102/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Animal | Brought by | Reason |\n| {{1}} | Settlers | for food |\n| Fox | Settlers | {{2}} |\n| Cane toad | {{3}} | to kill beetles |",
+     "answers": {
+      "1": "rabbit",
+      "2": "(fox) hunting",
+      "3": "cane farmers"
+     }
+    },
+    {
+     "title": "Questions 4–5",
+     "instructions": "Complete the flowchart below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Beetles’ effect on sugar cane\n\nStep 1: Beetle lay eggs\n\nStep 2: Eggs become rugs\n\nStep 3: Grubs eat the {{4}}\n\nStep 4: Sugar cane {{5}}",
+     "answers": {
+      "4": "roots",
+      "5": "dies"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 6,
+       "q": "The cane toad originated in",
+       "options": [
+        "Central America",
+        "Hawaii",
+        "Australia"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 7,
+       "q": "In Australia, the toads",
+       "options": [
+        "grew extremely large",
+        "multiplied in number",
+        "ate the cane beetles"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 8,
+       "q": "The farmers’ plan failed because",
+       "options": [
+        "there were too many beetles",
+        "their own research was faulty",
+        "they believed the reports they read"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 9,
+       "q": "The sugar cane industry",
+       "options": [
+        "thrives today",
+        "has died out in some areas",
+        "survives alongside the beetle"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 10,
+       "q": "The second lesson to be learned from this story is that",
+       "options": [
+        "the environment is constantly at risk",
+        "first hand research is not always necessary",
+        "caution is necessary when dealing with nature"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–20",
+     "instructions": "Complete the time table below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Park Arts Centre\n\n| Dates | Times | Event | Notes |\n| 18 – 24 Feb | {{11}} and______ | Folk music concert | can get a {{12}} in shop |\n| 1 – 8 Mar | see the {{13}} | Annual {{14}} | groups from {{15}} |\n| {{16}} | 8 pm | Film: {{17}} | talk by the {{18}} |\n| 2 April | to be confirmed | {{19}} | it will be {{20}} |",
+     "answers": {
+      "11": "2.30|7.30 pm",
+      "12": "CD",
+      "13": "separate programme",
+      "14": "dance festival",
+      "15": "4 continents|four continents",
+      "16": "14-20 March",
+      "17": "love and hope",
+      "18": "producer",
+      "19": "singing competition",
+      "20": "shown on TV"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "type": "select",
+     "body": "- **A**  it has an inadequate index\n- **B**  it contains unusual illustrations\n- **C**  it is too detailed in places\n- **D**  it presents clear arguments\n- **E**  it contains diagrams which are not clear\n- **F**  it omits important historical facts\n- **G**  it is poorly translated\n- **H**  it contains useful background information\n- **I**  it is not suitable for new students\n\nWhat opinion is expressed about each dissertation?\n\nChoose your answers from the list below and write the letters A-I next to questions 21-25.\n\n21  Twentieth Century Architecture {{21}}\n\n22  Modern Construction {{22}}\n\n23  Steel, Glass and Concrete {{23}}\n\n24  The Space We Make {{24}}\n\n25  Change and Tradition {{25}}",
+     "options": [
+      "A  it has an inadequate index",
+      "B  it contains unusual illustrations",
+      "C  it is too detailed in places",
+      "D  it presents clear arguments",
+      "E  it contains diagrams which are not clear",
+      "F  it omits important historical facts",
+      "G  it is poorly translated",
+      "H  it contains useful background information",
+      "I  it is not suitable for new students"
+     ],
+     "answers": {
+      "21": "B",
+      "22": "I",
+      "23": "D",
+      "24": "F",
+      "25": "A"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the flow chart below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Ben’s Programme\n\nStep 1: Look at drawings of {{26}}\n\nStep 2: Get images of {{27}} from internet\n\nStep 3: Find books about {{28}} of the period\n\nStep 4: Show {{29}} to Dr. Forbes\n\nStep 5: Ask Dr. Gray for more {{30}}",
+     "answers": {
+      "26": "large private houses",
+      "27": "window designs",
+      "28": "typical furniture",
+      "29": "outline plan",
+      "30": "references"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "31  Rival cameras were claimed to {{31}} less than the Cinematographe.\n\n32  In Russia, on one occasion, the Cinematographe was suspected of being a {{32}}\n\n33  Early filming in Russia led to the creation of a new approach to {{33}}\n\n34  One problem for historians is not knowing whether early equipment {{34}} as it was claimed.\n\n35  Marey encountered difficulties achieving the {{35}} of strips of photographic paper.\n\n36  The {{36}} of the comic strip influenced the way films were planned.\n\n37  Documentaries used {{37}} shots before fiction films did.\n\n38  The popularity of {{38}} films led to increased numbers of shots.\n\n39  When filming {{39}} the screen might be divided.\n\n40  As films became more complex {{40}} became an important part of film-making.",
+     "answers": {
+      "31": "shake",
+      "32": "bomb",
+      "33": "journalism",
+      "34": "functioned",
+      "35": "regular movement",
+      "36": "structure",
+      "37": "travelling",
+      "38": "chase",
+      "39": "telephone conversations",
+      "40": "editing"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "102_we.mp3"
+}

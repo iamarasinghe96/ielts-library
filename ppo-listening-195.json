@@ -1,0 +1,251 @@
+{
+ "id": "ppo-listening-195",
+ "module": "listening",
+ "title": "Listening Test 195",
+ "source": "https://practicepteonline.com/ielts-listening-test-195/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Wayside Camera Club Membership Form\n\nName: Dan Green\n\nEmail address: dan1068@market.com\n\nHome address: 52 {{1}} Street, Peacetown\n\nHeard about us: from a {{2}}\n\nReasons for joining: to enter competitions and to {{3}}\n\nType of membership: {{4}} membership (£ 30)",
+     "answers": {
+      "1": "Marrowfield",
+      "2": "Relative",
+      "3": "Socialize",
+      "4": "Full"
+     }
+    },
+    {
+     "title": "Questions 5–10",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Photography competitions\n\n| Title of competition | Instructions | Feedback to Dan |\n| {{5}} | A scene in the home | The picture’s composition was not good |\n| ‘Beautiful Sunsets’ | Scene must show some {{6}} | The {{7}} was wrong |\n| {{8}} | Scene must show {{9}} | The photograph was too {{10}} |",
+     "answers": {
+      "5": "Domestic life",
+      "6": "Clouds",
+      "7": "Timing",
+      "8": "Animal magic",
+      "9": "(animal) movement",
+      "10": "Dark"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** warnings does Dan give about picking mushrooms?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Don’t pick more than one variety of mushroom at a time.",
+      "Don’t pick mushrooms near busy roads.",
+      "Don’t eat mushrooms given to you.",
+      "Don’t eat mushrooms while picking them.",
+      "Don’t pick old mushrooms."
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** ideas about wild mushrooms does Dan say are correct?",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Mushrooms should always be peeled before eating.",
+      "Mushrooms eaten by animals may be unsafe.",
+      "Cooking destroys toxins in mushrooms.",
+      "Brightly coloured mushrooms can be edible.",
+      "All poisonous mushrooms have a bad smell."
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 15,
+       "q": "What advice does Dan give about picking mushrooms in parks?",
+       "options": [
+        "Choose wooded areas.",
+        "Don’t disturb wildlife.",
+        "Get there early."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 16,
+       "q": "Dan says it is a good idea for beginners to",
+       "options": [
+        "use a mushroom app.",
+        "join a group.",
+        "take a reference book."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 17,
+       "q": "What does Dan say is important for conservation?",
+       "options": [
+        "selecting only fully grown mushrooms",
+        "picking a limited amount of mushrooms",
+        "avoiding areas where rare mushroom species grow"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 18,
+       "q": "According to Dan, some varieties of wild mushrooms are in decline because there is",
+       "options": [
+        "a huge demand for them from restaurants.",
+        "a lack of rain in this part of the country.",
+        "a rise in building developments locally."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 19,
+       "q": "Dan says that when storing mushrooms, people should",
+       "options": [
+        "keep them in the fridge for no more than two days.",
+        "keep them in a brown bag in a dark room.",
+        "leave them for a period after washing them."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 20,
+       "q": "What does Dan say about trying new varieties of mushrooms?",
+       "options": [
+        "Experiment with different recipes.",
+        "Expect some to have a strong taste.",
+        "Cook them for a long time."
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** opinions about the Luddites do the students express?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Their actions were ineffective.",
+      "They are still influential today.",
+      "They have received unfair criticism.",
+      "They were proved right.",
+      "Their attitude is understandable."
+     ],
+     "a": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** predictions about the future of work are the students doubtful about?",
+     "n": [
+      23,
+      24
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Work will be more rewarding.",
+      "Unemployment will fall.",
+      "People will want to delay retiring.",
+      "Working hours will be shorter.",
+      "People will change jobs more frequently."
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "type": "select",
+     "body": "- **A**  These jobs are likely to be at risk.\n- **B**  Their role has become more interesting in recent years.\n- **C**  The number of people working in this sector has fallen dramatically.\n- **D**  This job will require more qualifications.\n- **E**  Higher disposable income has led to a huge increase in jobs.\n- **F**  There is likely to be a significant rise in demand for this service.\n- **G**  Both employment and productivity have risen.\n\nWhat comment do the students make about each of the following jobs? Choose SIX answers from the box and write the correct letter, A—G, next to Questions 25-30.\n\nComments\n\nJobs\n\n25  Accountants {{25}}\n\n26  Hairdressers {{26}}\n\n27  Administrative staff {{27}}\n\n28  Agricultural workers {{28}}\n\n29  Care workers {{29}}\n\n30  Bank clerks {{30}}",
+     "options": [
+      "A  These jobs are likely to be at risk.",
+      "B  Their role has become more interesting in recent years.",
+      "C  The number of people working in this sector has fallen dramatically.",
+      "D  This job will require more qualifications.",
+      "E  Higher disposable income has led to a huge increase in jobs.",
+      "F  There is likely to be a significant rise in demand for this service.",
+      "G  Both employment and productivity have risen."
+     ],
+     "answers": {
+      "25": "G",
+      "26": "E",
+      "27": "B",
+      "28": "C",
+      "29": "F",
+      "30": "A"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Space Traffic Management\n\nA Space Traffic Management system\n\n- is a concept similar to Air Traffic Control, but for satellites rather than planes.\n- would aim to set up legal and {{31}} ways of improving safety.\n- does not actually exist at present.\n\nProblems in developing effective Space Traffic Management\n\n- Satellites are now quite {{32}} and therefore more widespread (e.g. there are constellations made up of {{33}} of satellites).\n- At present, satellites are not required to transmit information to help with their {{34}}\n- There are few systems for {{35}} satellites.\n- Small pieces of debris may be difficult to identify.\n- Operators may be unwilling to share details of satellites used for {{36}} or commercial reasons.\n- It may be hard to collect details of the object’s {{37}} at a given time.\n- Scientists can only make a {{38}} about where the satellite will go.\n\nSolutions\n\n1. Common standards should be agreed on for the presentation of information.\n\n2. The information should be combined in one {{39}}\n\n3. A coordinated system must be designed to create {{40}} in its users.",
+     "answers": {
+      "31": "Technical",
+      "32": "Cheap",
+      "33": "Thousands",
+      "34": "Identification",
+      "35": "Tracking",
+      "36": "Military",
+      "37": "Location",
+      "38": "Prediction",
+      "39": "Database",
+      "40": "Trust"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "195_we.mp3"
+}

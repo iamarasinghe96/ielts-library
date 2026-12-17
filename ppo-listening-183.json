@@ -1,0 +1,209 @@
+{
+ "id": "ppo-listening-183",
+ "module": "listening",
+ "title": "Listening Test 183",
+ "source": "https://practicepteonline.com/ielts-listening-test-183/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Employment agency: Possible jobs\n\nFirst job\n\nAdministrative assistant in a company that produces {{1}} (North London)\n\nResponsibilities\n\n- Data entry\n- Go to {{2}} and take notes\n- General admin\n- Management of {{3}}\n\nRequirements\n\n- Good computer skills including spreadsheets\n- Good interpersonal skills\n- Attention to {{4}}\n\nExperience\n\n- Need a minimum of {{5}} of experience of teleconferencing\n\nSecond job\n\nWarehouse assistant in South London\n\nResponsibilities\n\n- Stock management\n- Managing {{6}}\n\nRequirements\n\n- Ability to work with numbers\n- Good computer skills\n- Very organized and {{7}}\n- Good communication skills\n- Used to working in a {{8}}\n- Able to cope with items that are {{9}}\n\nNeed experience of\n\n- Driving in London\n- Warehouse work\n- {{10}} service",
+     "answers": {
+      "1": "Furniture",
+      "2": "Meetings",
+      "3": "Diary",
+      "4": "Detail(s)",
+      "5": "1|one year|one",
+      "6": "Deliveries",
+      "7": "Tidy",
+      "8": "Team",
+      "9": "Heavy",
+      "10": "Customer"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "When did the Street Play Scheme first take place?",
+       "options": [
+        "two years ago",
+        "three years ago",
+        "six years ago"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "How often is Beechwood Road closed to traffic now?",
+       "options": [
+        "once a week",
+        "on Saturdays and Sundays",
+        "once a month"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "Who is responsible for closing the road?",
+       "options": [
+        "a council official",
+        "the police",
+        "local wardens"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "Residents who want to use their cars",
+       "options": [
+        "have to park in another street",
+        "must drive very slowly",
+        "need permission from a warden"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 15,
+       "q": "Alice says that Street Play Schemes are most needed in",
+       "options": [
+        "wealthy areas",
+        "quiet suburban areas",
+        "areas with heavy traffic"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 16,
+       "q": "What has been the reaction of residents who are not parents?",
+       "options": [
+        "many of them were unhappy at first",
+        "they like seeing children play in the street",
+        "they are surprised by the lack of noise"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** benefits for children does Alice think are the most important?",
+     "n": [
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "increased physical activity",
+      "increased sense of independence",
+      "opportunity to learn new games",
+      "opportunity to be part of a community",
+      "opportunity to make new friends"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** results of the King Street experiment surprised Alice?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "more shoppers",
+      "improved safety",
+      "less air pollution",
+      "more relaxed atmosphere",
+      "less noise pollution"
+     ],
+     "a": [
+      "A",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "What Hazel should analyse about items in newspapers:\n\n- What {{21}} the item is on\n- The {{22}} of the item, including the headline\n- Any {{23}} accompanying the item\n- The {{24}} of the item e.g. what’s made prominent\n- The writer’s main {{25}}\n- The {{26}} the writer may make about the reader",
+     "answers": {
+      "21": "Page",
+      "22": "Size",
+      "23": "Graphic(s)",
+      "24": "Structure",
+      "25": "Purpose",
+      "26": "Assumption(s)"
+     }
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "- **A**  she will definitely look for a suitable article\n- **B**  she may look for a suitable article\n- **C**  she definitely won’t look for an article\n\nWhat does Hazel decide to do about each of the following types of articles? Write the correct letter A, B or C for questions 27-30.\n\nTypes of articles\n\n27  national news item {{27}}\n\n28  editorial {{28}}\n\n29  human interest {{29}}\n\n30  arts {{30}}",
+     "options": [
+      "A  she will definitely look for a suitable article",
+      "B  she may look for a suitable article",
+      "C  she definitely won’t look for an article"
+     ],
+     "answers": {
+      "27": "A",
+      "28": "C",
+      "29": "C",
+      "30": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Early history of keeping clean\n\nPrehistoric times:\n\n- Water was used to wash off {{31}}\n\nAncient Babylon:\n\n- Soap like material found in {{32}} cylinders\n\nAncient Greece:\n\n- People cleaned themselves with sand and other substances\n- Used a strigil – scraper made of {{33}}\n- Washed clothes in streams\n\nAncient Germany and Gaul:\n\n- Used soap to colour their {{34}}\n\nAncient Rome:\n\n- Animal fat, ashes and clay mixed through action of rain, used for washing clothes\n- From about 312 BC, water carried to Roman {{35}} by aqueducts\n\nEurope in Middle Ages:\n\n- Decline in bathing contributed to occurrence of {{36}}\n- {{37}} began to be added to soap\n\nEurope from 17th century:\n\n- 1600s: cleanliness and bathing started becoming usual\n- 1791: Leblanc invented a way of making soda ash from {{38}}\n- Early 1800s: Chevreul turned soapmaking into a {{39}}\n- From 1800s, there was no longer a {{40}} on soap",
+     "answers": {
+      "31": "Mud",
+      "32": "Clay",
+      "33": "Metal",
+      "34": "Hair",
+      "35": "Bath(s)",
+      "36": "Disease(s)",
+      "37": "Perfume",
+      "38": "Salt",
+      "39": "Science",
+      "40": "Tax"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "183_we.mp3"
+}

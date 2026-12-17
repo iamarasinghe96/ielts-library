@@ -1,0 +1,206 @@
+{
+ "id": "ppo-listening-172",
+ "module": "listening",
+ "title": "Listening Test 172",
+ "source": "https://practicepteonline.com/ielts-listening-test-172/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes. Use **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "| Kate | Kate | Luki | Luki |\n| Her first impression of the town | quiet | First type of accommodation | {{6}} |\n| Type of accommodation | {{1}} | Problem with the first accommodation | {{7}} |\n| Her feelings about the accommodation | {{2}} | Second type of accommodation | {{8}} |\n| Her feelings about the studens | {{3}} | Name of course | {{9}} |\n| Difficulties experienced on the course | {{4}} | Comments about the course | computer room busy |\n| Suggestions for improving the course | {{5}} | Suggestions for improving the course | {{10}} |",
+     "answers": {
+      "1": "student accommodation",
+      "2": "awful food",
+      "3": "not friendly",
+      "4": "lecturers busy",
+      "5": "regular meetings",
+      "6": "family",
+      "7": "lot of noise",
+      "8": "student house",
+      "9": "computing",
+      "10": "reserve computer time"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–20",
+     "instructions": "Complete the notes below. Use **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "- There are many kinds of bicycles available: racing, touring, {{11}} and ordinary\n- They vary in price and {{12}}\n- Prices range from $50.00 to {{13}}\n- Single speed cycles are suitable for {{14}}\n- Three speed cycles are suitable for {{15}}\n- Five and ten speed cycles are suitable for longer distances, hills and\n\n{{16}}\n\n- Ten speed bikes are better because they are {{17}} in price but\n\n{{18}}\n\n- Buying a cycle is like {{19}}\n- The size of the bicycle is determined by the size of the {{20}}",
+     "answers": {
+      "11": "mountain",
+      "12": "quality",
+      "13": "$2000",
+      "14": "short rides",
+      "15": "town riding",
+      "16": "serious touring",
+      "17": "similar",
+      "18": "better quality components",
+      "19": "buying clothes",
+      "20": "frame"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "At first Fiona thinks that Martin’s tutorial topic is",
+       "options": [
+        "inappropriate",
+        "dull",
+        "interesting",
+        "fascinating"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "According to Martin, the banana",
+       "options": [
+        "has only recently been cultivated",
+        "is economical to grow",
+        "is good for your health",
+        "is his favourite food"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "Fiona listens to Martin because she",
+       "options": [
+        "wants to know more about bananas",
+        "has nothing else to do today",
+        "is interested in the economy of Australia",
+        "wants to help Martin"
+       ],
+       "a": "D"
+      },
+      {
+       "n": 24,
+       "q": "According to Martin, bananas were introduced into Australia from",
+       "options": [
+        "India",
+        "England",
+        "China",
+        "Africa"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "instructions": "Complete Martin’s notes Use **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Commercially grown banana plant\n\n- Each banana tree produces {{25}} of bananas\n- On modern plantations in tropical conditions a tree can bear fruit after\n\n{{26}}\n\n- Banana trees prefer to grow {{27}} and they require rich soil and\n\n{{28}}\n\n- The fruit is often protected by {{29}}\n- Ripe bananas emit a gas which helps other {{30}}",
+     "answers": {
+      "25": "one bunch",
+      "26": "15 months|fifteen months",
+      "27": "uphill",
+      "28": "lots of water",
+      "29": "plastic bags",
+      "30": "to ripen"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–39.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 31–32",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      31,
+      32
+     ],
+     "q": "Consumption of Australian bananas",
+     "options": [
+      "Europe",
+      "Asia",
+      "New Zealand",
+      "Australia",
+      "Other"
+     ],
+     "a": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 33–35",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 33,
+       "q": "The focus of the lecture series is on",
+       "options": [
+        "organising work and study",
+        "maintaining a healthy lifestyle",
+        "coping with homesickness",
+        "settling in at university"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 34,
+       "q": "The lecture will be given by",
+       "options": [
+        "the president of the Union",
+        "the campus doctor",
+        "a sports celebrity",
+        "a health expert"
+       ],
+       "a": "D"
+      },
+      {
+       "n": 35,
+       "q": "This week’s lecture is on",
+       "options": [
+        "campus food",
+        "dieting",
+        "sensible eating",
+        "saving money"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 36–39",
+     "instructions": "Complete the notes. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "A balanced diet\n\n- A balanced diet will give you enough vitamins for normal daily living.\n- Vitamins in food can be lost through {{36}}\n- Types of vitamins:\n- Fat soluble vitamins are stored by the body.\n- Water soluble vitamins – not stored, so you need a {{37}}\n\nGetting enough vitamins\n\n- Eat {{38}} of foods\n- Buy plenty of vegetables and store them in {{39}}",
+     "answers": {
+      "36": "cooking",
+      "37": "daily intake",
+      "38": "variety",
+      "39": "a dark place"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "172_we.mp3"
+}

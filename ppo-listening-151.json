@@ -1,0 +1,249 @@
+{
+ "id": "ppo-listening-151",
+ "module": "listening",
+ "title": "Listening Test 151",
+ "source": "https://practicepteonline.com/ielts-listening-test-151/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "instructions": "Complete the form below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "Rented Properties Customer’s Requirements\n\nName: Steven Godfrey\n\nNo. of bedrooms: 4\n\nPreferred location: in the {{1}} area of town\n\nMaximum monthly rent: £{{2}}\n\nLength of let required: {{3}}\n\nStarting: September 1st",
+     "answers": {
+      "1": "central",
+      "2": "600",
+      "3": "2 years|two years"
+     }
+    },
+    {
+     "title": "Questions 4–8",
+     "instructions": "Complete the table below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "| Address | Rooms | Monthly Rent | Problem |\n| Oakington Avenue | living/ dining room, separate kithche | £ 550 | no {{4}} |\n| Mead Street | large living room and kitchen, bathroom and a cloakroom | £ 580 | the {{5}} is too large |\n| Hamilton Road | living room, kitchen, diner and a {{6}} | £ 550 | too {{7}} |\n| Devon Close | living room, dining room, small kitchen | £{{8}} | none |",
+     "answers": {
+      "4": "garage",
+      "5": "garden",
+      "6": "study",
+      "7": "noisy",
+      "8": "595"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 9–10",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** facilities in the district of Devon Close are open to the public at the moment?",
+     "n": [
+      9,
+      10
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "museum",
+      "concert hall",
+      "cinema",
+      "sports centre",
+      "swimming pool"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "THE NATIONAL ARTS CENTER\n\nWell known for: {{11}}\n\nComplex consists of: concert rooms, theatres, cinemas, art galleries, public library, restaurants and\n\na {{12}}\n\nHistorical background: 1940-area destroyed by bombs\n\n1960s-1970s – centre was {{13}} and built in {{14}} – opened to public\n\nManaged by: the {{15}}\n\nOpen: {{16}} days per year",
+     "answers": {
+      "11": "classical music concerts",
+      "12": "bookshop",
+      "13": "planned",
+      "14": "1983",
+      "15": "city council",
+      "16": "363"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "| Day | Time | Event | Venue | Ticket price |\n| Monday and Tuesday | 7.30 pm | The Magic Flute | {{17}} | from £ 8 |\n| Wednesday | 8.00 pm | {{18}} (Canadian Film) | Cinema 2 | £{{19}} |\n| Saturday and Sunday | 11 am to 10 pm | {{20}} (art exhibition) | Gallery 1 | free |",
+     "answers": {
+      "17": "garden hall",
+      "18": "three lives",
+      "19": "4.50",
+      "20": "faces of china"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Paul decided to get work experience in South America because he wanted",
+       "options": [
+        "to teach English there",
+        "to improve his Spanish",
+        "to learn about Latin American life"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "What project work did Paul originally intend to get involved in?",
+       "options": [
+        "construction",
+        "agriculture",
+        "tourism"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "Why did Paul change from one project to another?",
+       "options": [
+        "His first job was not well organized",
+        "He found doing the routine work very boring",
+        "The work was too physically demanding"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "In the village community, he learnt how important it was to",
+       "options": [
+        "respect family life",
+        "develop trust",
+        "use money wisely"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 25,
+       "q": "What does Paul say about his project manager?",
+       "options": [
+        "He let Paul do most of the work",
+        "His plans were too ambitious",
+        "He was very supportive of Paul"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "Paul was surprised to be given",
+       "options": [
+        "a computer to use",
+        "so little money to live on",
+        "an extension to his contract"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "What does Paul decide about each of the following modules?\n\nWrite the correct letter A, B or C next to questions 27-30.\n\nModule\n\n27  Gender studies in Latin America {{27}}\n\n28  Second language acquisition {{28}}\n\n29  Indigenous women’s lives {{29}}\n\n30  Portuguese language studies {{30}}\n\n- **A**  He will do this.\n- **B**  He might do this.\n- **C**  He won’t do this.",
+     "options": [
+      "A  He will do this.",
+      "B  He might do this.",
+      "C  He won’t do this."
+     ],
+     "answers": {
+      "27": "C",
+      "28": "A",
+      "29": "B",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–34",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Compared to introducing new business processes, attempts to copy existing processes are",
+       "options": [
+        "more attractive",
+        "more frequent",
+        "more straightforward"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 32,
+       "q": "Most research into the repetition of success in business has",
+       "options": [
+        "been done outside the United States",
+        "produced consistent findings",
+        "related to only a few contexts"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 33,
+       "q": "What does the speaker say about consulting experts?",
+       "options": [
+        "Too few managers ever do it",
+        "It can be useful in certain circumstances",
+        "Experts are sometimes unwilling to give advice"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 34,
+       "q": "An expert’s knowledge about a business system may be incomplete because",
+       "options": [
+        "some details are difficult for workers to explain",
+        "workers choose not to mention certain details",
+        "details are sometimes altered by workers"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "Setting up systems based on an existing process\n\nTwo mistakes:\n\nManager tries to:\n\n- Improve on the original process\n- Create an ideal {{35}} from the best parts of several processes\n\nCause of problems\n\n- Information was inaccurate\n- Comparison between the business settings was invalid\n- Disadvantages were overlooked e.g. effect of changes on {{36}}\n\nSolution\n\n- Change {{37}}\n- Impose rigorous {{38}}\n- Copy original very closely:\n\no Physical features of the {{39}}\n\no The {{40}} of original employees",
+     "answers": {
+      "35": "combination",
+      "36": "safety",
+      "37": "attitudes",
+      "38": "controls",
+      "39": "factories",
+      "40": "skills"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "151_we.mp3"
+}

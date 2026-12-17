@@ -1,0 +1,222 @@
+{
+ "id": "ppo-listening-54",
+ "module": "listening",
+ "title": "Listening Test 54",
+ "source": "https://practicepteonline.com/ielts-listening-test-54/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS** OR SOME NUMBERS.",
+     "type": "gap",
+     "body": "|  | Rule one | Rule two |\n| Payment of rent | on the 5th | full amount expected |\n| Cooking/ kitchen | must clean {{1}} | must {{2}} |\n| Cleaning duties | must {{3}} | do every {{4}} |\n| Other | no noise {{5}} | no {{6}} |",
+     "answers": {
+      "1": "after use",
+      "2": "tidy up",
+      "3": "take turns",
+      "4": "week",
+      "5": "after 10",
+      "6": "overnight visitors"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the form below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Tenancy service\n\nOnline advertising form\n\nGender: {{7}}\n\nJob: {{8}}\n\nRent: {{9}}\n\nMove in: {{10}}",
+     "answers": {
+      "7": "any",
+      "8": "must have",
+      "9": "175",
+      "10": "March 5"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–17",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "11  The crime rate in the speaker’s city is {{11}}\n\n12  Students will receive much benefit if they do some {{12}}\n\n13  Advice can be obtained from friends, homestay parents and {{13}}\n\n14  A 24 hour police station is called a {{14}}\n\n15  For late night travel use a {{15}}\n\n16  Dialing 000 will put you through to {{16}}\n\n17  To save time, students should have the nearest station’s {{17}}",
+     "answers": {
+      "11": "very low",
+      "12": "research",
+      "13": "teachers",
+      "14": "main station",
+      "15": "night bird",
+      "16": "operator",
+      "17": "emergency number"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 18–20",
+     "instructions": "Choose **THREE** answers A-G from the list. Which **THREE** pieces of advice does the police officer give?",
+     "n": [
+      18,
+      19,
+      20
+     ],
+     "q": "________",
+     "options": [
+      "avoid dangerous areas",
+      "avoid strangers",
+      "carry a personal siren",
+      "do not stay out late",
+      "stay in well lit areas",
+      "use common sense",
+      "carry pepper spray"
+     ],
+     "a": [
+      "C",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Nicole interviewed",
+       "options": [
+        "over 50 students",
+        "50 students",
+        "less than 50 students"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "The proportion of students not satisfied with the staff is",
+       "options": [
+        "one quarter",
+        "one tenth",
+        "two thirds"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "Overseas students were mostly concerned about",
+       "options": [
+        "homestay issues",
+        "the attitude of the teachers",
+        "the facilities"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "The proportion of teachers Nicole thinks needs improving is",
+       "options": [
+        "10%",
+        "one third",
+        "90%"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 25,
+       "q": "The speakers agree to show their findings to the",
+       "options": [
+        "assistant dean",
+        "course convener",
+        "CEO"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the flow chart below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Nicole’s interviewing technique\n\n- {{26}} the right place to conduct the interview\n- {{27}} the interviewee has sufficient time\n- {{28}} the purpose of the interview\n- Guarantee complete confidentiality\n- {{29}} the interview of beneficial outcomes\n- Give them a {{30}} (e.g. lottery ticket)",
+     "answers": {
+      "26": "select",
+      "27": "confirm",
+      "28": "outline",
+      "29": "remind",
+      "30": "payback"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "‘Hard’ HRM is",
+       "options": [
+        "bad",
+        "best for organisations",
+        "necessary"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 32,
+       "q": "‘Soft’ HRM",
+       "options": [
+        "was quickly realized",
+        "considers human needs",
+        "regards workers as tools"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 33,
+       "q": "Human resources",
+       "options": [
+        "must also be softly managed",
+        "are more important than a company’s assets",
+        "mostly apply to factories and shops"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "| Motivation | Retention | {{34}} staff well |\n| Raise awareness that job serves a {{35}} / All products and services are {{36}} | Make workers feel {{37}} / e.g. say thank you in a {{38}} way | Involve staff in {{39}} / Anyone can display intelligence know-how and {{40}} |",
+     "answers": {
+      "34": "using",
+      "35": "higher purpose",
+      "36": "important",
+      "37": "appreciated",
+      "38": "sincere",
+      "39": "key decisions",
+      "40": "clever innovation"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "54_we.mp3"
+}

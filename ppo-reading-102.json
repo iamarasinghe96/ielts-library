@@ -1,0 +1,190 @@
+{
+ "id": "ppo-reading-102",
+ "module": "reading",
+ "title": "GT Reading Test 102",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-102/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Smoke Alarms in the Home\n\nSmoke alarms are now a standard feature in Australian homes and are required by the National Building Code in any recently built properties. They are installed to detect the presence of smoke and emit a clear sound to alert you in the event of fire to give you time to escape.\n\nThere are two principal types of smoke alarms. Ionization alarms are the cheapest and most readily available smoke alarms. They are also very sensitive to ‘flaming fires’ – fires that burn fiercely – and will detect them before the smoke gets too thick. However, photoelectric alarms are more effective at detecting slow-burning fires. They are less likely to go off accidentally and so are best for homes with one floor. For the best protection, you should install one of each.\n\nMost battery-powered smoke alarms can be installed by the home owner and do not require professional installation. For the installation of hard-wired smoke alarms, powered from the mains electricity supply, however, you will need the services of a licensed professional. Smoke alarms are usually most effective when located on the ceiling, near or in the middle of the room or hall.\n\nPhotoelectric smoke alarms in any quantity may be disposed of in domestic waste. If you have fewer than ten ionization alarms to get rid of, you may put them in your domestic waste. If you have more than ten to dispose of, you should contact your local council.\n\nYour battery-powered smoke alarm will produce a short beep every 60 second to alert you when the battery is running out and needs replacing. Nevertheless, it should be tested every month to ensure that the battery and the alarm sounder are working. Note that the sensitivity in all smoke alarms will reduce over time.\n\nSydney Opera House Tours\n\n[A] The Essential Tour brings to life the story behind the design and construction of one of the world’s most famous landmarks. Using interactive audio-visual technology, your guide will take you on a memorable journey inside the youngest building ever to be World Heritage listed.\n\n[B] Afterwards, why not stay around and eat at the Studio Cafe, with its modern Australian menu? Not only can you enjoy the best views in Sydney, you can claim a 20% reduction on the total cost of your meal. (Don’t forget to show your ticket in order to claim your discount.)\n\n[C] Languages: English, French, German\n\nTakes place: Daily between 9am and 5pm\n\nPrices: Adults $35 / Online $29.75\n\nConcessions: Australian seniors and pensioners; students and children of 16 and under $24.50.\n\nPrior bookings are not essential.\n\n[D] The Backstage Tour gives you backstage access to the Sydney Opera House. It is a unique opportunity to experience the real-life dramas behind the stage! You might even get to stand on the concert hall stage, take up a conductor’s baton in the orchestra pit and imagine you are leading the performance. You will also get to see inside the stars’ dressing rooms. The tour concludes with a complimentary breakfast in the Green Room, the private dining area of performers past and present.\n\n[E] Takes place: Daily at 7am\n\nPrices: $155-No concessions.\n\nTo purchase: Bookings are essential.\n\nLimited to 8 people per tour.\n\nOnline sales expire at 4.30pm two days prior.\n\nNotes:\n\nThe tour includes up to 300 steps.\n\nFlat, rubber-soled shoes must be worn.\n\nFor safety reasons, children of 12 years old and under are not permitted.\n\n[F] Opera High Tea consists of a tour where you will walk in the footsteps of world- class singers, dancers and musicians, followed by fine food and music in the spectacular surroundings of the Bennelong Dining Room. What could be better than a treat of delicious light snacks and soft drinks followed by a live recital by a leading Australian singer? An unforgettable treat for young and old!\n\n[G] Takes place: Every second Wednesday, 2pm\n\nDuration: 1.5 hours\n\nPrices: $145 per person\n\nBook online or visit the Guided Tours Desk.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 1-7 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "All new houses in Australia must have smoke alarms.",
+       "a": "TRUE"
+      },
+      {
+       "n": 2,
+       "q": "Photoelectric smoke alarms cost less than ionization smoke alarms.",
+       "a": "FALSE"
+      },
+      {
+       "n": 3,
+       "q": "It takes a short time to fit most smoke alarms.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 4,
+       "q": "Any hard-wired smoke alarm must be fitted by a specialist technician.",
+       "a": "TRUE"
+      },
+      {
+       "n": 5,
+       "q": "You should get in touch with your local council before placing any ionisation smoke alarms in household rubbish.",
+       "a": "FALSE"
+      },
+      {
+       "n": 6,
+       "q": "Smoke alarms give a warning sound to indicate that battery power is low.",
+       "a": "TRUE"
+      },
+      {
+       "n": 7,
+       "q": "Old smoke alarms need to be checked more than once a month.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "The text has seven sections A-G. Which section mentions the following? Write the correct letter A-G in boxes 8-14 on your answer sheet. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "8  discounts available to younger visitors {{8}}\n\n9  the need for suitable footwear {{9}}\n\n10  the opportunity to pretend you are taking part in a concert {{10}}\n\n11  a restriction on the number of participants {{11}}\n\n12  a reduction that applies to purchases using the internet {{12}}\n\n13  the need to book your ticket in advance {{13}}\n\n14  the length of one of the tours {{14}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "8": "C",
+      "9": "E",
+      "10": "D",
+      "11": "E",
+      "12": "C",
+      "13": "E",
+      "14": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "USING DIRECT MAIL TO SELL YOUR PRODUCT\n\nWhen you have set up your own business, you must, of course, start selling your goods or services. One way is by using direct mail – in other words, sending a sales letter (or email) directly to companies that might want to do business with you.\n\nOne important factor is your mailing list – that is, who you contact. You can build this up from your own market research, existing clients and advertising responses, or you can contact list brokers and rent or buy a compiled list. If you are contacting a business, it is important to address the letter to the decision maker, ideally by name or at least by job title.\n\nWhile the desirability and price of the product on offer will obviously influence sales, you also need to gain the maximum impact from your sales letter. To achieve that, bear the following points in mind:\n\n- You have no more than two seconds from when the reader starts the letter to convince them to continue. If you fail, they will throw it away. The opening is crucial to attract their attention. And so that they don’t lose interest, avoid having too much text.\n- Try to send each mailing in a white envelope. It might be cheaper to use a brown envelope but it doesn’t make for such good presentation.\n- Include a brochure. Depending on the volume and on whether you can afford the cost, try to use at least two-colour printing for this. If practicable, it may be worth enclosing a free sample – this is a much greater incentive than photographs.\n- However interested your potential clients are in buying, they will only do so if it can be done easily. So, include an order form (and of course details of how to return it) with your letter.\n- When you receive your replies, assess your response rate and monitor the sales.\n\nIf necessary, the sales letter can then be amended to attract other clients on subsequent mail shots; make sure each different letter is coded so that monitoring is easy and effective.\n\n- Ensure that each reply is dealt with quickly and professionally. If further details are requested, these must be sent out promptly. There is no point in encouraging potential customers to contact you if your service is slow or non-existent.\n\nIFCES, the International Federation of Chemical Engineering Societies\n\nJob Specification: Communications Manager\n\nContract: Permanent (with 3-month probationary period)\n\nReports to: Chief Executive\n\nHours: 9:15am – 5:30pm with 1 hour for lunch\n\nHolidays: 23 days per annum + statutory public holidays\n\nJob Summary\n\nTo raise the international profile of IFCES. To communicate our objectives, programmes and services to members, the chemical engineering community, the media and the wider public.\n\nKey Responsibilities\n\n- Develop and implement a programme of communications to member associations, the chemical engineering industry, sponsors and the media\n- Plan and implement marketing strategies for all IFCES programmes including the World Chemical Engineering Congress\n- Write and edit copy for publications intended for internal and external use including Chemical Engineer Monthly\n- Work with design agencies, web developers and other external contractors to produce high quality corporate and marketing materials\n- Research, write and distribute news releases as required, often at short notice and under pressure\n- Deal with media enquiries and interview requests. Ensure that good relationships with both mainstream and chemical engineering media are developed and maintained\n- Assist in the production of presentations and speeches for board members\n- Ensure website content is up to date and consistent\n- Develop a consistent corporate identity and ensure its application by all member associations and partner organisations\n- Carry out specific duties and projects as directed from time to time\n\nEmployee Specification\n\nEssential\n\n- Degree (any discipline)\n- Minimum 4 years’ experience in a communications role\n- Excellent copy writing skills with strong attention to detail, a keen sense of audience and an ability to tailor writing to its particular purpose\n- Demonstrable track record of producing high quality corporate publications and marketing materials\n- Excellent interpersonal and organisational skills\n- Sound IT skills, including working knowledge of Microsoft Office applications\n- Willingness to travel internationally\n\nDesirable\n\n- Recognised post-graduate qualification in public relations / journalism / marketing communications\n- Knowledge of the global chemical engineering industry and the production of new materials in particular\n- Understanding of the concerns surrounding sustainability in chemical engineering\n- Ability to speak a foreign language\n- awareness of issues of sustainability in relation to the industry\n- knowledge of a foreign language.",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN TWO WORDS** from the text for each answer. Write your answers in boxes 15-21 on your answer sheet.",
+     "type": "gap",
+     "body": "15  Sales letters should be sent to the {{15}} in a company.\n\n16  Your letter should make as much {{16}} as possible.\n\n17  The reader’s attention needs to be caught by the {{17}} of your letter.\n\n18  Letters should be sent in a {{18}}\n\n19  It is best to print the {{19}} in two or more colours.\n\n20  Consider sending a {{20}} as this is more effective than a picture.\n\n21  You should calculate the {{21}} to your letter.",
+     "answers": {
+      "15": "Decision maker",
+      "16": "Impact",
+      "17": "Opening",
+      "18": "White envelope",
+      "19": "Brochure",
+      "20": "(free) samples",
+      "21": "Response rate"
+     }
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Complete the notes below. Choose **NO MORE THAN TWO WORDS** from the text for each answer. Write your answers in boxes 22-27 on your answer sheet.",
+     "type": "gap",
+     "body": "Position: Communications Manager\n\nSummary of role: to improve IFCES’s {{22}} around the world\n\nResponsibilities include:\n\n- writing for a number of {{23}}, produced for both IFCES and a wider readership\n- producing news releases quickly when necessary\n- making sure the {{24}} contains current information.\n\nEmployee specification (essential) includes:\n\n- high level skill in writing appropriately\n- for the {{25}} to read\n- to achieve a specific {{26}}\n- good IT skills.\n\nEmployee specification (desirable) includes:\n\n- relevant qualification at a {{27}} level",
+     "answers": {
+      "22": "(international) profile",
+      "23": "Publications",
+      "24": "Website content",
+      "25": "Audience",
+      "26": "Purpose",
+      "27": "Post-graduate"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "KAURI GUM – a piece of New Zealand’s history\n\n[A] The kauri tree is a massive forest tree native to New Zealand. Kauri once formed vast forests over much of the north of the country. Whereas now it is the wood of the kauri which is an important natural resource, in the past it was the tree’s sap (the thick liquid which flows inside a tree) which, when hardened into gum, played an important role in New Zealand’s early history.\n\nAfter running from rips or tears in the bark of trees, the sap hardens to form the lumps of gum which eventually fall to the ground and are buried under layers of forest litter. The bark often splits where branches fork from the trunk, and gum accumulates there also.\n\nThe early European settlers in New Zealand collected and sold the gum. the tree was soft and of low value but most of the gum which was harvested had been buried for thousands of years. This gum came in a bewildering variety of colours, degree of transparency and hardness, depending on the length and location of burial, as well as the health of the original tree and the area of the bleeding. Highest quality gum was hard and bright and was usually found at shallow depth on the hills. Lowest quality gum was soft, black or chalky and sugary and was usually found buried in swamps, where it had been in contact with water for a long time. Long periods in the sun or bush fires could transform dull, cloudy lumps into higher quality transparent gum.\n\n[B] Virtually all kauri gum was found in the regions of New Zealand where kauri forests grow today – from the middle of the North Island northwards. In Maori and early European times up until 1850, most gum collected was simply picked up from the ground, but, after that, the majority was recovered by digging.\n\n[C] The original inhabitants of New Zealand, the Maori, had experimented with kauri gum well before Europeans arrived at the beginning of the nineteenth century. They called it kapia, and found it of considerable use. Fresh gum from trees was prized for its chewing quality, as was buried gum when softened in water and mixed with the juice of a local plant. A piece of gum was often passed around from mouth to mouth when people gathered together until it was all gone, or when they tired of chewing, it was laid aside for future use. Kauri gum burns readily and was used by Maori people to light fires. Sometimes it was bound in grass, ignited and used as a torch by night fishermen to attract fish.\n\n[D] The first kauri gum to be exported from New Zealand was part of a cargo taken back to Australia and England by two early expeditions in 1814 and 1815. By the 1860s, kauri gum’s reputation was well established in the overseas markets and European immigrants were joining the Maoris in collecting gum on the hills of northern New Zealand. As the surface gum became more scarce, spades were used to dig up the buried ‘treasure! The increasing number of diggers resulted in rapid growth of the kauri gum exports from 1,000 tons in 1860 to a maximum of over 10,000 tons in 1900.\n\nFor fifty years from about 1870 to 1920, the kauri gum industry was a major source of income for settlers in northern New Zealand. As these would-be farmers struggled to break in the land, many turned to gum-digging to earn enough money to support their families and pay for improvements to their farms until better times arrived. By the 1890s, there were 20,000 people engaged in gum-digging. Although many of these, such as farmers, women and children, were only part-time diggers, nearly 7,000 were full-timers. During times of economic difficulty, gum-digging was the only job available where the unemployed from many walks of life could earn a living, if they were prepared to work.\n\n[E] The first major commercial use of kauri gum was in the manufacture of high-grade furniture varnish, a kind of clear paint used to treat wood. The best and purest gum that was exported prior to 1910 was used in this way. Kauri gum was used in 70% of the oil varnishes being manufactured in England in the 1890s. It was favoured ahead of other gums because it was easier to process at lower temperatures. The cooler the process could be kept the better, as it meant a paler varnish could be produced. About 1910, kauri gum was found to be a very suitable ingredient in the production of some kinds of floor coverings such as linoleum. In this way, a use was found for the vast quantities of poorer quality and less pure gum, that had up till then been discarded as waste. Kauri gum’s importance in the manufacture of varnish and linoleum was displaced by synthetic alternatives in the 1930s.\n\n[F] Fossil kauri gum is rather soft and can be carved easily with a knife or polished with fine sandpaper. In the time of Queen Victoria of England (1837-1901), some pieces were made into fashionable amber beads that women wore around their necks. The occasional lump that contained preserved insects was prized for use in necklaces and bracelets. Many of the gum-diggers enjoyed the occasional spell of carving and produced a wide variety of small sculptured pieces. Many of these carvings can be seen today in local museums. Over the years, kauri gum has also been used in a number of minor products, such as an ingredient in marine glue and candles. In the last decades it has had a very limited use in the manufacture of extremely high-grade varnish for violins, but the gum of the magnificent kauri tree remains an important part of New Zealand’s history.",
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instructions": "The text has six sections, A-F. Which section contains the following information? Write the correct letter, A-F, in boxes 28-33 on your answer sheet. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "28  an example of a domestic product made of high-quality gum {{28}}\n\n29  factors affecting gum quality {{29}}\n\n30  how kauri gum is formed {{30}}\n\n31  how gum was gathered {{31}}\n\n32  the main industrial uses of the gum {{32}}\n\n33  recent uses of kauri gum {{33}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "28": "E",
+      "29": "A",
+      "30": "A",
+      "31": "B",
+      "32": "E",
+      "33": "F"
+     }
+    },
+    {
+     "title": "Questions 34–39",
+     "instructions": "Look at the following events in the history of kauri gum in New Zealand (Questions 34-39) and the list of time periods below. Match each event with the correct time period, A-l.",
+     "type": "select",
+     "body": "34  Kauri gum was first used in New Zealand. {{34}}\n\n35  The amount of kauri gum sent overseas peaked. {{35}}\n\n36  The collection of kauri gum supplemented farmers’ incomes. {{36}}\n\n37  Kauri gum was made into jewellery. {{37}}\n\n38  Kauri gum was used in the production of string instruments. {{38}}\n\n39  Most of the kauri gum was found underground. {{39}}\n\nList of Time Periods\n\n- **A**  before the 1800s\n- **B**  in 1900\n- **C**  in 1910\n- **D**  between the late 1800s and the early 1900s\n- **E**  between the 1830s and 1900\n- **F**  in 1814 and 1815\n- **G**  after 1850\n- **H**  in the 1930s\n- **I**  in recent times",
+     "options": [
+      "A  before the 1800s",
+      "B  in 1900",
+      "C  in 1910",
+      "D  between the late 1800s and the early 1900s",
+      "E  between the 1830s and 1900",
+      "F  in 1814 and 1815",
+      "G  after 1850",
+      "H  in the 1930s",
+      "I  in recent times"
+     ],
+     "answers": {
+      "34": "A",
+      "35": "B",
+      "36": "D",
+      "37": "E",
+      "38": "I",
+      "39": "G"
+     }
+    },
+    {
+     "title": "Question 40",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 40,
+       "q": "What was most likely to reduce the quality of kauri gum?",
+       "options": [
+        "how long it was buried",
+        "exposure to water",
+        "how deep it was buried",
+        "exposure to heat"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

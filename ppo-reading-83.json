@@ -1,0 +1,213 @@
+{
+ "id": "ppo-reading-83",
+ "module": "reading",
+ "title": "GT Reading Test 83",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-83/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Instructions for your new washing machine\n\n- Young children should not be allowed to touch the machine or play with its controls. They should be supervised when the machine is in operation. Older children may use the machine if they have been instructed how to use it and if they are aware of the dangers of misuse.\n- Your new washing machine should not be installed in a place where temperatures may drop below 0 degree Celsius or the functioning of the electronic controls may not work properly and water hoses may burst or split.\n- Before first use, ensure that the protective transit bars have been removed from the back of your new machine. If they are still there during operation, it can result in damage to your machine.\n- If you leave your new washing machine for any length of time, make sure that you turn off the machine’s stopcock.\n- If the drain line of your new washing machine is placed in a wash basin, make sure that water can drain away fast enough to avoid flooding. Ensure too that the drain line is secure or the force of the water exiting it may dislodge its position, which also can result in flooding.\n- Check all items placed into your new washing machine for coins, nails, paper, tissues and other similar things, as they may clog up or break the machinery.\n- Correct use of detergent will avoid the need for descaling, but if it’s necessary, it’s important to use one of the suggested de-scaling agents given at the end of this booklet and follow the agent’s instructions carefully.\n- Any items pre-washed in solvent-based agents should be carefully rinsed in cold water before being washed in your new washing machine.\n- The first time you use your new washing machine, make sure it’s empty.\n- Water and energy consumption are linked to the size of your laundry load. To exploit your new washing machine at its full potential, always fill your machine with the maximum dry load for the programme you have chosen.\n\nRe: Rubbish collection in your area\n\nDear Householder,\n\nIn order to help protect our environment, your local town council has set itself certain targets regarding rubbish collection and recycling. We hope to reduce the amount of non-recyclable waste that we send to landfill sites and increase recycling. In order to reach our targets, we ask householders to divide their rubbish up by type. We have delivered differently colored rubbish bins with instruction to each house in the area. All you need to do is to put your rubbish into the correct bin and leave the bins out on the correct day for collection.\n\nCollection Days for your Area\n\nBio-waste: Every Wednesday\n\nGlass and metal: Every other Thursday\n\nPlastics: Every other Thursday\n\nNon-recyclable waste: Every Friday\n\nBro-waste is burned to generate power. Because of this, please ensure no plastic is in your bio-waste or the fumes from it burning will pollute the air. Collections will take place before 10 a.m. Rubbish bins ought to be put out on the pavement the night before the collection, but they must be returned to your property within 24 hours of the collection.\n\nBulky Items\n\nWe will collect bulky household waste that will not fit into your bin. This service is free but must be booked online in advance. you can book up to six household items per collection. If you have more than six items, you will need to book another collection once the first one is finished or take the items to the council’s Re-Use Centre. The bulky service does not collect any building waste. You can get rid of some materials free of charge at the council’s Re-Use Centre, but there may be a fee for others.\n\nBlackstone Solicitors\n\nDo you need urgent legal advice?\n\nBlackstone Solicitors will provide you with the highest quality legal service at highly competitive prices. Experts in conveyancing wills, probate, power of attorney, migration and family law.\n\n- Over 30 years experience\n- Free initial consultation\n- Nationwide service\n- No hidden charges\n- Discounts for over 65’s\n- 24 hour helpline\n\nwww.blackstonesolicitors.com\n\n0800 738 2435",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "1  Using the washing machine where it’s too cold can affect its controls and can damage its {{1}}\n\n{{2}} installed for protection of the washing machine should be removed before the washing machine is first used.\n\n3  Poorly attached drain lines can result in {{3}}\n\n4  If the {{4}} is used properly in the washing machine, de-scaling should not be necessary.\n\n5  Clothing should be rinsed in {{5}} if it has been treated with any solvents before a washing cycle.\n\n6  Filling the washing machine to its recommended maximum for the appropriate programme will allow users to fulfill the machine’s {{6}}",
+     "answers": {
+      "1": "(water) hoses",
+      "2": "(protective) (transit) bars",
+      "3": "Flooding",
+      "4": "Detergent",
+      "5": "(cold) water",
+      "6": "(full) potential"
+     }
+    },
+    {
+     "title": "Questions 7–11",
+     "instructions": "Answer the questions below. Write **NO MORE THAN THREE WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "7  Where does non-recyclable rubbish end up? {{7}}\n\n8  What should householders be careful not to leave in their bio-waste? {{8}}\n\n9  Where should rubbish bins be left for collection? {{9}}\n\n10  What is the maximum number of bulky items that can be picked up at any one collection? {{10}}\n\n11  What will the bulky rubbish collectors not pick up? {{11}}",
+     "answers": {
+      "7": "Landfill (sites)",
+      "8": "Plastic",
+      "9": "(on) (the) pavement",
+      "10": "6|six",
+      "11": "(any) building waste"
+     }
+    },
+    {
+     "title": "Questions 12–14",
+     "instructions": "Do the following statements agree with the information given in the advertisement for Blackstone Solicitors? In boxes 12-14 write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 12,
+       "q": "Blackstone Solicitors has a fixed price of only E50 for the first meeting with one of their solicitors.",
+       "a": "FALSE"
+      },
+      {
+       "n": 13,
+       "q": "Blackstone Solicitors specialize in immigration cases.",
+       "a": "TRUE"
+      },
+      {
+       "n": 14,
+       "q": "Blackstone Solicitors can conduct initial consultations online.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Starting a business in New Zealand – Types of Structures\n\nDid you know there are a few different ways you can structure your business? It’s possible to do business in New Zealand under one of three basic types of business structure. Each offers varying degrees of control and responsibility.\n\nSole Traders\n\nIf you’re a sole trader, your business is built around you. The entire operation relies on you, but you can still employ others to help you. You’re 100% accountable for your business’ liabilities, but you also retain full control of the business and its profits. Many small business owners start out as sole traders, because sole traders aren’t required to spend money following any formal or legal processes to establish their business, unlike companies. This is because sole traders and their businesses are considered to be the same legal entity.\n\nPartnerships\n\nA partnership is when two or more people or entities join together to pool their assets and divide the profits and liabilities in a business. They often bring different skills to the table and varying resources, with the division of profits and liabilities – in addition to individual roles and responsibilities – outlined in a partnership agreement. Individuals are liable for their own debts and you can also be liable for business debts incurred by your partners if they become insolvent.\n\nCompanies\n\nCompanies are separate legal entities to their shareholders. This provides shareholders with limited liability from any of the business’ debts beyond the value of their shares in the company. However, if a shareholder is involved in the running of the business (as a director, for example), and he or she is found to have traded recklessly, fraudulently or not in the company’s best interests, they can still be made liable. Most financial lenders will also only give a business loan in exchange for a personal guarantee overriding limited liability. Shareholder dividends undergo taxation at a different rate to the company itself. All companies have to declare their director and shareholder details by registering for incorporation with the Companies Office.\n\nCompany expenses – Information for Employees\n\nExpenses are paid back to employees every quarter. Fill out digitally the expenses form, which is available in the company forms section on the shared drive of your computer. Send the expenses form to your line manager by email. Take all the relevant receipts for your expenses and place them in an envelope, which you must give to your line manager. Make sure your name and date references are on the outside of the envelope. Please keep a digital copy of the form that you send your line manager. We do not expect you to shoulder a financial burden for us. If you find that you are paying out of your own pocket more money than your personal finances can deal with, please get in contact with your line manager immediately and he/she will ensure that you are repaid immediately.\n\nTravel\n\nYou can claim expenses for all your legitimate business travel, including when you travel to a temporary workplace. Examples of items you can claim for while on company business:\n\n- Travel on planes, buses, ferries and taxis\n- Parking, congestion charges, travel tolls\n- Hotel bills and meals\n- Subsistence expenses (such as eating away from your usual workplace)\n- An amount per kilometre using your own vehicle – this amount changes periodically\n- $30 incidental expenses per day on day trips\n- $60 incidental expenses per day on overnight trips\n\nYou cannot claim expenses for travel to and from your living place and usual office location.\n\nTelephones and Internet\n\nIf you ever use your home phone or mobile for company business, you can claim the cost of these calls. You cannot claim the cost of rental or contract respectively, as this will be treated as a benefit in kind on which you will pay tax. If you use your own Internet connection, then you may only claim a proportion of the bill based on your company usage.\n\nEntertainment\n\nThis can be a problematic area for the company when we make deductions against corporation tax Expenses related to entertaining are allowed if they meet the following criteria:\n\n- You are entertaining customers or potential customers\n- None of your family or friends is present\n- If the entertaining is not Just a social event\n\nYou may be asked for details of any entertaining you claim for. Please try and acquire receipts for any items for which you plan to claim. The company can reimburse you for some expenses without receipts, but we try and keep this to a minimum.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "New Zealand Business Structures\n\nSole Traders\n\nThe owner is the business, but can take on employees. Owner wholly responsible for {{15}} business operations and profits. Good way to start due to less red tape – owner and business are the {{16}}\n\nPartnerships\n\n2 or more people combine {{17}} and share profits and losses. All aspects of a partnership summarized in a partnership agreement. If a partner is {{18}} the other is responsible for all debts.\n\nCompanies\n\nSeparate from shareholders – creates limited liability (unless shareholder takes part in running the company and is doing so poorly). Moneylenders often only offer loans when there is a {{19}} Shareholder income is subject to different {{20}} Companies must declare various company details at the Companies Office.",
+     "answers": {
+      "15": "Liabilities",
+      "16": "Same (legal) entity",
+      "17": "Assets",
+      "18": "Insolvent",
+      "19": "(personal) guarantee",
+      "20": "Taxation"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 21-27 write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 21,
+       "q": "All company expenses can only be paid at the end of every three months.",
+       "a": "FALSE"
+      },
+      {
+       "n": 22,
+       "q": "Employees can claim for food when staying at a hotel on company business.",
+       "a": "TRUE"
+      },
+      {
+       "n": 23,
+       "q": "Employees can only claim for using their car when the company cars are not available.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 24,
+       "q": "Employees cannot claim back any money on their personal cell phone contract, even when they use it for company purposes.",
+       "a": "TRUE"
+      },
+      {
+       "n": 25,
+       "q": "Employees can claim some money back on their own home Internet connection if they use it sometimes for work purposes.",
+       "a": "TRUE"
+      },
+      {
+       "n": 26,
+       "q": "Employees cannot claim taxi expenses for their customers when entertaining.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 27,
+       "q": "No expenses can be paid without production of the relevant receipt.",
+       "a": "FALSE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "The Alvarez Hypothesis\n\nIn 1980, Luis and Walter Alvarez offered their meteorite impact theory after examining research sites around the world. Their hypothesis suggested that the mass extinction of the dinosaurs was caused by the impact of a large meteorite on Earth about sixty-five million years ago.\n\nMeteorites are lumps of stony or metallic material that were parts of asteroids. Meteorites commonly collide with Earth, but the majority are destroyed in the impact with the Earth’s atmosphere. Asteroids are planetary bodies or objects that revolve around the Sun and most are found in the asteroid belt between Mars and Jupiter. Some meteorites survive after entering the Earth’s atmosphere and impact on the Earth’s surface. The Alvarez Hypothesis theorises that a meteorite the size of San Francisco, travelling faster than a bullet, slammed into Earth sixty-five million years ago. The impact delivered a destructive blast thousands of times more powerful than the combined yield of all the world’s nuclear weapons, setting off earthquakes greater than eleven in magnitude and widespread tsunamis, and shrouding the globe for years in a thick cocoon of sky-blackening dust and debris. This cataclysm effectively ended the reign of the dinosaurs and opened the door for the ascension of mammals.\n\nThe story began in 1977 in Gubbio, Italy, a tiny village halfway between Rome and Florence, where geologists Luis and Walter Alvarez were collecting samples of limestone rock for a paleomagnetism study. The limestone outside of Gubbio, which was once below the sea, provides total geological evidence of the end of the Cretaceous period and the beginning of the Tertiary period This time span is sometimes referred to as “the Great Dying,” because a massive extinction claimed nearly seventy-five per cent of all the species of life on our planet, including, in addition to the dinosaurs, most types of plants and many types of microscopic organisms. Luis and Walter Alvarez found that forming a distinct boundary between the limestone of the two periods was a thin layer of red clay. Immediately below this clay boundary, the Cretaceous limestone was heavily populated with a wide mix of the fossils of tiny marine creatures. Above the clay layer in the Tertiary limestone, however, only the fossils of a single marine species could be seen. The clay layer itself contained no marine fossils at al. The two geologists consulted two nuclear chemists in Berkley, who had developed a technique called neutron activation analysis. This enabled precise measurements of very low concentrations of elements.\n\nLuis Alvarez believed that neutron activation analysis would help determine how long it took for the clay layer to form. To the amazement of everyone involved, the measurements showed that the clay layer was about six hundred times richer in iridium than the surrounding limestone. Iridium, a silvery-white metallic element related to platinum, is virtually absent from the Earth’s crust, but high concentrations are common in extra-terrestrial objects, such as asteroids. These same iridium results were subsequently also discovered in clay layers at locations in Denmark and New Zealand, and later dozens of other sites around the world where the geological record of the Cretaceous-Tertiary boundaries is also complete. These iridium-spiked layers of clay also contained an abundance of soot.\n\nThe four scientists published their paper: “Extra-terrestrial Cause for the Cretaceous – Tertiary Extinction”. This paper was immediately resisted by scientific critics, who argued that volcanic eruptions were behind the demise of the dinosaurs and cited as evidence the thousands of miles of volcanic rock in an area of India known as the Deccan Traps. However, that argument was weakened by two subsequent findings. First, there was the discovery of shocked quartz along with the iridium and soot in the clay layer samples from around the world, which could only have been produced in the heat and violence of a titanic smash. Second came the discovery in 1991 of the scene of the titanic smash – the Chicxulub crater. This meteorite impact was thought to have caused the broken up quartz. The Chicxulub crater is a 180-kilometerwide, 20-kilometer-deep impact crater off the northern coast of the Yucatan peninsula in the Gulf of Mexico that is buried a kilometre deep. The discovery of this impact site answered critics of the Alvarez Hypothesis who’d been demanding to know: if an asteroid impact killed the dinosaurs, where’s the crater?\n\nThe Chicxulub crater was explored by drilling over two months. The crater r nowadays is buried beneath a thousand meters of sediment. Under this is a layer of what is known as impact breccias and then a layer of the impact melt. Beneath that is the rock that was needed to be brought to surface for research. The rock was shown to be made of anhydrite, which is a mineral that, if it were vaporised in an impact event, would produce the particular gases that could alter the Earth’s climate.\n\nThe question of why the dinosaurs died out is still not definitively answered. Sixty-five million years ago is a large age gap to find conclusive evidence. Today, most scientists agree with the ‘The Alvarez Hypothesis’ and that the Earth was indeed struck by a large meteorite at the end of the Cretaceous period. Whether this was the actual reason the dinosaurs died out or whether it was only a contributing factor will probably never be proved.\n\nA uneven results of irridium.\n\n[B] the Cretaceous period ended at different times around the world\n\nC high levels of soot.\n\nD similar fossil records.",
+   "groups": [
+    {
+     "title": "Questions 28–34",
+     "instructions": "Choose the correct letter A, B, C or D.",
+     "type": "select",
+     "body": "28  Most meteorites colliding with Earth {{28}}\n\n29  The Alvarez Hypothesis theorised that the impact of the meteorite {{29}}\n\nA triggered a nuclear explosion.\n\nB was preceded by a series of earthquakes.\n\nC had no effect on sea life.\n\nD darkened the sky of the Earth.\n\n30  Gubblo was a good place to research for Luis and Walter Alvarez, because {{30}}\n\nA it was close to where they lived.\n\nB the area had a strong magnetic field.\n\nC rock there provides a complete geological record of the relevant time frame.\n\nD it is close to the sea.\n\n31  ‘The Great Dying” was a time when {{31}}\n\nA all life on Earth was wiped out.\n\nB almost three-quarters of life on Earth was wiped out.\n\nC only plants were left alive on Earth.\n\nD only a few dinosaurs were left alive.\n\n32  The thin layer of red clay found by Luis and Walter Alvarez {{32}}\n\nA was coloured by the decay of the limestone on either side.\n\nB had no fossils from the sea.\n\nC contained only a few dinosaur fossils.\n\nD was a record of the first few million years of the Tertiary period.\n\n33, The surprise from the neutron activation analysis results was\n\nA how exact the measurements were.\n\nB how fast the clay layer took to form.\n\nC how slow the clay layer took to form.\n\nD how high the levels of a certain element were.\n\n34  Samples around the world from the same time period also showed {{34}}\n\n33  {{33}}\n\n- **A**  usually have trajectories that head towards the sun.\n- **B**  are broken up and destroyed when they enter the Earth’s atmosphere.\n- **C**  are usually found beyond the farthest planet.\n- **D**  lost their power to threaten Earth millions of years ago.",
+     "options": [
+      "A  usually have trajectories that head towards the sun.",
+      "B  are broken up and destroyed when they enter the Earth’s atmosphere.",
+      "C  are usually found beyond the farthest planet.",
+      "D  lost their power to threaten Earth millions of years ago."
+     ],
+     "answers": {
+      "28": "B",
+      "29": "D",
+      "30": "C",
+      "31": "B",
+      "32": "B",
+      "33": "D",
+      "34": "C"
+     }
+    },
+    {
+     "title": "Questions 35–37",
+     "instructions": "Complete each sentence with the correct ending (A – F) below. Write the correct letter (A – F) in answer boxes 35-37 on your answer sheet.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 35,
+       "q": "The paper that was published on the Alvarez Hypothesis 36. The impact of the meteorite 65 million years ago 37. The site of the Chicxulub crater",
+       "options": [
+        "was not published until some time later.",
+        "was discovered after the initial publication of the Alvarez Hypothesis.",
+        "was initially preferred to the theory of volcanic eruptions killing the dinosaurs.",
+        "was not accepted at once by fellow scientists.",
+        "was replaced by soot in some research sites around the world.",
+        "was later thought to be responsible for the broken up quartz in the rock samples"
+       ],
+       "a": "D"
+      },
+      {
+       "n": 36,
+       "q": "The impact of the meteorite 65 million years ago 37. The site of the Chicxulub crater",
+       "options": [
+        "was not published until some time later.",
+        "was discovered after the initial publication of the Alvarez Hypothesis.",
+        "was initially preferred to the theory of volcanic eruptions killing the dinosaurs.",
+        "was not accepted at once by fellow scientists.",
+        "was replaced by soot in some research sites around the world.",
+        "was later thought to be responsible for the broken up quartz in the rock samples"
+       ],
+       "a": "F"
+      },
+      {
+       "n": 37,
+       "q": "The site of the Chicxulub crater",
+       "options": [
+        "was not published until some time later.",
+        "was discovered after the initial publication of the Alvarez Hypothesis.",
+        "was initially preferred to the theory of volcanic eruptions killing the dinosaurs.",
+        "was not accepted at once by fellow scientists.",
+        "was replaced by soot in some research sites around the world.",
+        "was later thought to be responsible for the broken up quartz in the rock samples"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 38–40",
+     "instructions": "Label the diagram below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "[IMAGE: images/083 - IELTS General Reading Test 83/01_test-83-min.png]\n\n38  {{38}}\n\n39  {{39}}\n\n40  {{40}}",
+     "answers": {
+      "38": "Sediment",
+      "39": "(the) impact melt",
+      "40": "Gases"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "ppo-listening-142",
+ "module": "listening",
+ "title": "Listening Test 142",
+ "source": "https://practicepteonline.com/ielts-listening-test-142/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "Transport Survey\n\nTravelled to town today: by bus\n\nName: Lusia {{1}}\n\nAddress: {{2}} White Stone Road\n\nArea: Bradfield\n\nPostcode: {{3}}\n\nOccupation: {{4}}\n\nReason for visit to town: to go to the {{5}}\n\nSuggestions for improvement: better {{6}}\n\nHave more footpaths\n\nMore frequent {{7}}\n\nThings that would encourage cycling to work:\n\n- Having {{8}} parking places for bicycles\n- Being able to use a {{9}} at work\n- The opportunity to have cycling {{10}} on busy roads",
+     "answers": {
+      "1": "Hardie",
+      "2": "19",
+      "3": "GT82LC",
+      "4": "hairdresser",
+      "5": "dentist",
+      "6": "lighting",
+      "7": "trains",
+      "8": "safe",
+      "9": "shower",
+      "10": "training"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "The idea for the two new developments in the city came from",
+       "options": [
+        "local people",
+        "the City Council",
+        "the SWRDC"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "What is unusual about Brackenside pool?",
+       "options": [
+        "its architectural style",
+        "its heating system",
+        "its method of water treatment"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 13,
+       "q": "Local newspapers have raised worries about",
+       "options": [
+        "the late opening date",
+        "the post of the project",
+        "the size of the facilities"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "What decision has not yet been made about the pool?",
+       "options": [
+        "whose statue will be at the door",
+        "the exact opening times",
+        "who will open it"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Which feature is related to each of the following areas of the world represented in the playground? Choose SIX answers from the box and write the correct letter, A-l, next to questions 15-20.",
+     "type": "select",
+     "body": "Areas of the world\n\n15  Asia {{15}}\n\n16  Antarctica {{16}}\n\n17  South America {{17}}\n\n18  North America {{18}}\n\n19  Europe {{19}}\n\n20  Africa {{20}}\n\nFeatures\n\n- **A**  ancient forts\n- **B**  waterways\n- **C**  ice and snow\n- **D**  jewels\n- **E**  local animals\n- **F**  mountains\n- **G**  music and film\n- **H**  space travel\n- **I**  volcanoes",
+     "options": [
+      "A  ancient forts",
+      "B  waterways",
+      "C  ice and snow",
+      "D  jewels",
+      "E  local animals",
+      "F  mountains",
+      "G  music and film",
+      "H  space travel",
+      "I  volcanoes"
+     ],
+     "answers": {
+      "15": "E",
+      "16": "F",
+      "17": "D",
+      "18": "H",
+      "19": "A",
+      "20": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** hobbies was Thor Heyerdahl very interested in as a youth?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "camping",
+      "climbing",
+      "collecting",
+      "hunting",
+      "reading"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters, A-E. Which do the speakers say are the **TWO** reasons why Heyerdahl went to live on an island?",
+     "n": [
+      23,
+      24
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "to examine ancient carvings",
+      "to experience an isolated place",
+      "to formulate a new theory",
+      "to learn survival skills",
+      "to study the impact of an extreme environment"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 25,
+       "q": "According to Victor and Olivia, academics thought that Polynesian migration from the east was impossible due to",
+       "options": [
+        "the fact that Eastern countries were far away",
+        "the lack of materials for boat building",
+        "the direction of the winds and currents"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 26,
+       "q": "Which do the speakers agree was the main reason for Heyerdahl’s raft journey?",
+       "options": [
+        "to overcome a research setback",
+        "to demonstrate a personal quality",
+        "to test a new theory"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 27,
+       "q": "What was most important to Heyerdahl about his raft journey?",
+       "options": [
+        "the fact that he was the first person to do it",
+        "the speed of crossing the Pacific",
+        "the use of authentic construction methods"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 28,
+       "q": "Why did Heyerdahl go to Easter Island?",
+       "options": [
+        "to build a stone statue",
+        "to sail a reed boat",
+        "to learn the local language"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 29,
+       "q": "In Olivia’s opinion, Heyerdahl’s greatest influence was on",
+       "options": [
+        "theories about Polynesian origins",
+        "the development of archaeological methodology",
+        "establishing archaeology as an academic subject"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 30,
+       "q": "Which criticism do the speakers make of William Oliver’s textbook?",
+       "options": [
+        "Its style is out of date",
+        "Its content is over-simplified",
+        "Its methodology is flawed"
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "THE FUTURE OF MANAGEMENT\n\nBusiness markets\n\n- greater {{31}} among companies\n- increase in power of large {{32}} companies\n- rising {{33}} in certain countries\n\nExternal influences on businesses\n\n- more discussion with {{34}} before making business decisions\n- environmental concerns which may lead to more {{35}}\n\nBusiness structures\n\n- more teams will be formed to work on a particular {{36}}\n- businesses may need to offer hours that are {{37}} , or the chance to work remotely\n\nManagement styles\n\n- increasing need for managers to provide good {{38}}\n- changes influenced by {{39}} taking senior roles\n\nChanges in the economy\n\n- service sector continues to be important\n- increasing value of intellectual property\n- more and more {{40}} workers",
+     "answers": {
+      "31": "competition",
+      "32": "global",
+      "33": "demand",
+      "34": "customers",
+      "35": "regulation",
+      "36": "project",
+      "37": "flexible",
+      "38": "leadership",
+      "39": "women",
+      "40": "self-employed"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "142_we.mp3"
+}

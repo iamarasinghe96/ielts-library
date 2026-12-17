@@ -1,0 +1,221 @@
+{
+ "id": "ppo-reading-33",
+ "module": "reading",
+ "title": "GT Reading Test 33",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-33/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–13.",
+   "passage": "| [A] / SECRETARY – URGENT / Busy High Street solicitors requires an experienced and efficient secretary. All applicants should have excellent typing shorthand and telephone skills. Good package. / Write with CV to: Aldersley and Sons 25 Charmin Street | B / USED CAR SALESMAND REQUIRED (£ to be made) / Busy town used car dealership urgently needs an experienced salesman. Exhaustive knowledge of different makes of cars a must. Good basic plus commission. / Call: 020 8567 9636 and ask for Mike |\n| [C] / WANTED URGENTLY BABYSITTER / 1 weekday and 1 weekend a week / 6.30pm – 11pm / Responsible young lady required / Call: 020 8467 2635 | D / SITUATION REQUIRED / Hard working law student, 22 years old is searching for a suitable placement for his coming summer vacation. / Anything considered. / Please call Andrew Hall on 020 8746 3529 |\n| [E] / SITUATIONS VACANT NOW / Receptionist, Chamber maids, Bell boys / Applicants must have relevant experience and a high standard of personal appearance / Phone personnel on 02 7854 3724 for an application form / The Grand Hotel Manchester | F / ALPINE SKI (The specialists in winter sports holidays) / This prestigious and busy tour operator is currently recruiting for next winter’s season. We require a variety of enthusiastic and dedicated people to run our operations in European starting in November and running through to April. Salaries are based on experience, qualification and suitability. Knowledge of a suitable European language would be a strong advantage. Interviews this summer. / Posts available are: Chalet girts and boy, Airport reps and Holiday reps / Ski Instructors (relevant qualifications essential) / For details ring 020 3947 9624 and ask Cathy for a relevant application form |\n\nJamestown Hiking Centre\n\nWe offer hiking trips led by experienced guides out into the mountains. The hikes can last from an afternoon’s hike up to the Josef Waterfall to a fortnight’s trek through the James Forest and up into the Williams mountains and the rugged adjoining coastline. Below is an example of the itinerary for our 10 day hiking safari.\n\nStart Drake Visitors Centre, Jamestown 8.00am\n\nFinish Kingstown 7.00pm\n\nLength 10 days\n\nGrade Medium\n\nPrice $ Canadian 1000 + $ 20/day kitty\n\nHighlights Hike through beech forest, past limestone sinkholes and across tussock-covered mountain slopes. Watch the antics of the Longley Seal Pups at a breeding colony. Hike through the lush forest in a limestone canyon, wade across crystal clear rivers, and explore glowworm caves in Havely. Take a guided walk on the spectacular Franz Glacier and marvel at its crevasses and ice caves. Kayak the tranquil Okarto Lagoon and watch native birds feeding in the shallows. Hike through James forest to natural hot pools surrounded by mountain peaks in Westland. Watch for penguins and dolphins while strolling along isolated beaches.\n\nITINERARY\n\nDay 1 Drive from Jamestown to Longley. Hike through beech forest, camp under natural rock shelter. 4 hours hiking\n\nDay 2 Hike up above the bushline on Mt Arthurs. Drive to camp by the Bull River. 7 hours hiking\n\nDay 3 Visit seal colony. Drive to Havely and hike while learning river crossing techniques. 3 hours hiking\n\nDay 4 Explore limestone caves and hike down a river canyon. Visit the Caves at the Lemon Cliffs. 5 hours hiking\n\nDay 5 Drive to Franztown and walk to the glacier terminal, or do the guided walk on the glacier ($35). 2 hours hiking\n\nDay 6 Kayak ($40) across Okarto lagoon and up forested river channels, or hike along beach. 4 hours kayaking or 3 hours hiking\n\nDay 7 Hike up the Knight’s Valley to Welley Flats hut and soak weary muscles in natural hot pools. 7 hours hiking\n\nDay 8 Boulder-hop up to a waterfall with stunning mountain views, or have a rest day. 4 hours hiking\n\nDay 9 Hike back down the Knight’s Valley, visit a penguin colony and camp on an isolated beach. 6 hours hiking\n\nDay 10 Hike along a beach frequented by dolphins, drive over the Hast Pass and continue to Kingstown. 2 hours hiking",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "type": "select",
+     "body": "There are 5 advertisements A – F on the next page.\n\nAnswer the questions below by writing the letters of the appropriate advertisements in boxes 1 – 6 on your answer sheet.\n\n1  Which advertisement is NOT offering a job? {{1}}\n\n2  Which advertisement specifically asks for someone to look good? {{2}}\n\n3  Which advertisement offers the chance of a job abroad? {{3}}\n\n4  Which advertisement doesn’t ask to be telephoned? {{4}}\n\n5  Which job advertisement wants someone for a part time position? {{5}}\n\n6  Which advertisement says that speaking a language will help the applicant? {{6}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "1": "D",
+      "2": "E",
+      "3": "F",
+      "4": "A",
+      "5": "C",
+      "6": "F"
+     }
+    },
+    {
+     "title": "Questions 7–11",
+     "instructions": "Read the Information leaflet about the Jamestown Hiking Centre on the following page. Using **NO MORE THAN THREE WORDS**, answer the following questions. Write your answers in boxes 7 – 11 on your answer sheet.",
+     "type": "gap",
+     "body": "7  How much would a hiker have to pay in total for the example hike? {{7}}\n\n8  On which day will the hikers come across ice? {{8}}\n\n9  On which day will the hikers have the chance to do a water sport? {{9}}\n\n10  On which day do the hikers have the option to not do any hiking and just take it easy? {{10}}\n\n11  On which day will the hikers get to sleep next to the sea? {{11}}",
+     "answers": {
+      "7": "$1200",
+      "8": "Day 5",
+      "9": "Day 6",
+      "10": "Day 8",
+      "11": "Day 9"
+     }
+    },
+    {
+     "title": "Questions 12–13",
+     "instructions": "Read the advertisement below for Regent Taxi Services and look at the statements following it. In boxes 12 and 13 on your answer sheet write: **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the advertisement",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 12,
+       "q": "It will cost $50 for 2 people to go to Eastley town centre.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 13,
+       "q": "Westley Taxi Services will go to any destination.",
+       "a": "NO"
+      }
+     ],
+     "options": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 14–28.",
+   "passage": "westley public library – information guide\n\n10 Only members of the Library may borrow items from the Library. Membership for this year is $24 for 12 month or pro rata monthly membership. Membership runs from 1st January to 31st December.\n\n11 Library membership consists of the right to take out 6 hardbacks and six paperbacks. Extra borrowing may be added on at the librarian’s discretion.\n\n12 Hardback books are taken out for a maximum of two weeks and paperbacks for a maximum of three weeks. Renewals are permitted. The books can be brought in and re-stamped for renewal or, in emergencies, members may phone in.\n\n13 Overdue books will be charged at a rate of 50 cents per book per week or part of a week. Lost books will be charged at the current market price plus a postage/administration charge.\n\n14 Popular books can be reserved on a waiting list. There is no renewal for books in this category.\n\n15 The Library has a CD ROM section from which members are allowed to borrow. Members borrowing a CD ROM pay a charge of $1 per CD ROM for a period of two weeks – a maximum of 3 discs may be borrowed at any one time. The Library member will be liable for any loss or damage to the CD ROM.\n\n16 The Library has a video and DVD section. Library members can borrow up to 2 DVDs at a time for a two day period. Members must pay a refundable $20 deposit to borrow DVDs.\n\n17 The Library has 10 internet terminals. Use of the terminals is not restricted to members. Any person can reserve a 30 minute or 1 hour session on one computer in the Library for internet use at the rate of $1 for 30 minutes and $2 for an hour. 8 PCs will be available to be reserved and 2 will be there on a “first come, first served” basis. Printouts of internet pages will be charged 5 cents a sheet. All PCs are equipped with CD writer facilities.\n\n18 Your suggestions for new books to be ordered are always most welcome and may be written in the suggestion book.\n\nLIBRARY TIMINGS\n\nMon/Tues/Thurs/Fri 9.00 am – 6.00 pm\n\nWed 9.00 am – 8.00 pm\n\nSat 10.00 am – 1.00 pm\n\nTHE LIBRARY IS CLOSED ON SUNDAYS AND PUBLIC HOLIDAYS\n\nLook again at the Information Guide for Westley Public Library. Complete the following statements (Questions 19 and 20) with words taken from the guide. Write NO MORE THAN THREE WORDS for each answer.\n\nHalifax College\n\n[A] Halifax College is a school situated just outside the Nova Scotia capital city of Halifax. Opened in 1935, it was first privately run by the Halifax Church Council. In 1960 it was purchased by the provincial government and since then it has been enormously extended and now operates as a day school as well as keeping its original boarding element. Currently enrolment stands at 550 but this is expected to rise to 750 by 2005.\n\n[B] The school’s mission is the pursuit of excellence by its students both in academic and extracurricular fields. Prospective students are expected to show high academic potential and proficiency in any sporting or musical activity is also looked for. Entrance to the College is by an in house examination. Six scholarships are offered per year by the College in academic, sporting and musical areas (2 in each). Details of these scholarships and the entry procedure can be obtained from the Admissions Office.\n\n[C] Academic life at Halifax College is naturally geared towards students’ success in achieving their High School Diploma. Halifax College offers all the usual core and elective subjects and also offers a few unusual ones. See the prospectus for details.\n\n[D] The school is divided into three sub-schools:\n\nElementary Years 1 – 6\n\nEach sub-school has its own administration and is headed by its own principal. The School Council is the umbrella organization that administers the school as a whole.\n\n[E] As mentioned earlier, sports and music are considered very important at Halifax College. At the College we have our own facilities for football, baseball, hockey and lacrosse. In addition to these we have our own gymnasium, sports hall, indoor swimming pool, athletics track and indoor and outdoor tennis courts. Students also have the opportunity to row at our boathouse on the Iona River. Music is centred at our purpose-built music school which has facilities for learning a variety of instruments and its own performance hall.\n\n[F] The future of our students is of the greatest importance to us here at Halifax College. To cater for this the College has a Careers Office staffed by a full time careers officer. Students can see the officer at any time to discuss their future careers and tertiary education options. The College has a library with an enormous selection of information concerning further education institutes in Canada and abroad. Various career lectures are organized through out the school year and students can also book aptitude tests and mock university and job interviews.",
+   "groups": [
+    {
+     "title": "Questions 14–18",
+     "instructions": "Read the Information Guide for Westley Public Library on the following page. Look at the following customer bills (Questions 14 – 18) that need to be worked out. According to the Westley Public Library Information Guide, match the customer bills (Questions 14 – 18) with the prices given (A – I). Write the appropriate letters (A – H) in boxes 14 – 18 on your answer sheet.",
+     "type": "select",
+     "body": "14  2 CD ROMs for 2 weeks. {{14}}\n\n15  1 ½ hours on the internet. {{15}}\n\n16  6 internet sheet printouts. {{16}}\n\n17  2 books late for 1 week. {{17}}\n\n18  6 months library membership. {{18}}\n\nPRICES\n\n- **A**  $3\n- **B**  $2\n- **C**  $20\n- **D**  $12\n- **E**  $2.50\n- **F**  $1\n- **G**  30 cents\n- **H**  50 cents\n- **I**  $1.50",
+     "options": [
+      "A  $3",
+      "B  $2",
+      "C  $20",
+      "D  $12",
+      "E  $2.50",
+      "F  $1",
+      "G  30 cents",
+      "H  50 cents",
+      "I  $1.50"
+     ],
+     "answers": {
+      "14": "B",
+      "15": "A",
+      "16": "G",
+      "17": "F",
+      "18": "D"
+     }
+    },
+    {
+     "title": "Questions 19–20",
+     "instructions": "Write your answers in boxes 19 and 20 on your answer sheet.",
+     "type": "gap",
+     "body": "19  If a book that you want is already taken out, put your name on the {{19}} and the book will be kept for you when it is returned.\n\n20  If library customers have any ideas on how to improve the library, they can leave a written note of their recommendation in the {{20}}",
+     "answers": {
+      "19": "Waiting list",
+      "20": "Suggestion book"
+     }
+    },
+    {
+     "title": "Questions 21–25",
+     "instructions": "The reading passage on Halifax College has 6 paragraphs A – F. From the list of headings below choose the most suitable headings for paragraphs B – F.Write the appropriate number (i – xi) in boxes 21 – 25 on your answer sheet. NB There are more headings than paragraphs, so you will not use them all.",
+     "type": "select",
+     "body": "- **i**  Student Prospects\n- **ii**  Study Choices at Halifax College\n- **iii**  The Teaching and Study Staff\n- **iv**  College Buildings\n- **v**  School Structure\n- **vi**  The History of Halifax College\n- **vii**  Working at Halifax College\n- **viii**  Special Circumstances\n- **ix**  Extracurricular Activities\n- **x**  Competition at Halifax College\n- **xi**  Joining Halifax College\n\n21  Paragraph B {{21}}\n\n22  Paragraph C {{22}}\n\n23  Paragraph D {{23}}\n\n24  Paragraph E {{24}}\n\n25  Paragraph F {{25}}",
+     "options": [
+      "i  Student Prospects",
+      "ii  Study Choices at Halifax College",
+      "iii  The Teaching and Study Staff",
+      "iv  College Buildings",
+      "v  School Structure",
+      "vi  The History of Halifax College",
+      "vii  Working at Halifax College",
+      "viii  Special Circumstances",
+      "ix  Extracurricular Activities",
+      "x  Competition at Halifax College",
+      "xi  Joining Halifax College"
+     ],
+     "answers": {
+      "21": "K",
+      "22": "B",
+      "23": "E",
+      "24": "I",
+      "25": "A"
+     }
+    },
+    {
+     "title": "Questions 26–28",
+     "instructions": "Read the Information about Halifax College again. Using **NO MORE THAN THREE WORDS**, answer the following questions. Write your answers in boxes 26 – 28 on your answer sheet.",
+     "type": "gap",
+     "body": "26  What is the current school population? {{26}}\n\n27  How does the average student enter Halifax College? {{27}}\n\n28  Where can the students practice their skills in boats? {{28}}",
+     "answers": {
+      "26": "550",
+      "27": "In house examination",
+      "28": "Boathouse"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 29–40.",
+   "passage": "Read the following passage and answer Questions 28 – 40.\n\nthe royal flying doctor service of australia\n\n[A] The Interior of Australia is a sparsely populated and extreme environment and the delivery of basic services has always been a problem. One of the most important of these services is medical care. Before the inception of the Royal Flying Doctor Service (RFDS), serious illness or accidents in the Inland often meant death. The RFDS was the first comprehensive aerial organization in the world and to this day remains unique for the range of emergency services that it provides.\n\n[B] The story of the Flying Doctor Service is forever linked with its founder, the Very Reverend John Flynn. It is a story of achievement that gave courage to the pioneers of the outback. In 1911 the Reverend John Flynn took up his appointment at Beltana Mission in the north of South Australia. He began his missionary work at a time when only two doctors served an area of some 300 000 sq kms in the Northern Territory. In 1903 the first powered flight had taken place and by 1918 the aeroplane was beginning to improve itself as a means of transport. Radio, then very much in its infancy, was also displaying its remarkable capability to link people thousands of miles apart. Flynn saw the potential in these developments. The Service began in 1928 but it was not until 1942 that it was actually named the Flying Doctor Service and the Royal prefix was added in 1955.\n\n[C] In 1928 the dream of a flying doctor was at last a reality but Flynn and his supporters still faced many problems in the months and years to come. The first year’s service was regarded as experimental, but the experiment succeeded and almost miraculously the service survived the Great Depression of the late 1920s and early 1930s. By 1932 the Australian Inland Mission (AIM) had a network of ten little hospitals across the coverage area. A succession of doctors and pilots followed and operations continued to expand over the next few years.\n\n[D] The Service suffered severe financial difficulties in its early years. Flynn and his associates had to launch public appeals for donations. While some government financial aid was made available on occasions in the early days, regular government subsidies only became an established practice later on. Even today the Service continues to rely chiefly on money from trusts, donations and public appeals for its annual budget and raising money remains an integral part of the working day for the Service and its volunteers.\n\n[E] In 1922 Flynn began a campaign for funding to buy some aircraft for the AIM. The first flight, on 17th May 1928, was made using a De Havilland model DH50 aircraft. This plane, named “Victory”, went on to fly 110 000 miles in the service of the Flying Doctor until 1934 when it was replaced with a DH83 Fox Moth. In 1928 flying was still in its early days. Pilots had no navigational aids, no radio and only a compass and inadequate maps, if any. They navigated by landmarks such as fences, rivers, dirt roads of just wheel tracks and telegraph lines. They also flew in an open cockpit, fully exposed to the weather. Flights were normally made during daylight hours although night flights were attempted in cases of extreme urgency. Fuel supplies were also carried on flights until fuel dumps were established at certain strategic locations. Nowadays twin engine craft, speed, pressurization, the ability to fly higher and further with more space for crew and medical personnel have all improved patient care and safety problems. There are hardly any places now that the RFDS cannot reach though safe landing at the remote areas is another issue altogether. Many outstations now have some sort of airstrip lighting but even now car headlights are sometimes used. Landings are therefore still often made in hazardous circumstances on remote fields or roads and it is pilots who continue to be responsible for determining if the flight can be safely undertaken.\n\n[F] In the early 1900s basic telephone and telegraphic links existed only near larger towns. Radio communication was practically unknown and neighbours could be hundreds of miles away. What was needed was a simple, portable, cheap, and reliable two-way radio, with its own power source and with a range of 500 kms. In 1928 Alf Traeger, an Adelaide engineer, invented the Pedal Radio and over the next 10 years these were distributed around the stations and the operators were trained in Morse Code. Over the years radio developed with new technology and of course now telephones have taken its place. Whereas a few years ago, all calls for medical assistance were received by radio, today this represents only about 2% of all such calls.\n\n[G] Over the years, the RFDS has developed to take along medical specialists, dentists and various health related professionals. Sister Myra Blanche was the first nurse employed by the RFDS in 1945 undertaking home nursing, immunizations, advising on prevention of illnesses and, on occasion, filling in for the doctor. However, flight nurses as we know them were not used by the Service on a regular basis until the 1960s. Today, based on the judgement of the doctor authorizing the flight, up nurse and pilot on board.",
+   "groups": [
+    {
+     "title": "Questions 29–34",
+     "instructions": "The reading passage on the Royal Flying Doctor Service of Australia has 7 paragraphs A – G. From the list of headings below choose the most suitable headings for paragraphs B – G. Write the appropriate number (i – xi) in boxes 29 – 34 on your answer sheet. NB There are more headings than paragraphs, so you will not use them all.",
+     "type": "select",
+     "body": "- **i**  RFDS Hospitals\n- **ii**  Funding\n- **iii**  Communication Issues\n- **iv**  Navigation Issues\n- **v**  The Birth of an Idea\n- **vi**  Aviation\n- **vii**  Why the RFDS was Founded\n- **viii**  The First Pilot\n- **ix**  The Growth of the Service\n- **x**  Doctors’ Assistants\n- **xi**  Refueling Problems\n\n29  Paragraph B {{29}}\n\n30  Paragraph C {{30}}\n\n31  Paragraph D {{31}}\n\n32  Paragraph E {{32}}\n\n33  Paragraph F {{33}}\n\n34  Paragraph G {{34}}",
+     "options": [
+      "i  RFDS Hospitals",
+      "ii  Funding",
+      "iii  Communication Issues",
+      "iv  Navigation Issues",
+      "v  The Birth of an Idea",
+      "vi  Aviation",
+      "vii  Why the RFDS was Founded",
+      "viii  The First Pilot",
+      "ix  The Growth of the Service",
+      "x  Doctors’ Assistants",
+      "xi  Refueling Problems"
+     ],
+     "answers": {
+      "29": "E",
+      "30": "I",
+      "31": "B",
+      "32": "D",
+      "33": "C",
+      "34": "J"
+     }
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Read the the article about the Royal Flying Doctor Service of Australia again and look at the statements below. In boxes 35 – 40 on your answer sheet write: **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 35,
+       "q": "Test flights before 1928 proved that John Flynn’s ideas were possible.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 36,
+       "q": "The RFDS today gets most of its operational money from charities.",
+       "a": "TRUE"
+      },
+      {
+       "n": 37,
+       "q": "In the early years RFDS fliers had only compasses to help them find their way.",
+       "a": "FALSE"
+      },
+      {
+       "n": 38,
+       "q": "Today some landing areas still do not have proper lighting.",
+       "a": "TRUE"
+      },
+      {
+       "n": 39,
+       "q": "Telephones have now completely replaced radios for reporting emergencies to the RFDS.",
+       "a": "FALSE"
+      },
+      {
+       "n": 40,
+       "q": "Quite a few RFDS flights today don’t even have a doctor on board.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

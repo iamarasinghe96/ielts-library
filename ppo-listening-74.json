@@ -1,0 +1,164 @@
+{
+ "id": "ppo-listening-74",
+ "module": "listening",
+ "title": "Listening Test 74",
+ "source": "https://practicepteonline.com/ielts-listening-test-74/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "Plan for sharing accommodation\n\nThe discussion topic: lease for next year\n\nThe total rent: Peter £110 & Jim £ {{1}}\n\nCar parking: in the {{2}}\n\nA place to buy things: {{3}} because Jim works there\n\nThe fees they should share: {{4}} fees\n\nThe appliances needed: the landlord will provide the microwave\n\nThe {{5}} is needed in the kitchen\n\nPeter will bring some dining room and living room furniture\n\nJim will buy a {{6}} at the store\n\nLocation of the telephone: in the {{7}}\n\nMove-in date: {{8}}\n\nWatching the game together: {{9}}\n\nWhat Jim need to do before move-in: take {{10}} in the morning",
+     "answers": {
+      "1": "80",
+      "2": "garage",
+      "3": "supermarket",
+      "4": "petrol",
+      "5": "heater",
+      "6": "toaster",
+      "7": "kitchen",
+      "8": "1 June|one June",
+      "9": "friday evening",
+      "10": "exam"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–12",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "11  The program is made for travelers to make {{11}}\n\n12  The program operates in cooperation with {{12}}",
+     "answers": {
+      "11": "money",
+      "12": "school"
+     }
+    },
+    {
+     "title": "Questions 13–16",
+     "type": "select",
+     "body": "- **A**  home stay\n- **B**  no summer program\n- **C**  minimum time requirement\n- **D**  formal report required\n- **E**  specific time period\n- **F**  agriculture\n\nWhat is the internship stipulation of each country below?\n\nChoose FOUR answers from the box and write the correct letter, A-F, next to questions 13-16.\n\nInternship Stipulation\n\nCountry\n\n13  USA {{13}}\n\n14  Australia {{14}}\n\n15  South Africa {{15}}\n\n16  India {{16}}",
+     "options": [
+      "A  home stay",
+      "B  no summer program",
+      "C  minimum time requirement",
+      "D  formal report required",
+      "E  specific time period",
+      "F  agriculture"
+     ],
+     "answers": {
+      "13": "E",
+      "14": "C",
+      "15": "F",
+      "16": "A"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 17,
+       "q": "What should you do to get the Global Traveling Certificate?",
+       "options": [
+        "Record activity every day.",
+        "Formal report.",
+        "Talk the experience with the assessor."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 18,
+       "q": "You can apply for the certificate",
+       "options": [
+        "only after you come back.",
+        "while on the trip.",
+        "before you leave."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 19,
+       "q": "When should you pay the final installment?",
+       "options": [
+        "The day before you leave.",
+        "One month before you return.",
+        "Before you can get your plane ticket."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 20,
+       "q": "Before your application, you need",
+       "options": [
+        "to take a health check.",
+        "to attend the workshop.",
+        "to meet people with whom you will work."
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–30",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS** AND/OR NUMBER for each answer.",
+     "type": "gap",
+     "body": "| Topic | Information source |\n| {{21}} | check at the {{22}} |\n| Views on {{23}} | interview the manager of {{24}} |\n| Practice of {{25}} | find relevant information from the {{26}} |\n| How to deliver the plan | as an {{27}} |\n| Date of giving presentation | on {{28}} |\n| Schedule of items due | first phase: {{29}} / final phase: group {{30}} |",
+     "answers": {
+      "21": "student loans",
+      "22": "finance officer",
+      "23": "smoking",
+      "24": "supermarket",
+      "25": "natural medicine",
+      "26": "careers office",
+      "27": "email attachment",
+      "28": "5 November|five November",
+      "29": "data analysis",
+      "30": "presentation"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "The Gherkin Building\n\nCommissioned by: {{31}} firm called Foster and Partners.\n\nThe features of its appearance:\n\n- Its shape is like a {{32}}\n- It can reduce the carbon {{33}} of the city.\n- It lets {{34}} pass through the building, both reducing heating costs and brightening up the workspace.\n- One false story claimes that the exterior of the building is partly made of {{35}}\n\nArchitectural concept:\n\n- links {{36}} with the workplace.\n- relies less on {{37}} for temperature control than other similar buildings.\n\nThe features of its interior:\n\n- The atria that let fresh air pass through the interior are know as {{38}}\n- There is a place for entertainment called the {{39}} at the top of the building.\n\nThe future of urban planning and architecture:\n\n- It is likely that the entire {{40}} will be designed with more similarly eco-friendly buildings in future.\n- A new building will be constructed aiming to produce zero waste and remove carbon dioxide from us as much as possible.",
+     "answers": {
+      "31": "law",
+      "32": "cigar",
+      "33": "footprint",
+      "34": "light",
+      "35": "grass",
+      "36": "nature",
+      "37": "air-conditioning",
+      "38": "lungs",
+      "39": "clubroom",
+      "40": "city"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "74_we.mp3"
+}

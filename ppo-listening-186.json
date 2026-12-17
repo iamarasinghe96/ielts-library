@@ -1,0 +1,225 @@
+{
+ "id": "ppo-listening-186",
+ "module": "listening",
+ "title": "Listening Test 186",
+ "source": "https://practicepteonline.com/ielts-listening-186/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Copying photos to digital format\n\nName of company: Picturerep\n\nRequirements\n\n- Maximum size of photos is 30 cm, minimum size 4 cm.\n- Photos must not be in a {{1}} or an album.\n\nCost\n\n- The cost for 360 photos is £{{2}} (including one disk).\n- Before the completed order is sent, {{3}} is required.\n\nServices included in the price\n\n- Photos can be placed in a folder, e.g. with the name {{4}}\n- The {{5}} and contrast can be improved if necessary.\n- Photos which are very fragile will be scanned by {{6}}\n\nSpecial restore service (costs extra)\n\n- It may be possible to remove an object from a photo, or change the {{7}}\n- A photo which is not correctly in {{8}} cannot be fixed.\n\nOther information\n\n- Orders are completed within {{9}}\n- Send the photos in a box (not {{10}} )",
+     "answers": {
+      "1": "Frame",
+      "2": "195",
+      "3": "Payment",
+      "4": "Grandparents",
+      "5": "Color|colour",
+      "6": "Hand",
+      "7": "Background",
+      "8": "Focus",
+      "9": "Ten days|10 days",
+      "10": "Plastic"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Dartfield House school used to be",
+       "options": [
+        "tourist information centre.",
+        "a private home.",
+        "a local council building."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "What is planned with regard to the lower school?",
+       "options": [
+        "All buildings on the main site will be improved.",
+        "The lower school site will be used for new homes.",
+        "Additional school buildings will be constructed on the lower school site."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "The catering has been changed because of",
+       "options": [
+        "long queuing times.",
+        "changes to the school timetable.",
+        "dissatisfaction with the menus."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "Parents are asked to",
+       "options": [
+        "help their children to decide in advance which serving point to use.",
+        "make sure their children have enough money for food.",
+        "advise their children on healthy food to eat."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 15,
+       "q": "What does the speaker say about the existing canteen?",
+       "options": [
+        "Food will still be served there.",
+        "Only staff will have access to it.",
+        "Pupils can take their food into it."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 16–18",
+     "type": "select",
+     "body": "- **A**  pupils help to plan menus\n- **B**  only vegetarian food\n- **C**  different food every week\n- **D**  daily change in menu\n\nWhat comment does the speaker make about each of the following serving points in the Food Hall?\n\nChoose THREE answers from the box and write the correct letter, A-D, next to Questions 16-18.\n\nComments\n\nFood available at serving points in Food Hall\n\n16  World Adventures {{16}}\n\n17  Street Life {{17}}\n\n18  Speedy Italian {{18}}",
+     "options": [
+      "A  pupils help to plan menus",
+      "B  only vegetarian food",
+      "C  different food every week",
+      "D  daily change in menu"
+     ],
+     "answers": {
+      "16": "D",
+      "17": "A",
+      "18": "B"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** optional after-school lessons are new?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "swimming",
+      "piano",
+      "acting",
+      "cycling",
+      "theatre sound and lighting"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Luke read that one reason why we often forget dreams is that",
+       "options": [
+        "our memories cannot cope with too much information.",
+        "we might otherwise be confused about what is real.",
+        "we do not think they are important."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "What do Luke and Susie agree about dreams predicting the future?",
+       "options": [
+        "It may just be due to chance.",
+        "It only happens with certain types of event.",
+        "It happens more often than some people think."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "Susie says that a study on pre-school children having a short nap in the day",
+       "options": [
+        "had controversial results.",
+        "used faulty research methodology.",
+        "failed to reach any clear conclusions."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 24,
+       "q": "In their last assignment, both students had problems with",
+       "options": [
+        "statistical analysis.",
+        "making an action plan.",
+        "self-assessment."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "instructions": "Complete the flow chart below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Assignment Plan\n\nDecide on research question: Is there a relationship between hours of sleep and number of dreams?\n\nDecide on sample: Twelve students from the {{25}} department\n\nDecide on methodology: Self-reporting\n\nDecide on procedure: Answers on {{26}}\n\nCheck ethical guidelines for working with {{27}} / Ensure that risk is assessed and {{28}} is kept to a minimum\n\nAnalyse the results / Calculate the correlation and make a {{29}}\n\n{{30}} the research\n\n25. ______\n\n26. ______\n\n27. ______\n\n28. ______\n\n29. ______\n\n30. ______",
+     "answers": {
+      "25": "History",
+      "26": "Paper",
+      "27": "Humans|people",
+      "28": "Stress",
+      "29": "Graph",
+      "30": "Evaluate"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Health benefits of dance\n\nRecent findings:\n\n- All forms of dance produce various hormones associated with feelings of happiness.\n- Dancing with others has a more positive impact than dancing alone.\n- An experiment on university students suggested that dance increases {{31}}\n- For those with mental illness, dance could be used as a form of {{32}}\n\nBenefits of dance for older people:\n\n- accessible for people with low levels of {{33}}\n- reduces the risk of heart disease\n- better {{34}} reduces the risk of accidents\n- improves {{35}} function by making it work faster\n- improves participants’ general well-being\n- gives people more {{36}} to take exercise\n- can lessen the feeling of {{37}} , very common in older people\n\nBenefits of Zumba:\n\n- A study at The University of Wisconsin showed that doing Zumba for 40 minutes uses up as many {{38}} as other quite intense forms of exercise.\n- The American Journal of Health Behavior study showed that:\n- women suffering from {{39}} benefited from doing Zumba.\n- Zumba became a {{40}} for the participants.",
+     "answers": {
+      "31": "Creativity",
+      "32": "Therapy",
+      "33": "Fitness",
+      "34": "Balance",
+      "35": "Brain",
+      "36": "Motivation",
+      "37": "Isolation",
+      "38": "Calories",
+      "39": "Obesity",
+      "40": "Habit"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "186_we.mp3"
+}

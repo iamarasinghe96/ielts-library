@@ -1,0 +1,243 @@
+{
+ "id": "ppo-listening-6",
+ "module": "listening",
+ "title": "Listening Test 6",
+ "source": "https://practicepteonline.com/ielts-listening-6/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "instructions": "Complete the form below. Write **NO MORE THAN THREE WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "BORGHEIMER LANGUAGE COURSES INFORMATION\n\nCourse Level – 3/ lower intermediate\n\nCustomer’s name: {{1}}\n\n2  {{2}}\n\n3  {{3}}",
+     "answers": {
+      "1": "John Petterson",
+      "2": "12|twelve",
+      "3": "5|five"
+     }
+    },
+    {
+     "title": "Questions 4–5",
+     "type": "gap",
+     "body": "Hours of study per day (weekdays): (3) ______\n\nMost expensive accommodation: {{4}}\n\nFirst Berlin course begins: {{5}}",
+     "answers": {
+      "4": "Bed and breakfast",
+      "5": "8th June"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 6–7",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** things does he need to buy for the course?",
+     "n": [
+      6,
+      7
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "computer",
+      "computer disks",
+      "dictionary",
+      "translation exercises",
+      "textbooks"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 8–10",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "8  Without the student discount, the course costs {{8}} Euros.\n\n9  Payment can be made by credit card or by {{9}}\n\n10  To get a free course you need to find {{10}} other people.",
+     "answers": {
+      "8": "550",
+      "9": "Bank transfer",
+      "10": "Five"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "11  Ministers and officials put the {{11}} of the agriculture business first.\n\n12  Hormones make cattle {{12}} thus making meat production more profitable.\n\n13  The use of hormones was banned over {{13}} ago in Europe.\n\n14  The USA and Canada asked the WTO to declare the ban {{14}}\n\n15  A Danish study shows that hormones are over {{15}} more dangerous than was previously thought.",
+     "answers": {
+      "11": "Profits",
+      "12": "Grow faster",
+      "13": "20 years|twenty years",
+      "14": "Illegal",
+      "15": "200 times"
+     }
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Complete the summary below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Lack of testing\n\nThe government has not been testing beef which is {{16}} much to the anger of Mr. Verral. About {{17}} of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of {{18}} However, when some EU inspectors visited a Brazilian farm, they found a {{19}} of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with {{20}} of salmonella.",
+     "answers": {
+      "16": "Imported",
+      "17": "40%",
+      "18": "(growth) hormones",
+      "19": "Large stockpile",
+      "20": "A rare form"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Complete the summary below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "High achievers\n\nAlthough it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into {{21}} High achievers work hard, but within {{22}} It is also important to choose {{23}} you enjoy. Top achievers spend over {{24}} of their working hours doing work they prefer. They want {{25}} not just external rewards.",
+     "answers": {
+      "21": "Decline",
+      "22": "Strict limits",
+      "23": "A career",
+      "24": "Two-thirds",
+      "25": "Internal satisfaction"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 26,
+       "q": "Top achievers take risks",
+       "options": [
+        "without worrying about the consequences",
+        "only if they are assured of success",
+        "even if they face possible failure"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 27,
+       "q": "Very often perfectionists",
+       "options": [
+        "turn out to be top achievers",
+        "don’t get many results",
+        "are not hard working"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 28,
+       "q": "When top achievers make mistakes",
+       "options": [
+        "they ignore the fact",
+        "they get angry with themselves",
+        "they learn from the experience"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 29,
+       "q": "Top achievers tend to be people who",
+       "options": [
+        "work well with others",
+        "prefer to work alone",
+        "complicate matters"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 30,
+       "q": "Loners",
+       "options": [
+        "want to do everything themselves",
+        "are free of the compulsion to be perfect",
+        "take no notice of rivals"
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–34",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Exposure to bright light",
+       "options": [
+        "stopped production of melatonin in patients",
+        "increased the production of melatonin in many patients",
+        "caused people to crave sweet things"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 32,
+       "q": "Melatonin’s role in SAD is",
+       "options": [
+        "not considered that important",
+        "now fully understood",
+        "not fully understood"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 33,
+       "q": "Subsyndromal SAD",
+       "options": [
+        "is more common than SAD",
+        "has approximately the same number of sufferers as SAD",
+        "is far less common than SAD"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 34,
+       "q": "You would expect the typical SAD sufferer to be",
+       "options": [
+        "a 45 year old man",
+        "a 16 year old girl",
+        "a 25 year old women"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "35  Depression probably has a {{35}} as it seems to run in the family.\n\n36  Many SAD sufferers have a {{36}} craving.\n\n37  Serotonin has a {{37}} effect on the brain.\n\n38  The serotonin system of the brain cannot regulate itself well during {{38}}\n\n39  Some neurotransmitters may be {{39}} in certain cases.\n\n40  Many SAD patients put on fat in late autumn, just as {{40}}",
+     "answers": {
+      "35": "Genetic component",
+      "36": "Carbohydrate",
+      "37": "Soothing",
+      "38": "(the) winter",
+      "39": "Inadequate",
+      "40": "Hibernations"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "6_we.mp3"
+}

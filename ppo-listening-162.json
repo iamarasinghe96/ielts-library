@@ -1,0 +1,180 @@
+{
+ "id": "ppo-listening-162",
+ "module": "listening",
+ "title": "Listening Test 162",
+ "source": "https://practicepteonline.com/ielts-listening-test-162/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below using **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Library Information\n\nMinimum joining age: 18 years\n\nFor registration, must take\n\n- two {{1}} and\n- two forms of I.D. e.g. driving licence, {{2}}\n\nCost to join per year (without current student card): £{{3}}\n\nNumber of items allowed: (members of public) {{4}}\n\nLogin times: four weeks\n\nFines start at £{{5}}\n\nComputers can be booked up to {{6}} hours in advance\n\nLibrary holds most national papers, {{7}} , and magazines need {{8}} to use photocopier\n\nCreative Writing class\n\n- tutor is John {{9}} and\n- held on {{10}} evenings",
+     "answers": {
+      "1": "photos",
+      "2": "bank statement",
+      "3": "125 per year",
+      "4": "8|eight",
+      "5": "1.50",
+      "6": "48",
+      "7": "local papers",
+      "8": "cards",
+      "9": "grantigham",
+      "10": "friday"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "In 1993 Dan Pearman went to Ecuador",
+       "options": [
+        "as a tourist guide",
+        "as part of his studies",
+        "as a voluntary worker"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "Dan’s neighbour was successful in business because he",
+       "options": [
+        "employed carpenters from the area",
+        "was the most skilled craftsman in the town",
+        "found it easy to reach customers"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 13,
+       "q": "Dan says the charity relies on",
+       "options": [
+        "getting enough bicycles to send regularly",
+        "finding new areas which need the bicycles",
+        "charging for the bicycles it sends abroad"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "What does Dan say about the town of Rivas?",
+       "options": [
+        "It has received the greatest number of bikes",
+        "It has almost as many bikes as Amsterdam",
+        "Its economy has been totally transformed"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 15,
+       "q": "What problem did the charity face in August 2000?",
+       "options": [
+        "It couldn’t meet its overheads",
+        "It had to delay sending the bikes",
+        "It was criticized in the British media"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 16–17",
+     "instructions": "Write **NO MORE THAN ONE WORD OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "16  How much money did the charity receive when it won an award? {{16}}\n\n17  What is the charity currently hoping to buy? {{17}}",
+     "answers": {
+      "16": "pound 75,000",
+      "17": "computers"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 18–20",
+     "instructions": "Which **THREE** things can the general public do to help the charity Pedal Power?",
+     "n": [
+      18,
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "organise a bicycle collection",
+      "repair the donated bikes",
+      "donate their unwanted tools",
+      "do voluntary work in its office",
+      "hold an event to raise money",
+      "identify areas that need bikes",
+      "write to the government"
+     ],
+     "a": [
+      "C",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–30",
+     "instructions": "Choose the table below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "‘Student Life’ Video Project\n\n|  | Cristina | Ibrahim |\n| Enjoyed: | – using the camera / – going to British {{21}} | contact with students doing other courses (has asked some to {{22}} with him) |\n| Most useful language practice: | – listening to instructions / – learning {{23}} vocabulary | listening to British students’ language because of: / – normal speed / – large amount of {{24}} |\n| General usefulness: | – operating video camera / – working with other people: / – learning about {{25}} / – compromising / – {{26}} people who have different views | the importance of {{27}} |\n| Things to do differently in future: | – decide when to {{28}} each stage at the beginning / – make more efforts to {{29}} with the camera | do not make the film too {{30}} |",
+     "answers": {
+      "21": "home",
+      "22": "come to dinner",
+      "23": "technical",
+      "24": "slang",
+      "25": "cooperating",
+      "26": "persuading",
+      "27": "editing",
+      "28": "complete",
+      "29": "experiment",
+      "30": "long"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "GEOGRAPHY\n\n- more than {{31}} times as big as the UK\n- most of the area is classified as {{32}}\n\nRESEARCH STATIONS\n\n- {{33}} is integrated with technical support\n- stations contain accommodation, work areas, a kitchen, a {{34}} and a gym\n- supplies were brought to Zero One station by sledge from a {{35}} at the edge of the ice 15 km away\n- problem of snow build-ups solved by building stations on {{36}} with adjustable legs\n\nFOOD AND DIET\n\n- average daily requirement for an adult in Antarctica is approximately {{37}} kilocalories\n- rations for field work prepared by process of freeze-drying\n\nRESEARCH\n\nThe most important research focuses on climate change, including\n\n- measuring changes in the ice-cap (because of effects on sea levels and {{38}} )\n- analysing air from bubbles in ice to measure {{39}} caused by human activity\n\nWORK OPPORTUNITIES\n\nMany openings for {{40}} people including\n\n- research assistants, administrative and technical positions",
+     "answers": {
+      "31": "58",
+      "32": "desert",
+      "33": "science",
+      "34": "small hospital",
+      "35": "ship",
+      "36": "platforms",
+      "37": "3500",
+      "38": "currents",
+      "39": "pollution",
+      "40": "young"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "162_we.mp3"
+}

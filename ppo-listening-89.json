@@ -1,0 +1,209 @@
+{
+ "id": "ppo-listening-89",
+ "module": "listening",
+ "title": "Listening Test 89",
+ "source": "https://practicepteonline.com/ielts-listening-test-89/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN ONE WORD OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "FAMILY EXCURSIONS\n\nCruise on a lake\n\n- Travel on an old steamship\n- Can take photos of the {{1}} that surround the lake\n\nFarm visit\n\n- Children can help feed the sheep\n- Visit can include a 40 minute ride on a {{2}}\n- Visitors can walk in the farm’s {{3}} by the lake\n- {{4}} is available at extra cost\n\nCycling trips\n\n- Cyclists explore the back road\n- A {{5}} is provided\n- Only suitable for cyclists who have some {{6}}\n\no Bikes can be hired from {{7}} (near the cruise ship terminal)\n\n- Cyclists need:\n\no A repair kit\n\no Food and drink\n\no A {{8}} (can be hired)\n\n- There are no {{9}} or accommodation in the area\n\nCost\n\n- Total cost for whole family of cruise and farm visit: ${{10}}",
+     "answers": {
+      "1": "mountains",
+      "2": "horse",
+      "3": "gardens",
+      "4": "lunch",
+      "5": "map",
+      "6": "experience",
+      "7": "Ratchesons",
+      "8": "helmet",
+      "9": "shops",
+      "10": "267"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "According to the manager what do most people like about the job of kitchen assistant?",
+       "options": [
+        "the variety of work",
+        "the friendly atmosphere",
+        "the opportunities for promotion"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "The manager is concerned about some of the new staff’s",
+       "options": [
+        "jewelry",
+        "hair styles",
+        "shoes"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "The manager says that the day is likely to be busy for kitchen staff because",
+       "options": [
+        "it is a public holiday",
+        "the head chef is absent",
+        "the restaurant is almost fully booked"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "Only kitchen staff who are 18 or older are allowed to use",
+       "options": [
+        "the waste disposal unit",
+        "the electric mixer",
+        "the meat slicer"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 15–16",
+     "instructions": "Choose **TWO** letter A-E. According to the manager which **TWO** things can make the job of kitchen assistant stressful?",
+     "n": [
+      15,
+      16
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "they have to follow orders immediately.",
+      "the kitchen gets very hot",
+      "they may not be able to take a break",
+      "they have to do overtime",
+      "the work is physically demanding"
+     ],
+     "a": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 17–20",
+     "type": "select",
+     "body": "- **A**  training courses\n- **B**  food stocks\n- **C**  first aid\n- **D**  breakages\n- **E**  staff discounts\n- **F**  timetables\n\nWhat is the responsibility of each of the following restaurant staff?\n\nChoose FOUR answers from below.\n\nResponsibilities\n\nRestaurant staff\n\n17  Joy Parkins {{17}}\n\n18  David Field {{18}}\n\n19  Dexter Wills {{19}}\n\n20  Mike Smith {{20}}",
+     "options": [
+      "A  training courses",
+      "B  food stocks",
+      "C  first aid",
+      "D  breakages",
+      "E  staff discounts",
+      "F  timetables"
+     ],
+     "answers": {
+      "17": "F",
+      "18": "C",
+      "19": "D",
+      "20": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What will be the main topic of Trudie and Stewart’s paper?",
+       "options": [
+        "how public library services are organized in different countries",
+        "how changes in society are reflected in public libraries",
+        "how the funding of public libraries has changed"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "They agree that one disadvantage of free digitalized books is that",
+       "options": [
+        "they may take a long time to read",
+        "they can be difficult to read",
+        "they are generally old"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "Stewart expects that in the future libraries will",
+       "options": [
+        "maintain their traditional function",
+        "become centres for local communities",
+        "no longer contain any books"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 24–30",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Study of local library: possible questions\n\n- Whether it has a {{24}} of its own\n- Its policy regarding noise of various kinds\n- How it’s affected by laws regarding all aspects of {{25}}\n- How the design needs to take the {{26}} of customers into account\n- What {{27}} is required in case of accidents\n- Why a famous person’s {{28}} is located in the library\n- Whether it has a {{29}} of local organisations\n- How it’s different from a library in a {{30}}",
+     "answers": {
+      "24": "budget",
+      "25": "employment",
+      "26": "safety",
+      "27": "insurance",
+      "28": "diary",
+      "29": "database",
+      "30": "museum"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Four business rules\n\n- Many business values can result in {{31}}\n- Senior managers need to understand and deal with the potential {{32}} that may result\n\nCollaboration\n\n- During a training course the speaker was in a team that had to build a {{33}}\n- Other teams experienced {{34}} from trying to collaborate\n- The speaker’s team won because they reduced collaboration\n- Sales of a {{35}} were poor because of collaboration\n\nIndustriousness\n\n- Hard work may be a bad use of various company {{36}}\n- The word lazy in the context refers to people who avoid doing tasks that are {{37}}\n\nCreativity\n\n- An advertising campaign for a {{38}} was memorable but failed to boost sales\n- Creativity should be used as a response to a particular {{39}}\n\nExcellence\n\n- According to one study on average pioneers had a {{40}} that was far higher than that of followers.",
+     "answers": {
+      "31": "damage",
+      "32": "side effects",
+      "33": "bridge",
+      "34": "confusion",
+      "35": "smartphone",
+      "36": "resources",
+      "37": "unnecessary",
+      "38": "chocolate bar",
+      "39": "problem",
+      "40": "market share"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "89_we.mp3"
+}

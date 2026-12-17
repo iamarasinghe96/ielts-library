@@ -1,0 +1,253 @@
+{
+ "id": "ppo-listening-30",
+ "module": "listening",
+ "title": "Listening Test 30",
+ "source": "https://practicepteonline.com/ielts-listening-test-30/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the following form with **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "PERSONAL DETAILS FOR HOMESTAY APPLICATION\n\n| First Name | {{1}} |\n| Family Name | Yuichini |\n| Gender | Female |\n| Age | 28 |\n| Passport Number | {{2}} |\n| Nationality | Japanese |\n| Course enrolled | {{3}} |\n| Length of the course | {{4}} |\n| Homestay time | {{5}} |",
+     "answers": {
+      "1": "Keiko",
+      "2": "JO6337",
+      "3": "advanced english studies",
+      "4": "5 months|five months",
+      "5": "about 4 months"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Question 6",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      6
+     ],
+     "pick": 2,
+     "q": "Which kind of family does the girls prefer?",
+     "options": [
+      "A big family with many young children",
+      "A family without smoker or drinkers",
+      "A family without any pets",
+      "A family with many animals or pets"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "title": "Questions 7–10",
+     "type": "gap",
+     "body": "Fill in the blanks with NO MORE THAN THREE WORDS for each answer.\n\n7  Although the girl is not a vegetarian, she doesn’t eat a lot of meat. Her favourite food is {{7}}\n\n8  The girls has given up playing handball. Now, she just play {{8}} with her friends at weekends.\n\n9  The girl does not like the bus because they are always late. She would rather {{9}}\n\n10  The girl can get the information about the homestay family that she wants {{10}}",
+     "answers": {
+      "7": "seafood",
+      "8": "tennis",
+      "9": "take the train",
+      "10": "this afternoon"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–20",
+     "instructions": "Complete the notes by filling in the blanks with **NO MORE THAN THREE WORDS** AND/OR NUMBER for each answer.",
+     "type": "gap",
+     "body": "NOTES\n\nVISAS\n\nNow Eznina visas are needed by almost all nationalities.\n\nNormal visas last {{11}}\n\nYou need to pay {{12}} for the visa.\n\nPrice may change from time to time\n\nSome Enzian consulates neighbouring countries require you to provide a letter to {{13}}\n\nYou can get information of major embassies on {{14}} of the student handbook.\n\nIf you want to re-enter Eznia, you must get a multi-entry visa.\n\nSOME MISCELLANEOUS GENERAL ADVICE\n\nIf you carry a lot of money, you need to complete a {{15}}\n\nRemember to declare all your items, especially expensive items, on a {{16}}\n\nYou are advised to carry a health certificate. The one you need is the {{17}}\n\nNOTES FOR STUDENTS\n\nIf you wish to get a youth fare card, you should show your {{18}}\n\nDue to the bureaucracy in Eznia, you are advised to take at least {{19}} passport photos with you.\n\nCURRENCY\n\nPounds and US dollars are not very useful now in Eznia, so you should take {{20}} or ______ with you.",
+     "answers": {
+      "11": "90 days",
+      "12": "30 pounds",
+      "13": "confirm your nationality",
+      "14": "page 13",
+      "15": "currency form",
+      "16": "tourist export form",
+      "17": "BM276",
+      "18": "international student card",
+      "19": "12|twelve",
+      "20": "Yen, Australian dollar"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "21  The woman being interviewed is now working in the bank. Her occupation is {{21}}\n\n22  The woman usually spends about {{22}} when she goes shopping.\n\n23  The woman often goes to {{23}} because she finds them convenient.\n\n24  According to the woman, {{24}} is/are her most difficult thing(s) to buy.",
+     "answers": {
+      "21": "cashier",
+      "22": "50 pounds",
+      "23": "big department store",
+      "24": "jeans"
+     }
+    },
+    {
+     "title": "Questions 25–27",
+     "type": "gap",
+     "body": "Fill in the blanks with ONE WORD AND/OR A NUMBER for each answer.\n\n- 50% of the people being interviewed spend {{25}} a month.\n- 15% of the people being interviewed spend {{26}} a month.\n- 35% of the people being interviewed spend {{27}} a month.",
+     "answers": {
+      "25": "45 pounds",
+      "26": "75 pounds",
+      "27": "20 pounds|twenty pounds"
+     }
+    },
+    {
+     "title": "Questions 28–30",
+     "type": "select",
+     "body": "Mark THREE letter that represent the correct answer.\n\nMost of the people being interviewed think that______is/are most difficult to buy.\n\n28  {{28}}\n\n29  {{29}}\n\n30  {{30}}\n\n- **A**  Books\n- **B**  Study Materials\n- **C**  Foods\n- **D**  Trousers\n- **E**  Shoes\n- **F**  Sportswear",
+     "options": [
+      "A  Books",
+      "B  Study Materials",
+      "C  Foods",
+      "D  Trousers",
+      "E  Shoes",
+      "F  Sportswear"
+     ],
+     "answers": {
+      "28": "D",
+      "29": "E",
+      "30": "F"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Choose the correct letter, A, B, or С.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "What does the lecturer provide for those who are interested in doing extra reading?",
+       "options": [
+        "Personal consultation sessions.",
+        "Extra materials, such as a booklist.",
+        "Mid-term examination.",
+        "Free glasses."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 32,
+       "q": "In the past, time management meant you needed to",
+       "options": [
+        "reduce your stress.",
+        "plan for every hour of the week.",
+        "own a good watch.",
+        "set goals and try to achieve these goals."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 33,
+       "q": "Today, wise time management means you need to",
+       "options": [
+        "set goals and work in a systematic way.",
+        "work faster.",
+        "set an overview of your assignment.",
+        "make a list, plan for everything and try to stick to this plan."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 34,
+       "q": "In this college, students are assigned ____________ at the end of each semester.",
+       "options": [
+        "team projects.",
+        "final term examinations.",
+        "essays.",
+        "time management courses."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 35,
+       "q": "One sign he lecturer mentions that students feel under pressure is",
+       "options": [
+        "library books go missing.",
+        "students get angry for no reason.",
+        "lower class attendance rates.",
+        "trouble at the library."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 36,
+       "q": "What kind of suggestion does the lecturer give to the students?",
+       "options": [
+        "Making a very detailed plan of their daily activities.",
+        "Not being so stressed just because there is an assignment.",
+        "A regular one-hour session in their personal timetables.",
+        "Wearing comfortable shoes."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 37,
+       "q": "According to the lecturer, there are three kinds of planners. They are:",
+       "options": [
+        "one weekly planner, one daily planner and one hour planner.",
+        "one yearly planner, one weekly planner and one daily planner.",
+        "one term planner, one monthly planner and one weekly planner.",
+        "one term planner, one weekly and one daily planner."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 38,
+       "q": "If you want to set an overview of your time, you should need at least",
+       "options": [
+        "one week.",
+        "half a week.",
+        "one month.",
+        "one term."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 39,
+       "q": "The daily planner of time is mainly concerned with",
+       "options": [
+        "the detailed planning.",
+        "how to plan all available time.",
+        "TV schedules.",
+        "an overview of everything you need to do for several days."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 40,
+       "q": "According to the lecturer, wise time management may have the following benefit:",
+       "options": [
+        "having more time to spend on relaxation and other activities.",
+        "improving your performance in the final term assignment.",
+        "helping you write better essays.",
+        "improving your memory."
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "30_we.mp3"
+}

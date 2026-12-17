@@ -1,0 +1,222 @@
+{
+ "id": "ppo-reading-61",
+ "module": "reading",
+ "title": "GT Reading Test 61",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-61/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Community business cards\n\nA – HAIRDRESSING\n\nGinger’s Unisex Hair Studio\n\nSPECIAL\n\nWed & Thurs only\n\nColour/Foils & Blow-wave and\n\nReceive a FREE Haircut\n\nEnquiries to 9489 8888\n\nShop 5 Smith Arcade\n\n104 Old Northern Hwy, Northland\n\nB – DRY CLEANERS\n\nFor quality & friendly service\n\n- Wedding & evening dresses\n- Duvets & blankets\n- Curtains\n- Woollens/silks etc.\n- Alterations and mending\n\nPhone 9244 0000\n\nShop 1, Mundaring Shopping Centre\n\n700 Great Eastern Highway, Mundaring\n\nC – GOOD MANNERS DOG TRAINING Dog daycare & training centre\n\n- Small classes for all ages\n- Positive methods\n- Qualified trainer\n- Classes in Westland & hills\n\nEnquiries: 9244 4056 or 5419 924 133\n\nWeb: www.goodmanners.net.au\n\nD – CLEANING\n\nA-TOP CLEANING\n\nCarpet steam cleaning\n\nWindow cleaning\n\n28 yrs Owner operator\n\nPhone: 4419 924 575\n\nE – BUILDING SERVICES GCH CONSTRUCTION\n\nGreg, qualified tradesman\n\nBricklaying & limestone\n\nPaving & concrete\n\nBuilding maintenance\n\nRenovations & new homes\n\n6423 233 058\n\ngchconstruction@bigpond.com\n\nF – AIR CONDITIONING & GAS\n\nMarkham Air & Appliances Pty Ltd\n\nSplit system installations\n\nAir-conditioning service & repairs\n\nAppliance service & repair (gas & electric)\n\nPhone: 4468 118 491\n\nEftpos available\n\nThe business cards above are from a Local shop noticeboard. They offer local services. Look at the six business cards, A-F. For which card are the following statements true? Note: you may use any letter more than once.\n\nHIGHLIGHTS OF PERU SIGHTSEEING HIGHLIGHTS\n\n- Lima Discover the city’s colonial sights, including the expansive Plaza San Martin and its impressive cathedral and government palace; visit the Church of San Francisco and its catacombs.\n- Sacred Valley Visit Awanakancha and meet llamas, vicunas and alpacas; pick up some handicrafts at the lively Pisac market; explore the massive Inca fortress of Ollantayambo.\n- The Vistadome Ride aboard the Vistadome train to Machu Picchu; enjoy large panoramic windows, first-class service and a light meal.\n\nINSIDER HIGHLIGHTS\n\n- Hidden Treasures Enjoy at least one surprise Hidden Treasure experience, unique to your itinerary, courtesy of your expert tour director.\n- Be My Guest Join Doctor Francisco Diez Canseco Tavara, the descendant of an old Peruvian family, for a welcome reception and typical Peruvian lunch; visit the beautiful estate and learn about the Diez\n\nCanseco family’s and Peru’s history.\n\n- Machu Picchu Immerse yourself in the history and atmosphere of this UNESCO World Heritage Site on a guided tour and during free time for independent exploration.\n- Cusco Delve into the city’s Inca and Spanish colonial past; explore the Plaza de Armas; visit the Church of Santo Domingo and Korikancha or Temple of the Sun; explore the citadel of Sacsayhuaman and nearby shrines and Inca warehouses.\n- Audio headsets For all guided visits and included sightseeing.\n- Local speciality Visit a weaving centre in the Sacred Valley to watch artisan weavers at work; on the way to Cusco, visit a chicheria and taste chichi, the traditional Andean corn beer.\n- Local expert Meet Kike Pinto, founder and Director of the Museum of Andean and Amazon Musical Instruments, for a presentation on Andean instruments and music in Cusco.\n\nDINING HIGHLIGHTS\n\n- Welcome reception with your tour director in Lima\n- 7 full breakfasts\n- 1 picnic box lunch\n- 2 three-course dinners\n- farewell dinner with wine and folklore show in Cusco\n- Be My Guest with wine in Lima\n\nCLASS HIGHLIGHTS\n\n- Includes all first-class features\n- A Trafalgar bonus-all Intra-Air Flights: Lima to Cusco and Cusco to Lima, including porter service at all airports\n- Qualified local guides in Lima, the Sacred Valley, Machu Picchu and Cusco\n- Souvenir photo captures treasured memories of your trip with a complimentary group photo taken at a landmark location.\n\nSEASONAL INFLUENZA VACCINATION PROGRAM\n\nGet vaccinated\n\nInfluenza, commonly known as the flu, is caused by a virus which spreads easily from person to person through infected droplets in the air and by hands infected with the virus.\n\nThe virus infects your nose, throat and, sometimes, your lungs. In most people it causes mild to moderate symptoms for about a week, but some people can develop severe illness and complications which may need to be treated in hospital and can even result in death.\n\nFlu complications include pneumonia and bronchitis. Flu can also make some underlying medical conditions worse.\n\nFlu is a vaccine-preventable disease. Because the flu virus is constantly changing, it is necessary to get vaccinated every year. The flu vaccine protects against the three strains of the virus which are most likely to occur over the winter. Vaccination is recommended in autumn to give time for immunity to develop before the flu season starts. You cannot get flu from the vaccine.\n\nTo prevent complications from flu it is recommended that people in the eligible groups outlined in this brochure get vaccinated each year.\n\n65 years and over\n\nPeople aged 65 years and over have the highest risk of complications associated with seasonal flu. Vaccination decreased hospitalisation and mortality rates by up to 50 per cent.\n\nIndigenous people\n\nRespiratory diseases are major causes of preventable sickness and death in Indigenous people. All Indigenous people are now eligible for the free flu vaccine from 15 years of age.\n\nPregnancy\n\nPregnant women are at higher risk of severe complications associated with the virus. The flu vaccine is safe for pregnant women, including in the first trimester. Vaccinating against flu during pregnancy also provides protection for the baby during the first vulnerable months of life.\n\nPeople medically at risk\n\nPeople with some existing medical conditions are at increased risk of complication from flu and may now be eligible for free seasonal flu vaccine. These include anyone who is over six months of age and has a condition such as:\n\n- heart disease\n- chronic respiratory conditions\n- chronic illness requiring medical follow-up or hospitalisation in the past year\n- diseases of the neuromuscular system\n- impaired immunity, or\n- aged six months to 10 years and on long-term aspirin therapy.",
+   "groups": [
+    {
+     "title": "Questions 1, 2, 4",
+     "type": "select",
+     "body": "1  Which service provides daycare? {{1}}\n\n2  Which service is provided at a local shopping centre? {{2}}\n\n4  Which service offers something free? {{4}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "1": "C",
+      "2": "B",
+      "4": "A"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Question 3",
+     "instructions": "Choose **THREE** letters.",
+     "n": [
+      3
+     ],
+     "pick": 3,
+     "q": "Which three services provide improvements to the home? (Ex: A,B,C)",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": [
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "title": "Questions 5–10",
+     "instructions": "Do the following statements agree with the information in the travel guide? In boxes 5-10 on your answer sheet, write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** If there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 5,
+       "q": "The capital city of Peru, Lima, is the main highlight of the tour.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 6,
+       "q": "Guests will travel by train to Machu Picchu.",
+       "a": "TRUE"
+      },
+      {
+       "n": 7,
+       "q": "Guests will have the opportunity to meet a descendant of an old Peruvian family.",
+       "a": "TRUE"
+      },
+      {
+       "n": 8,
+       "q": "Kike Pinto is a local expert musician who plays traditional Andean instruments.",
+       "a": "FALSE"
+      },
+      {
+       "n": 9,
+       "q": "The farewell dinner will include a range of traditional Peruvian food.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 10,
+       "q": "A souvenir group photo can be purchased at the end of the tour.",
+       "a": "FALSE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 11–14",
+     "instructions": "Answer the questions below. Choose **NO MORE THAN THREE WORDS** for the text for each answer.",
+     "type": "gap",
+     "body": "Influenza is a virus which is easily spread from person to person via infected droplets in the air and by {{11}} with the virus.\n\nIt is necessary to {{12}} against influenza because the virus is constantly changing.\n\nThe influenza virus can lead to medical complications such as {{13}}, or can make existing medical conditions worse.\n\nIt is recommended that vaccination take place in autumn so that {{14}} before the winter flu season starts.",
+     "answers": {
+      "11": "hands infected",
+      "12": "get vaccinated",
+      "13": "pneumonia and|or bronchitis",
+      "14": "immunity can develop"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Guard against burnout!\n\nBurnout doesn’t just affect people in the workforce-high school students who feel bored, overwhelmed and overworked can also be at risk. A Finnish study looking at burnout in students found it was linked to high expectations of school demands, feeling cynical about school work and feeling inadequate as a student. But being prepared, studying well and having reasonable expectations about results could help avoid burnout.\n\nDepartment of Education psychologist Penelope Radunovich said that there were ways to avoid burning out before the final exams. The first was to set up a good study environment. While some students could study while talking to someone and with the TV blaring, others needed perfect silence.\n\nMs Radunovich said students needed to work out what worked for them. She said the most important thing for students to do was to make sure they understood the material. ‘Spend 30 minutes studying, learning and understanding, then take 10 minutes to question yourself,’ she said. ‘Say do I understand this? Could I tell my mother or a stranger or my friends what I have been doing? If there is nobody to explain it to, do it out loud and, if you don’t understand it, go over it again.\n\n‘If you can explain what you’ve learnt, then you have understood.’\n\nParents can help prevent burnout by keeping an eye on their children and how much study they are doing. If a Year 12 student is becoming cynical about their work or they look like they are studying to the point of exhaustion, then she suggests chatting to them or offering to take them to the movies and away from the study environment.\n\n‘I asked kids about burnout and they said some people do feel burnt out and, when they get to that point, they stop working and go do some exercise or have a snack, listen to some music or talk to their friends,’ she said. ‘The kids who do really well are the ones who do a lot of other things.’\n\nCAMPUS LIBRARY INFORMATION\n\n[I] All students are automatically registered as Library members. Your Student ID card is your library card and printing/photocopying charge card. Student ID cards are available from the library; cost $5.00. You are entitled to borrow up to 6 items at any one time, two of which can be videos, DVDs, CDs or cassettes. Books can be borrowed for 2 weeks, DVDs, CDs and videos for one week. Some items in\n\nhigh demand may have restricted (shorter) borrowing periods.\n\nII Borrowed items should be returned on or before their due date. If you do not return items on time you will not be able to borrow until they are returned. It is your responsibility to ensure all items are returned in good condition. You will be invoiced for lost or damaged items. Most items may be renewed once, provided they are not overdue or required by other borrowers. This may be done at the library or on the phone.\n\nIII You may reserve items currently on loan or at another Polytechnic West campus by asking library staff to place a hold for you. Polytechnic West students are entitled to borrow resources from most other T AFE colleges and from Murdoch, Notre Dame and Edith Cowan universities. Students can apply direct to their choice of host institution for reciprocal borrowing.\n\nYou will need to take:\n\n- Current enrolment form from Polytechnic West\n- Current student/library ID card\n\nIV The library has reference resources to help you find the information you need. These are the Not For Loan items. Staff can also show you a range of online databases and internet sites relevant to your area of study via the library website. The library website provides online access to the library catalogue, interactive tours, surf skills, help sheets, referencing and subject guides, useful websites and search engines, and full-text journal and newspaper articles from our online databases. Click on the ‘Databases’ link to access databases including: Australian Standards, Building Code of Australia, Ebsco, General OneFile, Learning Federation, Netlibrary (E-books), Oxford Dictionary, Proquest and World Book.\n\nV Computers and an MFD (for printing) are available in the library for students to use for study purposes. These computers provide access to online databases and the internet. A range of software applications found in the classrooms are also available on the library computers. Please book a computer before use. Write your student ID number on the booking sheet in the time slot for the computer you wish to use. Each computer is numbered. Printing, photocopying and scanning are available in the library. You can print/ photocopy in colour or black and white, in A4 and A3 sizes. Binding is available at the Print Cell.\n\nVI Postal loans and off-campus library services are available for external students. Contact your relevant library for further details.\n\nVII The library website provides online access to the library catalogue, interactive tours, surf skills, help sheets, referencing and subject guides, useful websites and search engines, and full-text journal and newspaper articles from our online databases. Click on the ‘Databases’ link to access databases including: Australian Standards, Building Code of Australia, Ebsco, General OneFile, Learning Federation, Netlibrary (E-books), Oxford Dictionary, Proquest and World Book. The library catalogue is a database of the resources held by Training WA libraries and Department of Training library. You can limit your search to items located at your campus, or within all Polytechnic West libraries.",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 15-21 on your answer sheet, write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** If there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 15,
+       "q": "High school students can avoid study burnout by studying well, and by having reasonable, but not overly high, expectations of results.",
+       "a": "TRUE"
+      },
+      {
+       "n": 16,
+       "q": "It doesn’t matter where a student decides to study, as study environment has no effect on study burnout.",
+       "a": "FALSE"
+      },
+      {
+       "n": 17,
+       "q": "Final-year high school students experience more burnout than any other group of students.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 18,
+       "q": "One way to assess your learning is to try to explain what you have learnt to someone else.",
+       "a": "TRUE"
+      },
+      {
+       "n": 19,
+       "q": "Successful exam students are usually those who give up other social and sports activities and focus on their study.",
+       "a": "FALSE"
+      },
+      {
+       "n": 20,
+       "q": "If a student is studying too much, it is advised that parents offer to take him/her out, away from the study environment.",
+       "a": "TRUE"
+      },
+      {
+       "n": 21,
+       "q": "According to a study in Finland, students who stopped socialising with friends before exams had a higher rate of burnout.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "The passage above has seven paragraphs labelled I-VII. Which paragraphs contain the following information? You need only one letter for each answer, but each letter may be used in more than one answer.",
+     "type": "select",
+     "body": "22  What I can do if I have not finished a book by the time I need to return it. {{22}}\n\n23  How long I can borrow items for. {{23}}\n\n24  What I should do if this particular library does not have the book I need. {{24}}\n\n25  What I can do if I need a book, but live too far away from the library. {{25}}\n\n26  What I can do if another borrower has the book I want. {{26}}\n\n27  What I can do if I would like extra help with some research, but there is nothing on the shelves. {{27}}",
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi"
+     ],
+     "answers": {
+      "22": "B",
+      "23": "A",
+      "24": "C",
+      "25": "F",
+      "26": "C",
+      "27": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "FOOD AND DRINK IN CHINA\n\n[A] Most Westerners will have tasted and enjoyed Chinese food in various forms in their own countries, and may even have learned the delicate art of eating with chopsticks. But they may be less prepared for what the writer Colin Thubron memorably describes as the ‘passionate relationship’ of the Chinese to food. Folk memories of famine are recent (the last were in the 1960s) and there are still areas where people’s diet is limited and poor.\n\nRefrigeration is more widespread now, but the Chinese almost never eat ‘ready meals’; food is freshly cooked for each meal, and fish, meat and poultry are often killed only a short time before they are cooked. Shopping in the markets or shops is done with immense gusto, and everything is prodded, shaken, sniffed and thoroughly checked before being purchased.\n\nIt is debatable whether, in purely Western terms, the Chinese eat a ‘healthy’ diet. They eat many vegetables, things are cooked fast so that the goodness is not destroyed, and people eat small quantities fairly frequently-‘grazing’, rather than eating huge meals at one sitting, which is one reason why they tend to be much slimmer than people in the increasingly obese West. On the other hand they use a large amount of the very salty MSG (monosodium glutamate, or taste powder) in their cooking, as well as sugar; and in some regions of China there is a high incidence of certain types of cancer, due to the overuse of pickling, the only way some vegetables can be preserved through the winter.\n\nAt any rate, the Western visitor will experience a fantastic range of different foods, some wonderful (dumplings, tofu, sweet and sour soup, Mongolian hotpot, and hundreds more treats), and some less to Western tastes, such as ‘hundred-year- old eggs’ or donkey stew. If the Westerner is overwhelmed by a desire for a more familiar food, these days help is at hand. In the bigger cities, though more rarely in the rural areas, there are plenty of fast- food outlets selling hamburgers and pizzas; there are some Italian, Indian, Japanese, Korean and Mexican restaurants, and also newly opened supermarkets (mostly French) that sell the foods of which, in the past, homesick Westerners could only dream-for example, bread, cheese, milk, coffee and real chocolate.\n\n[B] Chinese local dishes are said to have four, eight and ten culinary schools, depending on which authority is consulted. Canton, Shandong, Sichuan and Yangzhou make up four of them: if you count Hunan, Fujian, Anhui and Zhejiang, you have eight culinary schools; add in Beijing and Shanghai, and that makes ten. You should also try the Middle Eastern-type cooking of the Muslim minorities, such as the Hui and Uighur people, whose roadside stalls produce wonderful (and very cheap) lamb kebabs wrapped in naan bread with salad and hot spicy sauce. Here are a few pointers about some of the schools of cookery.\n\n[C] Cantonese cuisine adopts the good points of all other culinary schools, and its selection of ingredients is extensive. River food and seafood are widely used, as well as birds, rats, snakes and insects. There is a saying that ‘The Cantonese will eat anything with wings, except a plane, and anything with four legs, except a table.’ Cantonese cuisine pays attention to the use of fresh ingredients and has unique cooking methods. Representative dishes are ‘three kinds of snake stewed’, cat meat, snake soup, casserole mountain turtle and crispy skin suckling pig. Shandong cuisine is dominated by seafood, reflecting its nature as a peninsula surrounded by the sea. Typical dishes include stewed sea cucumber with scallion, stewed snakehead eggs, sea slugs with crab ovum, Dezhou grilled chicken and walnut kernel in cream soup. Sichuan cuisine is renowned for its searingly hot, peppery flavour. The varietyof tastes is summed up in the phrase ‘a hundred dishes with a hundred flavours’. Famous dishes include shredded pork with fish flavour, stewed beancurd with minced pork in pepper sauce, and dry-roast rock carp. Those who are not used to extremely hot food should proceed with care. The Sichuanese use a special black pepper that leaves the lips numb-a bit frightening the first time it happens, but not unpleasant when one grows accustomed to it. Huaiyang cuisine integrates the cream of dishes in Yangzhou, Zhenjiang, Huaian and other places south of the Yangtze River, stressing freshness and tenderness, careful preparation, cutting skill, bright colour, beautiful arrangements and light flavouring. Famous dishes include beggar’s chicken, fried mandarin fish with sweet and sour sauce, sliced chicken with egg white, salted duck, steamed crab meat and minced pork balls cooked in a casserole.\n\n[D] Vegetable dishes have been popular since the Song dynasty (960-1279) and they were greatly developed in the Ming and Qing dynasties (1368-1911). They were divided into three schools: Monastery Vegetable Dishes, Court Vegetable Dishes and Folk Vegetable Dishes. The main features of vegetable dishes are their unique style and their health benefits. Main materials include green leaf vegetables, fruit, edible mushrooms, and bean-curd products with vegetable oil as a condiment, all of which are delicious in taste, rich in nutrition, easy to digest, and believed to be helpful in preventing cancer.\n\n[E] The Chinese drink large quantities of tea (mostly ‘green tea’, as opposed to the ‘black’ tea that is more commonly drunk in the West) and they add no milk or sugar. Tea is drunk constantly at meetings and at work, less so in restaurants and at formal meals, though it is always available if asked for. It is usually served in mugs with lids to keep it warm. Teabags and tea strainers are not used, and drinking tea without swallowing a mouthful of tea leaves requires concentration: try using the lid as a strainer when sipping. Tea is divided into green, black, perfumed, white and Wulong tea. The most valuable green teas are Longjing and Biluochun; black tea, Qihong and Yunfeng; scented tea, Jasmine; white tea, Yinzhenbaihao, Gongmei and Shoumei; Wulong tea, Dahongpao and Tieguanyin. The Chinese will frequently give beautifully decorated tea caddies of special teas as a present.\n\nOther drinks you may be offered are yellow rice wine, served hot in little porcelain cups. It tastes rather like sherry. More lethal is maotai, the Chinese answer to vodka; there are also many light Chinese beers, as well as a growing range of Chinese wines-Great Wall wine is perhaps the best known and has improved considerably since the producers set up a joint venture with a French wine-grower. Soft drinks such as mineral water and Coca Cola are available everywhere, and fruit juices made from the exotic tropical fruits grown in the south of China are delicious.\n\n[F] One interesting development in the 1990s has been the re-emergence of teahouses, traditionally the haunts of the intellectuals and literati, who would idle away hours in stimulating conversation or in composing poems. In workaholic, post-liberation China, such establishments were considered a decadent remnant of the feudal society. But with the emergence of the five-day working week, and with more emphasis on quality leisure time, the traditional teahouse is once again blossoming in major cities. Teahouses have one thing in common: tranquillity-a precious commodity in China. The quiet atmosphere is broken only by leisurely music played on the zheng, a twenty-one- or twenty-five-stringed plucked instrument, in some ways similar to the zither. Conversation tends to be carried out in hushed tones. Teahouses are located at quiet places in beautiful surroundings, often near lakes; most cities have several now. The teahouse has its own slot on TV, too-the British television company Granada has coproduced with Chinese TV a 230-part TV soap called Joy Luck Street, based around the comings and goings in a teahouse; it was inspired by the long-running British TV soap Coronation Street, whose central location is a good old English pub.\n\n[G] Among men in China, much less so among women, smoking is widespread, and at formal meals cigarettes are almost always offered along with the tea. Most Chinese people do not seem to be at all worried about the links between smoking and health problems. It is very hard to escape from other people’s cigarettes in restaurants. Young Chinese men set on having a good night out can even be seen holding a lit cigarette in one hand and a pair of chopsticks in the other-managing to smoke and eat at the same time.",
+   "groups": [
+    {
+     "title": "Questions 28–34",
+     "instructions": "The text ‘Food and Drink in China· has seven sections labelled A-G. Which section contains the following information? Note: you may use any letter more than once.",
+     "type": "select",
+     "body": "28  Regional cuisines of China {{28}}\n\n29  The importance of food in Chinese culture {{29}}\n\n30  Cigarette-smoking in Chinese culture {{30}}\n\n31  Overview of four regional culinary ·schools’ {{31}}\n\n32  Popular Chinese drinks {{32}}\n\n33  The importance of vegetable dishes in Chinese cooking {{33}}\n\n34  The importance of teahouses in Chinese culture {{34}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "28": "B",
+      "29": "A",
+      "30": "G",
+      "31": "C",
+      "32": "E",
+      "33": "D",
+      "34": "F"
+     }
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the summary below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "The Chinese are known to have what is often called a ‘passionate relationship’ with food, and the buying and cooking of it is done with enthusiasm.\n\nAlthough aspects of Chinese cuisine are very healthy, such as the use of many different {{35}} and the habit of eating small amounts of food often, the adding of MSG to cooking, too much added sugar, and the {{36}} can be linked to high levels of some cancers in China.\n\nIn addition to the availability of some Western foods in China nowadays, there are several regional cuisines to choose from. The Cantonese cuisine is known to use many ingredients; Shandong cuisine uses a lot of {{37}} Sichuan cuisine is known to be hot and spicy, and Huiyang food combines the flavours and colours of the best dishes from places {{38}} the Yangzte River.\n\nThe Chinese drink teas, wines, spirits and beers, with one Chinese wine company more recently developing wine with a wine-grower from {{39}} Chinese teahouses are usually situated near cities in {{40}} and are places for quiet conversation.",
+     "answers": {
+      "35": "Vegetables",
+      "36": "over-use of pickling",
+      "37": "seafood",
+      "38": "south of",
+      "39": "France",
+      "40": "beautiful surroundings"
+     }
+    }
+   ]
+  }
+ ]
+}

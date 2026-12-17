@@ -1,0 +1,236 @@
+{
+ "id": "ppo-listening-7",
+ "module": "listening",
+ "title": "Listening Test 7",
+ "source": "https://practicepteonline.com/ielts-listening-test-7/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–2",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 1,
+       "q": "In the lobby of the library George saw",
+       "options": [
+        "a group playing music",
+        "a display of instruments",
+        "a video about the festival"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 2,
+       "q": "George wants to sit at the back so they can",
+       "options": [
+        "see well",
+        "hear clearly",
+        "pay less"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 3–10",
+     "instructions": "Complete the form below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "{{3}} {{4}}\n\n{{5}} {{6}}\n\n{{7}} {{8}}\n\n{{9}} {{10}}",
+     "answers": {
+      "3": "48 north avenue",
+      "4": "WS62YH",
+      "5": "01674553242",
+      "6": "drinks|refreshments",
+      "7": "pianist|piano player",
+      "8": "10.50",
+      "9": "4|four",
+      "10": "50%"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "THE DINOSAUR MUSEUM\n\n11  The museum closes at {{11}} p.m. on Mondays.\n\n12  The museum is not open on {{12}}\n\n13  School groups are met by tour guides in the {{13}}\n\n14  The whole visit takes 90 minutes, including {{14}} minutes for the guided tour.\n\n15  There are {{15}} behind the museum where students can have lunch.",
+     "answers": {
+      "11": "1.30",
+      "12": "25 December",
+      "13": "car parking",
+      "14": "45",
+      "15": "tables"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 16–18",
+     "instructions": "Choose **THREE** letter A-G. Which **THREE** things can students have with them in the museum?",
+     "n": [
+      16,
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "food",
+      "water",
+      "cameras",
+      "books",
+      "bags",
+      "pens",
+      "worksheets"
+     ],
+     "a": [
+      "C",
+      "F",
+      "G"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** activities can students do after the tour at present?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "build model dinosaurs",
+      "watch films",
+      "draw dinosaurs",
+      "find dinosaur eggs",
+      "play computer games"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "The tutor thinks that Sandra’s proposal",
+       "options": [
+        "should be re-ordered in some parts",
+        "needs a contents page",
+        "ought to include more information"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "The proposal would be easier to follow if Sandra",
+       "options": [
+        "inserted subheadings",
+        "used more paragraphs",
+        "shortened her sentences"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "What was the problem with the formatting on Sandra’s proposal?",
+       "options": [
+        "Separate points were not clearly identified",
+        "The headings were not always clear",
+        "Page numbering was not used in an appropriate way"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "Sandra became interested in visiting the Navajo National Park through",
+       "options": [
+        "articles she read",
+        "movies she saw as a child",
+        "photographs she found on the internet"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 25–27",
+     "instructions": "Choose **THREE** letters A-G Which **THREE** topics does Sandra agree to include in the proposal?",
+     "n": [
+      25,
+      26,
+      27
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "climate change",
+      "field trip activities",
+      "geographical features",
+      "impact of tourism",
+      "myths and legends",
+      "plant and animal life G social history"
+     ],
+     "a": [
+      "B",
+      "C",
+      "F"
+     ]
+    },
+    {
+     "title": "Questions 28–30",
+     "instructions": "Complete the sentences below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "28  The tribal park covers {{28}} hectares.\n\n29  Sandra suggests that they share the {{29}} for transport.\n\n30  She says they could also explore the local {{30}}",
+     "answers": {
+      "28": "12,000|12000",
+      "29": "horses",
+      "30": "caves"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "GEOGRAPHY\n\nStudying geography helps us to understand:\n\n- The effects of different processes on the {{31}} of the Earth\n- The dynamic between {{32}} and population\n\nTwo main branches of study:\n\n- Physical features\n- Human lifestyles and their {{33}}\n\nSpecific study areas:\n\n- Biophysical, topographic, political, social, economic, historical and {{34}} geography and also cartography\n\nKey point:\n\n- Geography helps us to understand our surroundings and the associated\n\n{{35}}\n\nWhat do the geographers do?\n\n- Find data e.g. conduct censuses, collect information in the form of {{36}} using computer and satellite technology\n- Analyse data – identify {{37}} e.g. cause and effect\n- Publish findings in the form of:\n\nMaps\n\nCan show physical features of large and small areas\n\nBut a two-dimensional map will always have some {{38}}\n\nAerial photos\n\nCan show vegetation problems {{39}} density, ocean, floor etc.\n\nLandsat pictures sent to receiving stations\n\n- Used for monitoring {{40}} conditions etc.",
+     "answers": {
+      "31": "surface",
+      "32": "environment",
+      "33": "impact|effects",
+      "34": "urban",
+      "35": "problems",
+      "36": "images",
+      "37": "patterns",
+      "38": "distortion",
+      "39": "traffic",
+      "40": "weather"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "7_we.mp3"
+}

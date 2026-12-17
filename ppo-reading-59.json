@@ -1,0 +1,164 @@
+{
+ "id": "ppo-reading-59",
+ "module": "reading",
+ "title": "GT Reading Test 59",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-59/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Read the advertisements below and answer Questions 1-4.\n\nTelephone numbers of resident support services\n\n[A] I am a 25-year-old nanny with 6 years experience in childcare with babies, toddlers and older children. I also worked with newborn babies in a hospital. I have checkable references, a childcare certificate, police check and a First Aid Certificate. I am a driver and non-smoker. I have lived in Berlin for more than 7 years; my English and Spanish are very good. I am looking for a live-in nanny job in Madrid from November. If you need a loving, caring, responsible person to look after your children and teach them English, please contact me by email or by phone.\n\n[B] Australian woman 32yrs, experienced PA, seeks job in Malaysia. Available end May. Bilingual in English and French. Partner: French. Work as a couple possible. Email: …\n\n[C] Indian web publisher seeks work: Website design, desktop publishing, book layout, graphic design. Part time or contract. Experienced, skilled, reliable. Contact: …\n\n[D] I have experience within banking, hotels, local government and manufacturing – all mostly working in administration type roles with vast experience of Microsoft packages, Sage and a range of other bespoke systems.\n\nI look forward to any replies or guidance …\n\n[E] Driving job needed\n\n- Highly skilled driver, over 25\n- Have held full clean Class Cl licence for 10 years\n- Know London extremely well\n- Willing to do physical work such as loading trucks\n- Want full time work\n- Contact …\n\n[F] Science and Maths lessons given. Experienced tutor, specialising in helping secondary school students with their state exams.\n\nDegree in Physics.\n\nEmail …\n\nTelephone numbers of resident support services\n\nYour work – Problems with your work e.g. pay, tax, hours, contracts, number to dial – 156\n\nMoney worries – Opening a bank account, overdraft, borrowing money, debts, overdue bills, number to dial 143\n\nCommunication – Access to email and other computer platforms, cheap phone cards and phone lines, using the post office, number to dial 102\n\nHealth – Accidents and emergencies, check-ups, dentist, depression and mental health, number to dial 146\n\nEveryday living – Washing your clothes, where to eat, shopping, opening hours, keeping your room clean, number to dial – 133\n\nFree time, hobbies and interests – Clubs, social activities, volunteering, meeting spots, number to dial – 158\n\nSports – Gym, football, cycling, mountaineering, racquet sports, swimming, keep-fit, number to dial – 144\n\nPapers, papers, papers – Problems with bureaucracy e.g. paying bills, booking accommodation, legal advice, number to dial – 103\n\nLanguage support – Translation services and facilities, extra English classes, on-line support, number to dial – 105\n\nAdapting – Dealing with new people, new places, culture shock, loneliness – a friendly voice to help you with your problems, number to dial – 104\n\nReligion – Information on services available, venues, number to dial – 157\n\nPersonal tutor – All hostel residents are given a personal tutor who they can 116 talk to about anything concerning them . To find out who yours is and how to contact them, ring, number to dial – 116\n\nGiving personal information in job interviews\n\nWhen you go to job interviews you often need to give personal information about yourself, especially your work experiences, so before you go to the interview:\n\n- Prepare answers to questions which you think the interviewer may ask you.\n- Think of examples of your achievements in previous jobs or while at school, and how you have managed any difficult situations.\n- Think about your personal strengths and weaknesses, or how you would describe your own personality.\n- Make sure that you know the correct English expressions to describe what you have done in the past.\n\nThink about the kind of person the interviewer is looking for. Put yourself in the interviewer’s position. Ask yourself why they should choose to employ you, instead of the other people who are applying. The interviewer will also want to find out about your personal qualities. These are some examples of the kind of person the interviewer may want:\n\n- Team player\n- Friendly and fun\n- Long-term\n- Hard-worker\n- Good communication skills\n- Honest\n- Business-minded\n- Flexible",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Look at the six job advertisements A-F. NB You may use any letter more than once.",
+     "type": "gap",
+     "body": "1  Which person wants a teaching job? {{1}}\n\n2  Which people mention their foreign language skills? (Example: A,B) {{2}}\n\n3  Who would be willing to do part-time work? {{3}}\n\n4  Which person describe their personal qualities? {{4}}",
+     "answers": {
+      "1": "F",
+      "2": "A|B",
+      "3": "C",
+      "4": "A"
+     }
+    },
+    {
+     "title": "Questions 5–10",
+     "instructions": "Answer the questions below. NB You may use any number more than once.",
+     "type": "gap",
+     "body": "What number should you dial if ______\n\n5  you don’t know where to buy something you need? {{5}}\n\n6  you suddenly feel very ill? {{6}}\n\n7  you are having problems getting used to being in another country? {{7}}\n\n8  you don’t understand the procedure for finding a place to stay? {{8}}\n\n9  you want to do some exercise? {{9}}\n\n10  you don’t know if your salary is right? {{10}}",
+     "answers": {
+      "5": "133",
+      "6": "146",
+      "7": "104",
+      "8": "103",
+      "9": "144",
+      "10": "156"
+     }
+    },
+    {
+     "title": "Questions 11–14",
+     "instructions": "Answer the questions below. Choose **NO MORE THAN THREE WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "11  What personal information are employers particularly interested in? {{11}}\n\n12  What should you prepare before the interview? {{12}}\n\n13  Whose needs must you try to understand in the interview? {{13}}\n\n14  What other personal information will the interviewer want to know about? {{14}}",
+     "answers": {
+      "11": "work experiences",
+      "12": "answers to questions",
+      "13": "the interviewer’s",
+      "14": "(your) personal qualities"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Read offer our summer staff below and answer Questions 15-20.\n\nAccommodation for temporary summer staff\n\nWe offer our summer staff two kinds of accommodation.\n\nStaying with a family\n\nYou can stay in the home of a local family. All our families are carefully chosen and will provide you with a single bedroom. If you have any special dietary requirements we, together with the family, will make sure your needs are met. This year, staying with a family costs £ 150 per week for half board i.e. breakfast and evening meal. There are many advantages of staying with a family: the first is experiencing the culture, seeing from the inside how people live in another country. The others, of course, are making local friends and having opportunities for language practice.\n\nResidential accommodation\n\nIf you prefer, you could stay in residential accommodation. This is on the site of the local Tourist Training Institute. It provides individual study bedrooms with en-suite shower facilities and a fully equipped kitchen which you share with other summer workers who will be living in the eight rooms in your block. This option costs £90 per week, including the room, bed linen and towels, and weekly cleaning. It does not include food. In the vicinity of the Institute there are many good, cheap cafes and restaurants, or you could buy food and cook for yourself. On the site, you have access to TV lounges, tennis courts and a swimming pool. If your job application is accepted you will be sent a form for you to complete telling us which accommodation you require, and giving your bank details etc.\n\nMcDonald Industrial Training Centre\n\n[A] Lincoln\n\nOur training centre is based in the city of Lincoln, close to Hull, Sheffield, Nottingham and the east coast. Over the centuries, Lincoln’s geographic position helped it grow into a well-known market town in the Middle Ages and later into an important industrial centre. Nowadays, with a population of approximately 120,000, Lincoln is a bustling, energetic city, thriving on its recent developments such as IT and the new university as well as its many tourist attractions such as the cathedral, the castle, the Roman remains and its medieval houses. And we must not forget its strong cultural life. Lincoln offers, among other things, theatre, film and archaeology, a famous Christmas market and many events and activities geared towards teenagers and those in their twenties.\n\n[B] Around Lincoln\n\nApart from all the many attractions of the town itself, Lincoln is surrounded by beautiful countryside, and the sea is within easy reach. Nearby too are famous country houses , important nature reserves and historical seaside resorts. You can go seal-spotting, bird watching and swimming in the sea in just one day. All this helps to put Lincoln and Lincolnshire among the most attractive tourist destinations in the UK.\n\n[C] McDonald Training Centre\n\nOur newly built training centre is about 3 miles outside Lincoln with which it has excellent transport links. It comprises lecture and seminar rooms, laboratories, workshops, accommodation and leisure facilities such as a cinema and a bowling alley, which are open to the public. It has already won prizes for its outstanding architecture and is surrounded by beautiful woodland.\n\n[D] Accommodation\n\nAll trainees have single accommodation in residences. This consists of a study bedroom with a private en-suite bathroom. The bedrooms are fully furnished, centrally heated and air-conditioned. Please note that towels and bed-linen are not provided. There are also shared kitchens, which are equipped with fridge, freezer and oven or microwave; trainees need to provide their own cooking ” utensils, crockery and cutlery. The residential accommodation is 2 minutes walk from the training facilities and 5 minutes from bus stops.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Answer the questions below. Choose **NO MORE THAN FOUR WORDS** AND/OR NUMBERS from the text for each answer",
+     "type": "gap",
+     "body": "15  What kind of room do you get when staying with families? {{15}}\n\n16  What meals are included in the price? {{16}}\n\n17  Name one advantage of staying with a family. {{17}}\n\n18  What private facility does a residential bedroom offer? {{18}}\n\n19  Who do you share the residential accommodation with? {{19}}\n\n20  Name a room you can use with other occupants. {{20}}",
+     "answers": {
+      "15": "(a) (single) bedroom",
+      "16": "breakfast (and) evening meal",
+      "17": "experiencing the culture|making local friends|opportunities for language practice",
+      "18": "(en-suite) shower facilities",
+      "19": "(other) workers",
+      "20": "(a) (fully-equipped) kitchen"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "The text has four sections, A-D. Which section mentions the following? NB You may use any letter more than once.",
+     "type": "select",
+     "body": "21  very old buildings {{21}}\n\n22  somewhere to cook {{22}}\n\n23  the history of a place {{23}}\n\n24  things for young people to do {{24}}\n\n25  an outdoor leisure activity {{25}}\n\n26  interesting looking buildings {{26}}\n\n27  what trainees need to bring with them {{27}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answers": {
+      "21": "A",
+      "22": "D",
+      "23": "A",
+      "24": "A",
+      "25": "B",
+      "26": "C",
+      "27": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "You and your CV\n\nIt is the first thing a future employer sees about you, and if it’s not right, may be the last. An employer will do no more than glance at your CV – it’s estimated that most employers spend more than twenty seconds looking at each CV, so you have very little time to make the impression. Here’s some advice to help you make the most of those twenty seconds.\n\nWhat it should look like\n\nThe first rule of all CVs is to keep them clear and simple – anything complicated or long tends to get rejected instantly. Achieving that is a matter of making good use of lists, bullet points and note form, and of keeping your CV to the right length. There are no fixed rules on how long it should be, and it will vary, of course, according to your age, experience, etc., but keep it to one page if you can – this length is convenient for your reader to work with.\n\nAs for style, there are different kinds of layouts you can follow – look at the examples on this site to see which one you prefer – but the basic rule is to use headings well to signal clearly where all the relevant information is. Make sure you include these sections: qualifications, skills, education, work experience, references, personal interests/hobbies, personal qualities, then label them clearly so that your prospective employer can find the information they want quickly and easily.\n\nContent\n\nCVs tend to follow a fixed order. They start with your personal details such as name, address and contact details, then go on to personal qualities such as those things in your personality that might attract an employer e.g. conscientious, adventurous, punctual, etc., and your career goals.\n\nAfter this comes the main part of your CV starting with education, then work experience. Use reverse chronological order to list these, starting with what you’re doing now. It’s most common to go back no more than 10 years. Give your job details such as job titles, the names of the organisations you worked for, an outline of your job duties and then note your particular achievements.\n\nThen go on to your personal interests and finish up with the details of some good, reliable referees. Your future employer may not follow up on these, but they do make an impression.\n\nDo’s and don’ts\n\nA glance at your CV should create a good impression. Don’t make spelling mistakes, and don’t send in anything crumpled or with coffee stains on it. Anything like that leads to instant rejection. Use good quality A4 paper and don’t send in anything other than a cover letter. Diplomas, testimonials, etc., will be requested later ~ they’re interested in you. When you think you’ve finished writing your CV, read it over very carefully. Check your full stops, use of bullets, indentation, use of capital letters, etc. And never include in your CV anything that’s not true. It’s very easy for an employer to check, and if your CV doesn’t match what they find out, then your chances of getting that job are probably gone.\n\nFinally, carry out the instructions in the job ad very carefully. If they require three copies, then send them three copies, not two or four. Make sure you meet the deadline too, and put the right stamp on your envelope. You’ll need to accompany your CV with a cover letter. This should be tailored to each job you apply for. Follow the link below for advice on how to write a cover letter.\n\nAnd last of all “Good luck”!\n\nRemember to include:\n\n- Career history\n- Skills and strengths\n- Awards and achievements\n- Contact details\n- References",
+   "groups": [
+    {
+     "title": "Questions 28–30",
+     "instructions": "Do the following statements agree with the information in the text? In boxes 28-30 on your answer sheet write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** If there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 28,
+       "q": "CVs are essential when applying for jobs.",
+       "a": "TRUE"
+      },
+      {
+       "n": 29,
+       "q": "Employers spend a long time reading applicants’ CVs.",
+       "a": "FALSE"
+      },
+      {
+       "n": 30,
+       "q": "The style of CVs varies from country to country.",
+       "a": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "title": "Questions 31–34",
+     "instructions": "Complete the flowchart below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.",
+     "type": "gap",
+     "body": "How to write your CV\n\nYour CV should follow this progression:\n\n- Name, address, contact details\n- Personal {{31}}: including relevant personality strengths, and immediate career goals\n- Education\n- Work experience (now long-arrow-right.png {{32}} years ago; including job details and {{33}})\n- {{34}}",
+     "answers": {
+      "31": "Qualities",
+      "32": "10|ten",
+      "33": "(particular) achievements",
+      "34": "personal interests"
+     }
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the summary in the box with words (A-K) below.",
+     "type": "select",
+     "body": "Advice on writing CVs\n\nThe article advises people to:\n\n- make sure their CVs {{35}} good\n- {{36}} spelling mistakes\n- not to {{37}} any other documents\n- {{38}} them on time\n- {{39}} a covering letter for each job\n- {{40}} the instructions of the job advert\n\n- **A**  deliver\n- **B**  ensure\n- **C**  customise\n- **D**  look\n- **E**  let\n- **F**  listen to\n- **G**  fit\n- **H**  check for\n- **I**  accompany\n- **J**  attach\n- **K**  follow",
+     "options": [
+      "A  deliver",
+      "B  ensure",
+      "C  customise",
+      "D  look",
+      "E  let",
+      "F  listen to",
+      "G  fit",
+      "H  check for",
+      "I  accompany",
+      "J  attach",
+      "K  follow"
+     ],
+     "answers": {
+      "35": "D",
+      "36": "H",
+      "37": "J",
+      "38": "A",
+      "39": "C",
+      "40": "K"
+     }
+    }
+   ]
+  }
+ ]
+}

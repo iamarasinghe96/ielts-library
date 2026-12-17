@@ -1,0 +1,285 @@
+{
+ "id": "ppo-listening-27",
+ "module": "listening",
+ "title": "Listening Test 27",
+ "source": "https://practicepteonline.com/ielts-listening-test-27/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "instructions": "Choose the correct letter A-D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 1,
+       "q": "How much is the beginner’s course?",
+       "options": [
+        "$190",
+        "$320",
+        "$330",
+        "$430"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 2,
+       "q": "What does the club insurance cover?",
+       "options": [
+        "injury to yourself",
+        "injury to your equipment",
+        "damage to people’s property",
+        "loss of personal belongings"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 3,
+       "q": "How do the girls want to travel?",
+       "options": [
+        "public transport",
+        "private bus",
+        "car",
+        "bicycle"
+       ],
+       "a": "D"
+      }
+     ]
+    },
+    {
+     "title": "Questions 4–7",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Telephone Memo\n\nName: Maria Gentle\n\nAddress: C10 Mr and Mrs {{4}}\n\n{{5}} Newcastle\n\nFax no.: 0249 {{6}}\n\nType of card: {{7}}",
+     "answers": {
+      "4": "McDonald",
+      "5": "PO Box 2492",
+      "6": "760412",
+      "7": "Visa"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Question 8",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      8
+     ],
+     "pick": 2,
+     "q": "Which TWO of the following items must people take with them?",
+     "options": [
+      "sandals",
+      "old clothes",
+      "pullover",
+      "shirt with long sleeves",
+      "soft drinks",
+      "hat",
+      "sunglasses"
+     ],
+     "a": [
+      "D",
+      "F"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Question 9",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      9
+     ],
+     "pick": 2,
+     "q": "Which TWO accommodation options mentioned are near the paragliding school?",
+     "options": [
+      "camping",
+      "youth hostel",
+      "family",
+      "backpackers",
+      "caravan park",
+      "bed and breakfast",
+      "cheap hotel"
+     ],
+     "a": [
+      "A",
+      "F"
+     ]
+    },
+    {
+     "title": "Question 10",
+     "instructions": "Write **NO** MORE THE **THREE** WORDS for the answer.",
+     "type": "gap",
+     "body": "10  Which weekend do the girls decide to go? {{10}}",
+     "answers": {
+      "10": "after exams"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–13",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Trip to Mungo National Park\n\nOrganiser: Alan Moore\n\nPurpose of the trip: {{11}}\n\nRecorded years of Aboriginal life: {{12}}\n\nMain feature of park is the: {{13}}",
+     "answers": {
+      "11": "a holiday",
+      "12": "over 40,000 years",
+      "13": "walls of China"
+     }
+    },
+    {
+     "title": "Questions 14–15",
+     "instructions": "Choose the correct letter A-C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 14,
+       "q": "What took Alan by surprise?",
+       "options": [
+        "the amount of rain",
+        "the main feature of the park",
+        "evidence of Aboriginal life"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 15,
+       "q": "How did Alan feel about having to wait in the park becaue of rain?",
+       "options": [
+        "he reluctantly accepted it",
+        "he war irritated by the rain",
+        "it made no difference to his enjoyment"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 16–18",
+     "instructions": "Choose **THREE** letters.",
+     "n": [
+      16,
+      17,
+      18
+     ],
+     "q": "What does Alan say about those who helped him?",
+     "options": [
+      "there were no other campers nearby",
+      "they willingly helped in the search",
+      "they kept our spirits up",
+      "they provided some dry clothes",
+      "the park ranger was unable to get through",
+      "the helicopter pilot led the search very well"
+     ],
+     "a": [
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      19,
+      20
+     ],
+     "q": "What does Alan say about the discoveries on the wall?",
+     "options": [
+      "he took photos of them",
+      "they could be clearly seen",
+      "some were large",
+      "they were unique",
+      "they proved to be ancient"
+     ],
+     "a": [
+      "A",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "|  | BEN | SALLY |\n| Day of arrival | Sunday | {{21}} |\n| Subject | Architecture | {{22}} |\n| Number of textbooks | {{23}} | {{24}} |\n| Day of first lecture | Tuesday | {{25}} |",
+     "answers": {
+      "21": "thursday",
+      "22": "psychology",
+      "23": "14",
+      "24": "5|five",
+      "25": "wednesday"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "26  What is Sally’s study strategy in lectures? {{26}}\n\n27  What is Ben’s study strategy for reading? {{27}}\n\n28  What is the subject of Ben’s first lecture? {{28}}\n\n29  What is the title of Ben’s first tutorial paper? {{29}}\n\n30  What is the subject of Sally’s first tutorial paper? {{30}}",
+     "answers": {
+      "26": "write everything",
+      "27": "skim and underline",
+      "28": "the industrial revolution",
+      "29": "why study architecture",
+      "30": "needs for sleep"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "| Type of course | Name and duration | Entry requirements |\n| Certificate | Certificate in Psychology – 6 months | None |\n| Undergraduate diploma | Diploma in Psychology – {{31}} | {{32}} |\n| First degree | {{33}} – 3 years | Undergraduate admission to university |\n| Masters degree | Mater of Psychology – 18 months | {{34}} |\n| Graduate diploma | {{35}} – 12 months | Appropriate honors degree |",
+     "answers": {
+      "31": "one year",
+      "32": "none",
+      "33": "bachelors of art",
+      "34": "degree in psychology",
+      "35": "clinical psychology diploma"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the table below. Write the appropriate letters A-G next to questions 36-40.",
+     "type": "select",
+     "body": "| Course | Type of job |\n| Certificate | {{36}} |\n| Undergraduate diploma | {{37}} |\n| First degree | {{38}} |\n| Masters degree | {{39}} |\n| Clinical diploma | {{40}} |\n\nType of job\n\n- **A**  a job requiring an unspecified degree\n- **B**  working with people who are ill\n- **C**  managing a factory\n- **D**  a research psychologist\n- **E**  a housewife with time on her hands\n- **F**  a part time student\n- **G**  a career in an insurance office",
+     "options": [
+      "A  a job requiring an unspecified degree",
+      "B  working with people who are ill",
+      "C  managing a factory",
+      "D  a research psychologist",
+      "E  a housewife with time on her hands",
+      "F  a part time student",
+      "G  a career in an insurance office"
+     ],
+     "answers": {
+      "36": "E",
+      "37": "G",
+      "38": "A",
+      "39": "D",
+      "40": "B"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "27_we.mp3"
+}

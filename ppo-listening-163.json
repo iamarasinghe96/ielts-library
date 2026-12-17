@@ -1,0 +1,185 @@
+{
+ "id": "ppo-listening-163",
+ "module": "listening",
+ "title": "Listening Test 163",
+ "source": "https://practicepteonline.com/ielts-listening-test-163/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the form below using **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "MINTONS CAR MART\n\nCustomer Enquiry\n\nMake: Lida\n\nEngine size: {{1}}\n\nModel: Max\n\nType of gears: {{2}}\n\nPreferred color: {{3}} blue\n\nFINANCE\n\nCustomer wishes to arrange {{4}}\n\nPart exchange? Yes\n\nPERSONAL DETAILS\n\nName: Wendy {{5}}\n\nTitle: {{6}}\n\nAddress: {{7}} hampshire GU8 9EW\n\nContact number: (for {{8}} only) 0798257643\n\nCURRENT CAR\n\nMake: Conti\n\nModel: Name: {{9}} Year: 1994\n\nMileage: maximum 70,000\n\nColor: metallic grey\n\nCondition: {{10}}",
+     "answers": {
+      "1": "1.4 litres",
+      "2": "automatic",
+      "3": "light",
+      "4": "credit",
+      "5": "Harries",
+      "6": "doctor",
+      "7": "Alton",
+      "8": "messages",
+      "9": "lion",
+      "10": "reasonable"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      11,
+      12
+     ],
+     "q": "What TWO advantages does the speaker say Rexford University has for the students he is speaking to?",
+     "options": [
+      "higher than average results in examinations",
+      "good transport links with central London",
+      "near London Airport",
+      "special government funding",
+      "good links with local industry"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 13–15",
+     "instructions": "Choose the table below. Write **NO MORE THAN ONE WORD** for each answer.",
+     "type": "gap",
+     "body": "- When application is received, confirmation will be sent\n- Application processing may be slowed down by\n- postal problems\n- delays in sending {{13}}\n- University tries to put international applicants in touch with a student From the same\n\n{{14}} who can give information and advice\n\n- on academic atmosphere\n\nleisure facilities\n\n- English {{15}} and food\n\nwhat to peak",
+     "answers": {
+      "13": "references",
+      "14": "country",
+      "15": "weather"
+     }
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 16,
+       "q": "The speaker says international students at UK universities will be",
+       "options": [
+        "offered accommodation with local families.",
+        "given special help by their lecturers.",
+        "expected to work independently."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 17,
+       "q": "What does the speaker say about university accommodation on campus?",
+       "options": [
+        "Most places are given to undergraduates.",
+        "No places are available for postgraduates with families.",
+        "A limited number of places are available for new postgraduates."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 18,
+       "q": "Students wishing to live off-campus should apply",
+       "options": [
+        "several months in advance.",
+        "two or three weeks in advance.",
+        "at the beginning of term."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 19,
+       "q": "The university accommodation officer will",
+       "options": [
+        "send a list of agents for students to contact.",
+        "contact accommodation agencies for students.",
+        "ensure that students have suitable accommodation."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 20,
+       "q": "With regard to their English, the speaker advises the students to",
+       "options": [
+        "tell their lecturers if they have problems understanding.",
+        "have private English lessons when they arrive.",
+        "practise their spoken English before they arrive."
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–30",
+     "instructions": "Choose the table below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Feedback Form\n\nCourse: Communication in Business\n\nCourse code: CB162\n\nDates: From {{21}} to {{22}}\n\nPlease give your comments on the following aspects of the course:\n\n|  | Good Points | Suggestions for improvement |\n| Course organisation | – {{23}} / – useful to have {{24}} at beginning of course | – too much work in {{25}} of the course, could be more easily balanced |\n| Course delivery | – good {{26}} | – some {{27}} sessions went on too long |\n| Materials and equipment | – good {{28}} | – not enough copies of key texts available / – need more computers |\n| Testing and evaluations | – quick feedback from oval presentations / – marking criteria for oral presentations known in advance | – too much {{29}} / – can we know criteria for marking final exam? |\n| Other comments | – excellent {{30}} |  |",
+     "answers": {
+      "21": "5 May|five May",
+      "22": "16 July",
+      "23": "was clear",
+      "24": "course outline",
+      "25": "2 half|two half",
+      "26": "teaching",
+      "27": "group discussion",
+      "28": "handouts",
+      "29": "written work",
+      "30": "student support"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the sentences below using **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "HOUSEHOLD WASTE RECYCLING\n\n31  By 2008, carbon dioxide emissions need to be {{31}} lower than in 1990.\n\n32  Recycling saves energy and reduces emissions from landfill sites and {{32}}\n\n33  People say that one problem is a lack of ‘ {{33}} ‘ sites for household waste.\n\n34  Glass designed to be utilised for {{34}} cannot be recycled with other types of glass.\n\n35  In the UK, {{35}} tons of glass is recycled each year.",
+     "answers": {
+      "31": "12.5%",
+      "32": "incineration plants",
+      "33": "drop-off",
+      "34": "cooking",
+      "35": "500,000|500000"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Choose the table below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Companies working with recycled materials\n\n| Material | Company | Product that the company manufactures |\n| Glass | CLA Aggregates | material used for making {{36}} |\n| Paper | Martin’s | office stationery |\n| Paper | Papersave | {{37}} for use on farms |\n| Plastic | Pacrite | {{38}} for collecting waste |\n| Plastic | Waterford | {{39}} |\n| Plastic | Johnson & Jones | {{40}} |",
+     "answers": {
+      "36": "roads",
+      "37": "soil conditioner",
+      "38": "containers",
+      "39": "pencils",
+      "40": "business cards"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "163_we.mp3"
+}

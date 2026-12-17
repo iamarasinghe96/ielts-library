@@ -1,0 +1,238 @@
+{
+ "id": "ppo-listening-164",
+ "module": "listening",
+ "title": "Listening Test 164",
+ "source": "https://practicepteonline.com/ielts-listening-test-164/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the form below using **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "HOST FAMILY APPLICATION\n\nName: Jenny Chan\n\nPresent address: Sea View Guest House, {{1}}\n\nDaytime phone number: 2237676\n\n[Best lime to contact is {{2}} ]\n\nAge: 19\n\nIntended length of stay: {{3}}\n\nOccupation while in UK: student\n\nGeneral level of English: {{4}}\n\nPreferred location: in the {{5}}\n\nSpecial diet: {{6}}\n\nOther requirements:\n\n- own facilities\n- own television\n- {{7}}\n- to be {{8}}\n\nMaximum price: £{{9}} a week\n\nPreferred starting date: {{10}}",
+     "answers": {
+      "1": "14 hill road",
+      "2": "between 9 and 9.30",
+      "3": "1 year|one year",
+      "4": "intermediate",
+      "5": "north-west",
+      "6": "vegetarian",
+      "7": "garden",
+      "8": "only guest",
+      "9": "100",
+      "10": "23 march"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–13",
+     "instructions": "Complete the sentences below using **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "11  The next meeting of the soccer club will be in the {{11}} in King’s Park on 2 July.\n\n12  The first event is a {{12}}\n\n13  At the final dinner, players receive {{13}}",
+     "answers": {
+      "11": "clubhouse",
+      "12": "picnic",
+      "13": "prizes"
+     }
+    },
+    {
+     "title": "Questions 14–17",
+     "instructions": "Complete the table below using **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Competition | Number of teams | Games begin | Training Session (in King’s Park) |\n| Junior | {{14}} | 8.30 am | {{15}} |\n| Senior | {{16}} | 2.00 pm | {{17}} |",
+     "answers": {
+      "14": "ten",
+      "15": "wednesday afternoons",
+      "16": "four",
+      "17": "sunday afternoons"
+     }
+    },
+    {
+     "title": "Questions 18–20",
+     "instructions": "Complete the table below using **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Name of Office Bearer | Responsibility |\n| Robert Young: President | to manage meetings |\n| Gina Costello: Treasurer | to {{18}} |\n| David West: Secretary | to {{19}} |\n| Jason Dokic: Head Coach | to {{20}} |",
+     "answers": {
+      "18": "collect fees",
+      "19": "end newsletter",
+      "20": "supervise team"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Complete the notes below using **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Box Telecom\n\n| Problem: been affected by | – drop in {{21}} / – growing {{22}} / – delays due to a strike |\n| Cause of problems: | – high {{23}} / – lack of good {{24}} |",
+     "answers": {
+      "21": "sales",
+      "22": "competition",
+      "23": "interest rates",
+      "24": "training"
+     }
+    },
+    {
+     "title": "Questions 25–27",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 25,
+       "q": "What does Karin think the company will do?",
+       "options": [
+        "look for private investors",
+        "accept a takeover offer",
+        "issue some new shares"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 26,
+       "q": "How does the tutor suggest the company can recover?",
+       "options": [
+        "by appointing a new managing director",
+        "by changing the way it is organised",
+        "by closing some of its retail outlets"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 27,
+       "q": "The tutor wants Jason and Karin to produce a report which",
+       "options": [
+        "offers solutions to Box Telecom’s problems.",
+        "analyses the UK market.",
+        "compares different companies."
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 28–30",
+     "instructions": "Which opinion does each person express about Box Telecom? Choose your answers from the box and write the letters A-F next to questions 28-30.",
+     "type": "select",
+     "body": "- **A**  its workers are motivated\n- **B**  it has too little investment\n- **C**  it will overcome its problems\n- **D**  its marketing campaign needs improvement\n- **E**  it is old-fashioned\n- **F**  it has strong managers\n\n28  Karin {{28}}\n\n29  Jason {{29}}\n\n30  The tutor {{30}}",
+     "options": [
+      "A  its workers are motivated",
+      "B  it has too little investment",
+      "C  it will overcome its problems",
+      "D  its marketing campaign needs improvement",
+      "E  it is old-fashioned",
+      "F  it has strong managers"
+     ],
+     "answers": {
+      "28": "C",
+      "29": "B",
+      "30": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–36",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "During the first week of term, students are invited to",
+       "options": [
+        "be shown round the library by the librarian",
+        "listen to descriptions of library resources",
+        "do an intensive course in the computer centre"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 32,
+       "q": "The speaker warns the students that",
+       "options": [
+        "internet materials can be unreliable",
+        "downloaded information must be acknowledged",
+        "computer access may be limited at times"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 33,
+       "q": "The library is acquiring more CDs as a resource because",
+       "options": [
+        "they are a cheap source of information",
+        "they take up very little space",
+        "they are more up to date than the reference books"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 34,
+       "q": "Students are encouraged to use journals online because",
+       "options": [
+        "the articles do not need to be returned to the shelves",
+        "reading online is cheaper than photocopying articles",
+        "the stock of printed articles is to be reduced"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 35,
+       "q": "Why might some students continue to use reference books?",
+       "options": [
+        "they can be taken away from the library",
+        "they provide information unavailable anywhere else",
+        "they can be borrowed for an extended loan period"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 36,
+       "q": "What is the responsibility of the training supervisor?",
+       "options": [
+        "to supervise and support library staff",
+        "to provide orientation to the library facilities",
+        "to identify needs and inform section managers"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Which section of the university will help postgraduate students with their dissertations in the following ways?",
+     "type": "select",
+     "body": "- **A**  the postgraduate’s own department or tutor\n- **B**  library staff\n- **C**  another section of the university\n\nWrite the correct letter, A, B or C, next to questions 37-40.\n\n37  training in specialised computer programs {{37}}\n\n38  advising on bibliography presentation {{38}}\n\n39  checking the draft of the dissertation {{39}}\n\n40  providing language support {{40}}",
+     "options": [
+      "A  the postgraduate’s own department or tutor",
+      "B  library staff",
+      "C  another section of the university"
+     ],
+     "answers": {
+      "37": "B",
+      "38": "A",
+      "39": "B",
+      "40": "C"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "164_we.mp3"
+}

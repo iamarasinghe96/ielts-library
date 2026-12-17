@@ -1,0 +1,137 @@
+{
+ "id": "ppo-reading-42",
+ "module": "reading",
+ "title": "GT Reading Test 42",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-42/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "LOST DAMAGED OR DELAYED INLAND MAIL CLAIM FORM\n\nBefore completing this claim form for lost, damaged or delayed mail you should visit www.royalmail.com to find out all you need to know about our policies. Alternatively you can get the details from our ” Mail Made easy ” booklet, available at any local post office branch. When you fill in the form, make sure you complete it in full, using the checklist that we have provided to help you. If you find that you do not have the evidence required to make a claim but world like us to investigate an issue with your mail service, the easiest way to do this is by visiting our website.\n\nLOST ITEMS\n\nIf you wish to claim compensation for items that have been damaged, you should send us original proof of posting, e.g. a Post office receipt. If claiming for the contents of a package, you also need to provide proof of value, e.g. till item reference number, receipt, bank statement etc.\n\nDAMAGED ITEMS\n\nWhen claiming compensation for lost items that have been damaged, you should send us the items themselves, if possible. However, if these are very large or unsafe to post, you may instead provide photographs as evidence of the damage. Please retain the original packaging (and damaged items, if not sent to us) as we may need to inspect them.\n\nTIME RESTRICTIONS\n\nWe allow up to 15 working days for items to arrive, so cannot accept a claim for loss unless 15 working days or more have passed since the items was posted. Claims for lost or damaged items must be made within 12 months of the postal date. Claims for delayed item must be submitted within 3 months of the date they were posted if the claim is made by the sender, or within 1 month of receipt if the claim is made by the recipient of the item.\n\nDAYS OUT FOR THE FAMILY\n\n[A] Carrickfergus castle\n\nConsidered to be Northern Ireland’s oldest castle, Carrickfergus has seen more than 800 years of military occupation since its foundations were laid, During summer, traditional feasts are served, and fairs and craft markets provide an extra attraction. The history of the castle is explained and brought to life with exhibits and guided tours.\n\n[B] Glamis Castle\n\nShakespeare used Glamis as the background when he wrote one of his best-known plays, Macbeth and the Queen Mother Grew up here. It is also rumoured to have a secret chamber in the castle. There are many ghost tales associated with this castle, which will capture the imagination of younger visitors.\n\n[C] Tintagel Castle\n\nHigh up on the cliff tops, Tintagel Castle is the legendary home of king Arthur. The visitors guide on sale at the reception is well worth of the money, as it can help you to visualise what it would have been like hundreds of years ago. you can park in the village car park and walk the half mile to the castle , or take the shuttle bus.\n\n[D] Pickering Castle\n\nBuilt by William the conqueror, this is a great castle for children to run around in. There are lots of special events too, including a chance to come along and see some plays which are put on during the summer months. Nearby Helmsley Castle is also worth a visit.\n\n[E] Stokesay Castle\n\nA range of workshops, including music and combat are held here during the summer, children of all ages will enjoy learning at these and there is a guided tour which has been especially designed with younger visitors in mind, some of them may find the dungeon quit scary though.\n\n[F] Warwick Castle\n\nThis castle is over 1,000 years old and has towers and a moat, and is just as you might imagine a castle to be. children can even get to try on armour to see how heavy it is, At Christmas, a special market id held here – a great opportunity to look for presents and Christmas treats",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Complete the notes below. Choose **NO MORE THAN TWO WORDS** AND /OR A NUMBER from the text for each answer. Write your answer in boxes 1-7 on your answer sheet",
+     "type": "gap",
+     "body": "Claiming compensation from the Royal Mail for lost,\n\ndamaged or delayed mail\n\nBefore filling the form\n\n. go online to learn about their policies or get the {{1}} that contains the relevant information.\n\nWhen filling in the form\n\n. refer to the {{2}} to ensure all the relevant sections are completed\n\n(you can use their {{3}} to request action if you don’t have enough proof to make a claim)\n\nwhen claiming compensation for a lost item\n\n. include proof that you have posted the item\n\n. in the case of a package include something ( e.g. bank statement ) to prove its {{4}}\n\nWhen claiming for the cost of a damaged item, include\n\n. either the actual item or {{5}} showing the damage to the item ( you should keep the {{6}} that was used when the item was originally sent:)\n\nWhen to claim\n\n. Lost or damaged items: within 12 months of posting the claim\n\nDelayed items: if you are the {{7}} , you must claim within three months of posting the package",
+     "answers": {
+      "1": "Booklet",
+      "2": "Checklist",
+      "3": "Website",
+      "4": "Value",
+      "5": "(provide) photograph(s)|photos",
+      "6": "(original) packaging",
+      "7": "Sender"
+     }
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "Look at the description of six castles A-F. For which castle are the following statements true? Write the correct letter A-F , in boxes 8-14 on your answer sheet NB you may use any letter more than once",
+     "type": "select",
+     "body": "8  At certain times of the year you can eat special meals here. {{8}}\n\n9  Children can get dressed up here {{9}}\n\n10  There is another castle in the same area. {{10}}\n\n11  A lot of stories are told about this place. {{11}}\n\n12  Parts of the castle may be frightening for some children. {{12}}\n\n13  Play are performed here during part of the year. {{13}}\n\n14  A guided tour is offered which is particularly suitable for children. {{14}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "8": "A",
+      "9": "F",
+      "10": "D",
+      "11": "B",
+      "12": "E",
+      "13": "D",
+      "14": "E"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "North Sydney Council\n\nNorth Sydney Council recognises the importance of balancing the demands of your work with the demands of your personal life.\n\nThe standard working Week for Full—time council employees is 35 hours For ‘Indoor Staff’ and 38 hours for ‘Outdoor Staff’, worked over 5 days. Indoor staff are able to access the beneﬁt of ﬂexi time. A number of these occasionally work from home where appropriate – an example of an initiative that can provide ﬂexibility at certain stages of an employee’s career.\n\nStaff are entitled to 3 weeks per annum sick or carer’s leave. In addition to the normal parental leave/maternity leave provisions, women who have completed 12 months of continuous service can access a total of 9 Weeks’ maternity leave that can be taken either as 9 weeks at full pay or as 18 weeks at half pay.\n\nThe annual entitlement to paid holidays is 20 days, pro-rata for part-time. After 5 years of continuous service, employees are entitled to 6.5 weeks Long Service Leave (LSL).\n\nOur Financial Advice Program is conducted in partnership with FuturePlus Financial Services. We provide the services of advisors specialising in pensions, and all our employees are given the opportunity to meet them as part of the induction process.\n\nThe Employee Assistance Program (EAP) is a counselling service provided at no charge to all employees and their families. The service is available by phone or face to face. The EAP provides registered psychologists for employees wishing to discuss work or non-work matters conﬁdentially. Employees can also access information, such as articles and self assessments, online via eapdirect.\n\nRegistering As An Apprentice\n\nIf you are keen to acquire new skills and learn best through ‘hands-on’ experiences, then registered apprenticeship is a good option for you. These programmes always involve work experience as well as classroom instruction and produce Workers skilled in the occupation. There is a written contract to be signed by the apprentice and the employer, which acknowledges their joint commitment to the training process. This contract is approved and registered by the New York State Department of Labor.\n\nHow Do I Qualify?\n\nFirst of all you must meet the employer’s minimum qualiﬁcations. This could be a high school diploma or the equivalent. However, some employers will ask for speciﬁc high school courses, prior experience, or occupationally related courses.\n\nWhat Is My Training Like?\n\nTraining for each apprenticeable occupation is conducted according to a training outline that has been standardized for the occupation. This assures that apprentices across the state have the same sets of basic competencies and skills. At the successful completion of each registered apprenticeship, the Department of Labor awards the apprentice a ‘Certiﬁcate of Completion’, which is a nationally recognized credential.\n\nThe length of time it takes you to learn the skills of the occupation depends upon two things: the standard training outline and your aptitude. Each trade has a deﬁnite term of training, listed in years As a registered apprentice, you may progress according to that established training term, or you may become skilled more quickly or more slowly. It may even be that you start your apprenticeship with credit toward the goal. Your employer may choose to award you this for previous working experience in the occupation, or for prior coursework related to the occupation.\n\nAs an apprentice, you are part of the employer’s workforce. You work full-time for the employer. A registered apprentice works under the guidance of more experienced craft workers called journey workers. From them, you learn the skills of die trade. As you master each skill, you become a more productive employee.\n\nAt the same time as you are working, you are also required to attend classes (usually in the evenings). The location and times of these are set up by the local education agent in consultation with the employer. Your progress is tracked by you, your employer and your education provider.\n\nSuccessful completion of all requirements results in your certiﬁcate.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Answer the questions below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer. Write your answers in boxes 15-20 on your answer sheet.",
+     "type": "gap",
+     "body": "15  Which employees may choose not to work regular hours? {{15}}\n\n16  How much time off each year is an employee able to take to look after a relative? {{16}}\n\n17  What kind of leave involves a choice between two alternative periods of time? {{17}}\n\n18  How long must employees have worked without a break before being entitled to additional holidays? {{18}}\n\n19  What does the Financial Advice Program advise staff about? {{19}}\n\n20  What kind of professional people can employees see if they want to talk about their job in private? {{20}}",
+     "answers": {
+      "15": "Indoor (staff|employee)",
+      "16": "3 weeks|three weeks",
+      "17": "Maternity (leave)",
+      "18": "5 years|five years",
+      "19": "Pension(s)",
+      "20": "(registered) psychologist"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Complete the sentences below Choose **NO MORE THAN TWO WORDS** from the text for each answer. Write your answers in boxes 21—27 on your answer sheet.",
+     "type": "gap",
+     "body": "21  You and your employer will need to sign a {{21}} before training starts.\n\n22  Employers may have different minimum requirements regarding applicants’{{22}} and experience.\n\n23  Each industry has its own standardised {{23}} of training.\n\n24  You may be given credit for work experience or if you have done relevant {{24}}\n\n25  You will be considered as a member of the {{25}} during the apprenticeship.\n\n26  While at work, apprentices are supervised by what are known as {{26}}\n\n27  Employers are consulted when deciding the {{27}} and schedule for lessons.",
+     "answers": {
+      "21": "(written) contract",
+      "22": "Qualifications|courses",
+      "23": "Outline|term",
+      "24": "(prior) coursework",
+      "25": "(employer’s) workforce",
+      "26": "Journey workers",
+      "27": "Location"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Crossing the Humber estuary\n\n[A] For thousands of years, the Humber — an estuary formed where two major rivers, the Trent and the Ouse, meet – has been an obstacle to communications along the east coast of England, between the counties of Yorkshire to the north and Lincolnshire to the south. Before the arrival of the railways in the 19th century, water transportation was the most efﬁcient means of moving heavy or bulk freight, and the Humber, situated at the heart of the waterway system associated with the two major rivers, was one of the chief highways of England. its trafﬁc brought prosperity to the settlements on its banks, particularly the city of Hull on its north bank, but the river itself tended to cut them off from some of their closest neighbours, as well as obstructing the progress of travellers moving north or south.\n\n[B] To cater for these local and, as time progressed, wider needs, ferries were provided across many of the streams ﬂowing into the Humber, and in 1315, a ferry was established across the Humber itself between Hull and Lincolnshire. By 1800, this ferry had become fully integrated into the overland transport system, but the changes associated with the industrial revolution were soon to threaten its position. Increased trafﬁc encouraged speculators to establish rival ferries between Hull and Lincolnshire, notably a service between Hull and New Holland which opened in 1826. This crossing was considerably shorter than on the existing Hull to Barton service, which closed in 1851, unable to cope with the increased competition from the rival service.\n\nThe New Holland ferry service then grew into a major link between the north and south banks of the Humber, carrying passengers, and cattle and goods bound for Hull Market. In 1968, there was brieﬂy a ferry service from Grimsby to Hull involving hovercrafts. This did not last long as the hovercrafts could not cope with the demands of the River Humber. The ferry service between Hull and New Holland ended with the opening of the Humber Bridge in 1981.\n\n[C] The bridge was the outcome of over 100 years of campaigning by local interests for the construction of a bridge or tunnel across the estuary. The first major crossing proposal was a tunnel scheme in 1872. This scheme was promoted by Hull merchants and businesses dissatisﬁed with the serviice provided by the New Holland ferry crossing. Over the next 100 years, a variety of proposals were put forward in an effort to bridge the Humber. In 1928, a plan was drawn up by Hull City Council to build a multi-span bridge four miles west of Hull. However, the scheme was dropped after being hit by the ﬁnancial woes of the Great Depression of the late 1920s and early 1930s.\n\n[D] Government approval for the construction of a suspension bridge was ﬁnally granted in 1959, although it was not until 1973 that work ﬁnally began. The reasons why a suspension bridge was chosen were twofold. Firstly, the Humber has a shitting bed, and the navigable channel along which a craft can travel is always changing; a suspension bridge with no support piers in mid-stream would not obstruct the estuary. Secondly, because of the geology and topography of the area, the cost of constructing a tunnel would have been excessive.\n\n[E] Work on the construction proceeded for eight years, during which time many thousands of tonnes of steel and concrete were used and upwards of one thousand workers and staff were employed at times of peak activity. The designers had been responsible for two other major suspension bridges in Britain but, with a total span of 2,220 m, or almost a mile and a half, the Humber was going to be the longest suspension bridge in the world. Nowadays designers have computers, but back then everything was done with slide rules and calculators. The towers were concrete rather than the usual steel, since concrete was cheaper and would blend in better with the setting. The bridge was designed to stand for 120 years.\n\n[F] Malcolm Stockwell, the bridgemaster, recalls that when the bridge ﬁrst opened, there wasn’t a great deal of interest in it. Then children started visiting, and he remembers their astonishment at seeing the control room and all the lights. People who lived in towns on opposite banks a mile apart started crossing the river — a journey that previously might as well have been to the moon. The bridge brought them together. .\n\n[G] The bridge opened up, both socially and economically, two previously remote and insular areas of England, and the improvement in communication enabled the area to realise its potential in commercial, industrial and tourist development. The bridge has saved many millions of vehicle miles and many valuable hours of drivers’ and passengers’ time – an important factor not only for the drivers and operators of commercial vehicles, but also for tourists and holidaymakers who would have had to travel around the estuary to reach destinations in the region. ln the words of Malcolm Stockwell, ‘Although it can’t beat the Golden Gate Bridge in San Francisco for setting, it far outstrips it for sheer elegance and as a piece of engineering.’",
+   "groups": [
+    {
+     "title": "Questions 28–34",
+     "instructions": "The text on pages 46-47 has seven sections, A-G. Choose the correct heading for each section from the list of headings below. Write the correct number i-x, in boxes 28-34 on your answer sheet. List of Headings",
+     "type": "select",
+     "body": "- **i**  Why the ferry crossing has always been difficult\n- **ii**  Building the bridge\n- **iii**  An advantage of the design for the bridge\n- **iv**  The growing popularity of the bridge\n- **v**  Opposition to building a bridge\n- **vi**  Beneﬁts and disadvantages the Humber has brought\n- **vii**  Proposed alternatives to ferry services\n- **viii**  How the bridge has contributed to the region’s growth\n- **ix**  Rising demand for river transport\n\n28  Section A {{28}}\n\n29  Section B {{29}}\n\n30  Section C {{30}}\n\n31  Section D {{31}}\n\n32  Section E {{32}}\n\n33  Section F {{33}}\n\n34  Section G {{34}}",
+     "options": [
+      "i  Why the ferry crossing has always been difficult",
+      "ii  Building the bridge",
+      "iii  An advantage of the design for the bridge",
+      "iv  The growing popularity of the bridge",
+      "v  Opposition to building a bridge",
+      "vi  Beneﬁts and disadvantages the Humber has brought",
+      "vii  Proposed alternatives to ferry services",
+      "viii  How the bridge has contributed to the region’s growth",
+      "ix  Rising demand for river transport"
+     ],
+     "answers": {
+      "28": "F",
+      "29": "I",
+      "30": "G",
+      "31": "C",
+      "32": "B",
+      "33": "D",
+      "34": "H"
+     }
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the summary below Choose **ONE** WORD ONLY from the text for each answer. Write your answers in boxes 35-40 on your answer sheet.",
+     "type": "gap",
+     "body": "Crossing the Humber\n\nThe ﬁrst ferry across the Humber started operating in 1315, and by 1800, this service had been {{35}} with other forms of transport. The mid-19th century saw greater {{36}} in the provision of services. in 1968, an attempt to establish a service across the river using {{37}} failed.\n\nThe Humber Bridge is a suspension bridge because the channel that ships travel along moves, and {{38}} supporting a bridge would obstruct it. A bridge rather than a {{39}} was chosen on the grounds of cost. This was also one reason why {{40}} was used for the towers.",
+     "answers": {
+      "35": "Integrated",
+      "36": "Competition",
+      "37": "Hovercraft(s)",
+      "38": "Piers",
+      "39": "tunnel",
+      "40": "concrete"
+     }
+    }
+   ]
+  }
+ ]
+}

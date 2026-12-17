@@ -1,0 +1,216 @@
+{
+ "id": "ppo-reading-57",
+ "module": "reading",
+ "title": "GT Reading Test 57",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-57/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Your Guide to Entertainment in Westhaven\n\n| [A] TRAX INDOOR KARTING CENTRE / Experience the fun and thrills of indoor racing driving in our mini open-topped karts. No experience necessary. Individuals and groups welcome. Refreshments available in new burger bar. Spectators welcome. All drivers must meet the minimum height requirement of 5 feet (1.52 m) and participate at their own risk. / Open: all year daily 10 am to 6 pm (later times by appointment) except Christmas Eve, Christmas Day, Boxing Day and New Year’s Day / Charges: from £ 11 per person | B. WESTHAVEN LIFEBOAT MUSEUM / The Westhaven Lifeboat Museum is an exciting display illustrating over 150 years of courage – photos with texts of epic rescues, models of lifeboats and video displays. Try our hands-on-simulator – take charge of a daring rescue on a stormy sea. Ideal for school groups. A must for all ages. Souvenir shop. No charge for admission but donations welcome. / Open: 25th March to 26th October, 10 am to 5 pm / 27th October to 2nd January, 10 am to 4 pm |\n| [C] STAR LEISURE CENTRE / Exciting leisure complex with four pools, wave machine, two thrilling flumes, bubble pool, fitness suite, special programme for under-fives, organized holiday activities and much, much more! / Open: all year daily / Charges: check our website at www.starleisure.co.uk for current rates | D. LLOYD’S LANES / 20 fully computerized ten-pin bowling lanes, amusement area, fast food area, large screen Sky TV – Lloyd’s Lanes is ideal for a whole fun day out. / Open: ten-pin bowling daily, 10 am till late – 7 days a week / Charges: Monday to Friday 10 am to 6 pm, non-members £ 3.50, members £ 2.50 / Other times: non-members £ 4.50, members £ 3.75, appropriate footgear essential to protect bowling surfaces shoe hire £ 1.00 at all times |\n\n[E] WESTHAVEN GOLF CLUB / Beautiful lakeside course, a pleasant, manageable walk through nine challenging holes 24-bay driving range, suitable in rain, wind or sun, three golf professionals can give affordable coaching. Restaurant good food served all day. Visitors welcome. / Open: all year from 7.30 am to 10 pm / Charges: 9 holes £ 10; 18 holes £ 15\n\ndo you have a music project in mind that might benefit from funding?\n\nMusic is wonderfully therapeutic! This is recognised by The Dosoco Foundation, which supports local projects that use music for social good.\n\nThe next round of Dosoco grant funding will shortly be open for applications. Grants are available from £700 to £1,000 (for organisations) and up to £300 (for individuals) in the areas of music education (e.g. working with a talented music student with either physical, social or learning disabilities), music access (e.g. a music club for groups that might struggle to start something on their own), music innovation (e.g. using an electronic device such as Raspberry Pi to help disabled people make music) and music therapy (e.g. an idea for using music to support positive mental health).\n\nCase study\n\nDosoco recently awarded a grant to Alexia Sioame, a young composer with sight loss, to enable her to attend the sound-and-music summer-school composition course at the Purcell School. Alexia has since gained a place as a composer with the National Youth Orchestra of Great Britain – the first blind composer to be appointed – and has also been awarded the title of Young Composer of the Year. She was the first female composer ever to receive this honour in its ten-year history.\n\nOrganisations, families and individuals can apply by completing a simple form. Dosoco can contribute up to 50% towards project costs. Projects must be locally based and must be new ideas for using music to make a positive impact on people’s lives where help is really needed.\n\nFor more information please visit www.thedosocofoundation.org",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "The text on pages above has five advertisements labelled A-E. Which advertisement contains the following information? Write the correct letter A-E in boxes 1-7 on your answer sheet. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "1  Payment at this venue is optional. {{1}}\n\n2  Expert instructors are available for lessons. {{2}}\n\n3  There is a restriction on what you can wear. {{3}}\n\n4  Some basic information is published in another place. {{4}}\n\n5  This has particular provision for very young children. {{5}}\n\n6  It has a feature especially recommended for educational parties. {{6}}\n\n7  They will open at unscheduled times if you make an arrangement. {{7}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answers": {
+      "1": "B",
+      "2": "E",
+      "3": "D",
+      "4": "C",
+      "5": "C",
+      "6": "B",
+      "7": "A"
+     }
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "Do the following statements agree with the information given in the text on page 63? In boxes 8-14 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 8,
+       "q": "You can apply to Dosoco now for grant funding.",
+       "a": "FALSE"
+      },
+      {
+       "n": 9,
+       "q": "You can apply for a grant that will help to educate a musician.",
+       "a": "TRUE"
+      },
+      {
+       "n": 10,
+       "q": "Alexia Sloane lost her sight after attending a summer-school composition course",
+       "a": "FALSE"
+      },
+      {
+       "n": 11,
+       "q": "Alexia now plays several instruments with the National Youth Orchestra of Great Britain.",
+       "a": "FALSE"
+      },
+      {
+       "n": 12,
+       "q": "Alexia has received an award for her work in music.",
+       "a": "TRUE"
+      },
+      {
+       "n": 13,
+       "q": "Applications can be made by filling in an online form.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 14,
+       "q": "In some cases Dosoco will cover the full cost of the project.",
+       "a": "FALSE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "guide to employees on workplace monitoring\n\nWhat is workplace monitoring?\n\nEmployers have the right to monitor your activities in many situations at work. For example, your activities may be recorded on CCTV cameras, and your letters may be opened and read. In addition, your employer may use an automated software programme to check the emails you receive at work. Phone calls may be listened to and recorded, and the log of websites you use may be checked.\n\nAll of these forms of monitoring are covered by data protection law. Data protection law doesn’t prevent monitoring in the workplace. However, it does set down rules about the circumstances and the way in which monitoring should be carried out.\n\nBefore deciding whether to introduce monitoring, your employer should identify any negative effects the monitoring may have on staff. This is called impact assessment.\n\nMonitoring electronic communications at work\n\nYour employer can legally monitor your use of electronic communications in the workplace if the monitoring relates to the business and the equipment being monitored is provided partly or wholly for work.\n\nExcept in extremely limited circumstances, employers must take reasonable steps to let staff know that monitoring is happening, what is being monitored and why it is necessary.\n\nAs long as your employer sticks to these rules, they don’t need to get your consent before they monitor your electronic communications, but only if the monitoring is for specific reasons. These may be to establish facts which are relevant to the business or to check standards, for example, listening in to phone calls to assess the quality of your work. Monitoring is also allowed if its purpose is to prevent or detect crime. It may be necessary to make sure electronic systems are operating effectively, for example, to prevent computer viruses entering the system. Your employer is also allowed to listen in to any calls you make to confidential helplines, but in this case he or she is not allowed to record these calls.\n\ninternational experience canada: application process\n\nIf you want to travel and work temporarily in Canada as part of International Experience Canada (IEC), your first step is to become a candidate in one or more IEC pools. There are three categories of pool: International Co-op (Internship), Working Holiday and Young Professionals.\n\nTo apply, first use our questionnaire to see if you meet the criteria to get into the IEC pools. This should take you about ten minutes. You can find it at www.cic.gc.ca/ctc-vac/ cometocanada.asp. After completing this, if you are eligible you will be sent a personal reference code, which you should use to create your online account. At the same time, you should fill in any remaining fields in your profile with the required information, including which IEC pools you want to be in. (Some parts will already have been completed for you.)\n\nIf you are sent an invitation to proceed with your application, you will have 10 days to decide whether to accept this or not. If you accept, click the ‘Start Application’ button. You then have 20 days to complete your application.\n\nFor International Co-op and Young Professionals categories, your employer in Canada must pay the compliance fee and inform you of your offer of employment number. (This does not apply to the Working Holiday pool.)\n\nOnce you have received this, you should then upload copies of police and medical certificates, if required. If you do not have these, you should upload proof that you have applied for them. You should then pay your participation fee of C$126 online by credit card. (There is an additional payment of C$100 if you are applying for the Working Holiday category.)\n\nYour application will then be assessed. You can apply to withdraw at this stage and will be given a refund if you do this within 56 days. If your application is successful, you will receive a letter of introduction which you can show to Immigration when you enter Canada.\n\nIf successful you will receive a letter of introduction to be shown at immigration",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Complete the notes below. Choose **NO MORE THAN TWO WORDS** from the text for each answer. Write your answers in boxes 15-21 on your answer sheet.",
+     "type": "gap",
+     "body": "Guide to employees on workplace monitoring\n\nYour employer may monitor you at work by checking\n\n- recordings of your activities\n- your letters and {{15}}\n- your phone calls and which websites you have visited\n\nRules for monitoring are established by data protection law. This states that employers must carry out a procedure that is known as {{16}} before introducing monitoring,\n\nIn general, monitoring is legal if\n\n- it relates to the business\n- you are using {{17}} intended for work\n- the worker has been informed\n\nMonitoring may be used\n\n- to evaluate the {{18}} of your work\n- to stop of find out about {{19}}\n- to stop the possibility of {{20}} affecting systems\n- to check calls to {{21}} (these cannot be recorded)",
+     "answers": {
+      "15": "Emails",
+      "16": "Impact assessment",
+      "17": "Equipment",
+      "18": "Quality",
+      "19": "Crime",
+      "20": "(computer) viruses",
+      "21": "(confidential) helplines"
+     }
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Complete the flow-chart below. Choose **ONE** WORD AND/OR A NUMBER ONLY from the text for each answer. Write your answers in boxes 22-27 on your answer sheet.",
+     "type": "gap",
+     "body": "Applying to International Experience Canada\n\nFill in the online {{22}} to get a personal reference code\n\nCreate your {{23}} and provide the necessary information for the profile in your application\n\nIf sent an invitation, you must accept this within {{24}} you then have a limited time to {{25}} the application\n\nYour {{26}} is required to send you an offer of employment number\n\nUpload copies of any necessary certificates or proof of application\n\nMake the payment for participation online. You may receive a {{27}} later if you change your mind",
+     "answers": {
+      "22": "Questionnaire",
+      "23": "Account",
+      "24": "10 days|ten days",
+      "25": "Complete",
+      "26": "Employer",
+      "27": "Refund"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "research on improving agricultural yields in africa\n\nThree programmes are investigating ways of improving agricultural productivity in Africa.\n\nMore than, half of the global population growth between now and 2050 is expected to occur in Africa, and more people means a requirement for more food.\n\nEthiopia, for example, has the largest livestock population in Africa but with a growing population even its 53 million cattle are not enough. And now efforts to develop fanning there are bringing a significant health concern. Professor James Wood from the University of Cambridge explains that new breeds that are being introduced are more vulnerable to bovine TB (tuberculosis) than the zebu cattle which were previously reared there. ‘This may have health implications for those who work with and live alongside infected cattle, and also raises concerns about transmission to areas which previously had low levels of TB,’ he warns.\n\nWood leads a research programme which is looking at the feasibility of control strategies, including cattle vaccination. The programme brings together veterinary scientists, epidemiologists, geneticists, immunologists and social scientists in eight Ethiopian and UK institutions. ‘We need this mix because we are not only asking how effective strategies will be, but also whether farmers will accept them, and what the consequences are for prosperity and wellbeing,’ says Wood.\n\nThe impact that increasing productivity can have on farmers’ livelihoods is not lost on an insect expert at the University of Ghana, Dr Ken Fening, who is working on another food-related research project. Cabbages are not indigenous to Africa but have become a major cash crop for Ghanaian farmers and an important source of income for traders from markets and hotels. ‘A good crop can bring in money to buy fertilisers and farm equipment, and also help to pay for healthcare and education for the family,’ he says. Recently, however, fields of stunted, yellowing cabbages, their leaves curled and dotted with mould, have become a familiar and devastating sight for the farmers of Ghana.\n\nFrom his field station base in Kpong, Ghana, Fening works closely with smallholder farmers on pest-control strategies. Two years ago they started reporting that a new disease was attacking their crops. ‘It seemed to be associated with massive infestations of pink and green aphids,’ says Fening, ‘and from my studies of the way insects interact with many different vegetables, I’m familial* with the types of damage they can cause.’\n\nBut farmers were typically seeing the total loss of their crops, and he realised that the devastation couldn’t just be caused by sap-sucking insects. Despite no previous reports of viral diseases affecting cabbage crops in Ghana, the symptoms suggested a viral pathogen.\n\nTogether with Cambridge plant biologist Dr John Carr, Fening collected samples of cabbage plants in Ghana showing signs of disease, and also aphids on the diseased plants. Back in Cambridge, Fening used screening techniques including a type of DNA ‘fingerprinting’ to identify the aphid species, and sophisticated molecular biology methods to try to identify the offending virus.\n\n‘Aphids are a common carrier of plant-infecting viruses,’ explains Carr. ‘The “usual suspects” are turnip mosaic virus and cauliflower mosaic virus, which affect cabbages in Europe and the US.’\n\n‘We found that two different species of aphids, pink and green, were generally found on the diseased cabbages,’ says Fening. ‘It turned out this was the first record of the green aphid species ever being seen in Ghana.’ The pink aphid was identified as Myzus persicae (Sulzer).\n\nWhat’s more, the virus was not what they expected, and work is now ongoing to identify the culprit. The sooner it can be characterised, the sooner sustainable crop protection strategies can be developed to prevent further spread of the disease not only in Ghana, but also in other countries in the region. Another researcher who hopes that eradication strategies will be the outcome of her research project is Dr Theresa Manful. Like Fening, she is a researcher at the University of Ghana. She has been working with Cambridge biochemist Professor Mark Carrington on a disease known as trypanosomiasis.\n\n‘This is a major constraint to cattle fearing in Africa,’ she explains. ‘Although trypanosomiasis is also a disease of humans, the number of cases is low, and the more serious concerns about the disease relate to the economic impact on agricultural production.’\n\nThe parasite that causes the disease is carried by the tsetse fly, which colonises vast swathes of sub-Saharan Africa. Carrington says that a lot is now known about the parasite’s molecular mechanisms, in particular the way it evades the immune system of the animal acting as its host by altering the proteins in its coat so as to remain ‘invisible’. ‘But then when you look at the effect on large animals, you realise that there is almost nothing known about the dynamics of an infection, and even whether an infection acquired at an early age persists for its lifetime,’ he says. So Manful and Carrington set about testing cattle in Ghana. They discovered that nearly all were infected most of the time.\n\nFor Manful, one of the important gains has been the ability to expand the research in Ghana: ‘I now have a fully functional lab and can do DNA extraction and analysis in Ghana -1 don’t have to bring samples to Cambridge. We are teaching students from five Ghanaian institutions the diagnostic methods.’\n\n‘Agriculture faces increasing challenges,’ adds Carr. ‘Bioscience is playing a crucial part in developing ways to mitigate pest impact and reduce the spread of parasites. We want to ensure not only that every harvest is successful, but also that it’s maximally successful.’",
+   "groups": [
+    {
+     "title": "Questions 28–32",
+     "instructions": "Choose the correct letter, A, B, C or D. Write the correct letter in boxes 28-32 on your answer sheet.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 28,
+       "q": "What is the main problem faced by cattle farmers in Ethiopia, according to Professor Wood?",
+       "options": [
+        "TB is being transmitted from people to cattle.",
+        "New breeds of cattle have led to an increase in TB.",
+        "The traditional breeds of cattle are being affected by TB.",
+        "TB has spread into places where it was previously unknown."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 29,
+       "q": "When discussing the cultivation of cabbages in Ghana, the writer says that this crop",
+       "options": [
+        "was introduced from outside Africa.",
+        "is not eaten much by local people.",
+        "is not grown correctly by many farmers.",
+        "requires the use of fertiliser and special equipment."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 30,
+       "q": "Fening believed that the new disease destroying cabbages was",
+       "options": [
+        "caused by overuse of pesticides.",
+        "also affecting other locally grown vegetables.",
+        "linked to insect attacks on these vegetables.",
+        "connected with the development of new insect breeds."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 31,
+       "q": "Fening first suspected that the cabbage disease was caused by a virus because",
+       "options": [
+        "evidence of viral disease could be seen on the cabbage leaves.",
+        "pink and green aphids did not commonly attack cabbages.",
+        "viral diseases affecting vegetables had occurred elsewhere in Africa.",
+        "aphids would not have caused so much damage to the crops."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 32,
+       "q": "When doing further research in Cambridge, Fening and Carr discovered that",
+       "options": [
+        "the virus was unfamiliar to them.",
+        "two different viruses were present.",
+        "the aphids’ DNA was more complex than expected.",
+        "one aphid was more harmful than the other."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 33–36",
+     "instructions": "Look at the following statements (Questions 33-36) and the list of researchers below. Match each statement with the correct researcher, A-E. Write the correct letter, A-E, in boxes 33-36 on your answer sheet. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "33  A particular crop may make an important contribution to the local economy in one African country. {{33}}\n\n34  Tests will be carried out by local people in the country where the research is focused. {{34}}\n\n35  Different specialists must work together to ensure the success of a programme. {{35}}\n\n36  One type of insect attacking plants in Ghana was previously unknown there. {{36}}\n\nList of Researchers\n\n- **A**  James Wood\n- **B**  Ken Fening\n- **C**  John Carr\n- **D**  Theresa Manful\n- **E**  Mark Carrington",
+     "options": [
+      "A  James Wood",
+      "B  Ken Fening",
+      "C  John Carr",
+      "D  Theresa Manful",
+      "E  Mark Carrington"
+     ],
+     "answers": {
+      "33": "B",
+      "34": "D",
+      "35": "A",
+      "36": "B"
+     }
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Complete the summary below. Choose **NO MORE THAN TWO WORDS** from the text for each answer. Write your answers in boxes 37-40 on your answer sheet.",
+     "type": "gap",
+     "body": "trypanosomiasis\n\nTrypanosomiasis is a disease caused by a parasite which is spread by an insect called the {{37}} The parasite can remain unaffected by the host’s {{38}} because it is able to change the {{39}} on its outer covering. It is uncommon among humans but has been found to affect most {{40}} in Ghana.",
+     "answers": {
+      "37": "Tsetse fly",
+      "38": "Immune system",
+      "39": "Proteins",
+      "40": "Cattle"
+     }
+    }
+   ]
+  }
+ ]
+}

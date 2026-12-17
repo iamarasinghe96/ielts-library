@@ -1,0 +1,257 @@
+{
+ "id": "ppo-listening-106",
+ "module": "listening",
+ "title": "Listening Test 106",
+ "source": "https://practicepteonline.com/ielts-listening-test-106/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "South city cycling club\n\nName of club secretary: Jim Hunter\n\nMembership\n\n- Full membership costs $260; this covers cycling and {{1}} all over Australia\n- Recreational membership costs $108\n- Cost of membership includes the club fee and {{2}}\n- The club kit is made by a company called {{3}}\n\nTraining rides\n\n- Chance to improve cycling skills and fitness\n- Level B: speed about {{4}} kph\n- Weekly sessions\n\no Tuesdays at 5.30 am, meet at the {{5}}\n\no Thursdays at 5.30 am, meet at the entrance to the {{6}}\n\nFurther information\n\n- Rides are about an hour and half\n- Members often have {{7}} together afterwards\n- There is not always a {{8}} with the group on these rides\n- Check and print the {{9}} on the website beforehand\n- Bikes must have {{10}}",
+     "answers": {
+      "1": "races",
+      "2": "insurance",
+      "3": "Jerriz",
+      "4": "25",
+      "5": "stadium",
+      "6": "park",
+      "7": "coffee",
+      "8": "leader",
+      "9": "route",
+      "10": "lights"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "How much time for volunteering does the company allow per employee?",
+       "options": [
+        "two hours per week",
+        "one day per month",
+        "8 hours per year"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "In feedback almost all employees said that volunteering improved their",
+       "options": [
+        "chances of promotion",
+        "job satisfaction",
+        "relationships with colleagues"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "Last year some staff helped unemployed people with their",
+       "options": [
+        "literacy skills",
+        "job applications",
+        "communication skills"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 14,
+       "q": "This year the company will start a new volunteering project with a local",
+       "options": [
+        "school",
+        "park",
+        "charity"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 15,
+       "q": "Where will the Digital inclusion Day be held?",
+       "options": [
+        "at the company’s training facility",
+        "at a college",
+        "in a community centre"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 16,
+       "q": "What should staff do if they want to take part in the Digital Inclusion Day?",
+       "options": [
+        "fill in a form",
+        "attend a training workshop",
+        "get permission from their managers"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** things are mentioned about the participants on the last Digital Inclusion Day?",
+     "n": [
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "they were all over 70",
+      "they never used their computer",
+      "their phones were mostly old fashioned",
+      "they only used their phones for making calls",
+      "they initially showed little interest"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      19,
+      20
+     ],
+     "q": "What TWO activities on the last Digital Inclusion Day did participants describe as useful?",
+     "options": [
+      "learning to use tablets",
+      "communicating with family",
+      "shopping online",
+      "playing online games",
+      "sending emails"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Russ says that his difficulty in planning the presentation is due to",
+       "options": [
+        "his lack of knowledge about the topic.",
+        "his uncertainty about what he should try to achieve.",
+        "the short time that he has for preparation."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "Russ and his tutor agree that his approach in the presentation will be",
+       "options": [
+        "to concentrate on how nanotechnology is used in one field.",
+        "to follow the chronological development of nanotechnology.",
+        "to show the range of applications of nanotechnology."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "In connection with slides, the tutor advises Russ to",
+       "options": [
+        "talk about things that he can find slides to illustrate.",
+        "look for slides to illustrate the points he makes.",
+        "consider omitting slides altogether."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 24,
+       "q": "They both agree that the best way for Russ to start his presentation is",
+       "options": [
+        "to encourage the audience to talk.",
+        "to explain what Russ intends to do.",
+        "to provide an example."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 25,
+       "q": "What does the tutor advise Russ to do next while preparing his presentation?",
+       "options": [
+        "summarise the main point he wants to make",
+        "read the notes he has already made",
+        "list the topics he wants to cover"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "type": "select",
+     "body": "- **A**  lacked a conclusion\n- **B**  useful in the future\n- **C**  not enough\n- **D**  sometimes distracting\n- **E**  showed originality\n- **F**  covered a wide range\n- **G**  not too technical\n\nWhat comments do the speakers make about each of the following aspects of Russ’s previous presentation?\n\nChoose FIVE answers from the box and write the correct letter A-G next to questions 26-30.\n\nComments\n\nAspects of Russ’s previous presentation\n\n26  structure {{26}}\n\n27  eye contact {{27}}\n\n28  body language {{28}}\n\n29  choice of words {{29}}\n\n30  handouts {{30}}",
+     "options": [
+      "A  lacked a conclusion",
+      "B  useful in the future",
+      "C  not enough",
+      "D  sometimes distracting",
+      "E  showed originality",
+      "F  covered a wide range",
+      "G  not too technical"
+     ],
+     "answers": {
+      "26": "A",
+      "27": "C",
+      "28": "D",
+      "29": "G",
+      "30": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Episodic memory\n\n- The ability to recall details e.g. the time and {{31}} of past events\n- Different to semantic memory- the ability to remember general information about the\n\n{{32}} which does not involve recalling {{33}} information\n\nForming episodic memories involves three steps:\n\nEncoding\n\n- Involves receiving and processing information\n- The more {{34}} given to an event the more successfully it can be encoded\n- To remember a {{35}} it is useful to have a strategy for encoding such information\n\nConsolidation\n\n- How memories are strengthened and stored\n- Most effective when memories can be added to a {{36}}\n- The {{37}} of retrieval affects the strength of memories\n\nRetrieval\n\n- Memory retrieval often depends on using a prompt e.g. the {{38}} of an object near to the place where you left your car\n\nEpisodic memory impairments\n\n- These affect people with a wide range of medical conditions\n- Games which stimulate the {{39}} have been found to help people with schizophrenia\n- Children with autism may have difficulty forming episodic memories – possibly because their concept of the {{40}} may be absent\n- Memory training may help autistic children to develop social skills",
+     "answers": {
+      "31": "location",
+      "32": "world",
+      "33": "personal",
+      "34": "attention",
+      "35": "name",
+      "36": "network",
+      "37": "frequency",
+      "38": "color",
+      "39": "brain",
+      "40": "self"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "106_we.mp3"
+}

@@ -1,0 +1,186 @@
+{
+ "id": "ppo-listening-10",
+ "module": "listening",
+ "title": "Listening Test 10",
+ "source": "https://practicepteonline.com/ielts-listening-test-10/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instructions": "Complete the form below. Write **NO MORE THAN ONE WORD AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "GRANDVIEW HOTEL\n\n| Arrival date: | {{1}} 13th, number of nights:2 |\n| Number of guests: | {{2}} |\n| Guest name: | Roxanne {{3}} |\n| Credit card number: | {{4}} |",
+     "answers": {
+      "1": "february",
+      "2": "one",
+      "3": "Wilson",
+      "4": "2336189872"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 5–7",
+     "instructions": "Choose **THREE** letters, A-G. Which **THREE** places will the caller visit?",
+     "n": [
+      5,
+      6,
+      7
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "art museum",
+      "science museum",
+      "shopping mall",
+      "monument",
+      "post office",
+      "restaurant",
+      "park"
+     ],
+     "a": [
+      "C",
+      "F",
+      "G"
+     ]
+    },
+    {
+     "title": "Questions 8–10",
+     "instructions": "Choose the correct letters, A, B, or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 8,
+       "q": "When will the caller arrive at the airport?",
+       "options": [
+        "In the morning",
+        "In the afternoon",
+        "At night"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 9,
+       "q": "How will the caller get to the hotel?",
+       "options": [
+        "Subway",
+        "Bus",
+        "Taxi"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 10,
+       "q": "What time does the hotel front desk close?",
+       "options": [
+        "10:00",
+        "12:00",
+        "2:00"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–12",
+     "instructions": "Complete the information below. Write **ONE** NUMBER for each answer.",
+     "type": "gap",
+     "body": "City Tours\n\nFare Information\n\nAdult All-Day Pass: ${{11}}\n\nChildren ages 5—12 All-Day Pass: ${{12}}\n\nChildren under age 5: Free",
+     "answers": {
+      "11": "18",
+      "12": "9|nine"
+     }
+    },
+    {
+     "title": "Questions 13–15",
+     "instructions": "Complete the information below. Write **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "Starting point: Tour Bus Office\n\nFirst stop: {{13}}\n\nSecond stop: Fishing Docks\n\nThird Stop: {{14}}\n\nFourth Stop: Shopping District\n\nFifth Stop: {{15}}\n\n| Place | Activity |\n| First stop | Enjoy the (16)______of the bay |\n| Second stop | Look at the (17)______ |\n| Third stop | (18)______fish |\n| Fourth stop | Purchase (19)______ |\n| Fifth stop | Visit the (20)______ |",
+     "answers": {
+      "13": "hill park",
+      "14": "bay bridge",
+      "15": "green street"
+     }
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Complete the chart below. Write **NO MORE THAN ONE WORD** for each answer.",
+     "type": "gap",
+     "body": "{{16}} {{17}}\n\n{{18}} {{19}}\n\n{{20}}",
+     "answers": {
+      "16": "view",
+      "17": "boats",
+      "18": "eat",
+      "19": "baskets",
+      "20": "theatre"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Answer the questions below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "21  When is the research project due? {{21}}\n\n22  Where will the students conduct the interviews? {{22}}\n\n23  How many interviews will they complete all together? {{23}}",
+     "answers": {
+      "21": "in three weeks",
+      "22": "a shopping mall",
+      "23": "thirty"
+     }
+    },
+    {
+     "title": "Questions 24–30",
+     "instructions": "Complete the outline showing the steps the students will take to complete their projects. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "A. Read {{24}}\n\nB. {{25}}\n\nC. Get {{26}}\n\nD. {{27}}\n\nE. Get together to {{28}}\n\nF. Prepare {{29}}\n\nG. Give {{30}}",
+     "answers": {
+      "24": "a government study",
+      "25": "design the questionnaire",
+      "26": "professor’s approval",
+      "27": "conduct interviews",
+      "28": "analyse the results",
+      "29": "charts",
+      "30": "class presentation"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the timeline below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "1832 {{31}}\n\nIn her teens Alcott worked to {{32}}\n\nAt age 17 Alcott wrote {{33}}\n\n{{34}} Alcott enlisted as an army nurse.\n\n{{35}} Alcott published her letters in a book called Hospital Sketches.\n\n{{36}} Alcott returned from her trip to Europe.\n\n{{37}} Alcott published Little Women.\n\n1879 {{38}} died.\n\n{{39}} Alcott set up a home for her family in Boston.\n\n1888 {{40}}",
+     "answers": {
+      "31": "Alcott was born",
+      "32": "support her family",
+      "33": "her first novel",
+      "34": "1862",
+      "35": "after the war",
+      "36": "1866",
+      "37": "1868",
+      "38": "May",
+      "39": "1882",
+      "40": "Alcott died"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "10_we.mp3"
+}

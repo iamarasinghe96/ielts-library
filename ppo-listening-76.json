@@ -1,0 +1,247 @@
+{
+ "id": "ppo-listening-76",
+ "module": "listening",
+ "title": "Listening Test 76",
+ "source": "https://practicepteonline.com/ielts-listening-test-76/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OF A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Complaint to the airport\n\nName: Jack Dawson\n\nAddress: {{1}} road, Exeter\n\nPostcode: {{2}}\n\nTelephone: work: {{3}}\n\nHome: 798662",
+     "answers": {
+      "1": "33 hillcrest",
+      "2": "AL698GQ",
+      "3": "754688"
+     }
+    },
+    {
+     "title": "Questions 4–6",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 4,
+       "q": "What aspect of the flight does the man complain about?",
+       "options": [
+        "punctuality",
+        "legroom",
+        "temperature"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 5,
+       "q": "What does the main think about the food served during the flight?",
+       "options": [
+        "it is not enough to eat",
+        "it is expensive",
+        "it has a bad taste"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 6,
+       "q": "What does the man think of the service of the staff?",
+       "options": [
+        "satisfied",
+        "long wait",
+        "bad attitude"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "7  The man felt satisfied with {{7}} because it was quick.\n\n8  During the flight {{8}} facilities helped him distract from other poor quality of the service.\n\n9  As a gift a 20% discount on the {{9}} fees will be offered.\n\n10  The flight company also offers the man a {{10}} worth £20.",
+     "answers": {
+      "7": "security",
+      "8": "entertainment",
+      "9": "hotel",
+      "10": "phone card"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "type": "select",
+     "body": "- **A**  they are very interested\n- **B**  they might be less interested\n- **C**  they are not interested\n\nWhat is customer’s attitude towards the following services?\n\nWrite the correct letter A, B or C next to questions 11-16.\n\n11  a free gift {{11}}\n\n12  a driver for an extra fee {{12}}\n\n13  a package service {{13}}\n\n14  updated car models {{14}}\n\n15  a discount {{15}}\n\n16  a new branch company {{16}}",
+     "options": [
+      "A  they are very interested",
+      "B  they might be less interested",
+      "C  they are not interested"
+     ],
+     "answers": {
+      "11": "C",
+      "12": "C",
+      "13": "A",
+      "14": "B",
+      "15": "A",
+      "16": "B"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 17,
+       "q": "What is the problem of the public transport?",
+       "options": [
+        "traffic jams",
+        "pedestrian safety",
+        "low efficiency"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 18,
+       "q": "According to the speaker what is true about the transportation?",
+       "options": [
+        "buses are easy to find",
+        "taxis are punctual",
+        "airplanes are unaffordable"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 19,
+       "q": "According to the speaker what is true about the bus?",
+       "options": [
+        "passengers occasionally spend more than half an hour waiting for it",
+        "it is sometimes overcrowded",
+        "it is often dirty"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 20,
+       "q": "What is the existing situation about the price of bus tickets?",
+       "options": [
+        "it is fluctuating severely",
+        "it is declining",
+        "it needs to be increased"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What was the most difficult problem when the company was founded?",
+       "options": [
+        "no clear objectives",
+        "no formal structures",
+        "no perfect premises"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "What is the staff unsatisfied with?",
+       "options": [
+        "the type of work",
+        "the work assignment",
+        "the feeling of appreciation"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "What was the problem of the manager?",
+       "options": [
+        "he had a lot of tasks to do",
+        "he employed too many people and let them go then",
+        "he always made decisions by himself"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 24,
+       "q": "What does the staff think of the new manager of the company?",
+       "options": [
+        "they are delighted to see that the meeting time is shorter",
+        "they feel annoyed toward him",
+        "they are amazed that he had done it well"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 25,
+       "q": "What achievement has the organization made already?",
+       "options": [
+        "children were involved in painting the entrance area",
+        "there was no particular achievement",
+        "it built a local primary school"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the summary below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Major problems of a company\n\nSince the company opened, there have been many problems with employment, but there is no {{26}} He needs to find a venue for financial training. It is very hard to run an organisation and the {{27}} is of great importance to staying organised. To enhance the organisation skills, there is a section on {{28}} in the library where some valuable books can be found. In addition, the library contains some useful resources, such as a collection of documentaries on personal organisation, the literature on {{29}} , and the articles on the {{30}}",
+     "answers": {
+      "26": "solution",
+      "27": "role of motivation",
+      "28": "culture",
+      "29": "management of change",
+      "30": "nature of volunteering"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "CLIMATE AND ARCHITECTURE\n\n- Cases and examples are from practice conducted in {{31}} as well as rural areas.\n\nAcid rain\n\n- The chemicals have devastating effects on the architecture.\n- The government try to reduce the negative effects.\n- Funds have been received from a {{32}}\n- {{33}} experience lower levels of acid in damaging pollutants.\n- In recent years, Alter Project focuses on the buildings made of {{34}}\n\nPollution\n\n- One of the main sources of pollution is from the construction industry.\n- {{35}} is used to reduce pollution in Sky Tower.\n- Construction is affected by the increased {{36}} in winter.\n- Humidity affects the {{37}} buildings whose grain can be condensed by moisture from the air.\n\nBuilding & Technology\n\n- Ground conditions can be a problem when the density of the {{38}} is wrong.\n- Architects can now monitor the {{39}} of buildings.\n- The government should make {{40}} for the architects.",
+     "answers": {
+      "31": "cities",
+      "32": "bank",
+      "33": "skyscrapers",
+      "34": "stone",
+      "35": "recycled glass",
+      "36": "rainfall",
+      "37": "wooden",
+      "38": "soil",
+      "39": "movement",
+      "40": "guidelines"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "76_we.mp3"
+}

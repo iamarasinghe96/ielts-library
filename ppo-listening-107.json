@@ -1,0 +1,204 @@
+{
+ "id": "ppo-listening-107",
+ "module": "listening",
+ "title": "Listening Test 107",
+ "source": "https://practicepteonline.com/ielts-listening-test-107/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "Moving to Banford City\n\nLinda recommends living in suburb of: Dalton\n\nAccommodation\n\n- Average rent: £{{1}} a month\n\nTransport\n\n- Linda travels to work by {{2}}\n- Limited {{3}} in city centre\n- Trains to London every {{4}} minutes\n- Poor train service at {{5}}\n\nAdvantages of living in Banford\n\n- New {{6}} opened recently\n- {{7}} has excellent reputation\n- Good {{8}} on Bridge Street\n\nMeet Linda\n\n- Meet Linda on {{9}} after 5.30 pm\n- In the {{10}} opposite the station",
+     "answers": {
+      "1": "850",
+      "2": "bike",
+      "3": "parking",
+      "4": "30",
+      "5": "weekend(s)",
+      "6": "cinema",
+      "7": "hospital",
+      "8": "dentist",
+      "9": "thursday",
+      "10": "cafe"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "type": "select",
+     "body": "- **A**  not dependent on season\n- **B**  enjoyable\n- **C**  low risk of injury\n- **D**  fitness level unimportant\n- **E**  sociable\n- **F**  fast results\n- **G**  motivating\n\nWhat advantages does the speaker mention for each of the following physical activities?\n\nChoose SIX answers from the box and write the correct letter A-G next to questions 11-16\n\nAdvantages\n\nPhysical Activities\n\n11  using a gym {{11}}\n\n12  running {{12}}\n\n13  swimming {{13}}\n\n14  cycling {{14}}\n\n15  doing yoga {{15}}\n\n16  training with a personal trainer {{16}}",
+     "options": [
+      "A  not dependent on season",
+      "B  enjoyable",
+      "C  low risk of injury",
+      "D  fitness level unimportant",
+      "E  sociable",
+      "F  fast results",
+      "G  motivating"
+     ],
+     "answers": {
+      "11": "F",
+      "12": "D",
+      "13": "A",
+      "14": "B",
+      "15": "C",
+      "16": "G"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      17,
+      18
+     ],
+     "q": "For which TWO reasons does the speaker say people give up going to the gym?",
+     "options": [
+      "lack of time",
+      "loss of confidence",
+      "too much effort required",
+      "high costs",
+      "feeling less successful than others"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters A-E, Which **TWO** pieces of advice does the speaker give for setting goals?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "write goals down",
+      "have achievable aims",
+      "set a time limit",
+      "give yourself rewards",
+      "challenge yourself"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What first inspired Jim to choose this project?",
+       "options": [
+        "textiles displayed in an exhibition",
+        "a book about a botanic garden",
+        "carpets he saw on holiday"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "Jim eventually decided to do a practical investigation which involved",
+       "options": [
+        "using a range of dyes with different fibres",
+        "applying different dyes to one type of fibre",
+        "testing one dye and a range of fibres"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "When doing his experiments Jim was surprised by",
+       "options": [
+        "how much natural material was needed to make the dye",
+        "the fact that dyes were widely available on the internet",
+        "the time that he had to leave the fabric in the dye"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "What problem did Jim have with using tartrazine as a fabric dye?",
+       "options": [
+        "it caused a slight allergic reaction",
+        "it was not a permanent dye on cotton",
+        "it was ineffective when used on nylon"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "type": "select",
+     "body": "- **A**  it is expensive\n- **B**  the color is too strong\n- **C**  the color is not long lasting\n- **D**  it is very poisonous\n- **E**  it can damage the fabric\n- **F**  the color may be unexpected\n- **G**  it is unsuitable for some fabrics\n- **H**  it is not generally available\n\nWhat problem is identified with each of the following natural dyes?\n\nChoose SIX answers from the options below and write correct letter A-H next to questions 25-30\n\nProblems\n\nNatural dyes\n\n25  turmeric {{25}}\n\n26  Beetroot {{26}}\n\n27  Tyrian purple {{27}}\n\n28  Lowood {{28}}\n\n29  cochineal {{29}}\n\n30  metal oxide {{30}}",
+     "options": [
+      "A  it is expensive",
+      "B  the color is too strong",
+      "C  the color is not long lasting",
+      "D  it is very poisonous",
+      "E  it can damage the fabric",
+      "F  the color may be unexpected",
+      "G  it is unsuitable for some fabrics",
+      "H  it is not generally available"
+     ],
+     "answers": {
+      "25": "C",
+      "26": "F",
+      "27": "H",
+      "28": "D",
+      "29": "A",
+      "30": "E"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "The sleepy lizard (tiliqua rugose)\n\nDescription\n\n- They are common in western and south Australia\n- They are brown but recongisable by their blue {{31}}\n- They are relatively large\n- Their diet consists mainly of {{32}}\n- Their main predators are large birds and {{33}}\n\nNavigation study\n\n- One study found that lizards can use the {{34}} to help them navigate\n\nObservations in the wild\n\n- Observations show that these lizards keep the same {{35}} for several years\n\nWhat people want\n\n- Possible reasons:\n\no To improve the survival of their young (but little {{36}} has been noted between parents and children)\n\no To provide {{37}} for female lizards\n\nTracking study\n\n- A study was carried out using GPS systems attached to the {{38}} of the lizards\n- This provided information on the lizards’ location and even the number of\n\n{{39}} taken\n\n- It appeared that the lizards were trying to avoid one another\n- This may be in order to reduce chances of {{40}}",
+     "answers": {
+      "31": "tongue(s)",
+      "32": "plants",
+      "33": "snakes",
+      "34": "sky",
+      "35": "partner(s)",
+      "36": "contact",
+      "37": "protection",
+      "38": "tail(s)",
+      "39": "steps",
+      "40": "injury|injuries"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "107_we.mp3"
+}

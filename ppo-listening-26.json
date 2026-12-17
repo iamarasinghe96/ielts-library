@@ -1,0 +1,219 @@
+{
+ "id": "ppo-listening-26",
+ "module": "listening",
+ "title": "Listening Test 26",
+ "source": "https://practicepteonline.com/ielts-listening-test-26/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "KT Furniture customer order form\n\nCustomer details\n\nCaller’s name: Sue Brown\n\nCompany name: {{1}}\n\nAddress: {{2}} Trading estate, 210 new hampton road south down\n\nContact number: {{3}} (mobile)\n\nDelivery option: 1 or 2 (no {{4}} )\n\nMethod of payment: credit card, Type: {{5}}",
+     "answers": {
+      "1": "dress your best",
+      "2": "Kirby",
+      "3": "09356788545",
+      "4": "(extra) charge",
+      "5": "american express"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Item | Code | Color | Quantity |\n| Office chairs | ASP 23 | {{6}} | 5 |\n| {{7}} | {{8}} |  | 2 |\n| Leather sofa | DFD 33 | {{9}} | 1 |\n| {{10}} | TX 22 | silver | 1 |",
+     "answers": {
+      "6": "black|dark",
+      "7": "glass desk",
+      "8": "TG586",
+      "9": "yellow",
+      "10": "coffee table"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–17",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Marathon – tips for spectators\n\n11  To enjoy the day, make sure you {{11}} it first.\n\n12  Travel {{12}} within the city centre.\n\n13  Wear {{13}} on the day.\n\n14  Check the {{14}} the night before the marathon\n\n15  Let the {{15}} give drinks to runners.\n\n16  Ray on one side of the road to avoid {{16}}\n\n17  Don’t arrange to meet runners near the {{17}}",
+     "answers": {
+      "11": "plan",
+      "12": "on foot",
+      "13": "sensible clothes",
+      "14": "weather",
+      "15": "volunteers",
+      "16": "accidents",
+      "17": "finish line"
+     }
+    },
+    {
+     "title": "Questions 18–20",
+     "type": "select",
+     "body": "- **A**  will take more passengers than usual\n- **B**  will suit people who want to see the start of the race\n- **C**  waiting times will be longer than usual\n- **D**  will have fewer staff than usual\n- **E**  some work schedules will change\n\nWhat does she speaker say about the following forms of transport?\n\nWrite the correct letter, A, B, C, or E next to questions 18-20\n\n18  taxis {{18}}\n\n19  trams {{19}}\n\n20  buses {{20}}",
+     "options": [
+      "A  will take more passengers than usual",
+      "B  will suit people who want to see the start of the race",
+      "C  waiting times will be longer than usual",
+      "D  will have fewer staff than usual",
+      "E  some work schedules will change"
+     ],
+     "answers": {
+      "18": "C",
+      "19": "B",
+      "20": "E"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What does Ahmed say about last week’s seminar?",
+       "options": [
+        "He wasn’t aide to get there on time.",
+        "He didn’t know all the modems.",
+        "He couldn’t understand everything."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "What does the tutor say about Ahmed’s preparation for the seminar?",
+       "options": [
+        "He was better prepared than some students.",
+        "He completed some useful work.",
+        "He read some useful articles."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "What does Ahmed say about his participation in the seminar?",
+       "options": [
+        "He tended to speak to his neighbour only.",
+        "He spoke when other students were talking.",
+        "He felt embarrassed when students looked at him"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "What does Ahmed worry about most in seminars?",
+       "options": [
+        "speaking at the right time",
+        "taking enough notes",
+        "staying focused"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 25,
+       "q": "What does Ahmed say about his role in the group?",
+       "options": [
+        "He hasn’t thought about it.",
+        "He’d like to change",
+        "He feels he is acting a part."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 26,
+       "q": "At the next seminar, Ahmed, tutor suggests that he should",
+       "options": [
+        "give other modems more help with their work.",
+        "observe the behaviour of other students.",
+        "ask other students for their views."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 27–28",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** strategies does the tutor suggest for the next seminar?",
+     "n": [
+      27,
+      28
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "speak more frequently",
+      "behave in a confident manner",
+      "sit next to someone helpful",
+      "listen to what other people say",
+      "think of questions to ask"
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 29–30",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** suggestions does the tutor make about taking note?",
+     "n": [
+      29,
+      30
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "plan them before the seminar",
+      "note down key words that people say",
+      "note points to say late",
+      "include self-analysis",
+      "rewrite them after the seminar"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "DESERT PLANTS\n\nBackground\n\n- Deserts found in what is known as a {{31}} (or dry area)\n- Annual rainfall, if any, amounts to {{32}}\n- Soil contains a lot of salt and {{33}}\n\nGeneral adaptations of desert plants\n\n- They can {{34}} and store water\n- They have features that reduce water loss.\n\nExamples of adaptations\n\n- Saguaro Cactus: stores water in its {{35}}\n- Barrel Cactus: can {{36}} or shrink according to weather\n- Old Man Cactus: has {{37}} that reflect the sun\n- Prickly Pear Cactus: has {{38}} to keep away animals\n- Desert Spoon: leaves are {{39}} to reduce water loss\n- Aloe Plant: leaf surface acts like a {{40}} covering and keeps water inside",
+     "answers": {
+      "31": "rain shadow",
+      "32": "inches",
+      "33": "(other) minerals",
+      "34": "collect",
+      "35": "(green) stem",
+      "36": "expand",
+      "37": "white hairs",
+      "38": "(sharp) thorns",
+      "39": "(very) tough",
+      "40": "plastic"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "26_we.mp3"
+}

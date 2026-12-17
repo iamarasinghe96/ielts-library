@@ -1,0 +1,289 @@
+{
+ "id": "ppo-listening-66",
+ "module": "listening",
+ "title": "Listening Test 66",
+ "source": "https://practicepteonline.com/ielts-listening-test-66/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD OR A NUMBER.",
+     "type": "gap",
+     "body": "Things to do before we go\n\nCollect the currency\n\nCancel appointment with the {{1}} (Monday)\n\nBegin taking the {{2}} (Tuesday)\n\nBuy {{3}} , a small bag, a spare {{4}} , an electrical {{5}}\n\nBook a {{6}}\n\nInstructions for Laura’s mum\n\nFeed the cat\n\nVet’s details: Name: Colin {{7}}\n\nTel: {{8}}\n\nAddress: Fore street (opposite the {{9}} )\n\nWater the plants\n\nMeet the heating engineer on {{10}}",
+     "answers": {
+      "1": "hairdresser",
+      "2": "tablets",
+      "3": "sunglasses",
+      "4": "lock",
+      "5": "adaptor",
+      "6": "taxi",
+      "7": "Jefferey",
+      "8": "0777594128",
+      "9": "church",
+      "10": "30 April"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instructions": "Choose the correct answer A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Why was the Film Festival started?",
+       "options": [
+        "To encourage local people to make films.",
+        "To bring more tourists to the town.",
+        "To use money released from another project."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "What is the price range for tickets?",
+       "options": [
+        "£1.00-£2.50",
+        "50p – £2.00",
+        "£1.50-£2.50"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "As well as online, tickets for the films can be obtained",
+       "options": [
+        "from the local library.",
+        "from several different shops.",
+        "from the two festival cinemas."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "Last year’s winning film was about",
+       "options": [
+        "farms of the future.",
+        "schools and the environment.",
+        "green transport options."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 15,
+       "q": "This year the competition prize is",
+       "options": [
+        "a stay in a hotel.",
+        "film-making equipment.",
+        "a sum of money."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 16,
+       "q": "The deadline for entering a film in the competition is the end of",
+       "options": [
+        "May.",
+        "June.",
+        "July."
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters, A-E.",
+     "n": [
+      17,
+      18
+     ],
+     "q": "What TWO main criteria are used to judge the film competition?",
+     "options": [
+      "Ability to persuade.",
+      "Quality of the story.",
+      "Memorable characters.",
+      "Quality of photography.",
+      "Originality."
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters, A-E.",
+     "n": [
+      19,
+      20
+     ],
+     "q": "What TWO changes will be made to the competition next year?",
+     "options": [
+      "A new way of judging",
+      "A different length of time",
+      "An additional age category",
+      "Different performance times",
+      "New locations for performances"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Leela and Jake chose this article because",
+       "options": [
+        "it was on a topic familiar to most students.",
+        "it covered both IT and education issues.",
+        "it dealt with a very straightforward concept."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "How did Leela and Jake persuade students to take part in their research?",
+       "options": [
+        "They convinced them they would enjoy the experience.",
+        "They said it would help them do a particular test.",
+        "They offered to help them with their own research later on."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "Leela and Jake changed the design of the original questionnaire because",
+       "options": [
+        "it was too short for their purposes.",
+        "it asked misleading questions.",
+        "it contained out-of-date points."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 24,
+       "q": "Leela was surprised by the fact that",
+       "options": [
+        "it is normal for questionnaire returns to be low.",
+        "so many students sent back their questionnaires.",
+        "the questionnaire responses were of such high quality."
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 25–26",
+     "instructions": "Choose **TWO** letters, A-E.",
+     "n": [
+      25,
+      26
+     ],
+     "q": "What TWO things did respondents say they liked most about doing the crossword?",
+     "options": [
+      "It helped them spell complex technical terms.",
+      "It was an enjoyable experience.",
+      "It helped them concentrate effectively.",
+      "It increased their general motivation to study.",
+      "It showed what they still needed to study."
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 27–28",
+     "instructions": "Choose **TWO** letters, A-E.",
+     "n": [
+      27,
+      28
+     ],
+     "q": "In which TWO areas did these research findings differ from those of the original study?",
+     "options": [
+      "Students’ interest in doing similar exercises.",
+      "How much students liked doing the crossword.",
+      "Time taken to do the crossword.",
+      "Gender differences in appreciation.",
+      "Opinions about using crosswords for formal assessment."
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 29–30",
+     "instructions": "Choose **TWO** letters, A-E.",
+     "n": [
+      29,
+      30
+     ],
+     "q": "What TWO skills did Leela and Jake agree they had learned from the project?",
+     "options": [
+      "How to manage their time effectively.",
+      "How to process numerical data.",
+      "How to design research tools.",
+      "How to reference other people’s work.",
+      "How to collaborate in research"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Job satisfaction study\n\nWorkers involved in the study were employed at a {{31}}\n\nDespite some apparent differences between groups of workers, the survey results were statistically {{32}}\n\nThe speaker analysed the study’s {{33}} to identify any problems with it.\n\nThe various sub-groups were {{34}} in size.\n\nWorkers in the part-time group were mainly {{35}}\n\nThe {{36}} of workers who agreed to take part in the study was disappointing.\n\nResearchers were unable to {{37}} the circumstances in which workers filled out the questionnaire.\n\nIn future, the overall size of the {{38}} should be increased.\n\nIn future studies, workers should be prevented from having discussions with {{39}}\n\nWorkers should be reassured that their responses to questions are {{40}}",
+     "answers": {
+      "31": "call centre",
+      "32": "inconclusive",
+      "33": "methods",
+      "34": "unequal",
+      "35": "female|women",
+      "36": "response",
+      "37": "control",
+      "38": "sample|group",
+      "39": "their colleagues",
+      "40": "confidential"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "66_we.mp3"
+}

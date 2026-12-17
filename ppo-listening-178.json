@@ -1,0 +1,225 @@
+{
+ "id": "ppo-listening-178",
+ "module": "listening",
+ "title": "Listening Test 178",
+ "source": "https://practicepteonline.com/ielts-listening-test-178/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Enquiry about booking hotel room for event\n\nAndrew is the Events Manager\n\nRooms\n\nAdelphi Room\n\n- number of people who can sit down to eat: {{1}}\n- has a gallery suitable for musicians\n- can go out and see the {{2}} in pots on the terrace\n- terrace has a view of a group of {{3}}\n\nCarlton Room\n\n- number of people who can sit down to eat: 110\n- has a {{4}}\n- view of the lake\n\nOptions\n\nMaster of Ceremonies:\n\n- can give a {{5}} while people are eating\n- will provide {{6}} if there are any problems\n\nAccommodation: in hotel rooms or {{7}}",
+     "answers": {
+      "1": "85",
+      "2": "roses",
+      "3": "trees",
+      "4": "stage",
+      "5": "speech",
+      "6": "support",
+      "7": "cabins"
+     }
+    },
+    {
+     "title": "Questions 8–10",
+     "type": "select",
+     "body": "- **A**  included in cost of hiring room\n- **B**  available at extra charge\n- **C**  not available\n\nWhat is said about using each of the following hotel facilities?\n\nChoose THREE answers from the box and write the correct letter, A, B or C, next to Questions 8-10.\n\nAvailability\n\nHotel facilities\n\n8  outdoor swimming pool {{8}}\n\n9  gym {{9}}\n\n10  tennis courts {{10}}",
+     "options": [
+      "A  included in cost of hiring room",
+      "B  available at extra charge",
+      "C  not available"
+     ],
+     "answers": {
+      "8": "C",
+      "9": "A",
+      "10": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "type": "select",
+     "body": "- **A**  all downhill\n- **B**  suitable for beginners\n- **C**  only in good weather\n- **D**  food included\n- **E**  no charge\n- **F**  swimming possible\n- **G**  fully booked today\n- **H**  transport not included\n\nWhat information does the speaker give about each of the following excursions?\n\nChoose SIX answers from the box and write the correct letter, A-H, next to Questions 11-16.\n\nInformation\n\nExcursions\n\n11  dolphin watching {{11}}\n\n12  forest walk {{12}}\n\n13  cycle trip {{13}}\n\n14  local craft tour {{14}}\n\n15  observatory trip {{15}}\n\n16  horse riding {{16}}",
+     "options": [
+      "A  all downhill",
+      "B  suitable for beginners",
+      "C  only in good weather",
+      "D  food included",
+      "E  no charge",
+      "F  swimming possible",
+      "G  fully booked today",
+      "H  transport not included"
+     ],
+     "answers": {
+      "11": "G",
+      "12": "D",
+      "13": "A",
+      "14": "E",
+      "15": "F",
+      "16": "B"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** things does the speaker say about the attraction called Musical Favourites?",
+     "n": [
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "You pay extra for drinks.",
+      "You must book it in advance.",
+      "You get a reduction if you buy two tickets.",
+      "You can meet the performers.",
+      "You can take part in the show."
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** things does the speaker say about the Castle Feast?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Visitors can dance after the meal.",
+      "There is a choice of food.",
+      "Visitors wear historical costume.",
+      "Knives and forks are not used.",
+      "The entertainment includes horse races."
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What does Trevor find interesting about the purpose of children’s literature?",
+       "options": [
+        "the fact that authors may not realise what values they’re teaching",
+        "the fact that literature can be entertaining and educational at the same time",
+        "the fact that adults expect children to imitate characters in literature"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "Trevor says the module about the purpose of children’s literature made him",
+       "options": [
+        "analyse some of the stories that his niece reads.",
+        "wonder how far popularity reflects good quality.",
+        "decide to start writing some children’s stories."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "Stephanie is interested in the Pictures module because",
+       "options": [
+        "she intends to become an illustrator.",
+        "she can remember beautiful illustrations from her childhood.",
+        "she believes illustrations are more important than words."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "Trevor and Stephanie agree that comics",
+       "options": [
+        "are inferior to books.",
+        "have the potential for being useful.",
+        "discourage children from using their imagination."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 25,
+       "q": "With regard to books aimed at only boys or only girls, Trevor was surprised",
+       "options": [
+        "how long the distinction had gone unquestioned.",
+        "how few books were aimed at both girls and boys.",
+        "how many children enjoyed books intended for the opposite sex."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "type": "select",
+     "body": "- **A**  translated into many other languages\n- **B**  hard to read\n- **C**  inspired a work in a different area of art\n- **D**  more popular than the author’s other works\n- **E**  original title refers to another book\n- **F**  started a new genre\n- **G**  unlikely topic\n\nWhat comment is made about each of these stories?\n\nChoose FIVE answers from the box and write the correct letter, A-G, next to Questions 26-30.\n\nComments\n\nStories\n\n26  Perrault’s fairy tales {{26}}\n\n27  The Swiss Family Robinson {{27}}\n\n28  The Nutcracker and The Mouse King {{28}}\n\n29  The Lord of the Rings {{29}}\n\n30  War Horse {{30}}",
+     "options": [
+      "A  translated into many other languages",
+      "B  hard to read",
+      "C  inspired a work in a different area of art",
+      "D  more popular than the author’s other works",
+      "E  original title refers to another book",
+      "F  started a new genre",
+      "G  unlikely topic"
+     ],
+     "answers": {
+      "26": "F",
+      "27": "E",
+      "28": "C",
+      "29": "B",
+      "30": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "The hunt for sunken settlements and ancient shipwrecks\n\nATLIT-YAM\n\n- was a village on coast of eastern Mediterranean\n- thrived until about 7,000 BC\n- stone homes had a courtyard\n- had a semicircle of large stones round a {{31}}\n- cause of destruction unknown – now under the sea\n- biggest settlement from the prehistoric period found on the seabed\n- research carried out into structures, {{32}} and human remains\n\nTRADITIONAL AUTONOMOUS UNDERWATER VEHICLES (AUVs)\n\n- used in the oil industry, e.g. to make {{33}}\n- problems: they were expensive and {{34}}\n\nLATEST AUVs\n\n- much easier to use, relatively cheap, sophisticated\n\nTests:\n\n- Marzamemi, Sicily: found ancient Roman ships carrying architectural elements made of\n\n{{35}}\n\nUnderwater internet:\n\n- {{36}} is used for short distance communication, acoustic waves for long distance\n- plans for communication with researchers by satellite\n- AUV can send data to another AUV that has better {{37}} , for example\n\nPlanned research in Gulf of Baratti:\n\n- to find out more about wrecks of ancient Roman ships, including\n- one carrying {{38}} supplies; tablets may have been used for cleaning the {{39}}\n- others carrying containers of olive oil or {{40}}",
+     "answers": {
+      "31": "spring",
+      "32": "tools",
+      "33": "maps",
+      "34": "heavy",
+      "35": "marble",
+      "36": "light",
+      "37": "cameras",
+      "38": "medical",
+      "39": "eyes",
+      "40": "wine"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "178_we.mp3"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "ppo-listening-160",
+ "module": "listening",
+ "title": "Listening Test 160",
+ "source": "https://practicepteonline.com/ielts-listening-test-160/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "Title of conference: Future directions in computing\n\nThree day cost: £{{1}}\n\nPayment by {{2}} or on arrival\n\nAccommodation:\n\nConference centre\n\n- £{{3}} per night\n- Near to conference rooms\n\nGuest house\n\n- £{{4}} per night\n- Approximately {{5}} walk from conference centre\n\nFurther documents to be sent:\n\n- {{6}}\n- An application form\n\nLocation:\n\nConference centre is on {{7}} Park road next to {{8}}\n\nTaxi costs £{{9}} or take bus number {{10}} from station.",
+     "answers": {
+      "1": "75",
+      "2": "check",
+      "3": "15|fifteen",
+      "4": "25",
+      "5": "10 minutes|ten minutes",
+      "6": "conference park",
+      "7": "south",
+      "8": "library",
+      "9": "5|five",
+      "10": "21 A"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–13",
+     "instructions": "Which team will do each of the following jobs? Choose **THREE** answers from the box and write the correct letter A-D next to questions 11-13",
+     "type": "select",
+     "body": "11  checking entrance tickets {{11}}\n\n12  preparing refreshments {{12}}\n\n13  directing car park traffic {{13}}\n\nTeams\n\n- **A**  the blue team\n- **B**  the yellow team\n- **C**  the green team\n- **D**  the red team",
+     "options": [
+      "A  the blue team",
+      "B  the yellow team",
+      "C  the green team",
+      "D  the red team"
+     ],
+     "answers": {
+      "11": "D",
+      "12": "A",
+      "13": "C"
+     }
+    },
+    {
+     "title": "Questions 14–20",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "Travel Expo (Temporary Staff Orientation Prgoramme)\n\n| Time | Event | Detials |\n| 9.30 am | Talk by Anne Smith | – information about pay / – will give out the {{14}} forms |\n| 10.00 am | Talk by Peter Chang | – will discuss conference centre plan / – will explain about arrangements for {{15}} and fire exits |\n| 10.30 am | Coffee break | – go to staff canteen on the {{16}} |\n| 11.00 am | Video presentation | – go to {{17}} / – video title: {{18}} |\n| 12.00 | Buffet lunch | – go to the {{19}} on 1st floor |\n| 1.00 pm | Meet the {{20}} |  |\n| 3.00 pm | Finish |  |",
+     "answers": {
+      "14": "tax",
+      "15": "security",
+      "16": "ground floor",
+      "17": "lecture room 311",
+      "18": "safety at work",
+      "19": "main hall",
+      "20": "team leaders"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Complete the summary below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "The school of education libraries\n\nThe libraries on both sites provide internet access and have a variety of {{21}} materials on education. The Castle Road library has books on sociology together with {{22}} and other resources relevant to the majority of {{23}} school subjects.\n\nThe Fordham library includes resources for teaching in {{24}} education and special needs. Current issues of periodicals are available at both libraries although {{25}} issues are only available at Fordham.",
+     "answers": {
+      "21": "reference",
+      "22": "textbooks",
+      "23": "secondary",
+      "24": "primary",
+      "25": "back"
+     }
+    },
+    {
+     "title": "Questions 26–27",
+     "instructions": "Answer the questions below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "26  Which books cannot be renewed by telephone or email? {{26}}\n\n27  How much time is allowed to return recalled books? {{27}}",
+     "answers": {
+      "26": "overdue books",
+      "27": "7 working days|seven working days"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 28–30",
+     "instructions": "Choose **THREE** letters, A-G. Which **THREE** topics do this term’s study skills workshops cover?",
+     "n": [
+      28,
+      29,
+      30
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "An introduction to the Internet",
+      "How to carry out research for a dissertation",
+      "Making good use of the whole range of library services",
+      "Planning a dissertation",
+      "Standard requirements when writing a dissertation",
+      "Using the Internet when doing research",
+      "What books and technical resources are available in the library"
+     ],
+     "a": [
+      "C",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–34",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "When did Asiatic lions develop as a separate sub-species?",
+       "options": [
+        "about 10,000 years ago",
+        "about 100,000 years ago",
+        "about 1,000,000 years ago"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 32,
+       "q": "Pictures of Asiatic lions can be seen on ancient coins from",
+       "options": [
+        "Greece",
+        "The Middle East",
+        "India"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 33,
+       "q": "Asiatic lions disappeared from Europe",
+       "options": [
+        "2,500 years ago",
+        "2,000 years ago",
+        "1,900 years ago"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 34,
+       "q": "Very few African lions have",
+       "options": [
+        "a long mane",
+        "a coat with varied colours",
+        "a fold of skin on their stomach"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "THE GIR SANCTUARY\n\n35  The sanctuary has an area of approximately {{35}} square kilometers\n\n36  One threat to the lions in the sanctuary is {{36}}\n\n37  The ancestors of the Gir Sanctuary lions were protected by a {{37}}\n\n38  A large part of lions’ {{38}} consists of animals belonging to local farmers\n\n39  The lions sometimes {{39}} especially when water is short\n\n40  In ancient India a man would fight a lion as a test of {{40}}",
+     "answers": {
+      "35": "1450",
+      "36": "disease",
+      "37": "prince",
+      "38": "diet",
+      "39": "attack humans",
+      "40": "leadership"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "160_we.mp3"
+}

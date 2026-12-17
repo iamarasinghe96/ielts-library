@@ -1,0 +1,167 @@
+{
+ "id": "ppo-reading-41",
+ "module": "reading",
+ "title": "GT Reading Test 41",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-41/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "[A] Bath International Music Festival\n\nFrom electronics to folk, jazz and classical, this festival is renowned for bringing world-class musicians to this historical city. Starting with a great night of free music, ‘Party in the city’ this year is going to be no exception.\n\n[B] The Great Escape\n\nOften referred to as Europe’s leading festival for new music, more than 300 bands will perform to around 10,000 people in 30-plus venues, meaning you are sure to see the next big thing in music.\n\n[C] Springwatch Festival\n\nThe much loved television series Springwatch celebrates the countryside as it does every year, with sheep herding, wood carving demonstrations, insect hunts and more activities, accompanied by live music and a great farmers’ market, offering all sorts of mouth-watering produce.\n\n[D] Wychwood Music Festival\n\nRight nominated for the best family festival award every year since it began in 2005, this festival offers a combination of different music genres- many featuring artists from around the Wychwood area – and comedy, alongside a selection of outdoor cafes serving amazing world foods.\n\n[E] Love Food Festival\n\nBringing together a selection of the finest produce, this festival aims to educate visitors about how food should be produced and where it should come from, through sampling a range of tasty treats, cooked on site\n\n[F] The 3 Wishes Faery Festival\n\nThe UK’s most magical, this is a three-day festival of folk art, live music and fashion shows set in the beautiful wild surroundings of Bodmin Moor. If you don’t fancy taking a tent, some local residents usually offer to put visitors up.\n\n[G] Bath International Dance Festival\n\nFeaturing demonstrations from world champion dancers and star from the TV series Strictly Come Dancing, the festival promises toe tapping action, including a world record attempt, where everyone is invited to join in.\n\nBIG ROCK CLIMBING CENTRE\n\nBig Rock Climbing Center is modern, friendly professionally run centre offering over 1,200 square metres of fantastic indoor climbing. We use trained and experienced instructors to give you the opportunity to learn and develop climbing skills, keep fit and have fun. Master our 11 m-high climbing walls using a rope harness, for an unbeatable sense of achievement. Or experience the thrills of climbing without any harness in our special low-level arena, which has foam mats on the floor is cushion any fall safety.\n\nWho is Big Rock for?\n\nAlmost anyone can enjoy Big Rock. Previous climbing experience and specialist equipment are not required. You can come on your own or with friends and family comes as a fun alternative to the gym or for a special day out with the kids. If you are visiting the friends or family but not climbing, or just fancy coming to look, please feel free to relax in our excellent cafe overlooking the climbing areas.\n\nMobile Climbing Wall\n\nAvailable on a day hire basis at any location, the big Rock mobile Climbing Wall is the perfect way to enhance any show festival or event. The mobile wall can be used indoors or outdoors and features four unique 7.3 m-high climbing faces designed to allow four people to climb simultaneously. Quick to set up and pack up, the mobile climbing wall is staffed by qualified and experienced climbing instructors, providing the opportunity to climb the wall in a controlled and safe environment. when considering what to wear, we have found that trousers and t-shirts are ideal. We will however, ask people to remove scarves. Most flat shoes are suitable as long as they are enclosed and support the foot. The mobile wall is very adaptable and can be operated in light rain and winds up to 50 kph. There are however, particular measures that we take in such conditions.\n\nWhat about hiring the mobile climbing wall for my school or college?\n\nAs climbing is different from the usual team games practiced at schools, we have found that some students who don’t usually like participating in sports are willing to have a go on the mobile climbing wall. If you are connected that some children may not want to take part because they feel nervous if they climb, then please be assured that our instructors will support then up to a level which they are comfortable with. They will still benefit greatly from the experience.",
+   "groups": [
+    {
+     "title": "Questions 1–8",
+     "instructions": "Look at the seven advertisements for festivals in the UK, A-G, on above page for which festival are the following statements true? Write the correct letter, A-G, in boxes 1-8 on your answer sheet. NB you may use any letter more than once.",
+     "type": "select",
+     "body": "1  Visitor can help to make one particular event a success at this festival. {{1}}\n\n2  People can listen to local musicians here. {{2}}\n\n3  At this festival, people can listen to music in lots of different places {{3}}\n\n4  It is not necessary to pay for one of the events here. {{4}}\n\n5  It is possible to stay overnight at this festival. {{5}}\n\n6  Children will enjoy this festival. {{6}}\n\n7  Visitors can get advice here. {{7}}\n\n8  People can watch craftspeople at work here. {{8}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "1": "G",
+      "2": "D",
+      "3": "B",
+      "4": "A",
+      "5": "F",
+      "6": "D",
+      "7": "E",
+      "8": "C"
+     }
+    },
+    {
+     "title": "Questions 9–14",
+     "instructions": "Do the following statement agree with the information given in the text In boxes 9-14 on your answer sheet write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 9,
+       "q": "When climbing at the big Rock Centre, it is compulsory to be attached by a rope.",
+       "a": "FALSE"
+      },
+      {
+       "n": 10,
+       "q": "People who just want to watch the climbing can enter the Centre without paying.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 11,
+       "q": "People can arrange to have a climbing session in their own garden if they wish.",
+       "a": "TRUE"
+      },
+      {
+       "n": 12,
+       "q": "A certain item of clothing is forbidden for participants.",
+       "a": "TRUE"
+      },
+      {
+       "n": 13,
+       "q": "The mobile Climbing wall can only be used in dry, calm weather.",
+       "a": "FALSE"
+      },
+      {
+       "n": 14,
+       "q": "It is inadvisable for children who are afraid of heights to use the mobile climbing Wall.",
+       "a": "FALSE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Marketing advice for new businesses\n\nIf you’re setting up your own business, here’s some advice on getting customers.\n\nKnow where your customers look\n\nYour customers aren’t necessarily where you think they are. So if you‘re advertising where they’re just not looking, it’s wasted money. That’s why it pays to do a bit of research. Every time someone contacts your company, ask them where they found out about you. And act on this information so you’re advertising in the right places.\n\nAlways think like a customer\n\nWhat makes your customers tick? Find out, and you’re halfway to saying the right things in your advertising. So take the time to ask them. A simple phone or email survey of your own customers, politely asking why they use you, what they really like and what they don’t, is invaluable.\n\nMake sure customers know you’re there\n\nIf a customer can‘t see you, they can‘t buy from you. There are loads of opportunities to promote your business — print, press, direct mail, telemarketing, email and the internet — and using a mix of these increases your chances of being seen (and remembered).\n\nIgnore your customers and they’ll go away\n\nIt sounds obvious, but companies who talk to their customers have much better retention rates than those that don’t, so it’s worth staying in touch. Capture your customers’ email addresses upfront. Follow up a transaction to check they’re happy with the service and, if possible, send them updates that are helpful, informative and relevant.\n\nKnow what works (and what doesn’t)\n\nDo what the professionals do, and measure all your advertising. That’ll tell you what you’re doing right — and where there’s room for improvement. You never know, it might just throw up some information that could change your business for the better.\n\nRemember word-of-mouth: the best advertising there is\n\nA recent survey found that consumers are 50% more likely to be inﬂuenced by word-of-mouth recommendations than by TV or radio ads. So your reputation is your greatest asset If your current customers are impressed with your company, they’ll be more inclined to recommend you to others. On the ﬂip side, if they experience bad service they probably won’t complain to you — but you can be sure they will to their friends.\n\nWorking Time Regulations for Mobile Workers\n\nThese rules apply to drivers and crew of heavy goods vehicles or public service vehicles. The rules limit the amount of time that can be worked.\n\nThose deﬁned in the Regulations as being self-employed are currently not covered by the Regulations.\n\nWhat are the limits?\n\n- An average of 48 hours’ work per week.\n- In any single week up to 60 hours can be worked so long as the 48-hour average is maintained.\n- Night work is limited to 10 hours per night, unless there is a workforce agreement to work longer.\n- Statutory annual leave and any sick leave and/or maternity/paternity leave counts as working time.\n\nWhat counts as work?\n\nIn general, any activities performed in connection with the transport operation count as work, for example, driving, loading/unloading and those checks that are the responsibility of drivers, such as checking lights, brakes, etc. There are a number of periods of time that do not count as work, for example, travelling between home and your normal place of work, lunch or other breaks and periods of availability.\n\nPeriods of availability are periods of time during which the mobile worker is not required to remain at their workstation but is required to be available for work, the foreseeable duration of which is known about in advance, for example:\n\n- Delays at a distribution centre.\n- Reporting for work then being informed that no duties are to be undertaken for a speciﬁed period.\n- Accompanying a vehicle being transported, for example by train.\n\nA period of availability can be taken at the workstation. Providing the worker has a reasonable amount of freedom (e.g. they can read and relax) for a known duration. this could satisfy the requirements of a period of availability.\n\nSituations when a period of time should not be recorded as a period of availability:\n\n- Hold-ups due to congestion, because the driver would be stopping and starting the vehicle.\n- Frequently moving up within a queue (e.g. waiting within a queue to load or unload) every other minute.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the sentences below. Choose **ONE** WORD ONLY from the text for each answer. Write your answers in boxes 15—20 on your answer sheet.",
+     "type": "gap",
+     "body": "15  Some {{15}} will help you to discover the most effective places to advertise.\n\n16  A {{16}} of your customers will show you how they feel about your company.\n\n17  A {{17}} of forms of advertising will make it more likely that potential customers will ﬁnd out about you.\n\n18  lf you can, provide customers with useful {{18}} about your business.\n\n19  Measuring the effects of your advertising can give you {{19}} that will improve your business.\n\n20  Success in ﬁnding new customers largely depends on your {{20}}",
+     "answers": {
+      "15": "Research",
+      "16": "Survey",
+      "17": "Mix",
+      "18": "Updates",
+      "19": "Information",
+      "20": "Reputation"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Complete the notes below Choose **ONE** WORD ONLY from the text for each answer. Write your answers in boxes 21-27 on your answer sheet.",
+     "type": "gap",
+     "body": "Working Time Regulations for Mobile Workers\n\nThese apply to people working on lorries, buses, etc.\n\nThey don‘t apply to {{21}} workers.\n\nMaximum working hours: 60 hours a week, provided the {{22}} is no more than 48 hours.\n\nNight work can be more than 10 hours with the {{23}} of the workers.\n\nWork includes driving, loading and unloading, and carrying out various {{24}} of the vehicle.\n\nPeriods of availability include:\n\ngoing on a {{25}} or other form of transport with a vehicle\n\na period at the workstation when the driver has some {{26}} might count as a period of availability\n\nPeriods of availability exclude:\n\ntime spent stopping and starting the vehicle when {{27}} causes delays being in a queue, e.g. in order to load or unload.",
+     "answers": {
+      "21": "Self-employed",
+      "22": "Average",
+      "23": "Agreement",
+      "24": "Checks",
+      "25": "Train",
+      "26": "Freedom",
+      "27": "Congestion"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "A brief history of automata\n\nAn automaton is a machine, usually made to resemble a person or animal, that operates on its own, once it has been started. Although few are constructed nowadays, they have a history stretching back well over two thousand years. Several myths show that the ancient Greeks were interested in the creation of automata. In one, Hephaestus, the god of all mechanical arts, was reputed to have made two female statues of pure gold which assisted him and accompanied him wherever he went. As well as giving automata a place in mythology, the Greeks almost certainly created some. These were probably activated by levers and powered by human action, although there are descriptions of steam and water being used as sources of power. Automata were sometimes intended as toys, or as tools for demonstrating basic scientiﬁc principles.\n\nOther ancient cultures, too, seem to have developed automata. In Egypt, Ctesibius experimented with air pressure and pneumatic principles. One of his creations was a singing blackbird powered by water. A Chinese text of the third century BC describes a life-size, human-shaped ﬁgure that could walk rapidly, move its head up and down, sing and wink its eye.\n\nMuch later, Arab engineers of the ninth and thirteenth centuries wrote detailed treatises on how to build programmable musical fountains, mechanical servants, and elaborate clocks. A ninth-century ruler in Baghdad had a silver and gold tree with metal birds that sang. The art of creating automata developed considerably during the ﬁfteenth century, linked with improvements in clock making: the mechanisms of automata and clocks had a great deal in common. Some truly remarkable automata were produced at this time. Muller was reputed to have made an artiﬁcial eagle which ﬂew to greet the Emperor on his entry into Nuremberg, Germany, in 1470, then returned to perch on top of a city gate and, by stretching its wings and bowing, saluted the emperor on his arrival. Leonardo da Vinci made a lion in honour of the king of France, which advanced towards him, stopped, opened its chest with a claw and pointed to the French coat of arms.\n\nAutomata were normally very expensive toys for the very rich. They were made for royal or aristocratic patrons, to be viewed only by themselves and selected guests – who were expected to be impressed by their wealth. Automata were also created for public show, however, and many appeared on clock towers, such as me one in Bern, Switzerland, built in 1530.\n\nDuring the eighteenth century, some watchmakers made automata to contribute to the progress of medicine and the natural sciences, particularly to investigate the mechanical laws governing the structure and movement of living things. Many of their creations simulated almost perfectly the complex structure of human beings and animals. Maillardet made extensive use of gearing and cogs to produce automata of horses, worked by turning a handle. Vaucanson produced a duck made of gilded copper which ate, drank and quacked like a real duck. He also made a life-size Female flute player. Air passes through the complex mechanism, causing the lips and ﬁngers of the player to move naturally on the flute, opening and closing holes on it. This automaton had a repertoire of twelve tunes.\n\nIn another well—known piece, Merlin’s silver swan made in 1773, the swan sits in a stream consisting of glass rods where small silver ﬁsh are swimming. When the clockwork is wound, a music box plays and the glass rods rotate, giving the impression of a ﬂowing stream. The swan turns its head from side to side. lt soon notices the ﬁsh and bends down to catch and. eat one, then raises its head to the upright position. The mechanism still works.\n\nOne of the most skilled makers of automata was the Swiss watchmaker jaquet-Droz. He produced three automata which, even today, are considered wonders of science and mechanical engineering. One of these, The Writer, simulates a boy sitting at a desk, dipping his pen into the ink and writing perfectly legibly.\n\nAnother Stunning creation of the eighteenth century was the Mechanical Theatre in the grounds of Austria’s Hellbrunn Palace, home of the Archbishop of Salzburg. Designed by the miner Rosenegger, and completed in 1752, this depicts the nobility’s idea of a perfect society, with every class in its proper place. The ﬁgures inside a palace depict eighteenth- century court life, while industrious activity is carried on in and around this building. A total of 141 mobile and 52 immobile little ﬁgures demonstrate all manner of trades of the period: building workers bring materials to the foreman, who drinks; butchers slaughter an ox; a barber shaves a man. A dancing bear performs, guards march past the palace, a farmer pushes an old woman in a wheelbarrow over the road. The theatre shows great skill in clock making and water technology, consisting of hidden waterwheels, copper wiring and cogwheels.\n\nDuring the nineteenth century, mass production techniques meant that automata could be made cheaply and easily, and they became toys for children rather than an expensive adult amusement. Between 1860 and 1910, small family businesses in Paris made thousands of clockwork automata and mechanical singing birds and exported them around the world. However, the twentieth century saw traditional forms of automata fall out of favour.",
+   "groups": [
+    {
+     "title": "Questions 28–30",
+     "instructions": "Complete the summary below. Choose **ONE** WORD ONLY from the text for each answer. Write your answers in boxes 28-30 on your answer sheet.",
+     "type": "gap",
+     "body": "Automata and the ancient Greeks\n\nThe ancient Greeks had a number of {{28}} concerning automate. According to one, the god Hephaestus created two assistants made of gold. The Greeks probably also created real automata; it seems most likely that the mechanism which controlled them consisted of {{29}} which were worked by human operators. Some automate were designed to be {{30}} with an educational purpose.",
+     "answers": {
+      "28": "Myths",
+      "29": "Levers",
+      "30": "Tools"
+     }
+    },
+    {
+     "title": "Questions 31–35",
+     "instructions": "Look at the following descriptions (Questions 31-35) and the list of people below. Match each statement with the correct person, A-G Write the correct letter, A-G, in boxes 31-35 on your answer sheet List of Descriptions",
+     "type": "select",
+     "body": "31 created an automaton that represented a bird in water interacting with its surroundings\n\n32 created an automaton that performed on a musical instrument\n\n33 produced documents about how to create automata\n\n34 created automata which required a human being to operate the mechanism\n\n35 used air and water power\n\nList of People\n\n31  {{31}}\n\n32  {{32}}\n\n33  {{33}}\n\n34  {{34}}\n\n35  {{35}}\n\n- **A**  Ctesibius\n- **B**  Arab engineers\n- **C**  da Vinci\n- **D**  Maillardet\n- **E**  Vaucanson\n- **F**  Merlin\n- **G**  Jaquet-Droz",
+     "options": [
+      "A  Ctesibius",
+      "B  Arab engineers",
+      "C  da Vinci",
+      "D  Maillardet",
+      "E  Vaucanson",
+      "F  Merlin",
+      "G  Jaquet-Droz"
+     ],
+     "answers": {
+      "31": "F",
+      "32": "E",
+      "33": "B",
+      "34": "D",
+      "35": "A"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the sentences below. Choose **ONE** WORD ONLY from the text for each answer. Write your answers in boxes 36~40 on your answer sheet.",
+     "type": "gap",
+     "body": "36  The Mechanical Theatre shows court life inside a {{36}}\n\n37  In the Mechanical Theatre, building workers, butchers and a barber represent various {{37}} of the time.\n\n{{38}} provides the power that operates the Mechanical Theatre.\n\n39  New {{39}} that developed in the nineteenth century reduced the cost of the production of automate.\n\n40  During the nineteenth century, most automata were intended for use by {{40}}",
+     "answers": {
+      "36": "Palace",
+      "37": "Trades",
+      "38": "Water",
+      "39": "Techniques",
+      "40": "children"
+     }
+    }
+   ]
+  }
+ ]
+}

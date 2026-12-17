@@ -1,0 +1,244 @@
+{
+ "id": "ppo-listening-22",
+ "module": "listening",
+ "title": "Listening Test 22",
+ "source": "https://practicepteonline.com/ielts-listening-test-22/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the notes below. Write **NO MORE THAN ONE WORD OR A NUMBER**.",
+     "type": "gap",
+     "body": "Library application form\n\nSurname: Price\n\nFirst name: Angela Mary\n\nAddress: apartment 3, 86 {{1}} street, Pimlico\n\nPost code: {{2}}\n\nTelephone: 8763 5142 (home)\n\n{{3}} (work)\n\nDriver’s licence number: {{4}}\n\nDate of birth: Day: 24 Month: {{5}} Year: 1981",
+     "answers": {
+      "1": "bridge",
+      "2": "2065",
+      "3": "84561307",
+      "4": "4040AC",
+      "5": "March"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 6–8",
+     "instructions": "Choose **THREE** letters.",
+     "n": [
+      6,
+      7,
+      8
+     ],
+     "q": "What type of books does Angela like?",
+     "options": [
+      "sport",
+      "travel",
+      "classics",
+      "history",
+      "cooking",
+      "nature"
+     ],
+     "a": [
+      "B",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "title": "Questions 9–10",
+     "instructions": "Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "9  How much does it cost to join the library? {{9}}\n\n10  When will Angela’s card be ready? {{10}}",
+     "answers": {
+      "9": "$20",
+      "10": "next week"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–12",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "What is one of the new advantages in the dining facilities?",
+       "options": [
+        "more students",
+        "more variety",
+        "more service"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "What was one problem with the dining options last year?",
+       "options": [
+        "students did not have enough to eat",
+        "students has to pay too much money",
+        "students had to eat whatever was served"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 13–14",
+     "instructions": "Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "{{13}} and pasta are an example of ______ food\n\n14  American food consists of {{14}}",
+     "answers": {
+      "13": "Pizza, Italian",
+      "14": "hamburgers, hot dogs"
+     }
+    },
+    {
+     "title": "Questions 15–18",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 15,
+       "q": "Why does the school say the food will be better?",
+       "options": [
+        "they hired real chefs",
+        "The food is more expensive",
+        "they will make more kinds"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 16,
+       "q": "When will the dining facilities open and close?",
+       "options": [
+        "6 am and 12 pm",
+        "6 am and 12 am",
+        "12 pm and 6 pm",
+        "12 pm and 6 am"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 17,
+       "q": "What can students do if they are hungry in the afternoon?",
+       "options": [
+        "go out and buy food on the street",
+        "wait till dinner time",
+        "go to the student store for snacks"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 18,
+       "q": "What must you do to eat in the dining facilities if you are not a student?",
+       "options": [
+        "purchase a dining facility card",
+        "purchase meals at the door",
+        "purchase meals from other students"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Select **TWO** answers. Which of the following are rules of the dining facilities?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "do not waste food",
+      "you may bring friends in to eat",
+      "bring your own plates and trays",
+      "clean your own plates and trays",
+      "don’t litter"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "| Forms of dog training | Examples |\n| Obedience training | – Sit / – {{21}} |\n| Spoken commands | – {{22}} |\n| Guard training | – Patrolling / – {{23}} |\n| Attack training | – Knocking someone down / – {{24}} |\n| Search training | – {{25}} |",
+     "answers": {
+      "21": "stay",
+      "22": "speak",
+      "23": "barking",
+      "24": "biting",
+      "25": "sniffing"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Write the appropriate letter A-C next to questions 26-30 According to the speaker for which dogs are the following kinds of training most useful?",
+     "type": "select",
+     "body": "- **A**  small dogs\n- **B**  intelligent dogs\n- **C**  large dogs\n\n26  physical training {{26}}\n\n27  search training {{27}}\n\n28  attack training {{28}}\n\n29  barking {{29}}\n\n30  biting {{30}}",
+     "options": [
+      "A  small dogs",
+      "B  intelligent dogs",
+      "C  large dogs"
+     ],
+     "answers": {
+      "26": "C",
+      "27": "B",
+      "28": "C",
+      "29": "A",
+      "30": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–36",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Facility | Location | Hours | Items provided |\n| Dining hall | 1st floor | {{31}} | Food |\n| Gym and recreational hall | {{32}} | 10 am to 10 pm | Treadmills, weight set {{33}} |\n| Kitchen | {{34}} | {{35}} | {{36}} microwave oven, store |",
+     "answers": {
+      "31": "7am – 12am",
+      "32": "basement",
+      "33": "pin-pong tables",
+      "34": "2nd floor",
+      "35": "24 hours",
+      "36": "refrigerator"
+     }
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "37  List three activities that Saturday Morning Outings have included in the past {{37}}\n\n38  There are {{38}} spaces available for the volleyball team.\n\n39  The first rule of the building: {{39}} must be kept to a minimum after 11 pm. The second rule of the building: All visitors must sign in at the front of the building.\n\n40  The third rule of the building: {{40}} are not permitted in the building.",
+     "answers": {
+      "37": "fishing, hiking, cycling",
+      "38": "20|twenty",
+      "39": "noise levels",
+      "40": "alcohol and drugs"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "22_we.mp3"
+}

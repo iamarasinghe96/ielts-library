@@ -1,0 +1,176 @@
+{
+ "id": "ppo-listening-14",
+ "module": "listening",
+ "title": "Listening Test 14",
+ "source": "https://practicepteonline.com/ielts-listening-test-14/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "NEW PASSWORD\n\nCall taken by: Natasha\n\nCustomer’s full name: Michael {{1}}\n\nDate of birth: 27 March 1988\n\nPrevious address: 319 {{2}} East providence\n\nPhone number: 049248002\n\nData allowance: {{3}}\n\nCurrent plan: {{4}}\n\nMother’s maiden name: {{5}}\n\nFirst pet: {{6}}\n\nNew password sent on: {{7}}\n\nExtra services required: new {{8}}\n\nCancel {{9}}\n\n{{10}} pack",
+     "answers": {
+      "1": "Simmons",
+      "2": "ocean drive",
+      "3": "unlimited",
+      "4": "24 months",
+      "5": "white",
+      "6": "goldfish",
+      "7": "30 June",
+      "8": "cable",
+      "9": "home phone",
+      "10": "security"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "type": "select",
+     "body": "- **A**  on washing machine\n- **B**  in hallway cupboard\n- **C**  in hot water cupboard\n- **D**  next to back door\n- **E**  in bathroom\n- **F**  on top of television\n- **G**  in bedroom\n- **H**  under kitchen sink\n- **I**  above front door\n\nWhere can each of the following items be found?\n\nChoose SIX answers from the box and write the correct letter A-I next to questions 11-16.\n\nLocations\n\n11  Alarm {{11}}\n\n12  Garage key {{12}}\n\n13  Laundry detergent {{13}}\n\n14  Beach towels {{14}}\n\n15  Bath towels {{15}}\n\n16  Light bulbs {{16}}",
+     "options": [
+      "A  on washing machine",
+      "B  in hallway cupboard",
+      "C  in hot water cupboard",
+      "D  next to back door",
+      "E  in bathroom",
+      "F  on top of television",
+      "G  in bedroom",
+      "H  under kitchen sink",
+      "I  above front door"
+     ],
+     "answers": {
+      "11": "D",
+      "12": "B",
+      "13": "H",
+      "14": "A",
+      "15": "C",
+      "16": "G"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Difficult parking in town at the weekend because of so many {{17}}\n\nMuseum is closed on {{18}}\n\nRecommended places to eat:\n\n- {{19}} for Chinese food\n- Pizzeria for Italian food\n\nPhone number for takeaway pizza {{20}}",
+     "answers": {
+      "17": "tourists",
+      "18": "monday",
+      "19": "happy dragon",
+      "20": "3231190"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Why did Joanne accept the offer from Gregory Associates?",
+       "options": [
+        "it covered her travel expenses",
+        "it was from a well-known company",
+        "it was the only offer she received"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "Joanne was disappointed because",
+       "options": [
+        "she found the work routine repetitive",
+        "the staff were not very helpful",
+        "the work was not related to her studies"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "What did Joanne like best about her internship?",
+       "options": [
+        "observing how the workplace operates",
+        "being responsible for completing projects",
+        "working closely with the project managers"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "What was the hardest part of the internship?",
+       "options": [
+        "combining it with her studies",
+        "living on so little money",
+        "working such long hours"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 25,
+       "q": "During the internship Joanne",
+       "options": [
+        "changed her mind about her career",
+        "received a job offer from the company",
+        "decided not to continue her studies"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "How to apply for an internship\n\n{{26}}\n\n{{27}}\n\n{{28}}\n\n{{29}}\n\n{{30}}",
+     "answers": {
+      "26": "documents",
+      "27": "shortlist",
+      "28": "tailor",
+      "29": "call",
+      "30": "ask questions"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "DEVELOPMENT STUDIES\n\nDevelopment studies attempts to understand:\n\n- How societies change and progress over time\n- What {{31}} help to make these changes\n\nTwo approaches\n\n- Theoretical (understand how change occurs)\n- Applied (examine {{32}} and how they can be applied) Areas of focus: Asia Pacific region; urbanizing (including employment and {{33}} ); migration, trade\n\nYou will develop skills to:\n\n- Understand key development issue in detail\n- Gather data (both {{34}} and textual data)\n- Carefully {{35}} findings\n- {{36}} on a research project\n\nBrief history of development studies:\n\n- 1950s – the discipline emerges\n- {{37}} issues are the major consideration\n- 1970s – development studies became more {{38}} of the establishment. Questions were raised about power, environmental sustainability and {{39}} issues.\n- 1980s – today – national governments were no longer as important. Growing interests in small scale practices such as remittances and {{40}}",
+     "answers": {
+      "31": "actions",
+      "32": "policies",
+      "33": "housing",
+      "34": "statistics",
+      "35": "evaluate",
+      "36": "cooperate",
+      "37": "economic",
+      "38": "critical",
+      "39": "gender",
+      "40": "loans"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "14_we.mp3"
+}

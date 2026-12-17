@@ -1,0 +1,205 @@
+{
+ "id": "ppo-reading-97",
+ "module": "reading",
+ "title": "GT Reading Test 97",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-97/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Young Fashion Designer UK competition\n\nYoung Fashion Designer UK is an exciting national competition which aims to showcase and promote the exceptional work achieved by students studying courses in textile design, product design and fashion throughout the UK.\n\nThe competition is designed for students to enter the coursework they are currently working on rather than specifically producing different pieces of work. If you would like to add to your coursework, that is for you and your teacher to decide.\n\nYou can apply independently or through your school/college. To enter please ensure you follow these steps:\n\n1. Provide three A3 colour copies from your design folder.\n\nYou must include:\n\n- initial ideas about the clothing\n- a close-up photograph of the front and back view of the finished clothing.\n\n2. Please label each sheet clearly with your name and school (on the back).\n\n3. Print off a copy of your registration form and attach it to your work.\n\n4. Post your entry to the Young Fashion Designer Centre.\n\nOnce the entry deadline has passed, the judges will select the shortlist of students who will be invited to the Finals. You will be notified if you are shortlisted. You will need to bring originals of the work that you entered. Each finalist will have their own stand consisting of a table and tabletop cardboard display panels. Feel free to add as much creativity to your stand as possible. Some students bring tablets/ laptops with slideshows or further images of work but it should be emphasised that these may not necessarily improve your chances of success.\n\nThe judges will assess your work and will ask various questions about it. They will look through any supporting information and the work you have on display before coming together as a judging panel to decide on the winners. You are welcome to ask the judges questions. In fact, you should make the most of having experts on hand!\n\nThere are 1st, 2nd and 3rd prize winners for each category. The judges can also decide to award special prizes if the work merits this. The 1st, 2nd and 3rd place winners will receive a glass trophy and prize from a kind donor.\n\nWhich keyboard should you buy?\n\nIt’s worth remembering that a bad keyboard can significantly affect your entire computing experience. So make sure you pick the right keyboard for your needs.\n\n[A] Logitech K120\n\nLogitech’s K120 offers a number of extra features, it’s spill-resistant, draining small amounts of liquid if you have an accident. It isn’t particularly eye-catching, but it feels very solid. For the price, it’s a tempting choice.\n\n[B] Cherry MX 3.0 Keyboard\n\nThe Cherry MX 3.0 looks simple and neat, thanks to its compact build. It’s solid, durable and you don’t need to push keys all the way down to activate them. It’s also rather loud though, which can take some getting used to.\n\n[C] Logitech K780\n\nThe K780 is a compact, pleasantly modern-looking keyboard. There’s an integrated stand for smartphones and tablets too. It’s quiet to type on, and the circular keys are easy to familiarise yourself with, well-spaced and large enough to hit accurately. For this price though, the lack of backlighting is disappointing.\n\n[D] Microsoft Sculpt Ergonomic\n\nThe Sculpt’s curved, strange-looking build serves a purpose, it provides wrist support and lifts your forearms into a relaxed position so you don’t hurt yourself from typing for lengthy periods. It feels weird, but it seems to do the trick.\n\n[E] Microsoft Universal Bluetooth Keyboard\n\nMicrosoft’s Bluetooth keyboard has one very handy feature – you can fold it in half and carry it around in your jacket pocket or bag, and it feels rather like a large wallet. It has generously sized keys, though the two-piece spacebar takes some getting used to. Another useful feature is that you can get up to three months’ use from a single charge.\n\n[F] Corsair Strafe RGB Keyboard\n\nCorsair’s keyboard is expensive, flashy and extremely impressive. Ail of its keys are programmable, there’s eye-catching backlighting and the buttons are textured for improved grip. All this is because it’s designed for gamers. However, it’s also silent, meaning it is suitable for everyday office work too.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 1-7, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "Participants are required to create a new item of clothing for the Young Fashion Designer UK competition.",
+       "a": "FALSE"
+      },
+      {
+       "n": 2,
+       "q": "Participants must send information about the thoughts that led to the item they are entering for the competition.",
+       "a": "TRUE"
+      },
+      {
+       "n": 3,
+       "q": "The shortlist will consist of a fixed number of finalists.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 4,
+       "q": "Finalists can choose how to present their work to the judges on their stand.",
+       "a": "TRUE"
+      },
+      {
+       "n": 5,
+       "q": "It is strongly recommended that finalists support their entry with additional photographs.",
+       "a": "FALSE"
+      },
+      {
+       "n": 6,
+       "q": "Questions that the students ask the judges may count towards the final decisions.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 7,
+       "q": "Extra prizes may be awarded depending on the standard of the entries submitted.",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "Look at the six reviews of computer keyboards A-F. For which keyboard are the following statements true?",
+     "type": "select",
+     "body": "8  This keyboard may not suit users who prefer the keys to be almost silent. {{8}}\n\n9  This keyboard is easily portable because it can be made to fit into a small space. {{9}}\n\n10  This keyboard includes a special place to put small devices. {{10}}\n\n11  This keyboard is designed to prevent injury to those who spend a lot of time on the computer. {{11}}\n\n12  This keyboard offers good value for money. {{12}}\n\n13  This keyboard is primarily aimed at people who use their computer for entertainment. {{13}}\n\n14  It should not take long for users to get used to the shape of the keys on this keyboard. {{14}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "8": "B",
+      "9": "E",
+      "10": "C",
+      "11": "D",
+      "12": "A",
+      "13": "F",
+      "14": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Working for a small company may be better than you think\n\nRecent research shows that many job-seekers believe their ideal position would be in a large company. However, working for a small or medium-sized business has many advantages that are too easily overlooked. Here are just a few of them.\n\nWorking in a small organisation with a small workforce means it’s likely to be easy to become part of it. it won’t be long before you’re familiar with the staff and the departments that you need to deal with. This can provide a feeling of comfort that takes much longer to develop in a large company. Departments are likely to be small and have close connections with each other, which helps to make internal communication work well – everyone knows what’s going on. You’ll also gain a better understanding of how your own role fits into the company as a whole.\n\nIn a small business you’re likely to have considerable variety in your workload, including opportunities to work in different areas of the company, which will allow you to identify abilities that you didn’t know you had. An introduction to new activities could even lead to a change of career. This variety in your work will help to make it stimulating, so you have a good reason for getting out of bed in the morning.\n\nThere will be plenty of opportunities to show initiative, and you’ll also learn to function well as part of a team. Because it’s much harder to overlook someone within a small workforce than a large one, your efforts are more likely to attract the attention of those higher up. You’ll have plenty of opportunity to show what you can do, and to have your potential noticed. The result is very likely to be that promotion comes to you faster.\n\nSmall businesses are usually flexible, something that is rarely true of large organisations. This means that if they’re well managed, they can adapt to make the most of changes in the wider economy, which in turn can help you. Don’t dismiss them as a place to work because of the myths about them. Small firms can be ideal places for developing your career.\n\nStarting a new job\n\n[A] Make sure you know when and where you are expected to report on your first day. If the route from home is unfamiliar to you, make a practice run first the normal first activity in a new job is a meeting with your boss, and it would be embarrassing to be late. Dress formally until you’re sure of the dress code.\n\n[B] You should expect to have an induction programme planned for you; a security pass; visits to whatever parts of the organisation you need to understand to do your job properly; meetings with anyone who could affect your success in the role; and someone to show you where everything is and tell you all the real rules of the culture – the ones that are never written down but which everyone is meant to follow.\n\n[C] It can be a shock to join a new organisation. When you are a newcomer, feeling uncertain and perhaps a little confused, there can be a strong temptation to talk about your old job and organisation as a way of reminding yourself and telling others that you really know what you are doing, because you did it in your previous role. Unfortunately, this will suggest that you have a high opinion of yourself, and that you think your old place was better. It has enormous power to annoy, so don’t do it.\n\n[D] All employers have a core product or service paid for by customers which justifies their existence. If you are not part of this core activity, remember that your role is to provide a service to the people who are part of it. Understanding their concerns and passions is essential for understanding why your own role exists, and for knowing how to work alongside these colleagues. This is why you must see this product or service in action.\n\n[E] When I worked for a television company, all of us, whatever our job, were strongly encouraged to visit a studio and see how programmes were made. This was wise. Make sure you do the equivalent for whatever is the core activity of your new employer.\n\n[F] Don’t try to do the job too soon. This may seem strange because, after all, you have been appointed to get on and do the job. But in your first few weeks your task is to learn what the job really is, rather than immediately starting to do what you assume it is.\n\n[G] Starting a new job is one of life’s major transitions. Treat it with the attention it deserves and you will find that all your work in preparing and then going through the selection process has paid off magnificently.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN ONE WORD** from the passage.",
+     "type": "gap",
+     "body": "15  In a small business it is easy to become {{15}} with colleagues and other departments.\n\n16  You may find you have {{16}} you were not aware of.\n\n17  Finding that your work is {{17}} will make you enjoy doing it.\n\n18  Other people are likely to realise that you have {{18}}\n\n19  Opportunities for {{19}} will come sooner than in a larger business.\n\n20  You can benefit from a small company being more {{20}} than a large one.",
+     "answers": {
+      "15": "Familiar",
+      "16": "Abilities",
+      "17": "Stimulating",
+      "18": "Potential",
+      "19": "Promotion",
+      "20": "Flexible"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "The text has seven paragraphs A-G. Which paragraph contains the following information?",
+     "type": "select",
+     "body": "21  the emotions that new employees are likely to experience at first {{21}}\n\n22  a warning to be patient at first {{22}}\n\n23  how colleagues might react to certain behaviour {{23}}\n\n24  travelling to your new workplace before you start working there {{24}}\n\n25  an example of observing an activity carried out within an organisation {{25}}\n\n26  some things that the organisation should arrange for when you begin {{26}}\n\n27  a division of jobs within an organisation into two categories {{27}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "answers": {
+      "21": "C",
+      "22": "F",
+      "23": "C",
+      "24": "A",
+      "25": "E",
+      "26": "B",
+      "27": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "How animals keep fit\n\nNo one would dream of running a marathon without first making a serious effort to train for it. But no matter how well they have stuck to their training regime, contestants will find that running non-stop for 42 kilometres is going to hurt.\n\nNow consider the barnacle goose. Every year this bird carries out a 3000-kilometre migration. So how do the birds prepare for this? Do they spend months gradually building up fitness? That’s not really the barnacle goose’s style. Instead, says environmental physiologist Lewis Halsey, ‘They just basically sit on the water and eat a lot.’\n\nUntil recently, nobody had really asked whether exercise is as tightly connected to fitness in the rest of the animal kingdom as it is for us. The question is tied up in a broader assumption: that animals maintain fitness because of the exercise they get finding food and escaping predators.\n\nHalsey points out that this may not necessarily be the case. Take the house cat. Most domestic cats spend much of the day lounging around, apparently doing nothing, rather than hunting for food. But over short distances, even the laziest can move incredibly fast when they want to. Similarly, black and brown bears manage to come out of several months’ hibernation with their muscle mass intact – without having to lift so much as a paw during this time.\n\nBarnacle geese go one better. In the process of sitting around, they don’t just maintain their fitness. They also develop stronger hearts and bigger flight muscles, enabling them to fly for thousands of kilometres in a migration that may last as little as two days.\n\nSo, if exercise isn’t necessarily the key to physical strength, then what is? One clue comes from a broader view of the meaning of physical fitness. Biologically speaking, all it means is that the body has undergone changes that make it stronger and more efficient. In animals such as bears these changes appear to be triggered by cues such as falling temperatures or insufficient food. In the months of hibernation, these factors seem to prompt the release of muscle-protecting compounds which are then carried to the bears’ muscles in their blood and prevent muscle loss.\n\nBarnacle geese, Halsey suggests, may be responding to an environmental change such as temperature, which helps their bodies somehow ‘know’ that a big physical challenge is looming. In other bird species, that cue may be something different. Chris Guglielmo, a physiological ecologist, has studied the effect of subjecting migratory songbirds known as yellow-rumped warblers to changing hours of daylight. ‘We don’t need to take little songbirds and train them up to do a 6- or 10-hour flight,’ he says. If they are subjected to the right daylight cycle, ‘we can take them out of the cage and put them in the wind tunnel, and they fly for 10 hours.’\n\nUnlike migratory birds, however, humans have no biological shortcut to getting fit. Instead, pressures in our evolutionary history made our bodies tie fitness to exercise.\n\nOur ancestors’ lives were unpredictable. They had to do a lot of running to catch food and escape danger, but they also needed to keep muscle mass to a minimum because muscle is biologically expensive. Each kilogram contributes about 10 to 15 kilocalories a day to our metabolism when resting — which doesn’t sound like much until you realise that muscles account for about 40 percent of the average person’s body mass. ‘Most of us are spending 20 percent of our basic energy budget taking care of muscle mass,’ says Daniel Lieberman, an evolutionary biologist and marathon runner.\n\nSo our physiology evolved to let our weight and fitness fluctuate depending on how much food was available. ‘This makes us evolutionarily different from most other animals,’ says Lieberman. In general, animals merely need to be capable of short bouts of intense activity, whether it’s the cheetah chasing prey or the gazelle escaping. Cats are fast, but they don’t need to run very far. Perhaps a few mad dashes around the house are all it takes to keep a domestic one fit enough for feline purposes. ‘Humans, on the other hand, needed to adapt to run slower, but for longer,’ says Lieberman.\n\nHe argues that long ago on the African savannah, natural selection made us into ‘supremely adapted’ endurance athletes, capable of running prey into the ground and ranging over long distances with unusual efficiency. But only, it appears, if we train. Otherwise we quickly degenerate into couch potatoes.\n\nAs for speed, even those animals that do cover impressive distances don’t have to be the fastest they can possibly be. Barnacle geese needn’t set world records when crossing the North Atlantic; they just need to be able to get to their destination. ‘And,’ says exercise physiologist Ross Tucker, ‘humans may be the only animal that actually cares about reaching peak performance.’ Other than racehorses and greyhounds, both of which we have bred to race, animals aren’t directly competing against one another. ‘I don’t know that all animals are the same, performance-wise … and we don’t know whether training would enhance their ability,’ he says.",
+   "groups": [
+    {
+     "title": "Questions 28–30",
+     "instructions": "Choose the correct letter A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 28,
+       "q": "The writer discusses marathon runners and barnacle geese to introduce the idea that",
+       "options": [
+        "marathon runners may be using inefficient training methods.",
+        "the role of diet in achieving fitness has been underestimated.",
+        "barnacle geese spend much longer preparing to face a challenge.",
+        "serious training is not always necessary for physical achievement."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 29,
+       "q": "The writer says that human muscles",
+       "options": [
+        "use up a lot of energy even when resting.",
+        "are heavier than other types of body tissue.",
+        "were more efficiently used by our ancestors.",
+        "have become weaker than they were in the past."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 30,
+       "q": "The writer says that in order to survive, early humans developed the ability to",
+       "options": [
+        "hide from their prey.",
+        "run long distances.",
+        "adapt their speeds to different situations.",
+        "predict different types of animal movements."
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the summary below. Choose **ONE** WORD ONLY from the passage.",
+     "type": "gap",
+     "body": "What is the key to physical fitness?\n\nIn biological terms, when an animal is physically fit, its body changes, becoming more powerful and {{31}} For bears, this change may be initially caused by colder weather or a lack of {{32}}, which during {{33}} causes certain compounds to be released into their {{34}} and to travel around the body. These compounds appear to prevent muscle loss. In the case of barnacle geese, the change may be due to a variation in {{35}}",
+     "answers": {
+      "31": "Efficient",
+      "32": "Food",
+      "33": "Hibernation",
+      "34": "Blood",
+      "35": "Temperature"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Look at the following statements (Questions 36-40) and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. Write the correct letter, A, B, C or D, in boxes 36-40. NB You may use any letter more than once.",
+     "type": "select",
+     "body": "36  One belief about how animals stay fit is possibly untrue. {{36}}\n\n37  It may not be possible to train all animals to improve their speed. {{37}}\n\n38  One type of bird has demonstrated fitness when exposed to a stimulus in experimental conditions. {{38}}\n\n39  Human energy use developed in a different way from that of animals. {{39}}\n\n40  One type of bird may develop more strength when the weather becomes warmer or cooler. {{40}}\n\nList of Researchers\n\n- **A**  Lewis Halsey\n- **B**  Chris Guglielmo\n- **C**  Daniel Lieberman\n- **D**  Ross Tucker",
+     "options": [
+      "A  Lewis Halsey",
+      "B  Chris Guglielmo",
+      "C  Daniel Lieberman",
+      "D  Ross Tucker"
+     ],
+     "answers": {
+      "36": "A",
+      "37": "D",
+      "38": "B",
+      "39": "C",
+      "40": "A"
+     }
+    }
+   ]
+  }
+ ]
+}

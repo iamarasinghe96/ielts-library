@@ -1,0 +1,170 @@
+{
+ "id": "ppo-listening-59",
+ "module": "listening",
+ "title": "Listening Test 59",
+ "source": "https://practicepteonline.com/ielts-listening-test-59/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below.",
+     "type": "gap",
+     "body": "Areas dealt with: {{1}} and north suburbs\n\nRent: from £{{2}} to £ ______ a month\n\nDepends on: the area availability of {{3}} garage\n\nProperties available: West Park Road\n\nrent £{{4}} a month\n\nincluding {{5}}\n\nTithe Road rent £380 a month including {{6}} rental\n\nViewing arrangements: meet at office on {{7}} at 5.00 pm\n\nNeed: letter from bank\n\nreference from {{8}}\n\nMust: give {{9}} notice of moving in\n\ngive deposit of {{10}} pay for contract",
+     "answers": {
+      "1": "city centre",
+      "2": "250 to 500",
+      "3": "garden",
+      "4": "325",
+      "5": "water bills",
+      "6": "phone",
+      "7": "wednesday",
+      "8": "employer",
+      "9": "2 weeks|two weeks",
+      "10": "one month’s rent"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–12",
+     "instructions": "Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "11  Who is Mrs Sutton worried about? {{11}}\n\n12  What is the name for a group of family doctors working in the same building together? {{12}}",
+     "answers": {
+      "11": "her daughter Anna",
+      "12": "a practice"
+     }
+    },
+    {
+     "title": "Questions 13–17",
+     "instructions": "Complete the form below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Name of health centre | Number of doctors | Other information | Information about doctors |\n| Dean End | {{13}} | appointment system {{15}} than South Hay | Dr. Jones is good with {{16}} patients / Dr. Shaw is good with small children |\n| South Hay | {{14}} | building less modern than Dean End | Dr. Williams helps people with {{17}} |",
+     "answers": {
+      "13": "about 6",
+      "14": "about 4",
+      "15": "better|more efficient",
+      "16": "old",
+      "17": "back problems"
+     }
+    },
+    {
+     "title": "Question 18",
+     "instructions": "Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "18  Doctors start seeing patients at the Health Centre from {{18}} o’clock.",
+     "answers": {
+      "18": "9 am|nine am|9am"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Question 19",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      19
+     ],
+     "pick": 2,
+     "q": "Which TWO groups of patients receive free medication?",
+     "options": [
+      "people over 17 years old",
+      "unemployed people",
+      "non-UK residents",
+      "people over 60 years old",
+      "pregnant women"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "title": "Question 20",
+     "instructions": "Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "20  The charge for one item of medication is about £ {{20}}",
+     "answers": {
+      "20": "5|five"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–30",
+     "instructions": "Complete the form below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Name: Jonathan Briggs\n\nDegree: Economic and {{21}}\n\nTeaching experience: Volunteer teacher\n\nLocation: {{22}}\n\nDates: {{23}}\n\nVolunteer organization: {{24}}\n\nType of school: {{25}}\n\nSubject taught: {{26}} Forms 1, 2 and 3\n\nEnglish Form {{27}}\n\nAgriculture science Form 6\n\nReasons for wanting to leave in first year: {{28}}\n\n- Few teaching resources\n\nReasons for wanting to extend tour: – success of cattle breeding project\n\n- Obtained funds for farm building\n\nReasons for wanting to train to teach Geography: it is his {{29}}\n\nIt has many {{30}}",
+     "answers": {
+      "21": "politics",
+      "22": "africa",
+      "23": "1990 to 1992",
+      "24": "teach south",
+      "25": "rural cooperative",
+      "26": "geography",
+      "27": "(form) 5",
+      "28": "homesick|missed",
+      "29": "favorite subject",
+      "30": "applications"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–36",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "select",
+     "body": "31  Which column of the bar chart represents the figures quoted? {{31}}\n\nA\n\nB\n\nC\n\n32  According to the speaker, the main cause of back pain in women is {{32}}\n\n33  As treatment for back pain the Clinic mainly recommends {{33}}\n\nA pain killers\n\nB relaxation therapy\n\nC exercise routines\n\n34  The back is different from other parts of the body because {{34}}\n\nA it is usually better at self-repair.\n\nB a back injury is usually more painful.\n\nC its response to injury often results in more damage.\n\n35  Bed rest is advised {{35}}\n\nA for a maximum of two days.\n\nB for extreme pain only.\n\nC for pain lasting more than two days.\n\n36  Being overweight {{36}}\n\n- **A**  pregnancy\n- **B**  osteoporosis\n- **C**  lack of exercise",
+     "options": [
+      "A  pregnancy",
+      "B  osteoporosis",
+      "C  lack of exercise"
+     ],
+     "answers": {
+      "31": "A",
+      "32": "B",
+      "33": "B",
+      "34": "C",
+      "35": "A",
+      "36": "B"
+     },
+     "image": "data:image/png;base64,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",
+     "imageWidth": 359
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Choose the correct option.",
+     "type": "select",
+     "body": "- **A**  – Strongly recommended\n- **B**  – Recommended in certain circumstances\n- **C**  – Not recommended\n\n| Example: diet if overweight | yes |\n\n37  buy special orthopedic chairs {{37}}\n\n38  buy shock-absorbing inserts {{38}}\n\n39  wear flat shoes {{39}}\n\n40  buy TENS machine {{40}}",
+     "options": [
+      "A  – Strongly recommended",
+      "B  – Recommended in certain circumstances",
+      "C  – Not recommended"
+     ],
+     "answers": {
+      "37": "B",
+      "38": "A",
+      "39": "B",
+      "40": "C"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "59_we.mp3"
+}

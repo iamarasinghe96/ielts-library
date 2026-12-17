@@ -1,0 +1,244 @@
+{
+ "id": "ppo-listening-187",
+ "module": "listening",
+ "title": "Listening Test 187",
+ "source": "https://practicepteonline.com/ielts-listening-test-187/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "JUNIOR CYCLE CAMP\n\nThe course focuses on skills and safety.\n\n- Charlie would be placed in Level 5.\n- First of all, children at this level are taken to practise in a {{1}}\n\nInstructors\n\n- Instructors wear {{2}} shirts.\n- A {{3}} is required and training is given.\n\nClasses\n\n- The size of the classes is limited.\n- There are quiet times during the morning for a {{4}} or a game.\n- Classes are held even if there is {{5}}\n\nWhat to bring\n\n- a change of clothing\n- a {{6}}\n- shoes (not sandals)\n- Charlie’s {{7}}\n\nDay 1\n\n- Charlie should arrive at 9.20 am on the first day.\n- Before the class, his {{8}} will be checked.\n- He should then go to the {{9}} to meet his class instructor.\n\nCost\n\n- The course costs ${{10}} per week.",
+     "answers": {
+      "1": "Park",
+      "2": "Blue",
+      "3": "Reference",
+      "4": "Story",
+      "5": "Rain",
+      "6": "Snack",
+      "7": "Medication",
+      "8": "Helmet",
+      "9": "Tent",
+      "10": "199"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters, A-E. According to Megan, what are the **TWO** main advantages of working in the agriculture and horticulture sectors?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "the active lifestyle",
+      "the above-average salaries",
+      "the flexible working opportunities",
+      "the opportunities for overseas travel",
+      "the chance to be in a natural environment"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** of the following are likely to be disadvantages for people working outdoors?",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "the increasing risk of accidents",
+      "being in a very quiet location",
+      "difficult weather conditions at times",
+      "the cost of housing",
+      "the level of physical fitness required"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "type": "select",
+     "body": "- **A**  not a permanent job\n- **B**  involves leading a team\n- **C**  experience not essential\n- **D**  intensive work but also fun\n- **E**  chance to earn more through overtime\n- **F**  chance for rapid promotion\n- **G**  accommodation available\n- **H**  local travel involved\n\nWhat information does Megan give about each of the following job opportunities?\n\nChoose SIX answers from the box and write the correct letter, A-H, next to Questions 15-20.\n\nInformation\n\nJob opportunities\n\n15  Fresh food commercial manager {{15}}\n\n16  Agronomist {{16}}\n\n17  Fresh produce buyer {{17}}\n\n18  Garden centre sales manager {{18}}\n\n19  Tree technician {{19}}\n\n20  Farm worker {{20}}",
+     "options": [
+      "A  not a permanent job",
+      "B  involves leading a team",
+      "C  experience not essential",
+      "D  intensive work but also fun",
+      "E  chance to earn more through overtime",
+      "F  chance for rapid promotion",
+      "G  accommodation available",
+      "H  local travel involved"
+     ],
+     "answers": {
+      "15": "D",
+      "16": "F",
+      "17": "A",
+      "18": "H",
+      "19": "C",
+      "20": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** points does Adam make about his experiment on artificial sweeteners?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "The results were what he had predicted.",
+      "The experiment was simple to set up.",
+      "A large sample of people was tested.",
+      "The subjects were unaware of what they were drinking.",
+      "The test was repeated several times for each person."
+     ],
+     "a": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** problems did Rosie have when measuring the fat content of nuts?",
+     "n": [
+      23,
+      24
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "She used the wrong sort of nuts.",
+      "She used an unsuitable chemical.",
+      "She did not grind the nuts finely enough.",
+      "The information on the nut package was incorrect.",
+      "The weighing scales may have been unsuitable."
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 25,
+       "q": "Adam suggests that restaurants could reduce obesity if their menus",
+       "options": [
+        "offered fewer options.",
+        "had more low-calorie foods.",
+        "were organised in a particular way."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "The students agree that food manufacturers deliberately",
+       "options": [
+        "make calorie counts hard to understand.",
+        "fail to provide accurate calorie counts.",
+        "use ineffective methods to reduce calories."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 27,
+       "q": "What does Rosie say about levels of exercise in England?",
+       "options": [
+        "The amount recommended is much too low.",
+        "Most people overestimate how much they do.",
+        "Women now exercise more than they used to."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 28,
+       "q": "Adam refers to the location and width of stairs in a train station to illustrate",
+       "options": [
+        "practical changes that can influence people’s behaviour.",
+        "methods of helping people who have mobility problems.",
+        "ways of preventing accidents by controlling crowd movement."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 29,
+       "q": "What do the students agree about including reference to exercise in their presentation?",
+       "options": [
+        "They should probably leave it out.",
+        "They need to do more research on it.",
+        "They should discuss this with their tutor."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 30,
+       "q": "What are the students going to do next for their presentation?",
+       "options": [
+        "prepare some slides for it",
+        "find out how long they have for it",
+        "decide on its content and organisation"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Hand knitting\n\nInterest in knitting\n\n- Knitting has a long history around the world.\n- We imagine someone like a {{31}} knitting.\n- A {{32}} ago, knitting was expected to disappear.\n- The number of knitting classes is now increasing.\n- People are buying more {{33}} for knitting nowadays.\n\nBenefits of knitting\n\n- gives support in times of {{34}} difficulty\n- requires only {{35}} skills and little money to start\n- reduces stress in a busy life\n\nEarly knitting\n\n- The origins are not known.\n- Findings show early knitted items to be {{36}} in shape.\n- The first needles were made of natural materials such as wood and {{37}}\n- Early yarns felt {{38}} to touch.\n- Wool became the most popular yarn for spinning.\n- Geographical areas had their own {{39}} of knitting.\n- Everyday tasks like looking after {{40}} were done while knitting.",
+     "answers": {
+      "31": "Grandmother",
+      "32": "Decade",
+      "33": "Equipment",
+      "34": "Economic",
+      "35": "Basic",
+      "36": "Round",
+      "37": "Bone",
+      "38": "Rough",
+      "39": "Style",
+      "40": "Sheep"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "187_we.mp3"
+}

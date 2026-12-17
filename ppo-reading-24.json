@@ -1,0 +1,309 @@
+{
+ "id": "ppo-reading-24",
+ "module": "reading",
+ "title": "GT Reading Test 24",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-24/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–13.",
+   "passage": "The Interlibrary Loan Service allows you to find books and journals that the library may not have, at present but other libraries do have. The library can borrow books or journals from other libraries on your behalf. We strive to make your requests successful, so to help us to do so please play attention to the following directions.\n\nPlease make sure the following procedures are followed.\n\n- Clearly write the name of the book or journal, date and/or volume, and author on the pink sheet of paper titled Interlibrary Request Form.\n- Do not use any quotes or abbreviations for repeated information.\n- Please write each request on a separate pink sheet.\n- Make sure you include your full name, student number, and telephone number on each of the slips.\n\nAllow for at least 10 working days for the material to come. The library will hold located resources for up to one week. There are no repeat requests if you happen to arrive at the library later than one week for your requests. It is your responsibility to check whether the materials have come in.\n\nWhile many items may be listed that go back many years, the library can only track items that are no more than 10 years old. Also, please remember that fines for overdue requested material are the same as for any material borrowed from the library.\n\nIf you have any questions please do not hesitate to ask Ms Friedman or Betty Shipley at the information desk.\n\nQuestions 6 — 13\n\nLook at the patient information on the following page. Match each of the following sentences with TWO possible endings A-M from the box below. Write the appropriate letters A – M in boxes 6 – 13 on your answer sheet.\n\nPatient Information about Migranal\n\nWhat does Migranal nasal spray do?\n\nMigranal is used to treat an active migraine headache. It is used by patients who do not get headache relief from other pain relievers. It is not intended to prevent a headache before it occurs. Do not use it to treat common tension headaches.\n\nWhat should my health care professional know before I use Migranal?\n\nThe health care professional needs to know if you have any of these conditions: chest pain or difficulty in breathing, heart or blood vessel disease, high blood pressure, risk factors for heart disease such as smoking and high cholesterol, pregnancy or attempted to get pregnancy, breast-feeding.\n\nHow should I use this medicine?\n\nPeople need specific instructions on the nasal spray’s use. You must prepare your nasal sprayer only when you are ready to use it (at the first sign of a migraine headache). It cannot be prepared ahead of time because it becomes unstable in 8 hours and must be discarded. The dose is one spray in each nostril, with the dose repeated in 15 minutes if needed. Each ampule contains one complete dose (4 sprays). Do not use more than 4 total sprays to treat a migraine headache, and use it only when you need it. Do not use extra doses.\n\nWhat other medicines can interact with dihydroergotamine?\n\nMigranal can interact with any other drug that also causes drowsiness and several other drugs related to treating other diseases. Tell your prescriber about all other medicines you are taking and if you are a frequent user of drinks with caffeine or alcohol, if you smoke, or if you use illegal drugs. These may affect the way your medicine works.\n\nWhat side effects may I notice from receiving Migranal?\n\nSide effects that you should report to your prescriber as soon as possible are blisters on the hands or feet, muscle pain or cramps, pain, tightness or discomfort in the chest, palpitations or changes in heart rate, swelling or itching; weakness in the legs. Check with your prescriber if you get more frequent or severe headaches after you start using Migranal. Dd not use more than prescribed. Side effects that usually do not require medical attention are cold hands or feet, mild dizziness or drowsiness, or nasal congestion.\n\nWhat do I need to watch for while I receive Migranal?\n\nMigranal works best when you take it at the first sign of a headache. Lie down in a quiet, dark room after a dose until you feel better. Alcohol can make headaches worse or bring on a new headache. Smoking can increase the side–effects of Migranal.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Look at the following notice regarding the Interlibrary Loan Service. In boxes 1- 5 on your answer sheet write **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "The library will inform you once the book comes in.",
+       "a": "FALSE"
+      },
+      {
+       "n": 2,
+       "q": "The library will allow more than one request at a time.",
+       "a": "TRUE"
+      },
+      {
+       "n": 3,
+       "q": "Books or journals will come in within 10 days.",
+       "a": "FALSE"
+      },
+      {
+       "n": 4,
+       "q": "You must write all the requests down clearly on a single request form.",
+       "a": "FALSE"
+      },
+      {
+       "n": 5,
+       "q": "The time that it takes does not include holidays.",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 6–7",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      6,
+      7
+     ],
+     "q": "You must consult a doctor at once if you",
+     "options": [
+      "inhale it through the nose",
+      "get migraine headaches",
+      "are sleepy",
+      "are taking other drugs",
+      "use it with water",
+      "increase the dose if you forget to use it",
+      "use twice in an 8 hour period",
+      "receive some discomfort in the nose",
+      "use it every 15 minutes",
+      "feel like scratching yourself constantly",
+      "get headaches that normal pills cannot seem to help",
+      "get headaches that actually get worse after taking Migranal",
+      "are pregnant"
+     ],
+     "a": [
+      "J",
+      "L"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 8–9",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      8,
+      9
+     ],
+     "q": "You do not need to receive medical attention if you",
+     "options": [
+      "inhale it through the nose",
+      "get migraine headaches",
+      "are sleepy",
+      "are taking other drugs",
+      "use it with water",
+      "increase the dose if you forget to use it",
+      "use twice in an 8 hour period",
+      "receive some discomfort in the nose",
+      "use it every 15 minutes",
+      "feel like scratching yourself constantly",
+      "get headaches that normal pills cannot seem to help",
+      "get headaches that actually get worse after taking Migranal",
+      "are pregnant"
+     ],
+     "a": [
+      "H",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 10–11",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      10,
+      11
+     ],
+     "q": "An incorrect way of using Migranal is to",
+     "options": [
+      "inhale it through the nose",
+      "get migraine headaches",
+      "are sleepy",
+      "are taking other drugs",
+      "use it with water",
+      "increase the dose if you forget to use it",
+      "use twice in an 8 hour period",
+      "receive some discomfort in the nose",
+      "use it every 15 minutes",
+      "feel like scratching yourself constantly",
+      "get headaches that normal pills cannot seem to help",
+      "get headaches that actually get worse after taking Migranal",
+      "are pregnant"
+     ],
+     "a": [
+      "I",
+      "F"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 12–13",
+     "instructions": "Choose **TWO** letters.",
+     "n": [
+      12,
+      13
+     ],
+     "q": "You should tell your doctor before using it if you",
+     "options": [
+      "inhale it through the nose",
+      "get migraine headaches",
+      "are sleepy",
+      "are taking other drugs",
+      "use it with water",
+      "increase the dose if you forget to use it",
+      "use twice in an 8 hour period",
+      "receive some discomfort in the nose",
+      "use it every 15 minutes",
+      "feel like scratching yourself constantly",
+      "get headaches that normal pills cannot seem to help",
+      "get headaches that actually get worse after taking Migranal",
+      "are pregnant"
+     ],
+     "a": [
+      "D",
+      "M"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 14–26.",
+   "passage": "Introduction to the Grounds of Keele University\n\nKeele University is situated in 600 acres of landscaped grounds to the west of the Potteries conurbation in North Staffordshire. These well-wooded grounds with their lakes, streams and formal flower beds support a wealth of wildlife. The surrounding countryside of the Staffordshire/ Shropshire/ Cheshire borders is also a rich area for the naturalist and rambler, while the majestic gritstone moorland of North Staffordshire and the limestone dales of:’ Derbyshire and northeast Staffordshire are not far away. Of the 600 acres some 300 are leased out as Home Farm. Of the remainder, about hall is woodland while the rest comprises the campus buildings and sports fields. The landscape we see today owes much to the work of Ralph Sneyd (1793 to 1870) who began planting on a grand scale in 1830, after inheriting the estate from his father.\n\nThroughout the period of its construction, the university has been careful to preserve as many mature trees as possible and to restrict the height of buildings to maintain the feeling of living and working in a landscape. The university has a continuing programme of landscaping, and many ornamental trees have been planted. Keele campus is, then, one of the most picturesque and tranquil in the country, yet is only a short distance from the Potteries and the M6 motorway.\n\nAlthough the landscape is an artificial one, it nonetheless has rich flora and fauna with more than 110 species of birds, 120 species of flowering plants, more than species of 60 trees, 24 species of butterflies, 380 species of moths, 100 species of beetles and 100 species of flies having been recorded so far. Although there is little of great rarity here, a wide variety of common species and a good network of paths from which to see them make Keele an ideal place to visit for the casual observer, as well as for both the novice and the more experienced naturalist.",
+   "groups": [
+    {
+     "title": "Questions 14–20",
+     "instructions": "Look at the introduction to the Grounds of Keele University on the following page and at the statements below. In boxes 14 – 20 on your answer sheet write **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 14,
+       "q": "The originator of the property took over the property from his father after he died.",
+       "a": "TRUE"
+      },
+      {
+       "n": 15,
+       "q": "There are many plants and wildlife species not found anywhere else.",
+       "a": "FALSE"
+      },
+      {
+       "n": 16,
+       "q": "One of the nice things about the grounds of Keele is the naturalness of the landscape and its wealth of rare wildlife.",
+       "a": "FALSE"
+      },
+      {
+       "n": 17,
+       "q": "The grounds had barely any trees when Sneyd took them over.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 18,
+       "q": "It is so peaceful and quiet in the grounds because they are located far from the disturbances of human activity.",
+       "a": "FALSE"
+      },
+      {
+       "n": 19,
+       "q": "The grounds are maintained by students of the university.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 20,
+       "q": "If you want to see the plant life and insects it is not difficult to move around the grounds.",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 21–26",
+     "instructions": "Look at Keele University Services For Students on the following page. Each paragraph A G describes a different service provided by the college. From the list below (I – xi) choose the most suitable summaries for B- H. Write the appropriate numbers (1- xi) in boxes 21 – 26 on your answer sheet. (There are more summaries than paragraphs, so you will not use them all)",
+     "type": "select",
+     "body": "I The administration and financial management centre of the University.\n\nII A place where people can receive financial suggestions and services.\n\nIII A place where one can receive student loans access funds and hardship funds.\n\nIV A place where you can go if you are having problems in your dormitory.\n\nV The place you go that will help you find a place to live.\n\nVI If you need non-student to discuss your problems with______\n\nVII A place where you can get help with your English.\n\nVII The place you would visit if you are interested in a study-overseas plan.\n\nIX A place that will find you a job.\n\nX A place that offers a variety of sources to help you plan your job search.\n\nXI A place where you can get counseling that is not affiliated with the faculty.\n\n21  Paragraph B {{21}}\n\n22  Paragraph C {{22}}\n\n23  Paragraph D {{23}}\n\n24  Paragraph E {{24}}\n\n25  Paragraph F {{25}}\n\n26  Paragraph G {{26}}",
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii",
+      "ix",
+      "x",
+      "xi"
+     ],
+     "answers": {
+      "21": "D",
+      "22": "B",
+      "23": "F",
+      "24": "H",
+      "25": "K",
+      "26": "J"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 27–40.",
+   "passage": "Keele University Services For Students\n\n[A] This service provides English–language tuition and support for international students at Keele University. It is a small unit, which provides a supportive and friendly study environment. With its own well-equipped space in the university, many overseas students make the ELU their base for studying and making friends.\n\n[B] This person is available to provide students with information, advice and assistance on a wide variety of residential problems, security concerns and welfare issues for undergraduate and postgraduate students.\n\n[C] These members of staff provide information on, and help with applications for, money advice; student loans; access funds; hardship funds. Information and advice relating to student finance is also offered by the Independent Advice Unit in the Students’ Union.\n\n[D] This professional yet friendly service offers help to all categories of students and staff with a very wide range of personal, emotional and academic issues. Counselling is on a “one-to-one” basis with just the person seeking help and the counsellor present. You can talk to either a female or a male counsellor. Everything said in the sessions is confidential, and information is only passed on if you want it to be.\n\n[E] This office is responsible for the administration and financial management of all exchange and visiting student programmes in the university. It is the first place of contact for students from partner universities, and it acts as a reference and coordinating centre for Keele students wishing to spend a period abroad as part of their degree. It is also responsible for all students wishing to study at Keele University on the Study Abroad Scheme from non-partner universities.\n\n[F] This service offers free, confidential and impartial advice to all students and staff at the university. It is part of the Students’ union and is funded by Students’ Union resources. The centre has comprehensive information, including electronic information systems. There are many leaflets published by the centre as well as an extensive stock of externally produced leaflets and publications.\n\n[G] Our information room stocks a wide range of information covering occupations, postgraduate study, funding, employment in the UK, employment overseas and career planning. Our Information Officer will be happy to help you find the information you need. Our “occupations” files contain information about hundreds of different occupations with information from professional bodies, training details, etc. We have various handouts on a range of issues such as CV writing and vacation work. All the handouts are available, on request, in alternative formats, including large print, Braille and disk. We also have reports of careers staff visits to various employers.\n\nZeus’ Temple Holds Secrets of Ancient Game\n\nAthens already is preparing for the summer games of 2004. But today’s games offer a far different spectacle from the contests of ancient Greece, where naked young men with oiled bodies raced and wrestled and boxed to honor their gods. Those great Panhellenic events began more than 2,700 years ago, first in Olympia and later at Delphi, lsthmia and Nemea. And at Nemea, where the games began in 573 B.C., a Berkeley archaeologist has been patiently reconstructing a site whose legends helped inspire the modern Olympics. For Stephen G. Miller, exploring the site at Nemea, 70 miles from Athens, involves more than analyzing artifacts and ruins, dating ancient rock strata or patiently assembling broken pottery shards. It also means reliving the events he’s studying. For the last two summers, large crowds have flocked to an ancient Nemean stadium (capacity 40,000) to watch a modern re-enactment of the ancient Nemean games. Seven hundred runners from 45 nations–barefoot and clad in white tunics–raced around the reborn stadium in groups of 12. Winners of the races were crowned–just as they were in antiquity–with wreaths of wild celery. Miller is a professor of classics at the University of California at Berkeley, but he also has been a barefoot runner, a slave carrying water for the athletes and a priest presiding over the re-enacted rituals of the legendary Nemean games.\n\n“Playing those roles gives you a deeper sense of antiquity and a feel for the spirit of the people who lived and worked and played there so long ago,” he said recently after returning ‘from this year’s field work. Excavating the site every summer since 1973, Miller and his crew have found and re-assembled limestone columns that once stood proudly around the Temple of Zeus. Exactly a decade after they began the excavation and just east of the temple, they found the remains of a great altar to Zeus where athletes and their trainers performed sacrifices and swore oaths just before competing. And from ancient Greek records, two years later, Miller’s team also learned that his Nemea sitehad once seen major horse races in a hippodrome that must have existed next to the great stadium. In an earthen mound his team could trace the patterns of faint wheel marks indicating that chariots must have raced there too.\n\nIn 1997 Miller and his crew, seeking more evidence of the hippodrome, dug down into a spot where four low rock walls indicate there might be a structure underneath. There they found a wine jug, drinking mugs, coins and a crude little figure of a centaur. The next summer, after digging down 20 feet, they still hadn’t reached bottom. Miller wondered what purpose this deep rock-walled pit might have served, and finally concluded it must have been a reservoir holding copious quantities of water from a river near the site that now irrigates vineyards.\n\n“The reservoir is a phenomenal find,” Miller said, “We believe it provided water for as many as 150 horses who raced in the hippodrome during the games. But how were the horses fed? And what did they do with that much manure every day? Trying to answer questions like that is one of the joys of the whole project.”\n\nEight months after finding the reservoir Miller and his team uncovered an ancient chamber that served the Nemean athletes as a locker room — the apodyterion — where they anointed themselves with olive oil. They then would have walked 120 feet through a vaulted entrance tunnel — the krypte esodos –whose walls are still marked by graffiti scratched by the athletes on their way into the stadium.\n\nThe wine jug and cups unearthed in one layer of the buried reservoir may have been left by victors in one of the ancient Nemean races, but just what kind of wine they drank remains unknown. Today, the local red wine served in Nemean taverns is called the Blood of Hercules, honoring the hero who strangled the ferocious Nemean lion there more than 5,000 years ago. As in so much of archaeology, the discoveries that Miller has made at Nemea all seem to recall ancient legends and link them to reality. The Berkeley team, for example, has unearthed a tiny bronze figurine identified as the image of an infant named Opheltes, whose fate inspired the first of the Nemean games.\n\nAs Miller recounts the tale, Opheltes was the son of Lykourgos and Eurydike, who had tried for many years to produce an heir. When the Oracle at Delphi warned them that their child must not touch the ground until he had learned to walk, they ordered a Nemean slave woman to care for the infant day and night. One day, when seven warrior heroes passed through Nemea on their way to march against the citadel of Thebes — they were the legendary “Seven Against Thebes” whose bloody war was immortalized by Aeschylus — the nurse placed the child on a bed of wild celery while she offered drink to the heroes. Instantly, a serpent lurking in the vegetation killed the infant and the warriors re-named the boy Archemoros, the “Beginner-of- Doom,” and held the first Nemean games in his honor as a funerary festival. Wreaths of wild celery crowned winners of those games, as they did the modern winners at Nemea last summer.\n\nAs with all classical archaeologists, whose excavations shed so much surprising light on antiquity, Miller and his students are now ready to organize and classify their treasured finds from the summer season, and to plan for next season’s dig.\n\n“In the earthen mound where we saw the imprints of wheel cuts, we also have a bronze vessel of the kind that was always used for pouring libations,” Miller said. That mound goes back to 600 B.C., so now we wonder what happened there in that complex of religion and athletics even before the Nemean games.”\n\nArchaeology doesn’t come cheap, and each season at Nemea costs at least $150,000 for the team, the equipment, and the 35 local workers from the nearby town of modern Nemea, whom Miller calls “the core of the project.” The money all comes from private sources — and not the least of Miller’s jobs is lecturing to the public and combing the territory for contributions.",
+   "groups": [
+    {
+     "title": "Questions 27–31",
+     "instructions": "Complete the table below. Write a date for each answer. Write your answers in boxes 27 – 31 on your answer sheet Example",
+     "type": "gap",
+     "body": "The time the Nemean games began 573 BC\n\nThe beginning date of the Nemea excavation {{27}}\n\nThe date that Miller found the altar to Zeus {{28}}\n\nWhen Miller first learned there was a hippodrome at the Temple of Zeus {{29}}\n\nWhen Miller finally concluded he had found an old reservoir {{30}}\n\nWhen Miller found the ancient locker room {{31}}",
+     "answers": {
+      "27": "1973",
+      "28": "1983",
+      "29": "1985",
+      "30": "1998",
+      "31": "1999"
+     }
+    },
+    {
+     "title": "Questions 32–36",
+     "instructions": "Do the following statements reflect the claims of the writer of the reading passage ln boxes 32 – 36 on your answer sheet write **YES** if the statement reflects the claims of the writer **NO** if the statement contradicts the writer **NOT GIVEN** if it is impossible to say what the writer thinks about this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 32,
+       "q": "The author believes it must be also difficult for Miller to find funds for the excavation.",
+       "a": "YES"
+      },
+      {
+       "n": 33,
+       "q": "Miller goes far beyond what an archaeologist traditionally normally does.",
+       "a": "YES"
+      },
+      {
+       "n": 34,
+       "q": "Religion played a key role in the games.",
+       "a": "YES"
+      },
+      {
+       "n": 35,
+       "q": "The games were far more interesting in the past than now.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 36,
+       "q": "The Nemean games influenced the modern Olympic Games.",
+       "a": "YES"
+      }
+     ],
+     "options": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Complete each of the following statements with a name from the reading passage. Write your answers in lines 37 40 on your answer sheet.",
+     "type": "gap",
+     "body": "Miller’s excavations at {{37}} led him to look for a {{38}} where horse races were held. He found a {{39}} , and eight months later he found an {{40}} ,which athletes used as a locker room.",
+     "answers": {
+      "37": "Nemea",
+      "38": "Hippodrome",
+      "39": "Reservoir",
+      "40": "Apodyterion"
+     }
+    }
+   ]
+  }
+ ]
+}

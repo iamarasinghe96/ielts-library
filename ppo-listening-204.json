@@ -1,0 +1,245 @@
+{
+ "id": "ppo-listening-204",
+ "module": "listening",
+ "title": "Listening Test 204",
+ "source": "https://practicepteonline.com/ielts-listening-test-204/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Advice on family visit\n\nAccommodation\n\n- {{1}} hotel on George Street\n- cost of family room per night: £ {{2}} (approx.)\n\nRecommended trips\n\n- a {{3}} tour of the city centre (starts in Carlton Square)\n- a trip by {{4}} to the old fort\n\nScience Museum\n\n- best day to visit: {{5}}\n- see the exhibition about {{6}} , which opens soon\n\nFood\n\n- Clacton Market:\n\no good for {{7}} food\n\no need to have lunch before {{8}} p.m.\n\nTheatre tickets\n\n- save up to {{9}} % on ticket prices at bargaintickets.com\n\nFree activities\n\n- Blakewell Gardens:\n- Roots Music Festival\n- climb Telegraph Hill to see a view of the {{10}}",
+     "answers": {
+      "1": "King’s|Kings",
+      "2": "125",
+      "3": "Walking",
+      "4": "Boat",
+      "5": "Tuesday",
+      "6": "Space",
+      "7": "Vegetarian",
+      "8": "2.30|two-thirty",
+      "9": "75|seventy-five",
+      "10": "Port"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** things does the speaker say about visiting the football stadium with children?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Children can get their photo taken with a football player.",
+      "There is a competition for children today.",
+      "Parents must stay with their children at all times.",
+      "Children will need sunhats and drinks.",
+      "The cafe has a special offer on meals for children."
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** features of the stadium tour are new this year?",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "VIP tour",
+      "360 cinema experience",
+      "audio guide",
+      "dressing room tour",
+      "tours in other languages"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Which event in the history of football in the UK took place in each of the following years? Choose SIX answers from the box and write the correct letter, A- H, next to Questions 15- 20.",
+     "type": "select",
+     "body": "Events in the history of football\n\n15  1870 {{15}}\n\n16  1874 {{16}}\n\n17  1875 {{17}}\n\n18  1877 {{18}}\n\n19  1878 {{19}}\n\n20  1880 {{20}}\n\n- **A**  The introduction of pay for the players\n- **B**  a change to the design of the goal\n- **C**  the first use of lights for matches\n- **D**  the Introduction of goalkeepers\n- **E**  the first International match\n- **F**  two changes to the rules of the game\n- **G**  the introduction of a fee for spectators\n- **H**  an agreement on the length of a game",
+     "options": [
+      "A  The introduction of pay for the players",
+      "B  a change to the design of the goal",
+      "C  the first use of lights for matches",
+      "D  the Introduction of goalkeepers",
+      "E  the first International match",
+      "F  two changes to the rules of the game",
+      "G  the introduction of a fee for spectators",
+      "H  an agreement on the length of a game"
+     ],
+     "answers": {
+      "15": "D",
+      "16": "F",
+      "17": "B",
+      "18": "H",
+      "19": "C",
+      "20": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** benefits for children of learning to write did both students find surprising?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "improved fine motor skills",
+      "improved memory",
+      "improved concentration",
+      "improved imagination",
+      "improved spatial awareness"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters, A-E.",
+     "n": [
+      23,
+      24
+     ],
+     "q": "For children with dyspraxia, which TWO problems with handwriting do the students think are easiest to correct?",
+     "options": [
+      "not spacing letters correctly",
+      "not writing in a straight line",
+      "applying too much pressure when writing",
+      "confusing letter shapes",
+      "writing very slowly"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 25,
+       "q": "What does the woman say about using laptops to teach writing to children with dyslexia?",
+       "options": [
+        "Children often lack motivation to learn that way.",
+        "Children become fluent relatively quickly.",
+        "Children react more positively if they make a mistake."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "When discussing whether to teach cursive or print writing, the woman thinks that",
+       "options": [
+        "cursive writing disadvantages a certain group of children.",
+        "print writing is associated with lower academic performance.",
+        "most teachers in the UK prefer a traditional approach to handwriting."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 27,
+       "q": "According to the students, what impact does poor handwriting have on exam performance?",
+       "options": [
+        "There is evidence to suggest grades are affected by poor handwriting.",
+        "Neat handwriting is less important now than it used to be.",
+        "Candidates write more slowly and produce shorter answers."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 28,
+       "q": "What prediction does the man make about the future of handwriting?",
+       "options": [
+        "Touch typing will be taught before writing by hand.",
+        "Children will continue to learn to write by hand.",
+        "People will dislike handwriting on digital devices."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 29,
+       "q": "The woman is concerned that relying on digital devices has made it difficult for her to",
+       "options": [
+        "take detailed notes.",
+        "spell and punctuate.",
+        "read old documents."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 30,
+       "q": "How do the students feel about their own handwriting?",
+       "options": [
+        "concerned they are unable to write quickly",
+        "embarrassed by comments made about it",
+        "regretful that they have lost the habit"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Research in the area around the Chembe Bird Sanctuary\n\nThe importance of birds of prey to the local communities\n\n- They destroy {{31}} and other rodents.\n- They help to prevent farmers from being bitten by {{32}}\n- They have been an important part of the local culture for many years.\n- They now support the economy by encouraging {{33}} in the area.\n\nFalling numbers of birds of prey\n\n- The birds may be accidentally killed\n\no By {{34}} when they are hunting or sleeping\n\no by electrocution from contact with power lines, especially at times when there is a lot of {{35}}\n\n- Local farmers may illegally shoot them or {{36}} them.\n\nWays of protecting chickens from birds of prey\n\n- clearing away vegetation from the area (unhelpful)\n- providing a {{37}} for chickens (expensive)\n- frightening birds of prey by\n\no keeping a {{38}}\n\no making a {{39}}\n\no e.g. with metal objects\n\n- A {{40}} of methods is usually most effective.",
+     "answers": {
+      "31": "Rats",
+      "32": "Snakes",
+      "33": "Tourism",
+      "34": "Traffic",
+      "35": "Rain",
+      "36": "Poison",
+      "37": "Building",
+      "38": "Dog",
+      "39": "Noise",
+      "40": "Combination"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "204_we.mp3"
+}

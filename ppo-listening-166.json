@@ -1,0 +1,327 @@
+{
+ "id": "ppo-listening-166",
+ "module": "listening",
+ "title": "Listening Test 166",
+ "source": "https://practicepteonline.com/ielts-listening-test-166/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 1,
+       "q": "What does Peter want to drink?",
+       "options": [
+        "tea",
+        "coffee",
+        "a cold drink"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 2,
+       "q": "What caused Peter problems at the bank?",
+       "options": [
+        "The exchange rate was down",
+        "He was late",
+        "The computers weren’t working"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 3,
+       "q": "Who did Peter talk to at the bank?",
+       "options": [
+        "an old friend",
+        "an American man",
+        "a German man"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 4,
+       "q": "Henry gave Peter a map of",
+       "options": [
+        "the city",
+        "the bus routes",
+        "the train system"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 5,
+       "q": "What do Peter and Sally decide to order?",
+       "options": [
+        "food and drinks",
+        "just food",
+        "just drinks"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–8",
+     "instructions": "Complete the notes below using words from the options given below.",
+     "type": "gap",
+     "body": "Art gallery\n\nCathedral\n\nCastle\n\nGardens\n\nMarkets\n\nTourist attractions open all day: {{6}} and Gardens\n\nTourist attractions NOT open on Mondays: {{7}} and Castle\n\nTourist attractions which have free entry: {{8}} and Markets",
+     "answers": {
+      "6": "cathedral",
+      "7": "markets",
+      "8": "garden"
+     }
+    },
+    {
+     "title": "Questions 9–10",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "9  The first place Peter and Sally will visit is the {{9}}\n\n10  At the Cathedral, Peter really wants to {{10}}",
+     "answers": {
+      "9": "art gallery",
+      "10": "climb the tower"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–20",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "The Counselling Service may contact tutors if",
+       "options": [
+        "they are too slow in marking assignments",
+        "they give students a lot of work",
+        "they don’t inform students about their progress"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "Stress may be caused by",
+       "options": [
+        "new teachers",
+        "time pressure",
+        "unfamiliar subject matter"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "International students may find stress difficult to handle because",
+       "options": [
+        "they lack support from family and friends",
+        "they don’t have time to make new friends",
+        "they find it difficult to socialise"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "A personal crisis may be caused by",
+       "options": [
+        "studying for too long overseas",
+        "business problems in the student’s own country",
+        "disruptions to personal relationships"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 15,
+       "q": "Students may lose self-esteem if",
+       "options": [
+        "they have to change courses",
+        "they don’t complete a course",
+        "their family puts too much pressure on them"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 16,
+       "q": "Students should consult Glenda Roberts if",
+       "options": [
+        "their general health is poor",
+        "their diet is too strict",
+        "they can’t eat the local food"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 17,
+       "q": "Students in financial difficulties can receive",
+       "options": [
+        "assistance to buy books",
+        "a loan to pay their course fees",
+        "a no-interest loan to cover study expenses"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 18,
+       "q": "Loans are also available to students who",
+       "options": [
+        "can’t pay their rent",
+        "need to buy furniture",
+        "can’t cover their living expenses"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 19,
+       "q": "The number of students counselled by the service last year was",
+       "options": [
+        "214",
+        "240",
+        "2,600"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 20,
+       "q": "The speaker thinks the Counselling Service",
+       "options": [
+        "has been effective in spite of staff shortages",
+        "in under used by students",
+        "has suffered badly because of staff cuts"
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "DETAILS OF ASSIGNMENT\n\n21  {{21}}\n\n22  {{22}}\n\n23  {{23}}\n\n24  {{24}}",
+     "answers": {
+      "21": "collecting data",
+      "22": "1500",
+      "23": "5|five",
+      "24": "3000-4000"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 25–26",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      25,
+      26
+     ],
+     "q": "What TWO disadvantages of the questionnaire form of data collection do the students discuss?",
+     "options": [
+      "The data is sometimes invalid",
+      "Too few people may respond",
+      "It is less likely to reveal the unexpected",
+      "It can only be used with literate populations",
+      "There is a delay between the distribution and return of questionnaires"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "instructions": "Complete the table below. Write **NO** MORE **THREE** **TWO** WORDS OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "| Author | Title | Publisher | Year of publication |\n| {{27}} | sample surveys in social science research |  |  |\n| Bell | {{28}} | {{29}} |  |\n| Wilson | interviews that work | Oxford University Press | {{30}} |",
+     "answers": {
+      "27": "Mehta",
+      "28": "survey research",
+      "29": "London University",
+      "30": "1988"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–32",
+     "instructions": "Choose the correct letter A, B and C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Corporate crime is generally committed",
+       "options": [
+        "against individuals",
+        "by groups",
+        "for companies"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 32,
+       "q": "Corporate crime does NOT include",
+       "options": [
+        "employees stealing from their company",
+        "unintentional crime by employees",
+        "fraud resulting from company policy"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 33–38",
+     "instructions": "Complete the notes below. Write **NO** MORE **THREE** **TWO** WORDS OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Corporate crime has been ignored by:\n\n- The {{33}} e.g. films\n- {{34}}\n\nReasons:\n\n- Often more complex and needing {{35}}\n- Less human interest than conventional crime\n- Victims often {{36}}\n\nEffects:\n\n- Economic costs\n\no May appear unimportant to {{37}}\n\no Can make large {{38}} for company",
+     "answers": {
+      "33": "mass media",
+      "34": "academic circles",
+      "35": "specialist knowledge",
+      "36": "unaware",
+      "37": "individual customers",
+      "38": "illegal profits"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 39–40",
+     "instructions": "Choose **TWO** letters A-F.",
+     "n": [
+      39,
+      40
+     ],
+     "q": "The oil tanker explosion was an example of a crime which",
+     "options": [
+      "was no-one’s fault",
+      "was not a corporate crime",
+      "was intentional",
+      "was caused by indifference",
+      "has tragic results",
+      "made a large profit for the company"
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "166_we.mp3"
+}

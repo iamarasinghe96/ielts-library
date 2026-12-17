@@ -1,0 +1,193 @@
+{
+ "id": "ppo-reading-84",
+ "module": "reading",
+ "title": "GT Reading Test 84",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-84/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Read the advertisements given below and answer questions 1-7.\n\n[A] Greenstar Drain Solutions\n\nWe unblock drains, toilets, sinks, urinals, pipes, manholes\n\nPrompt and reliable 24 hour service – no call-out charge\n\nCall your local drain engineer on 01863 854 932\n\n[B] Repair and Service\n\nDon’t want to spend lots of money with branded servicing of your home appliance?\n\nWe will visit you to repair and service all makes of washing machines, cookers, dishwashers, tumble driers, fridge freezers, ovens\n\nSame day service available\n\nwww.magnatraining.com\n\n[C] Handy Andy – your local handyman\n\nCome to us for all your home odd job needs\n\nFree estimates\n\nCarpentry a specialty\n\nPainting and decorating\n\nGardening and landscaping\n\nRoofing\n\nMember of your local tradesmen’s association\n\nFull insured\n\nCall Andy on 01462 859 823\n\nOr contact him on handyandy@living.com\n\n[D] David English – MOT Testing\n\nEvery day many satisfied customers leave our premises with their cars having passed their MOT car safety check. We have the experience and dedication to ensure that your car will sail through its check. We carry a wide selection of part often cause MOT failure, so you won’t be left waiting for your vehicle. Drop your car off with us today or call us for more information on 01462 975 883.\n\nNo work is ever carried out before consultation with the owner.\n\n[E] Alice Stoneman – your local cleaner\n\nCall me to make an appointment for me to clean your home. I can also iron, launder, cook and babysit.\n\nAll at highly competitive rates!\n\nFor your peace of mind, I have an up-to-date ‘police checked’ certificate AND I can supply lots of genuine references with telephone numbers for you to double-check.\n\nCall me, Alice on 07770 888 231\n\nIllington Public Library\n\nOpening hours\n\nMonday: 10 am – 5 pm\n\nTuesday: 9.30 am – 7 pm\n\nWednesday: Closed\n\nThursday: 9.30 am – 7 pm\n\nFriday: 9.30 am – 7 pm\n\nSaturday: 9.30 am – 1 pm\n\nSunday: Closed\n\nJoining the library\n\nMembership of the library services is free. You can join without delay at the library when you come to visit us by presenting proof of your name and current address. You can join also online and then pick up your library card one day later when you visit us and show us your ID.\n\nBorrowing\n\nYou will be able to borrow:\n\n- 10 books or audiobooks for 4 weeks\n- 8 music CDs for 2 weeks\n- 5 DVDs for 2 weeks\n\nYou will usually have to pay to borrow audiobooks, CDs, and DVDs. Please ask staff about concessions and special offers. If the item you want isn’t available, you may reserve it online or at any library.\n\nRenewals – You can renew most items for a further 2 weeks (up to a maximum of 3 times) in person, by telephone or online. If you telephone, please have your library card and the items to hand.\n\nInter Library Loans\n\nIf you want a book or journal article that the library does not hold, you can request it free of charge through Inter Library Loans. The inter-lending team will try to obtain a copy from another library authority, but you must be a member of the library.\n\nLibrary Computers\n\nWe have 10 computers which can be booked by members of the public in the library. Booking can be done in person or by telephone. You cannot book a computer by email.\n\nFrom the library computers. you can access the Internet. including web based e-mail. Computes also have word processing and desktop publishing software Installed. You can print items it you wish, at a small extra cost per sheet. In the children’s section, there are 5 separate computers for use only by children under 14.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "type": "select",
+     "body": "There are five advertisements A-E. Which advertisement mentions the following information?\n\n1  This advertisement is for a service that is not carried out in people’s homes. {{1}}\n\n2  This advertisement is for a service that can look after children. {{2}}\n\n3  This advertisement is for a service that can take place the day people call. {{3}}\n\n4  This advertisement is for a service available at any time, day or night. {{4}}\n\n5  This advertisement is for a service that has its work covered by insurance {{5}}\n\n6  This advertisement is for a service that can supply recommendations from previously satisfied customers. {{6}}\n\n7  This advertisement is for a service that can be contacted by email. {{7}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "answers": {
+      "1": "D",
+      "2": "E",
+      "3": "B",
+      "4": "A",
+      "5": "C",
+      "6": "E",
+      "7": "C"
+     }
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "Do the following statements agree with the information green in the teat? In boxes 8 – 14 write. **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 8,
+       "q": "The library is closed for maintenance once a month on the first Monday of each month.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 9,
+       "q": "If you become a member online, you can pick up your membership card the same day.",
+       "a": "FALSE"
+      },
+      {
+       "n": 10,
+       "q": "Under 16’s and old age pensioners have reduced rates when borrowing audiobooks, music CDs and DVDs.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 11,
+       "q": "You can borrow a book for at least five weeks it you resew it.",
+       "a": "TRUE"
+      },
+      {
+       "n": 12,
+       "q": "Using the Inter library loan service incurs a small fee.",
+       "a": "FALSE"
+      },
+      {
+       "n": 13,
+       "q": "Library computer reservations cannot be made by email.",
+       "a": "TRUE"
+      },
+      {
+       "n": 14,
+       "q": "The library’s computers for children can be used by adults if they are free.",
+       "a": "FALSE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "E-Serve – The best website hosting in town\n\nHaving a website for a business today is a must, though some people shy away from it because they fear the expense and feel they are short of the technical knowledge. Here at E-Serve, we offer on affordable service and take care of all the specialised aspects, so you can focus on your business and products or services.\n\nMaking a Website\n\nWe create everything you need for a professional website. We will start with a consultation with you to find out what you require. We will then create a mock-up, so you can see what things will look like before we carry on. After that, we will make your website, while constantly in contact with you, so that things end up the way you want them.\n\ne-Commerce\n\nNot every business operates their selling online, but if you want this option, we have lots of experience with setting up a system that will suit you. We can cover all types of business, from beginners to worldwide traders. Charging your package is easy, and we can help your systems change and grow as your business does.\n\nHosting\n\nWith so many offers on the market it can be hard to make a choice. We have various transparent packages that you can choose from. We never lock you into a contract, so you can withdraw at any time or change your package without incurring any unexpected charges.\n\ne-Marketing\n\nHaving a website, is not just about sticking a website onto the Web and waiting for the business to come to you. Operating a website on the Internet nowadays means marketing it hard through all aspects of social media, online PR and what is known as search engine optimisation. We can train you in all this or do a lot of it for you. It’s a complex business, so contact one of our sales executives who can gin details on what you need to know and how exactly we can help you.\n\nClient Training\n\nNowadays. businesses are tremendously dynamic and we understand that you will want to change your website from time to time. To save you having to ask us to change your website, we will train you to operate our systems, so that you can make the changes cheaply and when you want them. You won’t need any knowledge of web design, coding or computer languages. You will just need to log into our client Interface and use our custom-made operating system to make your changes. Training will take place when your website is complete and refresher courses can be taken throughout the year. The training and refresher courses are all free of charge.\n\nCalling in Sick\n\nEveryone gets sick once in a while and we’ve issued these guidelines, so that you as an employee know what to do when this happens.\n\nAll our staff accrue paid sick leave (PSL) from their first day. You will be able to use your accrued PSL as paid time off:\n\n- to deal with our own illness, injury or health conditions\n- to take care of a family member (including domestic partners) with an illness, injury or medical appointment\n\nYou only need a sick note from a doctor after three days in a row of being sick (including weekends). M you are at just before or dunes your holiday, you can take it as sick leave instead.\n\nWhen you realise that you feel too sick to come to work, you should please call the absence manager as soon as you can. When talking to him/ her, briefly explain what you think is wrong with you and, if possible, when you might come back to work. If you can’t get through to your line manager, write an email as soon as you can. It’s important that we know you’re sick as early as possible, so we can arrange cover for you to cope with urgent business that you would normally deal with.\n\nAs our company operates at weekends, we have a policy that stales that if you call in sick at the weekend, you have to work the following weekend. This Is not to punish you, but only to cover the time of the worker who has to work to cover you.\n\nif you have developed any disabilities during your sickness, we are obliged to make reasonable adjustments to your work conditions, which could include shorter hours or adapting equipment.\n\nIf you are off wort sick for more than four weeks, you will be considered long term sick. A long-term sick employee is still entitled to annual leave. After eight months, we can dismiss an employee who is long-term sick. but before we can do this, we must:\n\n- consider if you can return to work – e.g. working flexibly or part-time, doing different or less stressful work with training if necessary)\n- consult with you about when you could return to wort and if your health will improve\n\nYou can take your case to an employment tribunal if you think you’ve been unfairly dismissed.",
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** from the text for each answer.",
+     "type": "gap",
+     "body": "15  People often fear starting a website for their business because of the expense and their own lack of {{15}}\n\n16  Constructing a website with E-Serve always begins with a fact-finding {{16}}\n\n17  E-Serve can set up an e-commerce system for start-up businesses or {{17}}\n\n18  Customers won’t receive {{18}} as the pricing of hosting with E-Serve is transparent.\n\n19  One of E Serve’s {{19}} can explain to potential customers what is needed in terms of e-Marketing.\n\n20  Websites often need to be altered, due to the extremely {{20}} nature of business today.\n\n21  Training and {{21}} on the E-Serve client interface does not cost clients anything.",
+     "answers": {
+      "15": "(technical) knowledge",
+      "16": "Consultations",
+      "17": "Worldwide traders",
+      "18": "Unexpected charges",
+      "19": "(sales) executives",
+      "20": "Dynamic",
+      "21": "Refresher courses"
+     }
+    },
+    {
+     "title": "Questions 22–27",
+     "instructions": "Answer the questions below. Write **NO MORE THAN THREE WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "22  From when do employees begin to build up paid sack leave? {{22}}\n\n23  Who should employees telephone if they are too sick to come to work? {{23}}\n\n24  When will employees have to make up work if they call in sick at the weekend? {{24}}\n\n25  What must employees have acquired if the company is to put reasonable adjustments into place? {{25}}\n\n26  After how long can the company dismiss someone on long-term sickness? {{26}}\n\n27  What organisation can be appealed to if employees feel they have been fired without cause? {{27}}",
+     "answers": {
+      "22": "(their) first day",
+      "23": "(the) absence manager",
+      "24": "(the) following weekend",
+      "25": "(any) disabilities",
+      "26": "8 months|eight months",
+      "27": "(any) (employment) tribunal"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Passage Three\n\nCooks have been used as bottle stoppers for as long as we have had wine. The Greeks in the fifth century BC sometimes used corks to close wine jugs. Following in their footsteps, the Romans also used the cork as a stopper and also coated corks with pitch to seal the closure. Cork was not immediately as successful as it is today and historian, Sally Marshall, explains why. “Cork’s success as a closure depends upon its fitting snugly into an opening with a relatively uniform diameter. Thus, it was not until the 17th century when glass bottles were first made with openings more or less the same size, that the cork truly came into its own”.\n\nEvery time someone buys a bottle sealed with a natural cork stopper, they are helping to sustain one of the world’s most biodiverse forests and protect an extraordinary ecosystem and industry. Using cork also helps protecting jobs. Jose Riverra, a Portuguese cork grower explains, “While it might seem counterintuitive the best way to ensure that there is no shortage of cork is to use more cork. That is because the greater the demand for cork, the greater the economic incentive there will be to protect cork forests for future generations”.\n\nCork’s unique attributes make it a multipurpose material. Because it is composed of a honeycomb of microscopic cells, it is very light, easy to compress yet strong, impermeable to liquids and gases, adaptable to temperature and pressure, an insulator against moisture and noise, and resilient to fire. When it comes to preserving wine, cork allows just the right amount of oxygen to interact with the liquid, making it the perfect material to allow wine to age properly. Wine connoisseur, Jean Costaud, says it also adds to the wine experience. “It’s all to do with when the wine is opened. No artificial stopper can come close to reproducing the iconic ‘pop’ when the cork is removed”.\n\nWith all the beneficial properties of corks as bottle closures, there is one significant defect. This is ‘corkiness’, a condition that exists when wine is tainted by the presence of a chemical compound called 2, 4, 6 – Trichloeoanisolle – TCA for short. This compound appears to be caused in the cork by the interaction of moisture, chlorine and mould that is always there. Corks are exposed to these elements during their production and TCA can form. Unfortunately, a human nose can detect this ‘corkiness’ at concentration as low as four parts per trillion! Jean Costaud explains the problem, “A lightly corked wine may simply smell like cork, while a badly corked wine smells musty, like damp cardboard of old newspaper. The usual rich aroma and taste of the wine is stripped away by the musty odor”.\n\nArtificial corks and screw tops are the two main alternatives to natural wood corks. An artificial cork is made of ethylene vinyl acetate. It looks and feels like the real cork and a corkscrew is used to remove it from the bottle. It has two drawbacks: one is that if often fits so tightly in the bottle that it is very difficult to remove (a problem that will no doubt be resolved through research). American wine producer, Alice Deacon, is more interested in the second more technical problem. “We want to know whether the synthetic material is truly non-reactive and inert over long periods of time. Will it impart any tastes of its own to the wine?” Naturally wineries using these plastic corks are deliberately aging wines to see what happens, but it is too soon by several years to know the outcome. Nonetheless, more and more low and midrange producers are switching to an artificial cork.\n\nThe screw cap provides an excellent air tight seal, although there is a question as to whether or not it will protect the wine over a very long period of time. The problem with the screw cap is psychological. Wine merchant, Mary Winters, sums up her clients’ feelings. “The image of a screw cap is firmly lodged in many minds as the epitome of cheap wine. Because of this many of the fine wine producers we deal with are sensitive to the fine wine market. They hesitate to switch to a screw cap, because they do not want their wine to be perceived as of inferior quality”.\n\nSupporters of cork publicise its environmentally friendly properties. The 6.6 million acres of cork oak forests in the Mediterranean Basin not only serve as a refuge for endangered species they also help reduce greenhouse emission. Environmentalist, Charles Wrathe, explains, “It seems like a small thing, but every cork stopper represents a carbon offset of 113.5 grams”. Looked at differently, the 6.6 million acres of Mediterranean cork oaks capture approximately 14.4 million metric tons of carbon dioxide”.\n\nWhile waiting for the wine industry to make up its mind, cork has diversified in recent years, fashion designers and shoe manufacturers have started to use cork to create their signature footwear. Mike Baker, a CEO at a footwear company is a big fan. “The transformation of used wine corks into durable and attractive footwear is an easy and elegant way to extend the lifecycle of this remarkable material while providing consumers with terrific and fashionable new product that literally lightens their carbon footprint”.",
+   "groups": [
+    {
+     "title": "Questions 28–35",
+     "instructions": "Match each statement with the correct person’s initials.",
+     "type": "select",
+     "body": "28  Screw caps can create the perception of a lower class product. {{28}}\n\n29  Real corks even have a satisfying auditory effect on the person opening a bottle. {{29}}\n\n30  There is a worry that artificial cork may also affect a wine’s flavour. {{30}}\n\n31  Cork only became widely used when manufacturing methods were able to create uniformly sized bottles. {{31}}\n\n32  Used real corks can be recycle as shoes. {{32}}\n\n33  Real corks can sometimes negatively affect the flavour of the wine. {{33}}\n\n34  Even a single real cork can help protect the environment. {{34}}\n\n35  Using as much real cork as possible will ensure there is no shortage of the material. {{35}}\n\n- **SM**  – Sally Marshall\n- **JR**  – Jose Riverra\n- **JC**  – Jean Costaud\n- **AD**  – Alice Deacon\n- **MW**  – Mary Winters\n- **CW**  – Charles Wrathe\n- **MB**  – Mike Baker",
+     "options": [
+      "SM  – Sally Marshall",
+      "JR  – Jose Riverra",
+      "JC  – Jean Costaud",
+      "AD  – Alice Deacon",
+      "MW  – Mary Winters",
+      "CW  – Charles Wrathe",
+      "MB  – Mike Baker"
+     ],
+     "answers": {
+      "28": "E",
+      "29": "C",
+      "30": "D",
+      "31": "A",
+      "32": "G",
+      "33": "C",
+      "34": "F",
+      "35": "B"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 36–39",
+     "instructions": "Choose **FOUR** letter A-H. Which of the following sentences below accurately describe information regarding cork given in the text?",
+     "n": [
+      36,
+      37,
+      38,
+      39
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Cork does not allow any air at all to reach a bottle’s contents",
+      "There is moisture in a cork that can lead to a wine bottle’s contents being spoiled",
+      "Artificial corks closely resemble real corks",
+      "Wine producers have sent their product to university laboratories",
+      "Artificial cork use is becoming more popular with wine producers",
+      "Cork is no longer grown around the Mediterranean",
+      "Cork forests are good places for animals at risk of extinction to live",
+      "Cork is a difficult material to recycle"
+     ],
+     "a": [
+      "B",
+      "C",
+      "E",
+      "G"
+     ]
+    },
+    {
+     "title": "Question 40",
+     "instructions": "Choose the correct letter A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 40,
+       "q": "What is the best title for the passage?",
+       "options": [
+        "A material for the future",
+        "Cork: A versatile material",
+        "The end of the line for cork",
+        "How cork is manufactured"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "id": "ppo-listening-65",
+ "module": "listening",
+ "title": "Listening Test 65",
+ "source": "https://practicepteonline.com/ielts-listening-test-65/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "The customer is going to France for: 1 week\n\nTraveller’s cheques can be replace within {{1}}\n\nHaving a little cash is useful for things like {{2}}\n\nThe bank charges for ATM withdrawals with a {{3}}",
+     "answers": {
+      "1": "24 hours",
+      "2": "snacks and taxis",
+      "3": "debit card"
+     }
+    },
+    {
+     "title": "Questions 4–7",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "| Order | Collect in branch | Home delivery |\n| Monday-Thursday | next day | next day |\n| Before {{4}} pm | 10 am | {{5}} pm |\n| Friday-Saturday | Tuesday | Tuesday |\n| {{6}} | 10 am | {{7}} pm |",
+     "answers": {
+      "4": "2.30",
+      "5": "5|five",
+      "6": "anytime",
+      "7": "1.30"
+     }
+    },
+    {
+     "title": "Questions 8–10",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 8,
+       "q": "The bank will buy back unused traveller’s cheques",
+       "options": [
+        "free of charge",
+        "for a small fee",
+        "if they are returned in good condition"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 9,
+       "q": "Sandra does not want Euros because she",
+       "options": [
+        "already has some",
+        "will be given some",
+        "will be buying some at the airport"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 10,
+       "q": "On Tuesday Sandra will",
+       "options": [
+        "collect the cheques from the branch",
+        "be at work",
+        "sign for the cheques at home"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Question 11",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "NUS extra cards",
+       "options": [
+        "are offered free to all students",
+        "are recongnised internationally",
+        "give you a year’s worth of discounts"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 12–15",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Student Railcards\n\n- For young people between 16 and 25\n- Mature students 25+ studying in {{12}}\n- Get {{13}} train fares in the UK\n- 1 year £{{14}}\n- 3 years {{15}}",
+     "answers": {
+      "12": "full time",
+      "13": "one third off",
+      "14": "28",
+      "15": "£65"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 16–17",
+     "instructions": "Choose **TWO** letters A-E.",
+     "n": [
+      16,
+      17
+     ],
+     "q": "Local bus operators offer bus passes",
+     "options": [
+      "especially for students",
+      "for various lengths of time",
+      "that are cheaper the longer the period",
+      "for use only for commuting",
+      "that can be used by your friends"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 18–20",
+     "instructions": "Write the correct letter A, B or C next to 18-20 Which places are useful for the following?",
+     "type": "select",
+     "body": "- **A**  Household items\n- **B**  Vintage clothes\n- **C**  Second-hand textbooks\n\n18  the university campus {{18}}\n\n19  charity shops {{19}}\n\n20  car boot sales {{20}}",
+     "options": [
+      "A  Household items",
+      "B  Vintage clothes",
+      "C  Second-hand textbooks"
+     ],
+     "answers": {
+      "18": "C",
+      "19": "B",
+      "20": "A"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/ OR A NUMBER** for each answer.Autumn term: Key dates",
+     "type": "gap",
+     "body": "| Term starts | 15th September |\n| Release timetables | 15th September |\n| Release {{21}} | 14th October |\n| All assignments online | by {{22}} |\n| Release grades of first assignment | {{23}} |\n| Release {{24}} for Belgium trip | 29th October |\n| Belgium trip | {{25}} |",
+     "answers": {
+      "21": "second assignment",
+      "22": "24 november",
+      "23": "17 november",
+      "24": "booking forms",
+      "25": "19 november"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 26,
+       "q": "The college is trying to",
+       "options": [
+        "significantly reduce the amount of paper it uses",
+        "be careful about the amount of documents it produces",
+        "discover why students keep losing their work"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 27,
+       "q": "According to the text, students at the college",
+       "options": [
+        "are not allowed to print documents",
+        "have restrictions on how many pages they can print",
+        "have to pay to do any printing"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 28,
+       "q": "The college",
+       "options": [
+        "has permission to reproduce the quizzes",
+        "wants the students to give them feedback about the quizzes",
+        "thinks the online quizzes are more effective than the paper ones"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 29,
+       "q": "The tutor explains that",
+       "options": [
+        "the quizzes are easy to find on the intranet",
+        "the quizzes will be online for a few weeks only",
+        "the majority of the quizzes are online"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 30,
+       "q": "The online quiz system",
+       "options": [
+        "occasionally does not work",
+        "keeps the quiz results confidential",
+        "allows tutors to identify areas where the students many be having difficulties"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–34",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "{{31}} times are less common within the family\n\n32  We may eat more than we need due to our {{32}}\n\n33  Eating habits can be affected by both {{33}} emotions.\n\n34  People who are {{34}} are more likely to eat more due to negative emotions.",
+     "answers": {
+      "31": "formal eating",
+      "32": "emotional state",
+      "33": "positive and negative",
+      "34": "overweight"
+     }
+    },
+    {
+     "title": "Questions 35–39",
+     "instructions": "Answer the questions below. Which type of hunger relates to the points below? Write E for emotional hunger. Write P for physical hunger.",
+     "type": "select",
+     "body": "35  Experiences a sudden urge to eat {{35}}\n\n36  Hungers for any type of food {{36}}\n\n37  Need to satisfy the hunger as soon as possible {{37}}\n\n38  Will stop eating once full {{38}}\n\n39  Will feel no sense of guilt after eating {{39}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P"
+     ],
+     "answers": {
+      "35": "E",
+      "36": "P",
+      "37": "E",
+      "38": "P",
+      "39": "P"
+     }
+    },
+    {
+     "title": "Question 40",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 40,
+       "q": "People suffering from obesity can be helped by",
+       "options": [
+        "taking the pressure off them about feeling guilty",
+        "understanding why they have negative feelings",
+        "pinpointing stressful moments that can cause emotional hunger"
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "65_we.mp3"
+}

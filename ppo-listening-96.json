@@ -1,0 +1,286 @@
+{
+ "id": "ppo-listening-96",
+ "module": "listening",
+ "title": "Listening Test 96",
+ "source": "https://practicepteonline.com/ielts-listening-test-96/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer",
+     "type": "gap",
+     "body": "SILVERTON HALL – Event booking form\n\nDate of event: 15th January\n\nDay of week: {{1}}\n\nRoom needed for: 7.30 pm until {{2}}\n\nEvent details\n\nType of event: {{3}}\n\nNumber of guests: 60 including some {{4}} guests\n\nCatering requirements: {{5}} and drinks\n\nEquipment required: {{6}}\n\nTransport arrangements: travel by {{7}}\n\nTotal cost: £{{8}}\n\nContact details\n\nName: Rob {{9}}\n\nPhone: {{10}}",
+     "answers": {
+      "1": "saturday",
+      "2": "11.30 pm",
+      "3": "(music) concert",
+      "4": "disabled",
+      "5": "sandwiches",
+      "6": "piano",
+      "7": "coach",
+      "8": "225",
+      "9": "JEZOWSKI",
+      "10": "07232855496"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "type": "select",
+     "body": "- **A**  needs additional staff\n- **B**  separates beans for different purposes\n- **C**  is an unnecessary step\n- **D**  is more expensive\n- **E**  increases flavor\n- **F**  is less polluting\n- **G**  uses less space\n- **H**  required special skills\n\nWhat comment does the manager make about each of the following steps in coffee processing?\n\nChoose SIX answers from the box and write the correct letter A-H next to questions 16-20.\n\nDescription\n\nSteps in coffee processing\n\n11  wet processing by machine {{11}}\n\n12  machine drying {{12}}\n\n13  natural drying {{13}}\n\n14  polishing {{14}}\n\n15  sorting by size {{15}}\n\n16  sorting by color {{16}}",
+     "options": [
+      "A  needs additional staff",
+      "B  separates beans for different purposes",
+      "C  is an unnecessary step",
+      "D  is more expensive",
+      "E  increases flavor",
+      "F  is less polluting",
+      "G  uses less space",
+      "H  required special skills"
+     ],
+     "answers": {
+      "11": "F",
+      "12": "G",
+      "13": "A",
+      "14": "C",
+      "15": "B",
+      "16": "H"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** areas of the building are not part of the tour?",
+     "n": [
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "the tasting room",
+      "the shop",
+      "the staff canteen",
+      "the visitor centre",
+      "the reception area"
+     ],
+     "a": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** things will each member of staff be provided with?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "protective shoes",
+      "a name badge",
+      "a cap",
+      "gloves",
+      "pen and notebook"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What gives Tim the idea for his dissertation proposal?",
+       "options": [
+        "his grandmother asked him to record her language",
+        "he heard about a linguistic project he wanted to join",
+        "he learned about conserving languages on his course"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "When talking about the impact of technology, Tim",
+       "options": [
+        "points out a problem caused by its spread",
+        "explains how it can be used to conserve language",
+        "emphasizes its importance for communication"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "Tim and his tutor decide that in the introduction to his dissertation he should discuss",
+       "options": [
+        "the impact of media on language",
+        "how globalization has helped remote communities",
+        "the reasons why he talks to his grandmother in English"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "What does Tim say about documenting dying languages?",
+       "options": [
+        "he believes writing a language down stops it from falling out of use",
+        "he sees little point in trying to revive languages that are already dead",
+        "he is unconvinced that his grandmother’s language can be saved"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 25,
+       "q": "Tim’s tutor explains to him that recording minority languages is",
+       "options": [
+        "something that schoolchildren can be involved in",
+        "a way to allow future generations to experience them",
+        "a useful tool for training language teachers"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 26,
+       "q": "When talking about language and culture Tim",
+       "options": [
+        "highlights why family traditions are important to him",
+        "describes how the two subjects are linked together",
+        "expresses a desire to learn about his family’s customs"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 27–28",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** areas of language does the tutor recommend Tim to focus on?",
+     "n": [
+      27,
+      28
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "written language",
+      "context of speech",
+      "translations of written samples",
+      "vocabulary items",
+      "grammar points"
+     ],
+     "a": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 29–30",
+     "instructions": "Choose **TWO** letters A-E. Which **TWO** approaches to recording do Tim and his tutor decide he should take?",
+     "n": [
+      29,
+      30
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "covering as much as possible",
+      "doing several recording sessions",
+      "keeping a record of times and places",
+      "writing things down immediately",
+      "waiting a few days before listening back to it"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Humans first started tracking time",
+       "options": [
+        "30,000 years ago",
+        "25,000 years ago",
+        "5,000 years ago"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 32,
+       "q": "Horizon tracking involved recording",
+       "options": [
+        "where the sun rose and set",
+        "the times of sunrise and sunset",
+        "the length of the shortest day"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 33,
+       "q": "Time measurement improved when",
+       "options": [
+        "trees were planted on hill tops",
+        "special constructions were erected",
+        "people began living in larger groups"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–36",
+     "instructions": "Complete the sentences below. Write **ONE** WORD only for each answer.",
+     "type": "gap",
+     "body": "34  The first clocks worked by making a small hole in a {{34}} and allowing water to drip out.\n\n35  Sundials measured time by noting where the sun’s shadow fell on the {{35}} marked on the dial.\n\n36  Workers in China and Japan changed activities when the {{36}} of the incense changed.",
+     "answers": {
+      "34": "bucket",
+      "35": "lines",
+      "36": "smell"
+     }
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Answer the questions below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "37  What object made the wheels of a mechanical clock go round? {{37}}\n\n38  What invention created a problem with communities having different times? {{38}}\n\n39  In which year was a time system for England nationally agreed? {{39}}\n\n40  Which building in Greenwich was chosen as the point from which to measure time? {{40}}",
+     "answers": {
+      "37": "weight",
+      "38": "railways",
+      "39": "1847",
+      "40": "observatory"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "96_we.mp3"
+}

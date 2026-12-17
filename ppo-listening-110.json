@@ -1,0 +1,179 @@
+{
+ "id": "ppo-listening-110",
+ "module": "listening",
+ "title": "Listening Test 110",
+ "source": "https://practicepteonline.com/ielts-listening-test-110/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "Destination: Harbour City\n\nQuestions: transport from Bayswater\n\n- Express train leaves at {{1}}\n- Nearest station is {{2}}\n- Number 706 bus goes to {{3}}\n- Number {{4}} bus goes to station\n- Earlier bus leaves at {{5}}",
+     "answers": {
+      "1": "9.30 am",
+      "2": "Helendale",
+      "3": "central street",
+      "4": "792",
+      "5": "8.55 am"
+     }
+    },
+    {
+     "title": "Questions 6–10",
+     "instructions": "Complete the table below. Write no more than one word and/or a number for each answer.",
+     "type": "gap",
+     "body": "| Transport | Cash fare | Care fare |\n| Bus | {{6}} | $ 1.50 |\n| Train peak | $ 10 | $ 10 |\n| Train (off-peak) before 5 pm or after {{7}} pm | $ 10 | {{8}} |\n| {{9}} ferry | $ 4.50 | $ 3.55 |\n| Tourist ferry {{10}} | $ 35 |  |\n| Tourist ferry (whole day) | $ 65 |  |",
+     "answers": {
+      "6": "$1.80",
+      "7": "7.30",
+      "8": "$7.15",
+      "9": "commuter",
+      "10": "afternoon"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Which counsellor should you see? Write the correct letter, A, B or C, next to questions 11–14.",
+     "type": "select",
+     "body": "- **A**  Louise Bagshaw\n- **B**  Tony Denby\n- **C**  Naomi Flynn\n\n{{11}} if it is your first time seeing a counsellor\n\n{{12}} if you are unable to see a counsellor during normal office hours\n\n{{13}} if you do not have an appointment\n\n{{14}} if your concerns are related to anxiety",
+     "options": [
+      "A  Louise Bagshaw",
+      "B  Tony Denby",
+      "C  Naomi Flynn"
+     ],
+     "answers": {
+      "11": "C",
+      "12": "C",
+      "13": "A",
+      "14": "B"
+     }
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the table below. Write no more than two words for each answer.",
+     "type": "gap",
+     "body": "| Workshop | Contact | Target group |\n| Adjusting | what you need to succeed academically | {{15}} students |\n| Getting organised | use time effectively, find {{16}} between study and leisure | all students |\n| Communicating | talking with staff, communicating across cultures | all students, especially {{17}} |\n| Anxiety | {{18}}, breathing techniques, meditation etc. | student about to sit exams |\n| {{19}} | staying on track for long periods | {{20}} students only |",
+     "answers": {
+      "15": "first year",
+      "16": "(right) balance",
+      "17": "foreign students",
+      "18": "relaxation",
+      "19": "motivation",
+      "20": "research"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–30",
+     "instructions": "Complete the notes below. Write no more than three words for each answer.",
+     "type": "gap",
+     "body": "Novel: {{21}}\n\nProtagonists: Mary Lennox; Colin Craven\n\nTime period: Early in {{22}}\n\nMary moves to UK – meets Colin who thinks he’ll never be able to {{23}} They become friends.\n\nPoint of view: “Omniscient” – narrator knows all about characters’ feelings, opinions and {{24}}\n\nAudience: Good for children – story simple to follow\n\nSymbols (physical items that represent {{25}} ):\n\n- the robin redbreast\n- {{26}}\n- the portrait of Mistress Craven\n\nMotifs (patterns in the story):\n\n- the Garden of Eden\n- secrecy – metaphorical and literal transition from {{27}}\n\nThemes: Connections between\n\n- {{28}} and outlook\n- {{29}} and well-being\n- individuals and the need for {{30}}",
+     "answers": {
+      "21": "the secret garden",
+      "22": "20th century",
+      "23": "walk",
+      "24": "motivations",
+      "25": "abstract ideas",
+      "26": "roses",
+      "27": "dark to light",
+      "28": "health",
+      "29": "environment",
+      "30": "human companionship"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Complete the table below. Write one word only for each answer.",
+     "type": "gap",
+     "body": "| Time Zone | Outlook | Features and Consequences |\n| Past | Positive | Remembering good times, e.g. birthdays, keep family records, photo albums etc. |\n|  | {{31}} | Focus on disappointments, failures, bad decisions |\n| Present | Hedonistic | Live for {{32}}; seek sensation, avoid pain |\n|  | Fatalistic | Life is governed by {{33}} religious beliefs, social conditions. Life’s path cannot be changed |\n| Future | {{34}} | Prefer work to play. Don’t give in to temptation |\n|  | Fatalistic | Have a strong belief in life after death and importance of {{35}} in life |",
+     "answers": {
+      "31": "negative",
+      "32": "pleasure",
+      "33": "poverty",
+      "34": "active",
+      "35": "success"
+     }
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 36,
+       "q": "We are all present hedonists",
+       "options": [
+        "at school",
+        "at birth",
+        "while eating and drinking"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 37,
+       "q": "American boys drop out of school at a higher rate than girls because",
+       "options": [
+        "they need to be in control of the way they learn",
+        "they play video games instead of doing school work",
+        "they are not as intelligent as girls"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 38,
+       "q": "Present-orientated children",
+       "options": [
+        "do not realise present actions can have negative future effects",
+        "are unable to learn lessons from past mistakes",
+        "know what could happen if they do something bad, but do it anyway"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 39,
+       "q": "If Americans had an extra day per week, they would spend it",
+       "options": [
+        "working harder",
+        "building relationships",
+        "sharing family meals"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 40,
+       "q": "Understanding how people think about time can help us",
+       "options": [
+        "become more virtuous",
+        "work together better",
+        "identify careless or ambitious people"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "110_we.mp3"
+}

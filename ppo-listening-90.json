@@ -1,0 +1,227 @@
+{
+ "id": "ppo-listening-90",
+ "module": "listening",
+ "title": "Listening Test 90",
+ "source": "https://practicepteonline.com/ielts-listening-test-90/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN ONE WORD OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Events during Kenton Festival\n\nStart date: 16th May\n\nOpening ceremony (first day)\n\n- In town centre, starting at {{1}}\n- The mayor will make a speck\n- A {{2}} will perform\n- Performance of a {{3}} about Hele Tungate (a {{4}} )\n- Evening fireworks display situated across the {{5}}\n\nOther events\n\n- Videos about relationships that children have with their {{6}}\n- Venue: {{7}} House\n- Performance of {{8}} dances\n- Venue: the {{9}} market in the town centre\n- Time: 2 and 5 pm every day except 1st day of festival\n- Several professional concerts and one by children\n- Venue: library\n- Time: 6.30 pm on the 18th\n- Tickets available online from festival box office and from shops which have the festival {{10}} in their windows",
+     "answers": {
+      "1": "2.45",
+      "2": "band",
+      "3": "play",
+      "4": "scientist",
+      "5": "river",
+      "6": "grandparents",
+      "7": "handsworth",
+      "8": "traditional",
+      "9": "outdoor",
+      "10": "logo"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "When the group meet at the airport they will have",
+       "options": [
+        "breakfast",
+        "coffee",
+        "lunch"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "The group will be met at Munich airport by",
+       "options": [
+        "an employee at the National Theatre",
+        "a theatre manager",
+        "a tour operator"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 13,
+       "q": "How much will they pay per night for a double room at the hotel?",
+       "options": [
+        "110 euros",
+        "120 euros",
+        "150 euros"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "What type of restaurant will they go to on Tuesday evening?",
+       "options": [
+        "an Italian restaurant",
+        "a Lebanese restaurant",
+        "a typical restaurant of the region"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 15,
+       "q": "Who will they meet on Wednesday afternoon?",
+       "options": [
+        "an actor",
+        "a playwright",
+        "a theatre director"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 16–20",
+     "type": "select",
+     "body": "- **A**  The playwright will be present\n- **B**  The play was written to celebrate an anniversary\n- **C**  The play will be performed inside historic building\n- **D**  The play will be accompanies by live music\n- **E**  The play will be performed outdoors\n- **F**  The paly will be performed for the first time\n- **G**  The performance will be attended by officials from the town\n\nWhat does the man say about the play on each of the following days? Choose FIVE answers from options given below.\n\nComments\n\nDays\n\n16  Wednesday {{16}}\n\n17  Thursday {{17}}\n\n18  Friday {{18}}\n\n19  Saturday {{19}}\n\n20  Monday {{20}}",
+     "options": [
+      "A  The playwright will be present",
+      "B  The play was written to celebrate an anniversary",
+      "C  The play will be performed inside historic building",
+      "D  The play will be accompanies by live music",
+      "E  The play will be performed outdoors",
+      "F  The paly will be performed for the first time",
+      "G  The performance will be attended by officials from the town"
+     ],
+     "answers": {
+      "16": "F",
+      "17": "B",
+      "18": "E",
+      "19": "G",
+      "20": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "James chose to take Scandinavian Studies because when he was a child",
+       "options": [
+        "he was often taken to Denmark",
+        "his mother spoke to him in Danish",
+        "a number of Danish people visited his family"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "When he graduates James would like to",
+       "options": [
+        "take a postgraduate course",
+        "work in the media",
+        "become a translator"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "Which course will end this term?",
+       "options": [
+        "Swedish cinema",
+        "Danish television programmes",
+        "Scandinavian literature"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 24,
+       "q": "They agree that James’ literature paper this term will be on",
+       "options": [
+        "19th century playwrights",
+        "the Icelandic sagas",
+        "modern Scandinavian novels"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "Beth recommends that James’ paper should be",
+       "options": [
+        "a historical overview of the genre",
+        "an in depth analysis of a single write",
+        "a study of the social background to the literature"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the flow chart below. Choose **FIVE** answers from options given below and write correct letter A-G next to questions 26-30",
+     "type": "select",
+     "body": "How James will write his paper on the Vikings\n\n- He’ll read a {{26}} and choose his topic\n- He’ll borrow a {{27}} from Beth\n- He’ll plan the {{28}} of the paper\n- He’ll read some material and write {{29}}\n- He’ll write paper using {{30}}\n\n- **A**  bullet points\n- **B**  film\n- **C**  notes\n- **D**  structure\n- **E**  student paper\n- **F**  textbook\n- **G**  documentary",
+     "options": [
+      "A  bullet points",
+      "B  film",
+      "C  notes",
+      "D  structure",
+      "E  student paper",
+      "F  textbook",
+      "G  documentary"
+     ],
+     "answers": {
+      "26": "E",
+      "27": "G",
+      "28": "D",
+      "29": "C",
+      "30": "A"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Conflict at work\n\nConflict mostly consists of behavior in the general category of {{31}}\n\nOften a result of people wanting to prove their {{32}}\n\nAlso cause by differences in {{33}} between people\n\n{{34}} conflicts: people more concerned about own team than about company\n\nConflict related stress can cause {{35}} that may last for months\n\nChief Executives (CEOs)\n\nMany have both {{36}} and anxiety\n\nMay not like to have their decisions questioned\n\nThere may be conflict between people who have different {{37}}\n\nOther managers\n\nA structure that is more {{38}} may create a feeling of uncertainty about who staff should report to\n\nMinimizing conflict\n\nBosses need to try hard to gain {{39}}\n\nSomeone from outside the company may be given the role of {{40}} in order to resolve conflicts",
+     "answers": {
+      "31": "bullying",
+      "32": "superiority",
+      "33": "personality",
+      "34": "structural",
+      "35": "absence",
+      "36": "confidence",
+      "37": "visions",
+      "38": "democratic",
+      "39": "respect",
+      "40": "mediator"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "90_we.mp3"
+}

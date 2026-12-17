@@ -1,0 +1,266 @@
+{
+ "id": "ppo-listening-189",
+ "module": "listening",
+ "title": "Listening Test 189",
+ "source": "https://practicepteonline.com/ielts-listening-test-189/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Buckworth Conservation Group\n\nRegular activities\n\nBeach\n\n- making sure the beach does not have {{1}} on it\n- no {{2}}\n\nNature reserve\n\n- maintaining paths\n- nesting boxes for birds installed\n- next task is taking action to attract {{3}} to the place\n- identifying types of {{4}}\n- building a new {{5}}\n\nForthcoming events Saturday\n\n- meet at Dunsmore Beach car park\n- walk across the sands and reach the {{6}}\n- take a picnic\n- wear appropriate {{7}}\n\nWoodwork session\n\n- suitable for {{8}} to participate in\n- making {{9}} out of wood\n- 17th, from 10 a.m. to 3 p.m.\n- cost of session (no camping): £{{10}}",
+     "answers": {
+      "1": "Litter",
+      "2": "Dogs",
+      "3": "Insects",
+      "4": "Butterflies",
+      "5": "Wall",
+      "6": "Island",
+      "7": "Boots",
+      "8": "Beginners",
+      "9": "Spoons",
+      "10": "35|thirty five"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "What is the maximum number of people who can stand on each side of the boat?",
+       "options": [
+        "9",
+        "15",
+        "18"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 12,
+       "q": "What color are the tour boats?",
+       "options": [
+        "dark red",
+        "jet black",
+        "light green"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 13,
+       "q": "Which lunchbox is suitable for someone who does not eat meat or fish?",
+       "options": [
+        "1",
+        "2",
+        "3"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 14,
+       "q": "What should people do with their litter?",
+       "options": [
+        "take it home",
+        "hand it to a member of staff",
+        "put it in bins provided on the boat"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 15–16",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** features of the lighthouse does Lou mention?",
+     "n": [
+      15,
+      16
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "why it was built",
+      "who built it",
+      "how long it took to build",
+      "who staffed it",
+      "what it was built with"
+     ],
+     "a": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 17–18",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** types of creature might come close to the boat?",
+     "n": [
+      17,
+      18
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "sea eagles",
+      "fur seals",
+      "dolphins",
+      "whales",
+      "penguins"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 19–20",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** points does Lou make about the caves?",
+     "n": [
+      19,
+      20
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Only large tourist boats can visit them.",
+      "The entrances to them are often blocked.",
+      "It is too dangerous for individuals to go near them",
+      "Someone will explain what is inside them.",
+      "They cannot be reached on foot."
+     ],
+     "a": [
+      "D",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What problem did both Diana and Tim have when arranging their work experience?",
+       "options": [
+        "making initial contact with suitable farms",
+        "organising transport to and from the farm",
+        "finding a placement for the required length of time"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "q": "Tim was pleased to be able to help",
+       "options": [
+        "a lamb that had a broken leg.",
+        "a sheep that was having difficulty giving birth.",
+        "a newly born lamb that was having trouble feeding."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "q": "Diana says the sheep on her farm",
+       "options": [
+        "were of various different varieties.",
+        "were mainly reared for their meat.",
+        "had better quality wool than sheep on the hills."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "What did the students learn about adding supplements to chicken feed?",
+       "options": [
+        "These should only be given if specially needed.",
+        "It is worth paying extra for tie most effective ones.",
+        "The amount given at one time should be limited."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "What happened when Diana was working with dairy cows?",
+       "options": [
+        "She identified some cows incorrectly.",
+        "She accidentally threw some milk away.",
+        "She made a mistake when storing milk."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "What did both farmers mention about vets and farming?",
+       "options": [
+        "Vets are failing to cope with some aspects of animal health.",
+        "There needs to be a fundamental change in the training of vets.",
+        "Some jobs could be done by the farmer rather than by a vet"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "- **A**  Tim found this easier than expected.\n- **B**  Tim thought this was not very clearly organised.\n- **C**  Diana may do some further study on this.\n- **D**  They both found the reading required for this was difficult.\n- **E**  Tim was shocked at something he learned on this module.\n- **F**  They were both surprised how little is known about some aspects of this.\n\nWhat opinion do the students give about each of the following modules on their veterinary science course?\n\nChoose FOUR answers from the box and write the correct letter, A-F, next to questions 27-30.\n\nOpinions\n\nModules on Veterinary Science course\n\n27  Medical terminology {{27}}\n\n28  Diet and nutrition {{28}}\n\n29  Animal disease {{29}}\n\n30  Wildlife medication {{30}}",
+     "options": [
+      "A  Tim found this easier than expected.",
+      "B  Tim thought this was not very clearly organised.",
+      "C  Diana may do some further study on this.",
+      "D  They both found the reading required for this was difficult.",
+      "E  Tim was shocked at something he learned on this module.",
+      "F  They were both surprised how little is known about some aspects of this."
+     ],
+     "answers": {
+      "27": "A",
+      "28": "E",
+      "29": "F",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Labyrinths\n\nDefinition\n\n- a winding spiral path leading to a central area\n\nLabyrinths compared with mazes\n\n- Mazes are a type of {{31}}\n- {{32}} is needed to navigate through a maze\n- the word ‘maze’ is derived from a word meaning a feeling of {{33}}\n- Labyrinths represent a journey through life\n- they have frequently been used in {{34}} and prayer\n\nEarly examples of the labyrinth spiral\n\n- Ancient carvings on {{35}} have been found across many cultures\n- The Pima, a Native American tribe, wove the symbol on baskets\n- Ancient Greeks used the symbol on {{36}}\n\nWalking labyrinths\n\n- The largest surviving example of a turf labyrinth once had a big {{37}} at its centre\n\nLabyrinths nowadays\n\n- Believed to have a beneficial impact on mental and physical health, e.g., walking a maze can reduce a person’s {{38}} rate\n- Used in medical and health and fitness settings and also prisons\n- Popular with patients, visitors and staff in hospitals\n- patients who can’t walk can use ‘finger labyrinths’ made from {{39}}\n- research has shown that Alzheimer’s sufferers experience less {{40}}",
+     "answers": {
+      "31": "Puzzle",
+      "32": "Logic",
+      "33": "Confusion",
+      "34": "Meditation",
+      "35": "Stone",
+      "36": "Coins",
+      "37": "Tree",
+      "38": "Breathing",
+      "39": "Paper",
+      "40": "Anxiety"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "189_we.mp3"
+}

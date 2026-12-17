@@ -1,0 +1,269 @@
+{
+ "id": "ppo-listening-73",
+ "module": "listening",
+ "title": "Listening Test 73",
+ "source": "https://practicepteonline.com/ielts-listening-test-73/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Registration form\n\nType of crime report: Robbery\n\nName: Anna {{1}}\n\nDate of birth: {{2}}\n\nAddress: 4, {{3}} street\n\nPost code: {{4}}\n\nNationality: Grenadian\n\nNumber of previous burglaries: {{5}}\n\nTime of apartment tenancy: {{6}}\n\nNumber of occupants: {{7}}\n\nEntry point of burglar: {{8}}\n\nDetails of lost property:\n\nSerial number of lost computer: {{9}}\n\nMaterial of stolen purse: {{10}}",
+     "answers": {
+      "1": "Grieg",
+      "2": "March 15",
+      "3": "Ellendale",
+      "4": "W5 2AT",
+      "5": "0",
+      "6": "8 months|eight months",
+      "7": "1|one",
+      "8": "back door",
+      "9": "G4168770",
+      "10": "silver-colored cloth"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "What is the project that Mark and Gina want to start?",
+       "options": [
+        "Business school requirements.",
+        "Directions to the business school.",
+        "Explaining the business school experience."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "Who is the target audience?",
+       "options": [
+        "Business students.",
+        "Business school applicants.",
+        "Summer school attendees."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "How will they convey the information?",
+       "options": [
+        "Summer course lecture.",
+        "Informational video.",
+        "Pamphlet in the mail."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 14,
+       "q": "They want to do this project because",
+       "options": [
+        "students worry about their studies.",
+        "they want to obtain a good grade.",
+        "they want to attract future business school applicants."
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "| Topic | Time |\n| – Academics – / – {{15}} | 7 minutes |\n| – {{16}} / – Cafeteria / – {{17}} | 6 minutes |\n| – Social activity / – {{18}} / – {{19}} | 8 minutes |\n| Conclusion | nearly {{20}} |",
+     "answers": {
+      "15": "teaching methods",
+      "16": "accommodation",
+      "17": "flats",
+      "18": "disco",
+      "19": "international evening",
+      "20": "two minutes"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "The subjects in questionnaire are",
+       "options": [
+        "tourists in the hotel in this area.",
+        "local residents.",
+        "people who are living in this area."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "The results of the questionnaire should be",
+       "options": [
+        "directly entered into the computer.",
+        "scored by hand.",
+        "submitted directly to Professor Curran."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "Why should John give a copy of plans to the professor?",
+       "options": [
+        "To receive a good grade.",
+        "To get advice.",
+        "To earn high praise."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 24,
+       "q": "How will the instructions be presented?",
+       "options": [
+        "Given by a group representative.",
+        "Given by all members of the group.",
+        "Given by the professor."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 25,
+       "q": "What does Dani suggest to John when those subjects receive the questionnaire?",
+       "options": [
+        "Divide into 2 part to argue.",
+        "Focus on the opinion of the interviewees.",
+        "Take consideration of both sides."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 26,
+       "q": "Why is this project particularly important to John?",
+       "options": [
+        "To earn respect from professors in the department.",
+        "To raise his grade.",
+        "To impress his professor."
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "- **A**  radio\n- **B**  council meeting\n- **C**  the television\n- **D**  newspaper\n- **E**  journal\n- **F**  the Internet\n\nWhat is the source of each one below in this survey?\n\nChoose FOUR answers from the box and write the letters A-F next to questions 27-30.\n\n27  Map {{27}}\n\n28  Photo {{28}}\n\n29  Budget {{29}}\n\n30  Comment {{30}}",
+     "options": [
+      "A  radio",
+      "B  council meeting",
+      "C  the television",
+      "D  newspaper",
+      "E  journal",
+      "F  the Internet"
+     ],
+     "answers": {
+      "27": "E",
+      "28": "D",
+      "29": "A",
+      "30": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Choose the correct letter, A, B, or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Why did the lecturer choose to focus on the Pleasanton Town Market?",
+       "options": [
+        "It was the first ever Town Market.",
+        "It has been covered extensively in local history classes.",
+        "It is often mentioned in some literature of the library."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 32,
+       "q": "The Town Market originally made a large profit selling",
+       "options": [
+        "handcrafts.",
+        "vegetables.",
+        "animals."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 33,
+       "q": "The money that the marketers made contributes to local",
+       "options": [
+        "reconstruction.",
+        "development.",
+        "defense."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 34,
+       "q": "Market sales plummeted due to lack of viable",
+       "options": [
+        "agriculture.",
+        "transport.",
+        "city planning."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 35,
+       "q": "Major John C. Wiley decided the Clock tower would be used as a ____________ in the early stages of the uprising.",
+       "options": [
+        "clock",
+        "grounds for battle",
+        "jail"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the table below. Write ONLY **ONE** WORD for each answer.",
+     "type": "gap",
+     "body": "| Research method | Objects | Problems |\n| Reference section | {{36}} | there is too much information |\n| {{37}} | Rebellion | bias makes it {{38}} |\n| {{39}} | Jim Wiley | the information is insufficient |\n| Newspaper archives | {{40}} | more details is needed |",
+     "answers": {
+      "36": "market",
+      "37": "interviews",
+      "38": "useless",
+      "39": "photographs",
+      "40": "crime"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "73_we.mp3"
+}

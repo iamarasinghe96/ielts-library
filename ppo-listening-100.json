@@ -1,0 +1,254 @@
+{
+ "id": "ppo-listening-100",
+ "module": "listening",
+ "title": "Listening Test 100",
+ "source": "https://practicepteonline.com/ielts-listening-test-100/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "Customer details:\n\n- They will be coming to London on {{1}}\n- He’s going with his sister and his {{2}}\n\nTour details:\n\n- Bus tour\n\no The cost is £{{3}} for adults and £{{4}} for children\n\no Tours start at 7 am and finish at {{5}}",
+     "answers": {
+      "1": "10 July|ten July",
+      "2": "parents",
+      "3": "29",
+      "4": "14",
+      "5": "6 pm|six pm|6pm"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 6–8",
+     "instructions": "Choose **TWO** letters A-G. Which three places does the tourist decide he’s likely to see?",
+     "n": [
+      6,
+      7,
+      8
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Buckingham Palace",
+      "Big Ben",
+      "Harrods",
+      "Houses of Parliament",
+      "Hyde Park",
+      "St Paul’s Cathedral",
+      "London Eye"
+     ],
+     "a": [
+      "B",
+      "D",
+      "G"
+     ]
+    },
+    {
+     "title": "Questions 9–10",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 9,
+       "q": "How will the tourist buy the tickets?",
+       "options": [
+        "By phone",
+        "Online",
+        "On the bus"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 10,
+       "q": "How long before he leaves should he buy his tickets?",
+       "options": [
+        "1 week",
+        "6 weeks",
+        "3 months"
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–12",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Each day, pandas need to eat:",
+       "options": [
+        "Very little nutrition",
+        "12-38 kg of bamboo",
+        "330 pounds of bamboo"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "If pandas are cared for away from the wild, they can live for approximately:",
+       "options": [
+        "6 months",
+        "14-20 years",
+        "30 years"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters A-E. Select two things that are endangering pandas:",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "Public awareness",
+      "Ecotourism",
+      "Poaching",
+      "Other wildlife",
+      "Building of roads and railroads"
+     ],
+     "a": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 15–16",
+     "instructions": "Write **NO MORE THAN THREE WORDS** AND / OR A NUMBER.",
+     "type": "gap",
+     "body": "15  What proportion of the panda population in China is protected by reserves? {{15}}\n\n16  What did the WWF create which encouraged people to support pandas? {{16}}",
+     "answers": {
+      "15": "61%",
+      "16": "logo"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Write **NO MORE THAN ONE WORD** AND / OR A NUMBER.",
+     "type": "gap",
+     "body": "Reasons that pandas may not be worth saving:\n\n- They are extremely {{17}} to look after\n- They have a diet that is not {{18}}\n- They get sick easily and are hard to breed\n\nReasons that pandas should not be allowed to die out:\n\n- They are in danger because {{19}} are damaging the forests\n- We should protect their homes because other animals live there\n- The number of pandas in the wild is {{20}} so they will not become extinct",
+     "answers": {
+      "17": "expensive",
+      "18": "nutritious",
+      "19": "humans",
+      "20": "increasing"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–22",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "What is the problem that the students are having with the project?",
+       "options": [
+        "The readings are too difficult",
+        "The readings are not interesting",
+        "The project is taking too long"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 22,
+       "q": "When can extensions be granted?",
+       "options": [
+        "Problems with planning",
+        "Illness or accidents",
+        "Scheduling issues"
+       ],
+       "a": "B"
+      }
+     ]
+    },
+    {
+     "title": "Questions 23–27",
+     "instructions": "Choose your answers from the box and write the letters A–G next to questions 23–27.",
+     "type": "select",
+     "body": "- **A**  knowledge about their customers\n- **B**  long-term gain\n- **C**  competition\n- **D**  customer satisfaction\n- **E**  employees\n- **F**  external factors\n\n23  Princeton Windows {{23}}\n\n24  MK Cars {{24}}\n\n25  Lakeside Golf {{25}}\n\n26  Bryson’s Meats {{26}}\n\n27  Mojo’s Music Shop {{27}}",
+     "options": [
+      "A  knowledge about their customers",
+      "B  long-term gain",
+      "C  competition",
+      "D  customer satisfaction",
+      "E  employees",
+      "F  external factors"
+     ],
+     "answers": {
+      "23": "B",
+      "24": "A",
+      "25": "D",
+      "26": "F",
+      "27": "C"
+     }
+    },
+    {
+     "title": "Questions 28–30",
+     "instructions": "Choose your answers from the box and write the letters A-F next to questions 28-30.",
+     "type": "select",
+     "body": "- **A**  It has good managers\n- **B**  It has been operating for too long\n- **C**  There aren’t enough music shops\n- **D**  It needs more innovative marketing\n- **E**  It will close down in the end\n- **F**  It has a good long-term future\n\n28  Sarah {{28}}\n\n29  John {{29}}\n\n30  Neil {{30}}",
+     "options": [
+      "A  It has good managers",
+      "B  It has been operating for too long",
+      "C  There aren’t enough music shops",
+      "D  It needs more innovative marketing",
+      "E  It will close down in the end",
+      "F  It has a good long-term future"
+     ],
+     "answers": {
+      "28": "F",
+      "29": "E",
+      "30": "D"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS AND/OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Behavior or dolphins\n\n- almost 40 species of dolphin\n- found {{31}}\n- usually in shallower seas\n- carnivores\n\nSOCIALISING\n\n- very sociable and live in pods\n- super-pods may have more than {{32}} dolphins\n- have strong social bonds\n- help other animals – Moko helped a whale and calf escape from {{33}}\n- have been known to assist swimmers\n\nCULTURE\n\n- discovered in May 2005 that young bottlenose dolphins learn to {{34}}\n- dolphins pass knowledge from mothers to daughters, whereas primates pass to {{35}}\n\nAGGRESSION\n\n- dolphins may be aggressive towards each other\n- Like humans, this is due to disagreements over {{36}} and competition for females\n- Infanticide sometimes occurs and the killing of porpoises\n\nFOOD\n\n- dolphins have a variety of feeding methods, some of which are {{37}} to one population\n- methods include:\n\no herding\n\no corralling\n\no {{38}} or strand feeding\n\no whacking fish with their flukes\n\nPLAYING\n\n- have a variety of playful activities\n- common behaviour with an object or small animal include:\n\no carrying it along\n\no passing it along\n\no {{39}} away from another dolphin throwing it out the water\n\n- may harass other animals\n- playful behaviour may include other {{40}} such as humans",
+     "answers": {
+      "31": "worldwide",
+      "32": "1000",
+      "33": "shallow water",
+      "34": "use tools",
+      "35": "both sexes",
+      "36": "companions",
+      "37": "exclusive",
+      "38": "beach",
+      "39": "taking it",
+      "40": "species"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "100_we.mp3"
+}

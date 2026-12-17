@@ -1,0 +1,246 @@
+{
+ "id": "ppo-listening-144",
+ "module": "listening",
+ "title": "Listening Test 144",
+ "source": "https://practicepteonline.com/ielts-listening-test-144/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "THORNDYKE’S BUILDERS\n\nCustomer heard about Thorndyke’s from a friend\n\nName: Edith {{1}}\n\nAddress: Flat 4, {{2}} Park Flats, (Behind the {{3}} )\n\nPhone number: 875934\n\nBest time to contact customer: during the {{4}}\n\nWhere to park: opposite entrance next to the {{5}}\n\nNeed full quote showing all the jobs and the {{6}}",
+     "answers": {
+      "1": "Pargetter",
+      "2": "east",
+      "3": "library",
+      "4": "mornings",
+      "5": "postbox",
+      "6": "prices"
+     }
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the table below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "| Area | Work to be done | Notes |\n| Kitchen | – replace the {{7}} in the door / – paint wall above the {{8}} | – fix tomorrow / – strip paint and plaster approximately one {{9}} in advance |\n| Garden | one {{10}} needs replacing (end of garden) |  |",
+     "answers": {
+      "7": "glass",
+      "8": "cooker",
+      "9": "week",
+      "10": "fence"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "Why did a port originally develop at Manham?",
+       "options": [
+        "It was safe from enemy attack",
+        "It was convenient for river transport",
+        "It had a good position on the sea coast"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 12,
+       "q": "What caused Manham’s sudden expansion during the Industrial Revolution?",
+       "options": [
+        "the improvement in mining techniques",
+        "the increase in demand for metals",
+        "the discovery of tin in the area"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "Why did rocks have to be sent away from Manham to be processed?",
+       "options": [
+        "shortage of fuel",
+        "poor transport systems",
+        "lack of skills among local people"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 14,
+       "q": "What happened when the port declined in the twentieth century?",
+       "options": [
+        "The workers went away",
+        "Traditional skills were lost",
+        "Buildings were used for new purposes"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 15,
+       "q": "What did the Manham Trust hope to do?",
+       "options": [
+        "discover the location of the original port",
+        "provide jobs for the unemployed",
+        "rebuild the port complex"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN TWO WORDS**.",
+     "type": "gap",
+     "body": "Tourist attractions in Museum\n\n| Place | Features and activities | Advice |\n| Copper mine | specially adapted miners’ {{16}} take visitors into the mountain | the mine is {{17}} and enclosed – unsuitable for children and animals |\n| Village school | classrooms and a special exhibition of {{18}} | a {{19}} is recommended |\n| ‘The George’ (old sailing ship) | the ship’s wheel (was lost but has now been restored) | children should not use the {{20}} |",
+     "answers": {
+      "16": "trains",
+      "17": "dark",
+      "18": "games",
+      "19": "guided tours",
+      "20": "ladders"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 21–22",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** skills did Laura improve as a result of her work placement?",
+     "n": [
+      21,
+      22
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "communication",
+      "design",
+      "IT",
+      "marketing",
+      "organisation"
+     ],
+     "a": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 23–24",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** immediate benefits did the company get from Laura’s work placement?",
+     "n": [
+      23,
+      24
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "updates for its software",
+      "cost savings",
+      "an improved image",
+      "new clients",
+      "a growth in sales"
+     ],
+     "a": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "type": "select",
+     "body": "What source of information should Tim use at each of the following stages of the work placement?\n\nChoose SIX answers from the box and write the correct letter, A-G, next to questions 25-30.\n\nStages of work placement procedure\n\n25  obtaining booklet {{25}}\n\n26  discussing options {{26}}\n\n27  getting updates {{27}}\n\n28  responding to invitation for interview {{28}}\n\n29  informing about outcome of interview {{29}}\n\n30  requesting a reference {{30}}\n\nSource of information\n\n- **A**  company manager\n- **B**  company’s personnel department\n- **C**  personal tutor\n- **D**  psychology department\n- **E**  mentor\n- **F**  university careers officer\n- **G**  internet",
+     "options": [
+      "A  company manager",
+      "B  company’s personnel department",
+      "C  personal tutor",
+      "D  psychology department",
+      "E  mentor",
+      "F  university careers officer",
+      "G  internet"
+     ],
+     "answers": {
+      "25": "D",
+      "26": "F",
+      "27": "G",
+      "28": "B",
+      "29": "E",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "The speaker says that one problem with nanotechnology is that",
+       "options": [
+        "it could threaten our way of life",
+        "it could be used to spy on people",
+        "it is misunderstood by the public"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 32,
+       "q": "According to the speaker, some scientists believe that nano-particles",
+       "options": [
+        "should be restricted to secure environments",
+        "should be used with more caution",
+        "should only be developed for essential products"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 33,
+       "q": "In the speaker’s opinion, research into nanotechnology",
+       "options": [
+        "has yet to win popular support",
+        "could be seen as unethical",
+        "ought to be continued"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY.",
+     "type": "gap",
+     "body": "Uses of Nanotechnology\n\nTransport\n\n- Nanotechnology could allow the development of stronger {{34}}\n- Planes would be much lighter in weight.\n- {{35}} travel will be made available to the masses.\n\nTechnology\n\n- Computers will be even smaller, faster, and will have a greater {{36}}\n- {{37}} energy will become more affordable.\n\nThe Environment\n\n- Nano-robots could rebuild the ozone layer.\n- Pollutants such as {{38}} could be removed from water more easily.\n- There will be no {{39}} from manufacturing.\n\nHealth and Medicine\n\n- New methods of food production could eradicate famine.\n- Analysis of medical {{40}} will be speeded up.\n- Life expectancy could be increased.",
+     "answers": {
+      "34": "metals",
+      "35": "space",
+      "36": "memory",
+      "37": "solar",
+      "38": "oil",
+      "39": "waste",
+      "40": "tests"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "144_we.mp3"
+}

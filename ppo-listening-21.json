@@ -1,0 +1,240 @@
+{
+ "id": "ppo-listening-21",
+ "module": "listening",
+ "title": "Listening Test 21",
+ "source": "https://practicepteonline.com/ielts-listening-test-21/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 1,
+       "q": "The Family Welcome event in the art gallery begins at",
+       "options": [
+        "10 am",
+        "10.30 am",
+        "2 pm"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 2,
+       "q": "The film that is now shown in the Family Welcome event is about",
+       "options": [
+        "sculpture",
+        "painting",
+        "ceramics"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 3,
+       "q": "When do most of the free concerts take place?",
+       "options": [
+        "in the morning",
+        "at lunchtime",
+        "in the evening"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 4,
+       "q": "Where will the 4 pm concert of Latin American music take place?",
+       "options": [
+        "in a museum",
+        "in a theatre",
+        "in a library"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 5,
+       "q": "The boat race begins at",
+       "options": [
+        "summer pool",
+        "Charlesworth bridge",
+        "Oxford marina"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 6,
+       "q": "One of the boat race teams",
+       "options": [
+        "won a regional competition earlier this year",
+        "has represented the region in a national competition",
+        "has won several regional competitions"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 7–10",
+     "instructions": "Complete the sentences below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Paxton Nature Reserve\n\n7  Paxton is a good for seeing rare {{7}} all year around.\n\n8  This is a particularly good time for seeing certain unusual {{8}}\n\n9  Visitors will be able to learn about {{9}} and then collect some.\n\n10  Part of the {{10}} has been made suitable for swimming.",
+     "answers": {
+      "7": "birds",
+      "8": "flowers",
+      "9": "mushrooms",
+      "10": "river"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 11,
+       "q": "In Shona’s opinion why do fewer people use buses in Barford these days?",
+       "options": [
+        "the buses are old and uncomfortable",
+        "fares have gone up too much",
+        "there are not so many bus routes"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 12,
+       "q": "What change in the road network is known to have benefitted the town most?",
+       "options": [
+        "the construction of a bypass",
+        "the development of cycle paths",
+        "the banning of cars from certain streets"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 13,
+       "q": "What is the problem affecting shopping in the town centre?",
+       "options": [
+        "lack of parking spaces",
+        "lack of major retailers",
+        "lack of restaurants and cafes"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 14,
+       "q": "What does Shona say about medical facilities in Barford?",
+       "options": [
+        "there is no hospital",
+        "new medical practices are planned",
+        "the number of dentists is too low"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 15,
+       "q": "The largest number of people are employed in",
+       "options": [
+        "manufacturing",
+        "services",
+        "education"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 16–20",
+     "type": "select",
+     "body": "- **A**  it will move to a new location\n- **B**  it will have its opening hours extended\n- **C**  it will be refurbished\n- **D**  it will be used for a different purpose\n- **E**  it will have its opening hours reduced\n- **F**  it will have new management\n- **G**  it will be expanded\n\nWhat is planned for each of the following facilities?\n\nChoose FIVE answers from the box and write the correct letter A-G next to questions 16-20\n\nPlans\n\nFacilities\n\n16  railway station car park {{16}}\n\n17  cinema {{17}}\n\n18  indoor market {{18}}\n\n19  library {{19}}\n\n20  nature reserve {{20}}",
+     "options": [
+      "A  it will move to a new location",
+      "B  it will have its opening hours extended",
+      "C  it will be refurbished",
+      "D  it will be used for a different purpose",
+      "E  it will have its opening hours reduced",
+      "F  it will have new management",
+      "G  it will be expanded"
+     ],
+     "answers": {
+      "16": "G",
+      "17": "A",
+      "18": "C",
+      "19": "B",
+      "20": "F"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–26",
+     "instructions": "Complete the table below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "| Subject of drawing | Change to be made |\n| A {{21}} surrounded by trees | Add Malcolm and a {{22}} noticing him |\n| People who are {{23}} outside the forest | Add Malcolm sitting on a tree trunk and {{24}} |\n| Ice shakes on {{25}} covered with ice | Add a {{26}} for each person |",
+     "answers": {
+      "21": "cave",
+      "22": "tiger",
+      "23": "dancing",
+      "24": "crying",
+      "25": "grass",
+      "26": "scarf"
+     }
+    },
+    {
+     "title": "Questions 27–30",
+     "type": "select",
+     "body": "- **A**  Helen only\n- **B**  Jeremy only\n- **C**  both Helen and Jeremy\n- **D**  neither Helen nor Jeremy\n\nWho is going to write each of the following parts of the report?\n\nWrite the correct letter A-D next to questions 27-30.\n\nParts of the report\n\n27  how they planned the project {{27}}\n\n28  how they had ideas for their stories {{28}}\n\n29  an interpretation of their stories {{29}}\n\n30  comments on the illustrations {{30}}",
+     "options": [
+      "A  Helen only",
+      "B  Jeremy only",
+      "C  both Helen and Jeremy",
+      "D  neither Helen nor Jeremy"
+     ],
+     "answers": {
+      "27": "A",
+      "28": "C",
+      "29": "D",
+      "30": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Ethnography in Business\n\nEthnography: research which explores human cultures\n\nIt can be used in business:\n\n- To investigate customer needs and {{31}}\n- To help companies develop new designs\n\nExamples of ethnographic research in business\n\nKitchen equipment\n\n- Researchers found that cooks could not easily see the {{32}} in measuring cups\n\nCell phone\n\n- In Uganda, customers paid to use the cell phones of entrepreneurs.\n- These customers wanted to check the {{33}} used.\n\nComputer companies\n\n- There was a need to develop {{34}} to improve communication between system administrators and colleagues.\n\nHospitals\n\n- Nurses needed to access information about {{35}} in different parts of the hospital\n\nAirlines\n\n- Respondents recorded information about their {{36}} while travelling.\n\nPrinciples of ethnographic research in business\n\n- The researched does not start off with a hypothesis\n- Participants may be selected by criteria such as age, {{37}} or product used\n- The participants must feel {{38}} about taking part in the research.\n- There is usually direct {{39}} of the participants\n- The interview is guided by the participant\n- A lot of time is needed for the {{40}} of the data.\n- Researchers look for a meaningful pattern in the data.",
+     "answers": {
+      "31": "attitude",
+      "32": "numbers",
+      "33": "time|minutes",
+      "34": "software",
+      "35": "patients",
+      "36": "emotions|feelings",
+      "37": "income",
+      "38": "comfortable",
+      "39": "observation",
+      "40": "analysis"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "21_we.mp3"
+}

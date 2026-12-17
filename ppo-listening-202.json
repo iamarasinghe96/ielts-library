@@ -1,0 +1,219 @@
+{
+ "id": "ppo-listening-202",
+ "module": "listening",
+ "title": "Listening Test 202",
+ "source": "https://practicepteonline.com/ielts-listening-test-202/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Complete the notes below. Write **ONE** WORD AND/ OR A NUMBER for each answer.",
+     "type": "gap",
+     "body": "Local councils can arrange practical support to help those caring for elderly people at home.\n\nThis can give the carer:\n\n- time for other responsibilities\n- va {{1}}\n\nAssessment of mother’s needs\n\nThis may include discussion of:\n\n- how much {{2}} the caring involves\n- what types of tasks are involved, e.g.\n\no help with dressing\n\no helping her have a {{3}}\n\no shopping\n\no helping with meals\n\no dealing with {{4}}\n\n- any aspects of caring that are especially difficult, e.g.\n- loss of {{5}}\n- {{6}} her\n- preventing a {{7}}\n\nTypes of support that may be offered to carers\n\n- transport costs, e.g. cost of a {{8}}\n- car-related costs, e.g. fuel and {{9}}\n- help with housework\n- help to reduce {{10}}",
+     "answers": {
+      "1": "Break",
+      "2": "Time",
+      "3": "Shower",
+      "4": "Money",
+      "5": "Memory",
+      "6": "Lifting",
+      "7": "Fall",
+      "8": "Taxi",
+      "9": "Insurance",
+      "10": "Stress"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "type": "select",
+     "body": "What is the role of the volunteers in each of the following activities? Choose SIX answers from the box and write the correct letter, A-I, next to Questions 11-16.\n\n11  walking around the town centre {{11}}\n\n12  helping at concerts {{12}}\n\n13  getting involved with community groups {{13}}\n\n14  helping with a magazine {{14}}\n\n15  participating at lunches for retired people {{15}}\n\n16  helping with the website {{16}}\n\n- **A**  providing entertainment\n- **B**  providing publicity about a council service\n- **C**  contacting local businesses\n- **D**  giving advice to visitors\n- **E**  collecting feedback on events\n- **F**  selling tickets\n- **G**  introducing guest speakers at an event\n- **H**  encouraging cooperation between local organisations\n- **I**  helping people find their seats",
+     "options": [
+      "A  providing entertainment",
+      "B  providing publicity about a council service",
+      "C  contacting local businesses",
+      "D  giving advice to visitors",
+      "E  collecting feedback on events",
+      "F  selling tickets",
+      "G  introducing guest speakers at an event",
+      "H  encouraging cooperation between local organisations",
+      "I  helping people find their seats"
+     ],
+     "answers": {
+      "11": "D",
+      "12": "I",
+      "13": "H",
+      "14": "E",
+      "15": "A",
+      "16": "B"
+     }
+    },
+    {
+     "title": "Questions 17–20",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 17,
+       "q": "Which event requires the largest number of volunteers?",
+       "options": [
+        "the music festival",
+        "the science festival",
+        "the book festival"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 18,
+       "q": "What is the most important requirement for volunteers at the festivals?",
+       "options": [
+        "interpersonal skills",
+        "personal interest in the event",
+        "flexibility"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 19,
+       "q": "New volunteers will start working in the week beginning",
+       "options": [
+        "2 September.",
+        "9 September.",
+        "23 September."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 20,
+       "q": "What is the next annual event for volunteers?",
+       "options": [
+        "a boat trip",
+        "a barbecue",
+        "a party"
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "type": "select",
+     "body": "What is Rosie and Colin’s opinion about each of the following aspects of human geography? Choose FIVE answers from the box and write the correct letter, A-G, next to Questions 21-25.\n\nAspects of human geography\n\n21  Population {{21}}\n\n22  Health {{22}}\n\n23  Economies {{23}}\n\n24  Culture {{24}}\n\n25  Poverty {{25}}\n\n- **A**  The information given about this was too vague\n- **B**  This may not be relevant to their course.\n- **C**  This will involve only a small number of statistics.\n- **D**  It will be easy to find facts about this.\n- **E**  The facts about this may not be reliable.\n- **F**  No useful research has been done on this.\n- **G**  The information provided about this was interesting.",
+     "options": [
+      "A  The information given about this was too vague",
+      "B  This may not be relevant to their course.",
+      "C  This will involve only a small number of statistics.",
+      "D  It will be easy to find facts about this.",
+      "E  The facts about this may not be reliable.",
+      "F  No useful research has been done on this.",
+      "G  The information provided about this was interesting."
+     ],
+     "answers": {
+      "21": "D",
+      "22": "G",
+      "23": "B",
+      "24": "A",
+      "25": "E"
+     }
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 26,
+       "q": "Rosie says that in her own city the main problem is",
+       "options": [
+        "crime.",
+        "housing.",
+        "unemployment."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 27,
+       "q": "What recent additions to the outskirts of their cities are both students happy about?",
+       "options": [
+        "conference centres",
+        "sports centres",
+        "retail centres"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 28,
+       "q": "The students agree that developing disused industrial sites may",
+       "options": [
+        "have unexpected costs.",
+        "damage the urban environment.",
+        "destroy valuable historical buildings."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 29,
+       "q": "The students will mention Masdar City as an example of an attempt to achieve",
+       "options": [
+        "daily collections for waste recycling.",
+        "sustainable energy use.",
+        "free transport for everyone."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 30,
+       "q": "When discussing the Eco town of Greenhill Abbots, Colin is uncertain about",
+       "options": [
+        "what its objectives were.",
+        "why there was opposition to it.",
+        "how much of it has actually been built."
+       ],
+       "a": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Developing food trends\n\n- The growth in interest in food fashions started with {{31}} of food being shared on social media.\n- The UK food industry is constantly developing products which are new or different.\n- Influencers on social media become ‘ambassadors’ for a brand.\n- Sales of {{32}} food brands have grown this way.\n- Supermarkets track demand for ingredients on social media.\n- Famous {{33}} are influential.\n\nMarketing campaigns\n\n- The avocado:\n\no {{34}} were invited to visit growers in South Africa.\n\no Advertising focused on its {{35}} benefits.\n\n- Oat milk:\n\no A Swedish brand’s media campaign received publicity by upsetting competitors.\n\no Promotion in the USA through {{36}} shops reduced the need for advertising.\n\no It appealed to consumers who are concerned about the {{37}}\n\n- Norwegian skrei:\n\no has helped strengthen the {{38}} of Norwegian seafood.\n\nEthical concerns\n\n- Quinoa:\n\no Its success led to an increase in its {{39}}\n\no Overuse of resources resulted in poor quality {{40}}",
+     "answers": {
+      "31": "Photos|photographs|pictures",
+      "32": "Vegan",
+      "33": "Chefs|cooks",
+      "34": "Journalists|reporters",
+      "35": "Health",
+      "36": "Coffee",
+      "37": "Environment",
+      "38": "Reputation",
+      "39": "Price|cost",
+      "40": "Soil"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "202_we.mp3"
+}

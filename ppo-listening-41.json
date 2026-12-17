@@ -1,0 +1,211 @@
+{
+ "id": "ppo-listening-41",
+ "module": "listening",
+ "title": "Listening Test 41",
+ "source": "https://practicepteonline.com/ielts-listening-test-41/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Complete the table and the notes below using **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "| Name of cruise | Highlight cruise | Noon cruise | {{1}} cruise |\n| Price per person | $ 16 | {{4}} | $ 25 |\n| Departure times | {{2}} | 12.00 | {{6}} |\n| Included in the price | {{3}} | {{5}} | Coffee and {{7}} |",
+     "answers": {
+      "1": "coffee",
+      "2": "9.30",
+      "3": "postcard",
+      "4": "$42",
+      "5": "lunch",
+      "6": "2.15",
+      "7": "sandwihes"
+     }
+    },
+    {
+     "title": "Questions 8–10",
+     "type": "gap",
+     "body": "8  Jetty No.2 is situated {{8}}\n\n9  The commentary is in {{9}}\n\n10  The lady recommends that they {{10}}",
+     "answers": {
+      "8": "opposite shops",
+      "9": "english (only)",
+      "10": "wear a hat"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instructions": "Complete the table below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Preparing for the interview\n\n| What to do | How to do it |\n| Step 1: Prepare things to take | – Gather all documents e.g. copies of resume / – Choose {{11}} e.g. design, drawings, written work |\n| Step 2: Get more information | – Check you have pen and paper / – Ask film for a {{12}} / – See profiles at Chamber of Commerce, library |\n| Step 3: Focus on you and the job | – Contact {{13}} of this or related firms / – Compare yourself with what is required / – Imagine likely questions and your answers / – Decide how to make up for any {{14}} you lack |",
+     "answers": {
+      "11": "work samples",
+      "12": "job description",
+      "13": "employees",
+      "14": "experience|skills"
+     }
+    },
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the notes below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "At the interview\n\nArrive no more than {{15}} before the time of the interview.\n\nAfter you hear the question, you can {{16}} before you reply.\n\nYou can {{17}} if you don’t understand what they are asking you.\n\nWait for them to offer you the job before you say what {{18}} you want.\n\nLearning from the experience will make you more {{19}} in future interviews.\n\nPay attention to your {{20}} – it shows you have a positive attitude.",
+     "answers": {
+      "15": "ten minutes",
+      "16": "take your time",
+      "17": "ask for clarification",
+      "18": "salary",
+      "19": "confident",
+      "20": "appearance"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–23",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "Effects of weather on mood\n\n21  Phil and Stella’s goal is to {{21}} the hypothesis that weather has an effect on a person’s mood.\n\n22  They expect to find that ‘good’ weather (weather which is {{22}} and ______ ) has a positive effect on a person’s mood.\n\n23  Stella defines ‘effect on mood’ as a {{23}} in the way a person feels.",
+     "answers": {
+      "21": "investigate",
+      "22": "sunny and warm",
+      "23": "change"
+     }
+    },
+    {
+     "title": "Questions 24–27",
+     "type": "select",
+     "body": "- **A**  the benefits of moving to a warmer environment\n- **B**  the type of weather with the worst affect on mood\n- **C**  how past events affect attitudes to weather\n- **D**  the important effect of stress on mood\n- **E**  the importance of effect of hours of sunshine on modd\n- **F**  psychological problems due to having to cope with bad weather\n\nWhat information was given by each writer? Choose you answers from the list of options A-F next to questions 24-27.\n\n24  Vickers {{24}}\n\n25  Whitebourne {{25}}\n\n26  Haverton {{26}}\n\n27  Stanfield {{27}}",
+     "options": [
+      "A  the benefits of moving to a warmer environment",
+      "B  the type of weather with the worst affect on mood",
+      "C  how past events affect attitudes to weather",
+      "D  the important effect of stress on mood",
+      "E  the importance of effect of hours of sunshine on modd",
+      "F  psychological problems due to having to cope with bad weather"
+     ],
+     "answers": {
+      "24": "F",
+      "25": "D",
+      "26": "C",
+      "27": "B"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 28–30",
+     "instructions": "Choose **THREE** letters A-H. Which **THREE** things do Phil and Stella still have to decide on?",
+     "n": [
+      28,
+      29,
+      30
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "how to analyse their results",
+      "their methods of presentation",
+      "the design of their questionnaire",
+      "the location of their survey",
+      "weather variables to be measured",
+      "the dates of their survey",
+      "the size of their survey",
+      "the source of data on weather variables"
+     ],
+     "a": [
+      "B",
+      "F",
+      "H"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–35",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "How long would terms be under the six-term system?",
+       "options": [
+        "six weeks",
+        "seven weeks",
+        "thirteen weeks"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 32,
+       "q": "What would happen to the summer holiday?",
+       "options": [
+        "it would disappear",
+        "it would be shortened",
+        "it would be lengthened"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 33,
+       "q": "How much was the average learning loss in the summer?",
+       "options": [
+        "two weeks",
+        "three weeks",
+        "seven weeks"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 34,
+       "q": "In which subject was learning loss greatest among disadvantaged?",
+       "options": [
+        "maths",
+        "reading",
+        "writing"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 35,
+       "q": "According to Marchmont’s research, in the six-term system pupils performed",
+       "options": [
+        "better than under the existing system",
+        "worse than under the existing system",
+        "the same as under the existing system"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 36–40",
+     "instructions": "Complete the summary below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "The school terms that we use originated when many people worked in {{36}} Also because of the heat it was difficult to teach children in July and August before the invention {{37}} A different approach can be provided by the {{38}} An important factor in the success of these is the small {{39}} Also the element of {{40}} is usually present which contributes greatly.",
+     "answers": {
+      "36": "agriculture",
+      "37": "air-conditioning",
+      "38": "summer school",
+      "39": "class size",
+      "40": "parental support"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "41_we.mp3"
+}

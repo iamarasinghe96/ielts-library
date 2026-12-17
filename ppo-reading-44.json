@@ -1,0 +1,164 @@
+{
+ "id": "ppo-reading-44",
+ "module": "reading",
+ "title": "GT Reading Test 44",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-44/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "BARCHESTER OFFICE TOWERS VISITOR INFORMATION\n\nWelcome to Barchester Office Towers. Visitors must register with the Security Desk in order to obtain a visitor’s badge and be allowed entrance to the building. The Security Desk is located on the ground floor lobby near the main entrance. The security officer on duty will direct you to the office you are visiting. In addition, a map of the building is displayed near the main elevators, located behind the Security Desk.\n\nTo reach the rooftop parking area, take the elevator to the fourth floor, then follow the signs. Also located on that floor is the City View Restaurant, Serving three meals a day, Tuesday-Sunday.\n\nBarchester Office Towers offers a number of business services for the convenience of tenants and visitors. The Copy Center is located on the second floor. Photocopy and fax services are available here. Computers with internet access are also available. The Copy Center is open twenty-four hours a day. You must show your visitors badge when requesting services.\n\nA small branch post office is located down the hall from the Copy Center. Envelopes and stamps are sold here. Mail pickup is twice a day, at 7:30 a.m. and 5:00 p.m. On the third floor, you will find a branch of the National Bank. All basic banking services are offered. Next to the bank is the Barchester Coffee Shop. Coffee, tea, and snacks are sold here, and most major daily newspaper and business magazine are available for perusal. The coffee shop is open from 7:00 a.m. until 4:30 p.m. Monday-Saturday.\n\nSpring Willow Farm Museum and Education Center\n\nSpring Willow Farm is a fully operating farm designed to educate the public about farm operation, farming history, and issues facing farmers today.\n\nSchedule\n\nWe are open to the public year-round, with reduced hours during the winter months. Closed Mondays and holidays.\n\nVisiting the Farm\n\nVisitors are free to tour the farm on their own. Please note that children must be accompanied by an adult at all times. Maps are available at the information desk in the Main Building. Guided tours are included in the cost of admission. Tours leave from the Main Building front entrance at 10:00 a .m. and 2:00 p .m. daily. The ground floor of the Main Building is open to visitors. It contains exhibits explaining daily farm life in different periods of history, with displays showing farm implements, kitchen and other household utensils, photographs, and more. The information desk is also located here, as well as the Farm Museum Gift Shop.\n\nClasses\n\nThe museum offers classes on various aspects of farming and farm history two evenings a week throughout the year. Ask at the information desk for a schedule of upcoming classes. In addition, classes on special subjects related to farming can be arranged for your club or group. Please contact the Education Office for further information. All classes take place in the classrooms located on the second floor of the Main Building.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "type": "select",
+     "body": "- **A**  if you can do this on the ground floor\n- **B**  if you can do this on the second floor\n- **C**  if you can do this on the third floor\n- **D**  if you can do this on the fourth floor\n\nOn which floor of the office complex can you do each of the following activities\n\nOn lines 1-7 on your answer sheet, write:\n\n1  have lunch {{1}}\n\n2  cash a check {{2}}\n\n3  mail a letter {{3}}\n\n4  get a pass to enter the building {{4}}\n\n5  read a newspaper {{5}}\n\n6  fax a document {{6}}\n\n7  look at a map of the building {{7}}",
+     "options": [
+      "A  if you can do this on the ground floor",
+      "B  if you can do this on the second floor",
+      "C  if you can do this on the third floor",
+      "D  if you can do this on the fourth floor"
+     ],
+     "answers": {
+      "1": "D",
+      "2": "C",
+      "3": "B",
+      "4": "A",
+      "5": "C",
+      "6": "B",
+      "7": "A"
+     }
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "Read the text below and answer questions 8-14 Do the following statements agree with the information given in the text about the Spring Willow Farm Museum and Education Center? On lines 8—14 on your answer sheet, write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 8,
+       "q": "Spring Willow Farm is closed during the winter months.",
+       "a": "FALSE"
+      },
+      {
+       "n": 9,
+       "q": "Children are not allowed to visit the farm.",
+       "a": "FALSE"
+      },
+      {
+       "n": 10,
+       "q": "Spring Willow Farm charges visitors an admission fee.",
+       "a": "TRUE"
+      },
+      {
+       "n": 11,
+       "q": "The guided tours last two hours.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 12,
+       "q": "The museum has gifts for sale.",
+       "a": "TRUE"
+      },
+      {
+       "n": 13,
+       "q": "Farmers are offered a special discount on classes.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 14,
+       "q": "The museum buildings are open in the evening.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "The following reading passage has six sections A-F. Choose the correct heading for sections A -F from the list of headings below. Write the correct number, i-viii, on lines 15—20 on your answer sheet. There are more headings than sections, so you will not use them all.\n\nLIST OF HEADINGS\n\ni Feeling Confident\n\nii Solving Problems\n\niii Room Arrangement\n\niv Equipment\n\nV Defining Your Purpose\n\nvi Using Visuals\n\nvii Your Audience\n\nviii Speaking Well\n\nHow to Give an Effective Presentation\n\nWhen planning an effective presentation, there are a number of things to keep in mind.\n\n[A] First ask yourself, “Why am I giving this presentation?” The point of your presentation may be to outline a project plan, report on work that has been done, solve a problem, provide training, or generate support for an idea. Once you are clear on the reason for your presentation, it will be easier to organize your information.\n\n[B] If you are not used to giving presentations, you may feel nervous. There are a few things you can do to counteract this. The most important thing is to rehearse your presentation several times until you feel comfortable with it. Before you begin speaking, take a few deep breaths. This will help you relax. Stand up straight and look your audience in the eye. Most of all, don’t try to be perfect. This is an impossible goal.\n\n[C] Even though you may be using a microphone, you still need to pay attention to your voice. Talk slowly and clearly. Pause often to give your audience time to absorb the information. Do not garble your words or talk so quickly that no one can follow you.\n\n[D] There is no better way to lose your audience than to stand at the front of the room and talk on and on but give them nothing to look at. Plan to use presentation software to show charts and graphs, photographs, maps, or other graphics that will make your ideas clearer. This is particularly important for numbers, but it is also useful for other kinds of information.\n\n[E] Before you begin your presentation, remember to check the microphone, computer, and any other special tools you may be using. Make sure everything is in working order before you start talking so that there will be no interruptions due to breakdowns.\n\n[F] Something that is often overlooked but that is very important for an effective presentation is the location setup. Make sure that the seating is placed so that it allows everyone to see your slides and hear your voice. The chairs should be comfortable, too.\n\nQuestions 21 -27\n\nThe Marcy Corporation\n\nInformation for New Employees\n\nAll new employees at the Marcy Corporation are required to attend an orientation session during their first month of employment. The next orientation session will be held on March 21 in the company conference room. Employee benefits, payment policies, employee responsibilities, and other personnel matters will be discussed. Employees are requested to read the employee manual and submit the signed statement prior to attending the orientation.\n\nThe Marcy Corporation Employee Manual has been provided to inform our employees about the company’s procedures and policies. We ask each employee to take the time to read the manual carefully. After a thorough review of the manual, the statement below should be signed and returned to the employee’s supervisor by the date noted below. Every effort has been made to present the information in the manual in a clear and concise manner. If there are any questions regarding the content of the manual, they should be submitted in writing to Human Resources.\n\nStatement\n\nI, _____________________, have read a copy of the Marcy Corporation Employee Manual and am familiar with its contents. By signing below, I certify that I understand and accept the information contained in the Marcy Corporation Employee Manual and agree to abide by the Marcy Corporation’s policies.\n\n________________________\n\n(Employee signature)\n\nPlease submit by: March 15",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "type": "select",
+     "body": "15  Section A {{15}}\n\n16  Section B {{16}}\n\n17  Section C {{17}}\n\n18  Section D {{18}}\n\n19  Section E {{19}}\n\n20  Section F {{20}}",
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii"
+     ],
+     "answers": {
+      "15": "E",
+      "16": "A",
+      "17": "H",
+      "18": "F",
+      "19": "D",
+      "20": "C"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Complete the sentences below. Choose **NO MORE THAN THREE WORDS** from the text for each answer. Write your answers on lines 21-27 on your answer sheet.",
+     "type": "gap",
+     "body": "21  All {{21}} must participate in an orientation session.\n\n22  The {{22}} will take place in the company conference room.\n\n23  The manual should be read before {{23}}\n\n24  The employee manual contains information about the company’s {{24}}\n\n25  The signed statement should be submitted to {{25}}\n\n{{26}} will answer questions about the content of the manual.\n\n27  The due date for the signed statement is {{27}}",
+     "answers": {
+      "21": "New employees",
+      "22": "Next orientation session",
+      "23": "(attending) the orientation",
+      "24": "Procedures and policies",
+      "25": "The employee’s supervisor",
+      "26": "Human resources",
+      "27": "March 15"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Canoes Around the World\n\nMany cultures throughout the world have developed some form of canoe—a long, slender, open boat powered by handheld paddles. In each case, the technologies and materials used to construct the canoe reflect the resources available to that particular culture. There are three basic types of canoe: the frame-andbark canoe, the dugout, and the plank canoe. Developed by cultures on every continent since prehistoric times, canoes continue to be used today both for survival and for recreation.\n\nThe birch-bark canoe, an example of the frame-and-bark type of construction, was developed in the region that is now the northeastern United States and eastern Canada. Native Americans constructed birch-bark canoes by building a frame from spruce wood and then using roots to stitch pieces of birch bark over the frame. In areas where birch was not available, bark from elm or spruce trees was used instead. After the bark was sewn to the frame, the canoes were then sealed with a mixture of spruce gum and bear grease. These substances worked very well to make the boat watertight. Birch-bark canoes were lightweight and thus easily portaged around waterfalls or from lake to lake. Most were designed to hold no more than two or three people and were used for lake and river travel. When Europeans opened up the fur trade in North America in the seventeenth century, the French traders used larger versions (30 to 40 feet in length) to transport furs in large quantities across the Great Lakes for shipment back to Europe.\n\nThe dugout—a canoe created from a single tree trunk—has been used in many areas throughout the world. Simple versions of hollowed-out logs were used by native peoples throughout much of North America. Coastal groups such as the Haida and Tlinglit in the Pacific Northwest developed large dugout crafts 60 feet or longer that could carry large numbers of people on the ocean for trade, warfare, fishing, whaling, and travel to ceremonial gatherings. First, the outer and inner bark around the entire circumference of a tall, straight tree, often a cedar or redwood, was removed. This process, called girdling, cuts off the flow of sap, thus killing the tree and making it easier to chop down. Then the tree was felled and cut to the appropriate length. The opening of the dugout was created by repeatedly burning the wood, then carving it out with tools. In early times, stone tools were used, but later metal tools came into use. Once the canoe was carved out, the boat builders filled it with water and brought the water to a boil using stones heated on a fire. This softened the wood and the weight of the water caused the walls of the canoe to bow outward, giving it more width than the original girth of the tree.\n\nThe ocean-going Chumash people of what is now southern California developed the tomol, or plank canoe. They created their canoes by cutting planks from redwood trees, carving and shaping them into a canoe without any frame. They lashed the planks together by drilling holes and tying them with cords. Pitch from pine trees and tar, also found locally, were used between the planks and over the entire hull for waterproofing.\n\nThe canoe played a major role in the spread of all the Pacific Island cultures. These cultures developed outrigger and double-hulled dugout canoes. Outriggers have one or more parallel floats attached to a dugout canoe with poles for increased stability in ocean waves. Double-hulled canoes have a platform between two parallel dugouts. These highly stable designs, combined with sails, enabled the Polynesians to go on epic ocean journeys and to inhabit far-flung islands. Several families (or as many as 200 people in the largest vessels), could sail in each of these double-hulled canoes with food, water, and domesticated plants and animals across huge expanses of ocean, and in this way the Polynesian people spread throughout the Pacific, establishing new communities on previously uninhabited islands.\n\nIn areas of dense rain forest throughout the world, including the Amazon basin, and parts of Africa and Asia, river travel with dugouts was, and in many cases still is, the primary means of transportation. In West Africa, large war canoes capable of transporting many fighters were carved from single trees.\n\nDescendants of the ancient canoes are still widely used today. Traditional cultures around the world still use dugout canoes for fishing and transportation. Today’s modern recreational canoes, while now often constructed with aluminum, fiberglass, wood, and canvas, plastic, and other synthetic materials, still retain the shape and basic design of the birch-bark canoes developed in the distant past. The catamaran sailboat, widely used in racing, is a direct descendant of the double-hulled sailing canoe used thousands of years ago by the Polynesian cultures.",
+   "groups": [
+    {
+     "title": "Questions 28–34",
+     "instructions": "Look at the following descriptions, Questions 28—34, of the different types of canoes. Match each description with the correct canoe, A, B, or C. Write the correct letter, A, B, or C, on lines 28—34 on your answer sheet.",
+     "type": "select",
+     "body": "28 held together with rope\n\n29 made from a hollowed-out log\n\n30 made waterproof with gum and grease\n\n31 constructed with the use of both fire and water\n\n32 easy to carry over land\n\n33 sealed with pitch and tar\n\n34 made to carry just a few people\n\nTYPES OF CANOES\n\n28  {{28}}\n\n29  {{29}}\n\n30  {{30}}\n\n31  {{31}}\n\n32  {{32}}\n\n33  {{33}}\n\n34  {{34}}\n\n- **A**  birch-bark\n- **B**  dugout\n- **C**  plank",
+     "options": [
+      "A  birch-bark",
+      "B  dugout",
+      "C  plank"
+     ],
+     "answers": {
+      "28": "C",
+      "29": "B",
+      "30": "A",
+      "31": "B",
+      "32": "A",
+      "33": "C",
+      "34": "A"
+     }
+    },
+    {
+     "title": "Questions 35–40",
+     "instructions": "Complete the summary below. Choose **NO MORE THAN TWO WORDS** from the text for each answer. Write your answers on lines 35—40 on your answer",
+     "type": "gap",
+     "body": "Polynesians turned dugout canoes into outrigger canoes by attaching {{35}} to them. Double-hulled canoes were made by connecting two outrigger canoes with {{36}} Because they could travel over {{37}} of ocean in these canoes, Polynesians were able to inhabit islands all across the Pacific Ocean. In West Africa, large war canoes were used to carry {{38}} Today,39______canoes are made of modern materials such as aluminium, fiberglass, and plastic. These modern canoes are similar in form to {{40}} canoes.\n\n39  {{39}}",
+     "answers": {
+      "35": "Parallel floats",
+      "36": "A platform",
+      "37": "Huge expanses",
+      "38": "Many fighters",
+      "39": "(modern) recreational",
+      "40": "Birch-bark"
+     }
+    }
+   ]
+  }
+ ]
+}

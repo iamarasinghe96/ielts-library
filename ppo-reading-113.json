@@ -1,0 +1,208 @@
+{
+ "id": "ppo-reading-113",
+ "module": "reading",
+ "title": "GT Reading Test 113",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-113/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "Manly Beaches\n\nNext time you visit Manly, 30 minutes by ferry from the centre of Australia’s biggest city, Sydney, try some of these less famous beaches\n\n[A] Fairy Bower\n\nLocated in a marine protection area, the water is perfect for paddling, snorkelling or even scuba diving. There is a small gift shop for unusual souvenirs, and a kiosk that rents stand-up paddleboards. Buses do not stop nearby so a walk is necessary.\n\n[B] North Steyne\n\nThis popular beach is a little further from the ferry than the main beach and it always feels less crowded. North Steyne has professional lifeguards on duty, but the surf can be hazardous so check conditions if swimming with young ones. If you want to try surfing for the first time, Manly Surf School operates out of the surf club located on the beach. Please note that boards are reserved for students and are not available for rent.\n\n[C] Delwood\n\nDelwood’s secluded cove is a scenic walk from the ferry along the harbour walkway. There are no shops, so bring a picnic and have a peaceful swim off the rocks. You’ll probably have the beach to yourself.\n\n[D] Little Manly\n\nThis popular harbour beach has a net that encloses the swimming area. It is a good option for families as the protected area makes it easy to keep an eye on kids playing in the water. There is also a large playground, a public barbecue that anyone can use and toilet facilities, which make this a great spot for a family day out.\n\n[E] East Esplanade\n\nLocated next to Manly Wharf, East Esplanade is a popular spot all day. There is no beach closer to the ferry or buses than this one. Kayakers meet for a paddle here as the sun rises, and daytrippers sit on the sand during the day. People get together on the grass after work, and bring drinks, snacks and music to watch the sun go down.\n\n[F] Shelly Beach\n\nThis is the best spot if you don’t like big waves. Rent a beach chair or head straight to the Boathouse Cafe, the perfect place for breakfast or lunch. Please note that Shelly Beach gets overly crowded at times, so avoid it on a sunny weekend afternoon.\n\nSydney Water: advice for customers paying a bill\n\nAbout your bill\n\nSydney Water services over five million people in greater Sydney, and if you own a property, you’ll get a bill from us. Generally, this is just for your water and wastewater services, but there could be other charges. We send most bills quarterly, after we’ve read the meter. If your property has no meter, we send the bill at the start of each quarter.\n\nWhen do we send the bill?\n\nIf you’d like monthly bills, simply ask us to read your meter monthly. It costs $32.52 a quarter to be billed this way and this additional fee will appear on the first bill each quarter. To arrange it, just call us on 13 20 92.\n\nWhat if you can’t pay the bill?\n\nWe understand that it might be hard to pay your bill. If you’re having difficulties, we have a range of options to help. If you receive a pension, we may give you a reduction on your bill, but you must own and live in your home to qualify for this.\n\nHow can you get your billing history?\n\n- Register for eBill. When you register for Sydney Water’s online billing facility, eBill, you’ll be able to see your past bills at any time. Once you’re registered, you’ll stop getting paper bills and start getting electronic ones.\n- Still want paper bills? Simply cancel your registration after you have saved the electronic bills you need. Then you’ll go back to paper bills, but you won’t have access to the online bills after you cancel.\n- Contact us. Simply contact us and we’ll give you a statement that shows the amounts we charged you and the payments we received on your last five bills.\n- Need more history? If you need information that’s older than your last five bills, you need to pay $28.04 for a ‘billing record search statement’.\n\nHow do you stop a charge on a bill?\n\nWe’ll stop a fixed charge on your bill if a licensed plumber cuts off your water or wastewater service. Your plumber must apply for this disconnection and follow Sydney Water’s standard procedures.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Look at the six beach descriptions, A-F. For which beaches are the following statements true?",
+     "type": "select",
+     "body": "1  You can buy food at this beach. {{1}}\n\n2  You can learn to do a sport at this beach. {{2}}\n\n3  This beach can be uncomfortably busy. {{3}}\n\n4  Adults can supervise their children without much difficulty at this beach. {{4}}\n\n5  This beach is nearest to public transport. {{5}}\n\n6  People are employed to supervise swimmers at this beach. {{6}}\n\n7  You can hire sports equipment at this beach. {{7}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "1": "F",
+      "2": "B",
+      "3": "F",
+      "4": "D",
+      "5": "E",
+      "6": "B",
+      "7": "A"
+     }
+    },
+    {
+     "title": "Questions 8–14",
+     "instructions": "Do the following statements agree with the information given in the text? In boxes 8-14 on your answer sheet, write **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 8,
+       "q": "All property owners receive Sydney Water bills.",
+       "a": "TRUE"
+      },
+      {
+       "n": 9,
+       "q": "Customers who don’t have a water meter must pay an extra charge.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 10,
+       "q": "Customers who choose to receive a bill every month pay extra.",
+       "a": "TRUE"
+      },
+      {
+       "n": 11,
+       "q": "Pensioners who live in rented accommodation might get a discount.",
+       "a": "TRUE"
+      },
+      {
+       "n": 12,
+       "q": "Customers registered for eBill receive both paper and electronic bills.",
+       "a": "FALSE"
+      },
+      {
+       "n": 13,
+       "q": "Customers who request information from the period before their last five bills must pay a fee.",
+       "a": "TRUE"
+      },
+      {
+       "n": 14,
+       "q": "A fixed charge can be avoided when the water supply is disconnected by a licensed plumber.",
+       "a": "TRUE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Company car parking policy\n\nDG Contracts recognises that many people working in the organisation require a vehicle for business purposes and aims to provide parking facilities for as many individuals as possible. However, car parking provision is limited. DG Contracts therefore actively encourages staff to reduce their carbon footprint by using public transport, walking or cycling, or by organising ways of sharing the use of cars.\n\nThe car parking policy aims to allocate parking on a fair and equitable basis with spaces being given first to those employees who claim above a certain mileage of travel for business purposes. Individuals who are allocated a parking space will be issued with a parking permit and a number which corresponds to a car parking space. If there are any non-allocated car parking spaces, these can be utilised by employees on a first-come, first-served basis. In some cases, designated parking areas are required for company vehicles, which must be parked securely at night. However, employees may park in these areas in the daytime.\n\nIf any individual leaves the company prior to the expiry of their parking permit, this will be handed on to the member of staff who acts as their replacement, assuming that this person requires it. If any individual who has been issued a parking permit takes maternity leave or is signed off work for a lengthy period, their parking permit will be reallocated to the staff member appointed as cover for this individual during their absence.\n\nEmployees who park their cars in a DG company car park do so at their own risk and must follow the rules laid down in the parking policy. If you have any complaints concerning any aspect of car parking at DG company car parks, please address them to the HR Manager.\n\nEnsuring safety in the office\n\nIt’s fairly obvious that safety and health hazards can exist on worksites filled with heavy machinery and equipment. However, a surprising number of hazards can also be present in the office.\n\nThe most common types of injuries are slips, trips and falls. Boxes, files and other items piled in walkways can create a tripping hazard. Be certain that all materials are safely stored in their proper location to prevent build-up of clutter. Further, in addition to posing an electrical hazard, stretching wires across walkways creates a tripping hazard, so ensure they are properly secured and covered.\n\nStanding on rolling office chairs is a significant fall hazard. Workers who need to reach something at an elevated height should use a stepladder, which must be fully opened and placed on level ground.\n\nWorkers can collide when making turns in the hallways and around blind corners. This can be prevented by installing mirrors in these places so workers can see who is coming. Floors may also present a hazard. Marble or tile can become very slippery, particularly when wet. The use of carpets can help to reduce falls and can be especially helpful at main doors, where workers are likely to be coming in with wet shoes.\n\nAnother type of injury comes from workers being struck by an object. Filing cabinets may be in danger of tipping over if drawers are left open, and filing cabinets and desks may also create a tripping hazard if they are not properly closed. High piles of materials and equipment can cause major injuries if they are knocked over. Heavy objects should always be stored close to the ground, and the load capacity of shelves should never be exceeded.\n\nBecause office workers spend most of their day seated at a desk, they are prone to strains and other injuries related to posture and repetitive movement. Desks, seating, monitor stands, etc. should all be adjustable in order to accommodate the widest possible range of employees. Typing from hard copy can lead to neck strain if a worker is forced to look down repeatedly to the desk at the document being copied and back to the computer screen. This can be prevented by providing holders, which help to prevent muscle imbalance by positioning the document at the same level as the screen. Another cause of neck injuries is incorrect placement of the computer mouse – this should always be kept beside the keyboard, and at the same level.\n\n- the mouse is placed next to the computer keyboard",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Complete the sentences below. Choose **ONE** WORD ONLY from the text for each answer.",
+     "type": "gap",
+     "body": "15  Parking is limited, so the use of alternative methods of transport and the {{15}} of cars is encouraged.\n\n16  Staff with the highest {{16}} are given parking spaces first.\n\n17  Some parking spaces are reserved for company vehicles during the {{17}} but may be used by staff at other times.\n\n18  If an employee leaves the company permanently, their parking space will normally be given to their {{18}}\n\n19  If an employee takes extended leave, their parking space will be given to the person who provides {{19}} for the absent employee.\n\n20  All {{20}} about car parking should be sent to the HR Manager.",
+     "answers": {
+      "15": "Sharing",
+      "16": "Mileage",
+      "17": "Night",
+      "18": "Replacement",
+      "19": "Cover",
+      "20": "Complaints"
+     }
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Complete the notes below. Choose **ONE** WORD ONLY from the text for each answer.",
+     "type": "gap",
+     "body": "Making sure offices are safe\n\nTo prevent slips, trips, falls and collisions, ensure that\n\n- boxes, files, etc. are correctly stored\n- items such as {{21}} do not create a tripping hazard\n- workers do not use {{22}} to reach high object\n- {{23}} are fixed at corners\n- floors are covered by {{24}} especially at entrances\n\nTo prevent injuries caused by objects, ensure that\n\n- {{25}} in office furniture are kept closed\n- objects which are heavy are kept near the floor\n\nTo prevent injuries due to posture and repetitive movement ensure that\n\n- office furniture is {{26}}\n- {{27}} are provided for documents",
+     "answers": {
+      "21": "Wires",
+      "22": "Chairs",
+      "23": "Mirrors",
+      "24": "Carpets",
+      "25": "Drawers",
+      "26": "Adjustable",
+      "27": "Holders"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Roman Roads\n\n[A] The long straight roads built by the Romans have in many cases become just as famous in history as their greatest emperors and generals. Building upon more ancient routes and creating a huge number of new ones Roman engineers were fearless in their plans to join one point to another in as straight line as possible whatever the difficulties in geography and the costs in manpower. Consequently roads required bridges tunnels, viaducts and many other architectural and engineering features to create a series of breathtaking but highly useful monuments which spread from Europe to eastern parts of the Roman Empire.\n\n[B] The Romans did not invent roads, but as in so many other areas, they took an idea which went back as far as the Bronze Age and extended that concept daring to squeeze from it the fullest possible potential. The first and most famous great Roman road was the Via Appia or Appian Way. Constructed from 312 BCE and covering 196 kilometers it linked Rome to ancient Capua in Italy in as straight a line as possible and was appropriately known to the Romans as the Regina Viarum or ‘Queen of Roads’. Much like a modern highway it bypassed small towns along the way and it largely ignored geographical obstacles. The road would later be extended to 569 kilometers in length.\n\n[C] The network of public Roman roads covered over 120,000 kilometers. Besides permitting the rapid deployment of troops and more importantly the wheeled vehicles which supplied them with food and equipment, Roman roads allowed for an increase in trade and cultural exchange. Roads were also one of the ways Rome could demonstrate its authority. For this reason, many roads began and ended in a triumphal arch, and the imperial prestige associated with a road project was demonstrated in the fact that roads were very often named after the officials who funded them; for example, the Via Appia takes its name from the Roman magistrate Appius Claudius Caecus.\n\n[D] To achieve the objective of constructing the shortest routes possible between two points, all manner of engineering difficulties had to be overcome. Once extensive surveying had been carried out, to ensure the proposed route was actually straight and to determine what various engineering methods were needed, marshes had to be drained, forests cut through, creeks diverted, bedrock channelled, mountainsides cut into rivers crossed with bridges, valleys traversed with viaducts and tunnels built through mountains. When all that was done, roads had to be levelled, reinforced with support walls or terracing and then, of course, maintained which they were for over 800 years.\n\n[E] Major roads were around a standard 4.2 metres wide, which was enough space for two vehicles to pass each other. First a trench was dug in the earth, and a layer of large stones was used to form the foundation. This was followed by a substantial deposit of smaller broken materials – often crushed brick was used for this purpose, and on top of this, a layer of fine gravel was added. This upper section of the road was referred to as the nucleus and was then surfaced with blocks or slabs. Mountain roads might also have ridges running across the surface of the slabs, to give animals better grip, and have ruts cut into the stone to guide wheeled vehicles.\n\nRoads were purposely inclined slightly from the centre down to the kerb to allow rainwater to run off along the sides. Many also had parallel ditches that collected the runoff and formed a drainage canal on each side of the road. A path of packed gravel for pedestrians typically ran along each side of the road, varying in width from 1 to 3 metres. Separating the path from the road were the kerb stones, which were regular upright slabs. Busier stretches of main roads had areas where vehicles could pull over, and some of these had services for travellers and their animals. Milestones were also set up at regular intervals along the road and these often recorded who was responsible for the upkeep of that stretch of the road and what repairs had been made.\n\n[F] Lasting symbols of the imagination of Roman engineers are the many arched bridges and viaducts still standing today that helped achieve the engineers’ straight-line goal. The Romans built to last, and the piers of bridges which crossed rivers, for example, were often built with a resistant prow-shape and used massive durable blocks of stone, while the upper parts might be built of stone blocks strengthened with iron clamps. Perhaps the most impressive bridge was at Narni; 180 metres long, 8 metres wide and as high as 33 metres, it had 4 massive semicircular arches, one of which, stretching 32.1 metres, ranks as one of the longest block-arch spans in the ancient world. Recently hit by earthquakes, it is now having to undergo restoration work to repair the effects.\n\nSuch was the engineering and surveying skill of the Romans that many of their roads have provided the basis for hundreds of today’s routes across Europe and the Middle East. Many roads in Italy still use the original Roman name for certain stretches, and some bridges, such as at Tre Ponti in Venice, still carry road traffic today.",
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instructions": "The text has six sections, A-F. Which section mentions the following?",
+     "type": "select",
+     "body": "28  the various functions of Roman roads {{28}}\n\n29  reference to some current remains of Roman road building {{29}}\n\n30  a description of preparations for building a road {{30}}\n\n31  the period in history when road building began {{31}}\n\n32  the consequence of damage caused by a natural disaster {{32}}\n\n33  the total distance once crossed by Roman roads {{33}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "answers": {
+      "28": "C",
+      "29": "F",
+      "30": "D",
+      "31": "B",
+      "32": "F",
+      "33": "C"
+     }
+    },
+    {
+     "title": "Questions 34–37",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 34,
+       "q": "Which aspect of Roman road building does the writer mention in Section A?",
+       "options": [
+        "the strength and permanence of the roads",
+        "the magnificence and practicality of the roads",
+        "the number of people involved in building",
+        "the powerful people who financed the roads"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 35,
+       "q": "The writer compares the Appian Way to a modern highway because",
+       "options": [
+        "it was lengthened over time.",
+        "it took a long time to construct.",
+        "It was used by a large number of travellers.",
+        "it was designed to avoid certain areas."
+       ],
+       "a": "D"
+      },
+      {
+       "n": 36,
+       "q": "According to the writer, the purpose of the triumphal arches was to",
+       "options": [
+        "display the power of Rome.",
+        "celebrate the opening of a road.",
+        "show the name of important roads.",
+        "provide access for important officials."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 37,
+       "q": "What common use of a milestone is mentioned in Section E?",
+       "options": [
+        "indicating to travellers the total length of the road",
+        "highlighting areas of the road that needed repair",
+        "noting details regarding the maintenance of the road",
+        "marking rest places along the road for travellers and their animals"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 38–40",
+     "instructions": "Label the diagram below. Choose **NO MORE THAN TWO WORDS** from the text for each answer.",
+     "type": "gap",
+     "body": "[IMAGE: images/113 - IELTS General Reading Test 113/01_test-113-min.png]\n\n38  {{38}}\n\n39  {{39}}\n\n40  {{40}}",
+     "answers": {
+      "38": "(fine) gravel",
+      "39": "Animals",
+      "40": "(crushed) brick"
+     }
+    }
+   ]
+  }
+ ]
+}

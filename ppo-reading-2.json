@@ -1,0 +1,273 @@
+{
+ "id": "ppo-reading-2",
+ "module": "reading",
+ "title": "GT Reading Test 2",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-2/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–13.",
+   "passage": "use of university grounds by vehicular traffic\n\nThe University grounds are private.\n\nThe University authorities only allow authorised members of the University, visitors and drivers of vehicles servicing the University to enter the grounds.\n\nMembers of staff who have paid the requisite fee and display the appropriate permit may bring a vehicle into the grounds. A University permit does not entitle them to park in Hall car parks however, unless authorised by the Warden of the Hall concerned.\n\nStudents may not bring vehicles into the grounds during the working day unless they have been given special permission by the Security Officer and have paid for and are displaying an appropriate entry permit. Students living in Halls of Residence must obtain permission from the Warden to keep a motor vehicle at their residence.\n\nStudents are reminded that if they park a motor vehicle on University premises without a valid permit, they will be fined £20\n\nPATIENT INFORMATION LEAFLET\n\nThe name of your medicine is Borodine tablets\n\n| What are Borodine Tablets used for? / Borodine tablets are used to help relieve hay fever and conditions due to allergies in particular skin reactions and a runny nose. / It is not recommended that Borodine tablets are given to children under 12 years of age or pregnant or breastfeeding women. / BEFORE YOU TAKE Borodine Tablets / In some circumstances it is very important not to take Borodine tablets. If you ignore these instructions this medicine could affect your heart rhythm. / Are you taking oral medicines for fungal infections? / Have you suffered a reaction to medicines containing Borodine before? / Do you suffer from any liver, kidney or heart disease? / If the answer to any of these questions is YES do not take Borodine tablets before consulting your doctor. | After taking Borodine tablets / Borodine tablets like many other medicines may cause side effects in some people. / If you faint, stop taking Borodine tablets and tell your doctor immediately. / In addition Borodine tablets may cause problems with your vision, hair loss, depression or confusion, yellowing of your skin or your eyes. / If you have these effects whilst taking Borodine tablets tell your doctor immediately. / Other side effects are dizziness or headaches and indigestion or stomach ache. However, these effects are often mild and usually wear off after a few days’ treatment. If they last for more than a few days tell your doctor. |\n\nQuestions 6-13\n\nLook at the patient information leaflet on the following page.\n\nMatch each of the following sentences with TWO possible endings A-M from the box below.\n\nExample\n\nBorodine table should not be given to …… A and M",
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instructions": "Look at the information on the following reading passage about the use of vehicles in the University grounds. **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the passage Example",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 1,
+       "q": "University employees do not need to pay for their parking permits.",
+       "a": "FALSE"
+      },
+      {
+       "n": 2,
+       "q": "Parking in Halls of Residence is handled by the Wardens of the Halls.",
+       "a": "TRUE"
+      },
+      {
+       "n": 3,
+       "q": "Having a University permit does not allow staff to park at Halls.",
+       "a": "TRUE"
+      },
+      {
+       "n": 4,
+       "q": "Parking permits cost ￡20 a year.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 5,
+       "q": "Students living in Hall do not need permission to park in Hall car parks.",
+       "a": "FALSE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–7",
+     "type": "select",
+     "body": "Borodine tablets might be used to treat______\n\n6  {{6}}\n\n7  {{7}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "answers": {
+      "6": "D",
+      "7": "I"
+     }
+    },
+    {
+     "title": "Questions 8–9",
+     "type": "select",
+     "body": "You must ask your doctor before taking Borodine tablets if you are already being treated for ______\n\n8  {{8}}\n\n9  {{9}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+     ],
+     "answers": {
+      "8": "G",
+      "9": "J"
+     }
+    },
+    {
+     "title": "Questions 10–11",
+     "type": "select",
+     "body": "You do not need to consult your doctor immediately if Borodine tablets give you ______\n\n10  {{10}}\n\n11  {{11}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answers": {
+      "10": "B",
+      "11": "C"
+     }
+    },
+    {
+     "title": "Questions 12–13",
+     "type": "select",
+     "body": "You must consult your doctor at once if you find Borodine tablets cause______\n\nPossible Endings\n\n12  {{12}}\n\n13  {{13}}\n\n- **A**  children under 12 years of age.\n- **B**  a headache.\n- **C**  an uncomfortable feeling in your stomach.\n- **D**  symptoms similar to a cold.\n- **E**  a change in your skin colour.\n- **F**  anything treated by a prescription medicine.\n- **G**  a kidney complaint.\n- **H**  a whitening of the eyes.\n- **I**  sore or broken skin.\n- **J**  a fungal infection.\n- **K**  a feeling of sadness.\n- **L**  shortness of breath.\n- **M**  a woman expecting a child.",
+     "options": [
+      "A  children under 12 years of age.",
+      "B  a headache.",
+      "C  an uncomfortable feeling in your stomach.",
+      "D  symptoms similar to a cold.",
+      "E  a change in your skin colour.",
+      "F  anything treated by a prescription medicine.",
+      "G  a kidney complaint.",
+      "H  a whitening of the eyes.",
+      "I  sore or broken skin.",
+      "J  a fungal infection.",
+      "K  a feeling of sadness.",
+      "L  shortness of breath.",
+      "M  a woman expecting a child."
+     ],
+     "answers": {
+      "12": "E",
+      "13": "K"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 14–26.",
+   "passage": "west thames college – background information for candidates\n\nWest Thames College (initially known as Hounslow Borough College) came into existence in 1976 following the merger of Isleworth Polytechnic with part of Chiswick Polytechnic. Both parent colleges, in various guises, enjoyed a long tradition of service to the community dating back to the 1890s.\n\nThe college is located at London Road, Isleworth, on a site occupied by the Victorian house of the Pears family, Spring Grove House. An earlier house of the same name on this site had been the home of Sir Joseph Banks, the botanist who named Botany Bay with Captain Cook in 1770. Later he founded Kew Gardens.\n\nSituated at the heart of West London, West Thames College is ideally placed to serve the training and education needs of local industry and local people. But its influence reaches much further than the immediate locality.\n\nUnder its former name, Hounslow Borough College, it had already established a regional, national and international reputation for excellence. In fact, about eight per cent of its students come from continental Europe and further afield, whilst a further 52 per cent are from outside the immediate area. Since 1 April 1993, when it became independent of the local authority and adopted its new title, West Thames College has continued to build on that first class reputation.\n\nThese days there is no such thing as a typical student. More than half of West Thames college’s 6000 students are over 19 years old. Some of these will be attending college part-time under their employers’ training schemes. Others will want to learn new skills purely out of interest, or out of a desire to improve their promotion chances, or they may want a change in career.\n\nThe college is also very popular with 16-18 year olds, who see it as a practical alternative to a further two years at school. They want to study in the more adult atmosphere the college provides. They can choose from a far wider range of subjects than it would be practical for a sixth form to offer. If they want to go straight into employment they can still study at college to gain qualifications relevant to the job, either on a day-release basis or through Network or the Modern Apprenticeship Scheme.\n\nWEST THAMES COLLEGE SERVICES FOR STUDENTS\n\n[A] As a full-time student at West Thames College you will have your own Personal mentor who will see you each week to guide you through your studies, and discuss any problems which may arise. We take a cooperative approach to the assessment of your work and encourage you to contribute to discussion.\n\n[B] This service provides specialist assistance and courses for those who need help to improve their writing, oral and numeracy skills for the successful completion of their college course. Help with basic skills is also available.\n\n[C] This service is available to anyone who is undecided as to which course to follow. It is very much a service for the individual, whatever your age, helping you to select the best option to suit your circumstances. The service includes educational advice, guidance and support, including a facility for accrediting your previous experience – the Accreditation of Prior Learning (APL). The Admissions Office is open Monday to Friday 9.00 am to 5.00 pm. All interviews are confidential and conducted in a relaxed and friendly atmosphere. Evening appointments are available on request.\n\n[D] The College Bookshop stocks a wide range of books, covering aspects of all courses, together with a good selection of stationery. It also supplies stamps, phone cards, blank videos and computer disks. The shop is open at times specified In the Student Handbook in the mornings, afternoons and evenings.\n\n[E] When students are weary from study and want the chance to relax and enjoy themselves with friends, they can participate in a number of recreational activities. Depending on demand, we offer a range of\n\nsporting activities including football, badminton, basketball, table tennis, volleyball, weight training and aerobics. For the non-sporting students we offer a debating society, video club, hair and beauty\n\nsessions, as well as a range of creative activities. Suggestions for activities from students are always welcome.\n\n[F] This confidential service is available if you have practical or personal difficulties during your course of study, whether of a financial or personal nature. Our Student Advisors can help you directly or put you in touch with someone else who can give you the help you need.\n\n[G] The College Nurses are there for general medical advice and for treatment of illness or injury. All visits are confidential. First aid boxes and fully-trained First Aiders are also on hand at various locations around the college.",
+   "groups": [
+    {
+     "title": "Questions 14–20",
+     "instructions": "Look at the introduction to West Thames College below and at the statements (Questions 14-20 ) below. In boxes 14-20 on your answer sheet write **TRUE** if the statement is true **FALSE** if the statement is false **NOT GIVEN** if the information is not given in the passage",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 14,
+       "q": "Chiswick Polytechnic was closed at the same time West Thames College was opened.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 15,
+       "q": "Most of the students at the college come from outside the local area.",
+       "a": "TRUE"
+      },
+      {
+       "n": 16,
+       "q": "The college changed its name to West Thames College in 1993.",
+       "a": "TRUE"
+      },
+      {
+       "n": 17,
+       "q": "There are currently 6000 students over the age of 19 attending the college.",
+       "a": "FALSE"
+      },
+      {
+       "n": 18,
+       "q": "Students under the age of 16 cannot attend any of the courses offered by the college.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 19,
+       "q": "The college offers a more mature environment in which to learn than a school.",
+       "a": "TRUE"
+      },
+      {
+       "n": 20,
+       "q": "There are fewer subjects to study in the sixth form of a school than at the college.",
+       "a": "TRUE"
+      }
+     ]
+    },
+    {
+     "title": "Questions 21–26",
+     "instructions": "Look at the West Thames College’s Services for Students on the following page. Each paragraph A-H describes a different service provided by the college. From the list below (i-xi) choose the most suitable summaries for paragraphs A, C and E-H. Write the appropriate number (i-xi) in boxes 21-26 on your answer sheet. NB There are more summaries than paragraphs, so you will not use them all.",
+     "type": "select",
+     "body": "- **i**  A shop for the books and stationery needed to study\n- **ii**  Counseling and welfare willing to listen, offer advice or arrange a referral\n- **iii**  An Examinations Office arranging exams and issuing certificates\n- **iv**  A Registrar’s Office handling all fee payments and related enquiries\n- **v**  A Medical service offering on-site assistance with health-related problems\n- **vi**  A tutorial system for regular one-to-one guidance, support and feedback\n- **vii**  Careers Advice helping students into employment\n- **viii**  An admissions Service providing assistance in choosing and applying for higher education courses\n- **ix**  A Student Union representing students on college committees\n- **x**  Clubs and societies for students’ free-time\n- **xi**  A Learning Support Service supporting students in studying, presenting information and handling numbers.\n\n21  Paragraph A {{21}}\n\nExample\n\nParagraph B xi\n\n22  Paragraph C {{22}}\n\nExample\n\nParagraph D i\n\n23  Paragraph E {{23}}\n\n24  Paragraph F {{24}}\n\n25  Paragraph G {{25}}\n\n26  Paragraph H {{26}}",
+     "options": [
+      "i  A shop for the books and stationery needed to study",
+      "ii  Counseling and welfare willing to listen, offer advice or arrange a referral",
+      "iii  An Examinations Office arranging exams and issuing certificates",
+      "iv  A Registrar’s Office handling all fee payments and related enquiries",
+      "v  A Medical service offering on-site assistance with health-related problems",
+      "vi  A tutorial system for regular one-to-one guidance, support and feedback",
+      "vii  Careers Advice helping students into employment",
+      "viii  An admissions Service providing assistance in choosing and applying for higher education courses",
+      "ix  A Student Union representing students on college committees",
+      "x  Clubs and societies for students’ free-time",
+      "xi  A Learning Support Service supporting students in studying, presenting information and handling numbers."
+     ],
+     "answers": {
+      "21": "F",
+      "22": "H",
+      "23": "J",
+      "24": "B",
+      "25": "E",
+      "26": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 27–40.",
+   "passage": "Read the following passage and answer questions 27-40.\n\nthe discovery of uranus\n\nSomeone once put forward an attractive though unlikely theory. Throughout the Earth’s annual revolution around the sun, there is one point of space always hidden from our eyes. This point is the opposite part of the Earth’s orbit, which is always hidden by the sun. Could there be another planet there, essentially similar to our own, but always invisible?\n\nIf a space probe today sent back evidence that such a world existed it would cause not much more sensation than Sir William Herschel’s discovery of a new planet, Uranus, in 1781. Herschel was an extraordinary man — no other astronomer has ever covered so vast a field of work — and his career deserves study. He was born in Hanover in Germany in 1738, left the German army in 1757, and arrived in England the same year with no money but quite exceptional music ability. He played the violin and oboe and at one time was organist in the Octagon Chapel in the city of Bath. Herschel’s was an active mind, and deep inside he was conscious that music was not his destiny; he therefore, read widely in science and the arts, but not until 1772 did he come across a book on astronomy. He was then 34, middle-aged by the standards of the time, but without hesitation he embarked on his new career, financing it by his professional work as a musician. He spent years mastering the art of telescope construction, and even by present-day standards his instruments are comparable with the best.\n\nSerious observation began 1774. He set himself the astonishing task of ‘reviewing the heavens’, in other words, pointing his telescope to every accessible part of the sky and recording what he saw. The first review was made in 1775; the second, and most momentous, in 1780-81. It was during the latter part of this that he discovered Uranus. Afterwards, supported by the royal grant in recognition of his work, he was able to devote himself entirely to astronomy. His final achievements spread from the sun and moon to remote galaxies (of which he discovered hundreds), and papers flooded from his pen until his death in 1822. Among these, there was one sent to the Royal Society in 1781, entitled An Account of a Comet. In his own words:\n\nOn Tuesday the 13th of March, between ten and eleven in the evening, while I was examining the small stars in the neighbourhood of H Geminorum, I perceived one that appeared visibly larger than the rest; being struck with its uncommon magnitude, I compared it to H Geminorum and the small star in the quartile between Auriga and Gemini, and finding it to be much larger than either of them, suspected it to be a comet.\n\nHerschel’s care was the hallmark of a great observer; he was not prepared to jump any conclusions. Also, to be fair, the discovery of a new planet was the last thought in anybody’s mind. But further observation by other astronomers besides Herschel revealed two curious facts. For the comet, it showed a remarkably sharp disc; furthermore, it was moving so slowly that it was thought to be a great distance from the sun, and comets are only normally visible in the immediate vicinity of the sun. As its orbit came to be worked out the truth dawned that it was a new planet far beyond Saturn’s realm, and that the ‘reviewer of the heavens’ had stumbled across an unprecedented prize. Herschel wanted to call it georgium sidus (Star of George) in honour of his royal patron King George III of Great Britain. The planet was later for a time called Herschel in honour of its discoverer. The name Uranus, which was first proposed by the German astronomer Johann Elert Bode, was in use by the late 19th century.\n\nUranus is a giant in construction, but not so much in size; its diameter compares unfavourably with that of Jupiter and Saturn, though on the terrestrial scale it is still colossal. Uranus’ atmosphere consists largely of hydrogen and helium, with a trace of methane. Through a telescope the planet appears as a small bluish-green disc with a faint green periphery. In 1977, while recording the occultation 1 of a star behind the planet, the American astronomer James L. Elliot discovered the presence of five rings encircling the equator of Uranus. Four more rings were discovered in January 1986 during the exploratory flight of Voyager 2 2 , In addition to its rings, Uranus has 15 satellites (‘moons’), the last 10 discovered by Voyager 2 on the same flight; all revolve about its equator and move with the planet in an east—west direction. The two largest moons, Titania and Oberon, were discovered by Herschel in 1787. The next two, Umbriel and Ariel, were found in 1851 by the British astronomer William Lassell. Miranda, thought before 1986 to be the innermost moon, was discovered in 1948 by the American astronomer Gerard Peter Kuiper.",
+   "groups": [
+    {
+     "title": "Questions 27–31",
+     "instructions": "Complete the table below. Write a date for each answer. Write your answers in boxes 27-31 on your answer sheet.",
+     "type": "gap",
+     "body": "| Event | Date |\n| Example: William Herschel was born | Answer – 1738 |\n| Herschel began investigating astronomy | {{27}} |\n| Discovery of the planet Uranus | {{28}} |\n| Discovery of the moons Titania and Oberon | {{29}} |\n| First discovery of Uranus’ rings | {{30}} |\n| Discovery of the last 10 moons of Uranus | {{31}} |",
+     "answers": {
+      "27": "1772",
+      "28": "1781",
+      "29": "1787",
+      "30": "1977",
+      "31": "1986"
+     }
+    },
+    {
+     "title": "Questions 32–36",
+     "instructions": "Do the following statements reflect the claims of the writer of the Reading Passage? In boxes 32-36 on your answer sheet write **YES** if the statement reflects the claims of the writer **NO** if the statement contradicts the writer **NOT GIVEN** if it is impossible to say what the writer thinks about this Example",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 32,
+       "q": "It is improbable that there is a planet hidden behind the sun.",
+       "a": "YES"
+      },
+      {
+       "n": 33,
+       "q": "Herschel knew immediately that he had found a new planet.",
+       "a": "NO"
+      },
+      {
+       "n": 34,
+       "q": "Herschel collaborated with other astronomers of his time.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 35,
+       "q": "Herschel’s newly-discovered object was considered to be too far from the sun to be a comet.",
+       "a": "YES"
+      },
+      {
+       "n": 36,
+       "q": "Herschel’s discovery was the most important find of the last three hundred years.",
+       "a": "NOT GIVEN"
+      }
+     ],
+     "options": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Complete each of the following statements (Questions 37-40) with a name from the Reading Passage. Write your answers in boxes 37-40 on your answer sheet.",
+     "type": "gap",
+     "body": "The suggested names of the new planet started with ______ {{37}}, then ______ {{38}}, before finally settling on Uranus. The first five rings around Uranus were discovered by ______ {{39}} From 1948 until 1986, the moon ______ {{40}} was believed to be the moon closest to the surface of Uranus.",
+     "answers": {
+      "37": "Georgium sidus",
+      "38": "Herschel",
+      "39": "James L. Elliot",
+      "40": "Miranda"
+     }
+    }
+   ]
+  }
+ ]
+}

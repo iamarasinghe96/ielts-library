@@ -1,0 +1,231 @@
+{
+ "id": "ppo-listening-51",
+ "module": "listening",
+ "title": "Listening Test 51",
+ "source": "https://practicepteonline.com/ielts-listening-test-51/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Complete the form below. Write **NO MORE THAN TWO WORDS OR A NUMBER**.",
+     "type": "gap",
+     "body": "Client Details\n\nName: Andrew Peterson\n\nEducational qualification: Degree in {{1}}\n\nPrevious job: {{2}}\n\nHobbies: {{3}}\n\nMain skills: {{4}}\n\nExpected salary ($): {{5}}\n\nCan start? {{6}}\n\nOther? {{7}}",
+     "answers": {
+      "1": "engineering",
+      "2": "car salesman",
+      "3": "chess",
+      "4": "electronics",
+      "5": "1200",
+      "6": "immediately",
+      "7": "Spanish"
+     }
+    },
+    {
+     "type": "multi",
+     "title": "Questions 8–10",
+     "instructions": "Choose **THREE** letters from A-G. Which **THREE** qualities do employers most value in their staff?",
+     "n": [
+      8,
+      9,
+      10
+     ],
+     "q": "________",
+     "options": [
+      "Problem solving skills",
+      "Diligence",
+      "Experience",
+      "Flexible hours",
+      "Independent thinking",
+      "Good personality",
+      "Qualifications"
+     ],
+     "a": [
+      "A",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–15",
+     "instructions": "Answer the questions. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "11  What does the centre provide first? {{11}}\n\n12  What is important to control? {{12}}\n\n13  What does the centre assess? {{13}}\n\n14  How often is the exercise schedule reviewed? {{14}}\n\n15  How many exercise programs are available? {{15}}",
+     "answers": {
+      "11": "consultations",
+      "12": "diet",
+      "13": "fitness",
+      "14": "monthly",
+      "15": "three"
+     }
+    },
+    {
+     "title": "Questions 16–20",
+     "instructions": "Write the correct letter A-G next to questions 16-20. Which place is best for",
+     "type": "select",
+     "body": "16  developing confidence {{16}}\n\n17  reducing stress {{17}}\n\n18  building fitness {{18}}\n\n19  meeting others {{19}}\n\n20  finding information {{20}}\n\n- **A**  Jogging machines\n- **B**  Yoga studio\n- **C**  Weight units\n- **D**  Front-desk area\n- **E**  Squash courts\n- **F**  Shower blocks\n- **G**  Swimming pool",
+     "options": [
+      "A  Jogging machines",
+      "B  Yoga studio",
+      "C  Weight units",
+      "D  Front-desk area",
+      "E  Squash courts",
+      "F  Shower blocks",
+      "G  Swimming pool"
+     ],
+     "answers": {
+      "16": "C",
+      "17": "A",
+      "18": "E",
+      "19": "F",
+      "20": "B"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "The position needs someone good at",
+       "options": [
+        "computers",
+        "dealing with people",
+        "arts"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "The directors will select someone from the faculty of",
+       "options": [
+        "arts",
+        "computing",
+        "business"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 23,
+       "q": "The position will require the person to",
+       "options": [
+        "work long hours",
+        "train others",
+        "do weekend work"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 24,
+       "q": "The position will come with a",
+       "options": [
+        "car",
+        "parking space",
+        "much better salary"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 25,
+       "q": "The best aspect of the job is it",
+       "options": [
+        "gives more responsibility",
+        "comes with a private office",
+        "is a step to higher positions"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instructions": "Complete the table below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Candidates\n\n|  | Steven | Abdul | Lek | Oscar |\n| Years of experience | {{26}} | 7 | 8 | 12 |\n| Qualification | MBA | {{27}} | Degree | Certificates |\n| Possible concerns | {{28}} | Limited English | {{29}} | {{30}} |",
+     "answers": {
+      "26": "7|seven",
+      "27": "MBP",
+      "28": "not stable",
+      "29": "bad attitude",
+      "30": "health problems"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–33",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Caves are",
+       "options": [
+        "often ignored",
+        "mostly in remote areas",
+        "often difficult to explore"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 32,
+       "q": "People who explore caves",
+       "options": [
+        "mostly need to know about cartography",
+        "enjoy overcoming the difficulties",
+        "usually know about cave sciences"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 33,
+       "q": "China has",
+       "options": [
+        "probably the most undiscovered caves",
+        "a growing number of cave explorers",
+        "some of the best documented caves"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–40",
+     "instructions": "Complete the table and notes below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "Three main reasons for cave formation\n\n| Dissolution | Volcanic lava tubes | Action of waves |\n| Usually involves {{34}} | Good example in {{35}} | Generally quite {{36}} |\n\n(36) ______ {{37}}\n\n{{38}} {{39}}\n\n{{40}}",
+     "answers": {
+      "34": "limestone",
+      "35": "Iceland",
+      "36": "short",
+      "37": "calcium",
+      "38": "flowstone",
+      "39": "1986",
+      "40": "bottom up"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "51_we.mp3"
+}

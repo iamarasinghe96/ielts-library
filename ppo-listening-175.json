@@ -1,0 +1,208 @@
+{
+ "id": "ppo-listening-175",
+ "module": "listening",
+ "title": "Listening Test 175",
+ "source": "https://practicepteonline.com/ielts-listening-test-175/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instructions": "Example: Name – Louise Taylor",
+     "type": "gap",
+     "body": "Nationality: {{1}}\n\nDate of birth: 14 December 1977\n\nOccupation: interior designer\n\nReason for visit: business (to buy antique {{2}} )\n\nLength of stay: two months\n\nCurrent address: {{3}} Apartments (No 15)\n\nDetails of theft\n\nItems stolen: – a wallet containing approximately £{{4}}\n\n- a {{5}}\n\nDate of theft: {{6}}\n\nPossible time and place of theft\n\nLocation: outside the {{7}} at about 4 pm\n\nDetails of suspect: – some boys asked for the {{8}} then ran off\n\n- one had a T-shirt with a picture of a tiger\n- he was about 12, slim build with {{9}} hair\n\nCrime reference number allocated – {{10}}",
+     "answers": {
+      "1": "Canadian",
+      "2": "furniture",
+      "3": "park",
+      "4": "250",
+      "5": "phone",
+      "6": "10(th) September",
+      "7": "museum",
+      "8": "time",
+      "9": "blond(e)",
+      "10": "87954 82361"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "type": "multi",
+     "title": "Questions 11–12",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** pieces of advice for the first week of an apprenticeship does the manager give?",
+     "n": [
+      11,
+      12
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "get to know colleagues",
+      "learn from any mistakes",
+      "ask lots of questions",
+      "react positively to feedback",
+      "enjoy new challenges"
+     ],
+     "a": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "multi",
+     "title": "Questions 13–14",
+     "instructions": "Choose **TWO** letters, A-E. Which **TWO** things does the manager say mentors can help with?",
+     "n": [
+      13,
+      14
+     ],
+     "q": "Choose the correct letters.",
+     "options": [
+      "confidence-building",
+      "making career plans",
+      "completing difficult tasks",
+      "making a weekly timetable",
+      "reviewing progress"
+     ],
+     "a": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "title": "Questions 15–20",
+     "type": "select",
+     "body": "- **A**  It is encouraged.\n- **B**  There are some restrictions.\n- **C**  It is against the rules.\n\nWhat does the manager say about each of the following aspects of the company policy for apprentices?\n\nWrite the correct letter, A, B or C, next to Questions 15-20.\n\nCompany policy for apprentices\n\n15  Using the internet {{15}}\n\n16  Flexible working {{16}}\n\n17  Booking holidays {{17}}\n\n18  Working overtime {{18}}\n\n19  Wearing trainers {{19}}\n\n20  Bringing food to work {{20}}",
+     "options": [
+      "A  It is encouraged.",
+      "B  There are some restrictions.",
+      "C  It is against the rules."
+     ],
+     "answers": {
+      "15": "B",
+      "16": "B",
+      "17": "C",
+      "18": "A",
+      "19": "A",
+      "20": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 21,
+       "q": "Carla and Rob were surprised to learn that coastal cities",
+       "options": [
+        "contain nearly half the world’s population.",
+        "include most of the world’s largest cities.",
+        "are growing twice as fast as other cities."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 22,
+       "q": "According to Rob, building coastal cities near to rivers",
+       "options": [
+        "may bring pollution to the cities.",
+        "may reduce the land available for agriculture.",
+        "may mean the countryside is spoiled by industry."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 23,
+       "q": "What mistake was made when building water drainage channels in Miami in the 1950s?",
+       "options": [
+        "There were not enough of them.",
+        "They were made of unsuitable materials.",
+        "They did not allow for the effects of climate change."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 24,
+       "q": "What do Rob and Carla think that the authorities in Miami should do immediately?",
+       "options": [
+        "take measures to restore ecosystems",
+        "pay for a new flood prevention system",
+        "stop disposing of waste materials into the ocean"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 25,
+       "q": "What do they agree should be the priority for international action?",
+       "options": [
+        "greater coordination of activities",
+        "more sharing of information",
+        "agreement on shared policies"
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "type": "select",
+     "body": "- **A**  use visuals\n- **B**  keep it short\n- **C**  involve other students\n- **D**  check the information is accurate\n- **E**  provide a handout\n- **F**  focus on one example\n- **G**  do online research\n\nWhat decision do the students make about each of the following parts of their presentation?\n\nChoose FIVE answers from the box and write the correct letter, A-G, next to Questions 26-30.\n\nDecisions\n\nParts of the presentation\n\n26  Historical background {{26}}\n\n27  Geographical factors {{27}}\n\n28  Past mistakes {{28}}\n\n29  Future risks {{29}}\n\n30  International implications {{30}}",
+     "options": [
+      "A  use visuals",
+      "B  keep it short",
+      "C  involve other students",
+      "D  check the information is accurate",
+      "E  provide a handout",
+      "F  focus on one example",
+      "G  do online research"
+     ],
+     "answers": {
+      "26": "B",
+      "27": "A",
+      "28": "F",
+      "29": "G",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–40",
+     "instructions": "Complete the notes below. Write **ONE** WORD ONLY for each answer.",
+     "type": "gap",
+     "body": "Marine renewable energy (ocean energy)\n\nIntroduction\n\nMore energy required because of growth in population and {{31}}\n\nWhat’s needed:\n\n- renewable energy sources\n- methods that won’t create pollution\n\nWave energy\n\nAdvantage: waves provide a {{32}} source of renewable energy\n\nElectricity can be generated using offshore or onshore systems\n\nOnshore systems may use a reservoir\n\nProblems:\n\n- waves can move in any {{33}}\n- movement of sand, etc. on the {{34}} of the ocean may be affected\n\nTidal energy\n\nTides are more {{35}} than waves\n\nPlanned tidal lagoon in Wales:\n\n- will be created in a {{36}} at Swansea\n- breakwater (dam) containing 16 turbines\n- rising tide forces water through turbines, generating electricity\n- stored water is released through {{37}} , driving the turbines in the reverse direction\n\nAdvantages:\n\n- not dependent on weather\n- no {{38}} is required to make it work\n- likely to create a number of {{39}}\n\nProblem:\n\n- may harm fish and birds, e.g. by affecting {{40}} and building up silt\n\nOcean thermal energy conversion\n\nUses a difference in temperature between the surface and lower levels Water brought to the surface in a pipe",
+     "answers": {
+      "31": "industry",
+      "32": "constant",
+      "33": "direction",
+      "34": "floor",
+      "35": "predictable",
+      "36": "bay",
+      "37": "gates",
+      "38": "fuel",
+      "39": "jobs",
+      "40": "migration"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "175_we.mp3"
+}

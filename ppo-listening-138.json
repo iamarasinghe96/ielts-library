@@ -1,0 +1,231 @@
+{
+ "id": "ppo-listening-138",
+ "module": "listening",
+ "title": "Listening Test 138",
+ "source": "https://practicepteonline.com/ielts-listening-test-138/",
+ "minutes": 30,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Listen and answer questions 1–10.",
+   "groups": [
+    {
+     "title": "Questions 1–8",
+     "instructions": "Complete the form below. Write **NO MORE THAN THREE WORDS OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "Five Star Caterers – Customer Booking Form\n\nEvent: Party\n\nCustomer name: Mr. {{1}}\n\nDaytime telephone number: {{2}}\n\nTelephone number after 5 pm: As above (if no one answers, {{3}} )\n\nNumber of guests: {{4}}\n\nDate: {{5}}\n\nSeating\n\nShape: {{6}}\n\nSize: {{7}}\n\nNumber of tables: {{8}}",
+     "answers": {
+      "1": "Sanders",
+      "2": "4456786",
+      "3": "leave a message",
+      "4": "50",
+      "5": "25 June",
+      "6": "round",
+      "7": "large",
+      "8": "5|five"
+     }
+    },
+    {
+     "title": "Questions 9–10",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 9,
+       "q": "The man decided to book",
+       "options": [
+        "a three course meal",
+        "a buffet",
+        "a banquet"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 10,
+       "q": "The man will have to pay",
+       "options": [
+        "£750 tomorrow",
+        "£100 per head",
+        "£1500 on the day of the party"
+       ],
+       "a": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Listen and answer questions 11–20.",
+   "groups": [
+    {
+     "title": "Questions 11–17",
+     "instructions": "According to the speaker, when did the following happen? Write the correct letter A, B or C next to questions 11-17.",
+     "type": "select",
+     "body": "- **A**  before 1837\n- **B**  between 1837 and 1900\n- **C**  after 1900\n\n11  The East Front was added to the building {{11}}\n\n12  The last big structural change was made {{12}}\n\n13  The building was bombed {{13}}\n\n14  The building became a palace {{14}}\n\n15  The building was known as The Queen’s House {{15}}\n\n16  The Houses of Parliament were destroyed by fire {{16}}\n\n17  The Marble Arch was moved {{17}}",
+     "options": [
+      "A  before 1837",
+      "B  between 1837 and 1900",
+      "C  after 1900"
+     ],
+     "answers": {
+      "11": "B",
+      "12": "C",
+      "13": "C",
+      "14": "A",
+      "15": "A",
+      "16": "A",
+      "17": "B"
+     }
+    },
+    {
+     "title": "Questions 18–20",
+     "instructions": "Complete the sentences below. Write **NO MORE THAN TWO WORDS AND/ OR A NUMBER** for each answer.",
+     "type": "gap",
+     "body": "18  Up to {{18}} people attend garden parties at the palace each year.\n\n19  The garden contains more than {{19}} species of wild flower.\n\n20  The public can visit the nineteen {{20}} in August or September",
+     "answers": {
+      "18": "8000",
+      "19": "350",
+      "20": "state rooms"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Listen and answer questions 21–30.",
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instructions": "Answer the questions below. Write **NO MORE THAN THREE WORDS** for each answer.",
+     "type": "gap",
+     "body": "21  What aspect of history is it important to learn something from? {{21}}\n\n22  What do we also need to know about our ancestors? {{22}}\n\n23  Where are transferable skills useful? {{23}}\n\n24  What kind of approach to learning does social science use? {{24}}",
+     "answers": {
+      "21": "(our) past mistakes",
+      "22": "what they thought",
+      "23": "in a job",
+      "24": "flexible and adaptable"
+     }
+    },
+    {
+     "title": "Questions 25–30",
+     "type": "select",
+     "body": "- **A**  This will focus on how each generation learns about its own culture\n- **B**  This necessarily includes a study of physics and chemistry\n- **C**  This is studied from the point of view of human behavior\n- **D**  This will only be covered in terms of its theory\n- **E**  This also covers the distribution of wealth\n- **F**  This includes the study of archaeology\n- **G**  This has received criticism for not being scientific enough\n- **H**  This includes some work on urban planning\n\nWhat is said each of these subjects studied on a social studies course?\n\nChoose your answers from the list below and write the letters A-H next to questions 25-30.\n\n25  Anthropology {{25}}\n\n26  Economics {{26}}\n\n27  Education {{27}}\n\n28  Geography {{28}}\n\n29  Law {{29}}\n\n30  Sociology and social work {{30}}",
+     "options": [
+      "A  This will focus on how each generation learns about its own culture",
+      "B  This necessarily includes a study of physics and chemistry",
+      "C  This is studied from the point of view of human behavior",
+      "D  This will only be covered in terms of its theory",
+      "E  This also covers the distribution of wealth",
+      "F  This includes the study of archaeology",
+      "G  This has received criticism for not being scientific enough",
+      "H  This includes some work on urban planning"
+     ],
+     "answers": {
+      "25": "F",
+      "26": "C",
+      "27": "A",
+      "28": "H",
+      "29": "E",
+      "30": "G"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Part 4",
+   "instruction": "Listen and answer questions 31–40.",
+   "groups": [
+    {
+     "title": "Questions 31–37",
+     "instructions": "Choose the correct letter A, B or C.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 31,
+       "q": "Students should complete their work on the 1950s",
+       "options": [
+        "if they want to be allowed to continue attending lectures",
+        "because they will appreciate the information about the 1960s more",
+        "otherwise they face the possibility of being failed for their coursework"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 32,
+       "q": "According to the lecturer, the ‘baby boom’ happened",
+       "options": [
+        "because of relaxed attitudes in the sixties",
+        "during a time of war",
+        "because people felt more secure"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 33,
+       "q": "In the sixties the USA had 70 million",
+       "options": [
+        "teenagers",
+        "babies",
+        "adults"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 34,
+       "q": "According to the lecturer, compared to the 1950s, the 1960s were",
+       "options": [
+        "less conservative",
+        "more conservative",
+        "just as conservative"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 35,
+       "q": "According to the lecturer, literature changed the way women",
+       "options": [
+        "over 40 were treated by society",
+        "viewed issues of race in society",
+        "felt about their roles in society"
+       ],
+       "a": "C"
+      },
+      {
+       "n": 36,
+       "q": "The rate of crime in the sixties",
+       "options": [
+        "rose 9% during the decade",
+        "was 9 times higher than in the fifties",
+        "was 9 times lower than in the fifties"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 37,
+       "q": "What happened at the start of the 1960s?",
+       "options": [
+        "the first heart transplant",
+        "the introduction of the internet",
+        "the invention of lasers"
+       ],
+       "a": "C"
+      }
+     ]
+    },
+    {
+     "title": "Questions 38–40",
+     "instructions": "Complete the summary below. Write **NO MORE THAN TWO WORDS** for each answer.",
+     "type": "gap",
+     "body": "In October, 1962, US President Kennedy met advisers to discuss {{38}} which proved that the Cubans were installing nuclear missiles, presumably to use against the US. Kennedy was faced with three choices: to try to resolve the crisis diplomatically; to block the delivery of further weapons into Cuba; or to attack Cuba. Kennedy chose {{39}} option, which prevented the build up of more missiles and led to the withdrawal of the existing ones. Most are agreed that a {{40}} was narrowly avoided by Kennedy’s decision.",
+     "answers": {
+      "38": "(photographic) evidence",
+      "39": "second",
+      "40": "(nuclear) war"
+     }
+    }
+   ]
+  }
+ ],
+ "audio": "138_we.mp3"
+}

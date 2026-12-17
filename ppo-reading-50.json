@@ -1,0 +1,285 @@
+{
+ "id": "ppo-reading-50",
+ "module": "reading",
+ "title": "GT Reading Test 50",
+ "source": "https://practicepteonline.com/ielts-general-reading-test-50/",
+ "minutes": 60,
+ "parts": [
+  {
+   "title": "Part 1",
+   "instruction": "Read the text and answer questions 1–14.",
+   "passage": "[A] Good Deal Car Rentals\n\nHave we got a deal for you!\n\nCompact cars only $375/week\n\nWe offer:\n\n- The lowest rates in town\n- Two convenient locations\n- Payment by cash or credit card\n\nTo reserve your car, call us at:\n\n432-555-0943 (airport)\n\n432-555-7118 (train station)\n\nOpen from 7:30 a .m. to 9:30 p .m. every day of the week\n\n[B] Fast ‘n Frugal Car Rental\n\n- Compact and mid-sized cars\n- Vans\n- Small trucks\n- Rent by the day, week, or month\n\nWe have the best rates in town. Compact cars start at $350/week.\n\nSpecial prices for National Car Club members-\n\n10 percent off our usual low prices!\n\nReserve your vehicle today by calling our convenient downtown location:\n\n921-555-9642\n\nOpen 6:30 a .m. to 10:30 p .m. every day.\n\nClosed Sundays.\n\nAll major credit cards accepted. No cash, please.\n\n[C] Dollar Dan’s Rent-a-Car\n\n- Conveniently located next to the Hilltown Hotel\n- Guaranteed lowest prices around. Compact cars only $35/day.\n\nWe have hundreds of compact, mid-sized, and luxury cars to choose from, all right on our lot. So come on down and pick out your car.\n\nThere’s no need to reserve a car at Dollar Dan’s because we guarantee that we’ll always have a car available for you.\n\n- Visit us anytime. We’re open twenty-four hours/day, seven days/week.\n- Payment by credit card only.\n\nThe following text has four sections A—D. Choose the correct heading for each section from the list of headings below. Write the appropriate numbers, i—vi, on lines 8—11 on your answer sheet. There are more headings than sections, so you won’t need to use them all.\n\nSpanish for Health-care Workers\n\nInstructor: Dr. Lucia Mendez\n\n[A] Classes are held in Room 203. The class meets twice weekly, Monday and Wednesday evenings from 6:30 to 8:15 p .m. You are expected to attend every class and to arrive on time. Please speak with the instructor about any unavoidable absences.\n\n[B] We will use the text Spanish for Health-care Workers. Students are required to read one or more chapters before each class (see reading schedule below). In addition, each student will prepare an oral presentation to give to the class before the end of the semester. The Language Laboratory, Room 302, is open Monday-Friday from 9:30 a .m. until 8:30 p .m. In addition to attending class, each student must complete a weekly exercise in the lab.\n\n[C] There will be four to five quizzes throughout the semester in addition to a midterm and a final exam. Missed quizzes or exams will count against your grade; there will be no make-ups. The breakdown for calculating each student’s final mark is as follows: quizzes and exams—50 percent; oral presentation—30 percent; class participation—20 percent. A grade of B or higher is required to pass this class.\n\n[D] If you need extra help or would like to discuss anything with the instructor, my office hours (Room 320) are 5:00-6:30 on Mondays and Wednesdays. The Language Lab staff is also available to help you with your assignments. In addition, individual Spanish tutors are available. Please talk to the staff in the Language Lab for more information about tutors.",
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instructions": "Read the text below and answer Questions 1-7. Look at the three advertisements for car rental agencies, by writing the letter of the appropriate car rental agency answer sheet. A-C. Answer the questions, A-C, on lines 1—7 on your answer sheet. Which car rental agency",
+     "type": "select",
+     "body": "1  has the lowest price for a compact car? {{1}}\n\n2  accepts payments in cash? {{2}}\n\n3  offers a discount? {{3}}\n\n4  is convenient for people arriving by plane? {{4}}\n\n5  is always open? {{5}}\n\n6  does not require a reservation? {{6}}\n\n7  has vehicles suitable for moving furniture? {{7}}",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answers": {
+      "1": "C",
+      "2": "A",
+      "3": "B",
+      "4": "A",
+      "5": "C",
+      "6": "C",
+      "7": "B"
+     }
+    },
+    {
+     "title": "Questions 8–11",
+     "instructions": "Read the text below and answer Questions 8—11. LIST OF HEADINGS",
+     "type": "select",
+     "body": "- **i**  Instructor’s Teaching Schedule\n- **ii**  Assignments\n- **iii**  Assistance Outside class\n- **iv**  Using the Language Lab\n- **v**  Class Schedule\n- **vi**  Grading\n\n8  Section A {{8}}\n\n9  Section B {{9}}\n\n10  Section C {{10}}\n\n11  Section D {{11}}",
+     "options": [
+      "i  Instructor’s Teaching Schedule",
+      "ii  Assignments",
+      "iii  Assistance Outside class",
+      "iv  Using the Language Lab",
+      "v  Class Schedule",
+      "vi  Grading"
+     ],
+     "answers": {
+      "8": "E",
+      "9": "B",
+      "10": "F",
+      "11": "C"
+     }
+    },
+    {
+     "title": "Questions 12–14",
+     "instructions": "Choose the correct answer. Write the correct letter, A-C, on lines 12-14 on your answer sheet.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 12,
+       "q": "Which of the following people would be most interested in this class?",
+       "options": [
+        "A nurse",
+        "A tourist",
+        "A literature student"
+       ],
+       "a": "A"
+      },
+      {
+       "n": 13,
+       "q": "What is located in Room 302?",
+       "options": [
+        "The classroom",
+        "The language lab",
+        "The instructor’s office"
+       ],
+       "a": "B"
+      },
+      {
+       "n": 14,
+       "q": "How many exams will there be?",
+       "options": [
+        "One",
+        "Two",
+        "Four or five"
+       ],
+       "a": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2",
+   "instruction": "Read the text and answer questions 15–27.",
+   "passage": "Asking for a Raise\n\nIf you are thinking about asking for a raise in salary, there are several things to keep in mind. First, consider whether you deserve a higher salary. You probably do, but you should be able to explain exactly why to your boss. Sit down and make a list of your job accomplishments. Be as specific as possible. For example, think about important projects you have worked on, things you have done to improve the organization of work in your department, or how your efforts have brought more money to the company. Also include any professional development opportunities you have taken advantage of recently and be ready to explain how they have improved your performance on the job. By going through the process of listing your accomplishments, not only will you be better prepared when you meet with your boss, you will also feel more confident that you deserve what you are asking for.\n\nBear in mind that salary levels are based not only on performance but also on the market for your particular skills. Before you ask for a raise, you will need to do some research. You should investigate the industry standards for salaries for people in similar positions with similar levels of experience. This will help you determine what would be a reasonable amount of money to ask for. Your initial request should actually be slightly higher than the amount you want in order to leave some room for negotiation. Then, if you have to go lower than this amount, you still end up with something close to what you want.\n\nA crucial point is the timing of your request. If you have recently been given new responsibilities, it makes sense to ask for a higher level of compensation. On the other hand, if the company is going through financial difficulties, a request for more money will probably not be met with a favorable response. It would be better to wait until the company is in a better financial position. Finally, there is one thing you should never do: Never give personal reasons for wanting a higher salary. Your need to pay your child’s college tuition or buy a bigger house is of no concern to your boss. Your salary level should be based on professional considerations alone, and that is where you need to keep the conversation.\n\nHanson, Inc. Employee Manual\n\nChapter V: Employee Benefits\n\nLeave\n\nAll full-time employees are entitled to a minimum of two weeks of annual leave time. Employees who have completed five years at Hanson are entitled to three weeks of annual leave. After completing ten years at Hanson, employees may have four weeks of annual leave. In order to take advantage of annual leave time, the employee must complete the Request for Annual Leave Form and submit it to his or her supervisor a minimum of thirty days in advance. The supervisor has the final decision about whether to grant the leave as requested. Any annual leave days not used in a calendar year may be rolled over and added to the leave days for the following year. In addition to annual leave, all full-time employees are entitled to ten personal leave days per year. Personal leave days must be used within the calendar year, or they will be forfeited. Part-time employees are entitled to five personal leave days per year.\n\nHealth Insurance\n\nEmployees may choose to sign up for a company-sponsored health plan. Complete information on the available plans can be requested from the Human Resources Department. Health benefits are also provided for the employee’s spouse and children. The company pays 50 percent of the monthly premiums, with the other 50 percent being deducted from each paycheck. Part-time employees are also eligible for the company-sponsored health plans; the company pays 25 percent of the premiums.\n\nRetirement\n\nEmployees may determine how much they wish to contribute to the company retirement fund, up to 5 percent of their salary. Contributions will be deducted from each paycheck. The company will contribute an equal amount to each employee’s retirement fund. This benefit is available to both full-time and part-time employees.",
+   "groups": [
+    {
+     "title": "Questions 15–20",
+     "instructions": "Read the text below and answer Questions 15-20. Choose the correct answer. Write the correct letter, A—C, on lines 15—20 on your answer sheet.",
+     "type": "mcq",
+     "items": [
+      {
+       "n": 15,
+       "q": "Before asking for a salary increase, you should",
+       "options": [
+        "send your boss a list of your accomplishments.",
+        "take some professional development courses.",
+        "write down all the reasons you deserve a raise."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 16,
+       "q": "Preparing yourself before talking with your boss will help you",
+       "options": [
+        "get the highest raise possible.",
+        "feel more self-assured.",
+        "improve your job performance."
+       ],
+       "a": "B"
+      },
+      {
+       "n": 17,
+       "q": "You should find out",
+       "options": [
+        "salaries of other people in your field.",
+        "how much money your boss can offer you.",
+        "what job openings are available in your company."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 18,
+       "q": "You should ask for",
+       "options": [
+        "slightly more money than you want.",
+        "the exact amount of money that you want.",
+        "a little less money than you want."
+       ],
+       "a": "A"
+      },
+      {
+       "n": 19,
+       "q": "A good time to ask for a salary raise is",
+       "options": [
+        "when your boss is in a favorable mood.",
+        "before discussing financial records.",
+        "soon after you have taken on new duties."
+       ],
+       "a": "C"
+      },
+      {
+       "n": 20,
+       "q": "While negotiating a salary raise, it is a good idea to",
+       "options": [
+        "discuss professional topics only.",
+        "mention your financial needs.",
+        "ask your boss about his or her family."
+       ],
+       "a": "A"
+      }
+     ]
+    },
+    {
+     "title": "Questions 21–27",
+     "instructions": "Read the text below and answer Questions 21—27. Do the following statements agree with the information given in the text about employee benefits? On lines 21—27 on your answer sheet, write: **TRUE** if the statement agrees with the information **FALSE** if the statement contradicts the information **NOT GIVEN** if there is no information on this",
+     "type": "tfng",
+     "items": [
+      {
+       "n": 21,
+       "q": "All full-time employees are entitled to three weeks of annual leave.",
+       "a": "FALSE"
+      },
+      {
+       "n": 22,
+       "q": "Annual leave must be requested a month in advance.",
+       "a": "TRUE"
+      },
+      {
+       "n": 23,
+       "q": "Annual leave for part-time employees is half that of full-time employees.",
+       "a": "NOT GIVEN"
+      },
+      {
+       "n": 24,
+       "q": "Personal leave days not used before the end of the year will be lost.",
+       "a": "TRUE"
+      },
+      {
+       "n": 25,
+       "q": "The company pays half the monthly insurance charges for full-time employees.",
+       "a": "TRUE"
+      },
+      {
+       "n": 26,
+       "q": "Part-time employees do not receive health benefits.",
+       "a": "FALSE"
+      },
+      {
+       "n": 27,
+       "q": "Employees must contribute 5 percent of their salary to the retirement fund.",
+       "a": "FALSE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3",
+   "instruction": "Read the text and answer questions 28–40.",
+   "passage": "Green Energy\n\nAs energy prices rise and the effects of greenhouse gas emissions become more widespread, people everywhere are becoming increasingly concerned about using fossil fuels. More and more people are turning to so-called “green technologies” as a way to reduce dependence on nonrenewable fossil fuels. The ideal alternative energy source would be sustainable (the supply will not be exhausted), clean (no emissions), and reliable. The three most popular alternative energy sources are geothermal power, solar power, and wind power.\n\nSince geothermal energy taps heat from the earth, its resources range from water found just below the surface of the earth, to hot water and hot rock found a few miles below the surface, to even deeper rock of extremely high temperatures. In a process similar to drilling for oil, wells as deep as a mile or more can be drilled into underground reservoirs to tap steam and hot water that are used to run turbines and create energy. Power companies can then transmit this energy over power lines.\n\nGeothermal power on a smaller scale can be used for heating and cooling houses or commercial buildings. Geothermal heat pumps, also known as ground-source heat pumps, rely on the fact that the earth beneath the surface remains at a relatively constant temperature throughout the year. Like a cave, the ground is warmer than the air above it during the winter and cooler in the summer. The geothermal heat pump transfers the heat stored in the earth into the building during the winter, and transfers it out of the building and into the ground during the summer. The ground, in other words, acts as a heat source in winter and a heat sink in summer. While geothermal heat pumps are an emissions- free and reliable source of energy, the biggest disadvantage is that such systems are expensive to install.\n\nSolar energy has come a long way from the clunky boxes of the 1970s. Today, solar energy is commonly collected by sleek and efficient photovoltaic (PV) panels. The photovoltaic cells convert sunlight directly into electricity and are made of semiconductors such as crystalline silicon or other thin-film materials. The benefits of solar power vary according to how much exposure a given building has to the sun. However, one does not need to live in the desert to take advantage of solar power. Cloudy Germany is the worldwide leader in the use of solar power.\n\nSolar power is not as pricey as geothermal power, but having a panel professionally installed can still be costly. Some enterprising home-owners reduce the initial costs by purchasing inexpensive kits and setting up the system on their own. The biggest disadvantage of a solar power system is its dependence on the amount of sunlight collected, but some cutting-edge panels can generate energy even in the rain.\n\nWind power is created when wind is used to generate mechanical power or electricity. Most wind turbines convert the wind’s kinetic energy into mechanical power. The wind turns the blades, which spin a shaft connected to a generator. A generator then converts this mechanical power into electricity. A group of wind turbines can produce electricity and feed it into the utility grid, where it is sent through transmission lines to homes and businesses. Like solar and geothermal energy, wind is a renewable resource that produces no emissions.\n\nSmall wind energy systems can be used by homes, farms, or communities. Such systems can be connected to the larger electrical grid or used for stand-alone energy generation—a particularly attractive option for anyone living far from power company lines. A grid-connected wind turbine can reduce one’s reliance on the power company for electricity. If the turbine cannot deliver the needed energy, the power company then makes up the difference. However, in order to take advantage of wind energy, a turbine must be in an area with average wind speed of at least 10 miles an hour, and such systems can be very expensive.\n\nWhether a given home or business uses wind, solar, or geothermal power depends on a variety of economic and environmental factors. However, experts agree that investing in alternative energy now—whether by individuals or power companies—will pay dividends in the future.",
+   "groups": [
+    {
+     "title": "Questions 28–30",
+     "instructions": "Complete the summary below. Choose **NO MORE THAN TWO WORDS** from the passage for each answer. Write your answers on lines 213—30 on your answer sheet.",
+     "type": "gap",
+     "body": "28  These days, people are interested in reducing their consumption of . {{28}}\n\n29  They are looking at sources of {{29}} to supply their power needs.\n\n30  People want sources that are {{30}} do not cause pollution, and can be consistently depended on.",
+     "answers": {
+      "28": "Fossil fuels",
+      "29": "Alternative energy",
+      "30": "Sustainable"
+     }
+    },
+    {
+     "title": "Questions 31–33",
+     "instructions": "Which of the following facts about geothermal energy are mentioned in the passage? Choose **THREE** answers from the list below and write the correct letters, A—E, on lines 31—33 on your answer sheet.",
+     "type": "select",
+     "body": "31  {{31}}\n\n32  {{32}}\n\n33  {{33}}\n\n- **A**  is easiest to use where there is a plentiful supply of groundwater\n- **B**  is used to run power plants\n- **C**  costs a good deal of money to set up\n- **D**  requires electricity to power the heat pump\n- **E**  is used for cooling as well as heating buildings",
+     "options": [
+      "A  is easiest to use where there is a plentiful supply of groundwater",
+      "B  is used to run power plants",
+      "C  costs a good deal of money to set up",
+      "D  requires electricity to power the heat pump",
+      "E  is used for cooling as well as heating buildings"
+     ],
+     "answers": {
+      "31": "B",
+      "32": "C",
+      "33": "E"
+     }
+    },
+    {
+     "title": "Questions 34–36",
+     "instructions": "Which of the following facts about solar energy are mentioned in the passage? Choose **THREE** answers from the list below and write the correct letters, A—E, on lines 34—3 6 on your answer sheet.",
+     "type": "select",
+     "body": "34  {{34}}\n\n35  {{35}}\n\n36  {{36}}\n\n- **A**  can be used even in areas without intense sunlight\n- **B**  the panels are usually installed on the roof of the house\n- **C**  does not have to be installed by a professional\n- **D**  the amount of power generated fluctuates with the amount of exposure to the sun\n- **E**  is often used by farmers to power electric fences",
+     "options": [
+      "A  can be used even in areas without intense sunlight",
+      "B  the panels are usually installed on the roof of the house",
+      "C  does not have to be installed by a professional",
+      "D  the amount of power generated fluctuates with the amount of exposure to the sun",
+      "E  is often used by farmers to power electric fences"
+     ],
+     "answers": {
+      "34": "A",
+      "35": "C",
+      "36": "D"
+     }
+    },
+    {
+     "title": "Questions 37–40",
+     "instructions": "Which of the following facts about wind energy are mentioned in the passage? Choose **FOUR** answers from the list below and write the correct letters, A—G, on lines 37—40 on your answer sheet.",
+     "type": "select",
+     "body": "37  {{37}}\n\n38  {{38}}\n\n39  {{39}}\n\n40  {{40}}\n\n- **A**  wind turbines are considered unsightly by many people\n- **B**  is used by individual home-owners as well as by power companies\n- **C**  the energy that it generates cannot be stored for later use\n- **D**  must be installed in an area that receives a certain amount of wind\n- **E**  wind turbines create a lot of noise\n- **F**  can be used in conjunction with electricity supplied by a power company\n- **G**  is as clean a source of energy as geothermal and solar systems",
+     "options": [
+      "A  wind turbines are considered unsightly by many people",
+      "B  is used by individual home-owners as well as by power companies",
+      "C  the energy that it generates cannot be stored for later use",
+      "D  must be installed in an area that receives a certain amount of wind",
+      "E  wind turbines create a lot of noise",
+      "F  can be used in conjunction with electricity supplied by a power company",
+      "G  is as clean a source of energy as geothermal and solar systems"
+     ],
+     "answers": {
+      "37": "B",
+      "38": "D",
+      "39": "F",
+      "40": "G"
+     }
+    }
+   ]
+  }
+ ]
+}
