@@ -1,0 +1,5 @@
+[
+  {"id": "sample-listening-a", "module": "listening", "file": "tests/sample-listening-a.json", "title": "Sample listening A (interface check)", "questions": 20},
+  {"id": "sample-reading-a", "module": "reading", "file": "tests/sample-reading-a.json", "title": "Sample GT reading A (interface check)", "questions": 20},
+  {"id": "sample-writing-a", "module": "writing", "file": "tests/sample-writing-a.json", "title": "Sample GT writing A", "questions": 2}
+]

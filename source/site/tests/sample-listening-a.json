@@ -1,0 +1,158 @@
+{
+  "id": "sample-listening-a",
+  "module": "listening",
+  "title": "Sample listening A (interface check)",
+  "source": "Original sample written for this app. 20 questions, read aloud by a Claude voice when no MP3 is attached.",
+  "parts": [
+    {
+      "title": "Part 1",
+      "instruction": "Listen and answer questions 1–5.",
+      "transcript": [
+        {"v": "airy", "t": "You will hear a man phoning a company that runs kayak tours. First, you have some time to look at questions 1 to 5."},
+        {"v": "glassy", "t": "Good morning, Harbour Kayak Tours, this is Rachel speaking. How can I help?"},
+        {"v": "rounded", "t": "Hi, I'd like to book a tour for this month, please."},
+        {"v": "glassy", "t": "Of course. Can I take your name first?"},
+        {"v": "rounded", "t": "Yes, it's Daniel Whitford. That's W, H, I, T, F, O, R, D."},
+        {"v": "glassy", "t": "Thanks, Daniel. And which tour were you interested in? We have the morning tour, the island tour and the sunset tour."},
+        {"v": "rounded", "t": "I was thinking of the island tour, but my friend said it takes the whole day, so I think we'll do the sunset one instead."},
+        {"v": "glassy", "t": "Lovely choice. Which date would suit you?"},
+        {"v": "rounded", "t": "Is Saturday the seventh of March available?"},
+        {"v": "glassy", "t": "I'm afraid the seventh is fully booked. The next free Saturday is the fourteenth."},
+        {"v": "rounded", "t": "The fourteenth of March is fine."},
+        {"v": "glassy", "t": "Great. We provide the life jackets and paddles, so you only need to bring a hat and some water. It can get very bright on the water, even in the evening."},
+        {"v": "rounded", "t": "Got it, a hat and water. And how much will that be for four people?"},
+        {"v": "glassy", "t": "The sunset tour is normally fifty dollars each, which would be two hundred, but groups of four get a discount, so the total is one hundred and eighty dollars."},
+        {"v": "rounded", "t": "Perfect, thanks very much."}
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "title": "Questions 1–5",
+          "instructions": "Complete the notes. Write **ONE WORD AND/OR A NUMBER** for each answer.",
+          "heading": "Harbour Kayak Tours – booking",
+          "body": "Customer name: Daniel {{1}}\n\nTour chosen: the {{2}} tour\n\nDate: Saturday {{3}} March\n\nCustomers must bring: a {{4}} and water\n\nTotal cost: ${{5}}",
+          "answers": {"1": "Whitford", "2": "sunset", "3": "14|14th|fourteenth", "4": "hat", "5": "180"}
+        }
+      ]
+    },
+    {
+      "title": "Part 2",
+      "instruction": "Listen and answer questions 6–10.",
+      "transcript": [
+        {"v": "airy", "t": "You will hear a park ranger talking to visitors at Lakeside Park."},
+        {"v": "buttery", "t": "Welcome to Lakeside Park. Let me help you find your way around, so please look at your maps. We're standing at the main entrance, at the bottom of the map. As you come in, just to your right, you'll see the bike hire hut. Bikes can be returned there until six."},
+        {"v": "buttery", "t": "If you follow the path up the eastern side of the lake, past the boathouse, it curves round to the far side of the lake, at the top of the map. That's where you'll find the café, a little to the right of the visitor centre, with lovely views across the water."},
+        {"v": "buttery", "t": "Families with young children usually head left from the entrance. Just beyond the car park, before you reach the woods, there's a playground. The toilets, by the way, are inside the visitor centre."},
+        {"v": "buttery", "t": "A couple of notes about the buildings. The boathouse is closed at the moment for repairs to the roof, so there's no boating this month. The visitor centre, on the other hand, is open every day from nine until five."}
+      ],
+      "groups": [
+        {
+          "type": "drag",
+          "title": "Questions 6–8",
+          "instructions": "Label the map. Choose the correct answer and move it into the gap.",
+          "image": "images/sample-park-map.svg",
+          "imageWidth": 600,
+          "zones": [
+            {"n": 6, "x": 64, "y": 87},
+            {"n": 7, "x": 75, "y": 14},
+            {"n": 8, "x": 19, "y": 58}
+          ],
+          "options": [
+            {"k": "A", "t": "Café"},
+            {"k": "B", "t": "Picnic area"},
+            {"k": "C", "t": "Toilets"},
+            {"k": "D", "t": "Bike hire"},
+            {"k": "E", "t": "Playground"},
+            {"k": "F", "t": "First-aid hut"}
+          ],
+          "answers": {"6": "D", "7": "A", "8": "E"}
+        },
+        {
+          "type": "grid",
+          "title": "Questions 9–10",
+          "instructions": "What does the ranger say about each building? Choose the correct answer for each building.",
+          "cols": [
+            {"k": "A", "t": "open every day"},
+            {"k": "B", "t": "closed for repairs"},
+            {"k": "C", "t": "must be booked in advance"}
+          ],
+          "items": [
+            {"n": 9, "q": "Boathouse"},
+            {"n": 10, "q": "Visitor centre"}
+          ],
+          "answers": {"9": "B", "10": "A"}
+        }
+      ]
+    },
+    {
+      "title": "Part 3",
+      "instruction": "Listen and answer questions 11–15.",
+      "transcript": [
+        {"v": "airy", "t": "You will hear two students, Maya and Tom, talking to their tutor about a project on city beekeeping."},
+        {"v": "glassy", "t": "So, Maya, Tom, how is the beekeeping project going?"},
+        {"v": "rounded", "t": "Better than we expected. We first wanted to survey beekeepers across the whole city, but that was far too much, so we've focused on rooftop hives in the city centre."},
+        {"v": "buttery", "t": "The hardest part so far has actually been getting permission from building owners. The beekeepers themselves were really keen to talk."},
+        {"v": "glassy", "t": "That's common. What have you found about the honey?"},
+        {"v": "rounded", "t": "Two things surprised us. The city honey has a stronger flavour than country honey, because the bees visit so many different garden plants. And the hives in the centre actually produced more honey per hive."},
+        {"v": "buttery", "t": "People expect pollution to be a problem, but the tests we read about showed the honey was clean. Price was the same as country honey, so that wasn't a difference."},
+        {"v": "glassy", "t": "And your method for the samples?"},
+        {"v": "rounded", "t": "We collect a jar from each hive, then we label every jar in the lab with the hive number and date, and after that we write up the report."}
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "title": "Questions 11–12",
+          "instructions": "Choose the correct answer.",
+          "items": [
+            {"n": 11, "q": "What did the students decide to focus on?", "options": ["beekeepers across the whole city", "rooftop hives in the city centre", "hives in country areas"], "a": "B"},
+            {"n": 12, "q": "What has been the hardest part of the project?", "options": ["persuading beekeepers to talk", "getting permission from building owners", "testing the honey for pollution"], "a": "B"}
+          ]
+        },
+        {
+          "type": "multi",
+          "title": "Questions 13–14",
+          "instructions": "Choose **TWO** letters.",
+          "n": [13, 14],
+          "q": "Which TWO differences between city honey and country honey do the students mention?",
+          "options": ["City honey is cheaper.", "City honey has a stronger flavour.", "City hives produce more honey.", "City honey contains more pollution.", "City honey keeps for longer."],
+          "a": ["B", "C"]
+        },
+        {
+          "type": "drag",
+          "title": "Question 15",
+          "instructions": "Complete the flow-chart. Choose the correct answer and move it into the gap.",
+          "heading": "Handling honey samples",
+          "body": "Collect one jar from each hive\n\n↓\n\n{{15}} each jar in the lab\n\n↓\n\nWrite up the report",
+          "options": [
+            {"k": "A", "t": "weigh"},
+            {"k": "B", "t": "label"},
+            {"k": "C", "t": "photograph"}
+          ],
+          "answers": {"15": "B"}
+        }
+      ]
+    },
+    {
+      "title": "Part 4",
+      "instruction": "Listen and answer questions 16–20.",
+      "transcript": [
+        {"v": "airy", "t": "You will hear part of a lecture about how bridges cope with wind."},
+        {"v": "buttery", "t": "Today we're looking at bridges and wind. Many early suspension bridges failed not because the wind was too strong, but because of vibration. A steady wind could make the deck twist and swing until it broke."},
+        {"v": "buttery", "t": "So how do engineers prevent this now? First, every major design is tested as a scale model in a wind tunnel before anything is built."},
+        {"v": "buttery", "t": "Second, the deck itself is shaped carefully. Some modern decks have slots cut along their length, which allow the air to pass through rather than pushing against the structure."},
+        {"v": "buttery", "t": "Third, engineers fit heavy devices called dampers. Their job is to reduce movement, absorbing energy as the bridge sways."},
+        {"v": "buttery", "t": "Finally, bridges are monitored constantly. Sensors on the cables send data to engineers every ten seconds, so that any unusual motion is noticed immediately."}
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "title": "Questions 16–20",
+          "instructions": "Complete the notes. Write **ONE WORD AND/OR A NUMBER** for each answer.",
+          "heading": "Bridges and wind",
+          "body": "- Early suspension bridges often failed because of {{16}}\n- Designs are tested as scale models in a wind {{17}}\n- Some decks have {{18}} that let air pass through\n- Dampers are fitted to reduce {{19}}\n- Sensors send data every {{20}} seconds",
+          "answers": {"16": "vibration|vibrations", "17": "tunnel", "18": "slots", "19": "movement|motion", "20": "10|ten"}
+        }
+      ]
+    }
+  ]
+}

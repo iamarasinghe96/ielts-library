@@ -1,0 +1,21 @@
+{
+  "id": "sample-writing-a",
+  "module": "writing",
+  "title": "Sample GT writing A",
+  "source": "Original sample written for this app.",
+  "minutes": 60,
+  "parts": [
+    {
+      "title": "Part 1",
+      "instruction": "You should spend about 20 minutes on this task. Write at least 150 words.",
+      "task": "You recently joined a local sports club. However, the club has changed the time of the training sessions and you can no longer attend.\n\nWrite a letter to the club secretary. In your letter\n\n- explain why you joined the club\n- describe the problem the new training time causes for you\n- suggest what the club could do\n\nYou do **NOT** need to write any addresses.\n\nBegin your letter as follows:\n\n**Dear ………………,**",
+      "minWords": 150
+    },
+    {
+      "title": "Part 2",
+      "instruction": "You should spend about 40 minutes on this task. Write at least 250 words.",
+      "task": "Write about the following topic:\n\n**Some people believe that working from home benefits both employees and employers. Others think it causes more problems than it solves.**\n\n**Discuss both these views and give your own opinion.**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+      "minWords": 250
+    }
+  ]
+}

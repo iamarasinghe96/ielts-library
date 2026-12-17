@@ -1,0 +1,124 @@
+{
+  "id": "sample-reading-a",
+  "module": "reading",
+  "title": "Sample GT reading A (interface check)",
+  "source": "Original sample written for this app. 20 questions across 3 parts.",
+  "minutes": 30,
+  "parts": [
+    {
+      "title": "Part 1",
+      "instruction": "Read the text and answer questions 1–7.",
+      "passageTitle": "Riverside Community Pool – Summer Programme",
+      "passage": "The Riverside Community Pool reopens on 1 December after its winter maintenance. The main pool has been resurfaced, and a new shaded seating area has been built beside the children's pool.\n\n## Opening hours\n\nFrom Monday to Friday the pool opens at 6 am and closes at 8 pm. At weekends it opens two hours later, at 8 am, and closes at 6 pm. On public holidays weekend hours apply.\n\n## Lessons\n\nSwimming lessons for children aged four to twelve run in four-week blocks. Places are limited to eight children per class, and bookings must be made at the front desk, not online. Adult beginners' classes take place on Tuesday and Thursday evenings.\n\n## Prices\n\nA single adult entry costs $7. Children under three swim free when accompanied by a paying adult. Visitors who plan to come often can buy a ten-visit pass for $60, which is valid for six months from the date of purchase.\n\n## Rules\n\nGlass bottles are not permitted anywhere in the pool area. Lockers are available in both changing rooms; you will need a $2 coin, which is returned when you open the locker.",
+      "groups": [
+        {
+          "type": "tfng",
+          "title": "Questions 1–4",
+          "instructions": "Choose **TRUE** if the statement agrees with the information given in the text, choose **FALSE** if the statement contradicts the information, or choose **NOT GIVEN** if there is no information on this.",
+          "items": [
+            {"n": 1, "q": "The children's pool has been resurfaced.", "a": "FALSE"},
+            {"n": 2, "q": "The pool opens at 8 am on Saturdays.", "a": "TRUE"},
+            {"n": 3, "q": "Children's swimming lessons can be booked online.", "a": "FALSE"},
+            {"n": 4, "q": "The adult beginners' classes are taught by qualified coaches.", "a": "NOT GIVEN"}
+          ]
+        },
+        {
+          "type": "gap",
+          "title": "Questions 5–7",
+          "instructions": "Answer the questions below. Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the text for each answer.",
+          "body": "5  What is the maximum number of children in each swimming class? {{5}}\n\n6  How long can a ten-visit pass be used for? {{6}}\n\n7  What must not be brought into the pool area? {{7}}",
+          "answers": {"5": "8|eight", "6": "6 months|six months", "7": "glass bottles"}
+        }
+      ]
+    },
+    {
+      "title": "Part 2",
+      "instruction": "Read the text and answer questions 8–13.",
+      "passageTitle": "Starting at Greenfield Logistics: a guide for new staff",
+      "passage": "[A] **Example – Your first morning**\n\nOn your first day, please report to the reception desk at 8.30 am. A member of the people team will collect you, issue your security pass and take you on a short tour of the warehouse.\n\n{{8}}\n\n[B] Every new employee completes a two-day induction. The first day covers safety: how to lift correctly, where the emergency exits are, and how to report an accident. On the second day you will shadow an experienced colleague in your own team. You cannot begin unsupervised work until both days are complete.\n\n{{9}}\n\n[C] Staff are paid fortnightly, every second Thursday. Overtime is paid at one and a half times the normal hourly rate, but it must be approved in advance by your shift manager. Overtime worked without approval will not be paid.\n\n{{10}}\n\n[D] We encourage staff to develop their skills. After six months, you may apply for a forklift licence, and the company will cover the full cost of training. Staff who complete the licence also receive a small pay increase.",
+      "groups": [
+        {
+          "type": "drag",
+          "zonesIn": "passage",
+          "title": "Questions 8–10",
+          "instructions": "The text has four sections, A–D. Choose the correct heading for sections B–D and move it into the gap.",
+          "optionsTitle": "List of Headings",
+          "options": [
+            {"k": "i", "t": "Getting paid for extra hours"},
+            {"k": "ii", "t": "Training before you work alone"},
+            {"k": "iii", "t": "Where to park your car"},
+            {"k": "iv", "t": "Opportunities to gain a new qualification"},
+            {"k": "v", "t": "Choosing your own shift pattern"},
+            {"k": "vi", "t": "Joining the staff social club"}
+          ],
+          "answers": {"8": "ii", "9": "i", "10": "iv"}
+        },
+        {
+          "type": "multi",
+          "title": "Questions 11–12",
+          "instructions": "Choose **TWO** letters.",
+          "n": [11, 12],
+          "q": "Which TWO things does the guide say about overtime?",
+          "options": ["It is paid at a higher hourly rate.", "It is only available at weekends.", "It must be agreed beforehand.", "It is paid monthly.", "It is limited to ten hours a week."],
+          "a": ["A", "C"]
+        },
+        {
+          "type": "select",
+          "title": "Question 13",
+          "instructions": "Complete the sentence. Choose the correct answer from the list.",
+          "body": "Staff who gain a forklift licence will {{13}}.",
+          "options": ["pay half the training cost", "get a slightly higher wage", "move to a different team"],
+          "answers": {"13": "B"}
+        }
+      ]
+    },
+    {
+      "title": "Part 3",
+      "instruction": "Read the text and answer questions 14–20.",
+      "passageTitle": "The quiet revival of repair cafés",
+      "passage": "On the first Saturday of every month, a community hall in the town of Elmsworth fills with broken things: toasters, bicycles, torn jackets and radios that have not worked for years. Volunteers with tools sit at long tables and, with the owners watching, try to bring them back to life. The event is free, and visitors are expected to stay and learn rather than simply drop their item off.\n\nRepair cafés like this one have spread rapidly over the past decade. Sociologist Dr Lena Osei believes their appeal is only partly about saving money. 'People come for the repair, but they return for the conversation,' she says. 'In many towns these events have become one of the few places where people of different ages regularly meet.'\n\nMarco Vitale, who organises the Elmsworth café, is more practical. His biggest challenge, he explains, is not a lack of volunteers but a lack of spare parts. 'Manufacturers often refuse to sell individual components, so a ten-cent part can decide whether a machine goes back into use or into landfill.' He keeps a growing box of parts salvaged from items that could not be saved.\n\nLocal councils have started to take notice. Priya Raman, a waste officer at Elmsworth council, says the café has measurably reduced the amount of electrical waste collected in the area. The council now pays the hall rent, although Raman stresses that it does not want to run the events itself. 'Their strength is that they are run by residents,' she says.\n\nNot every repair succeeds. At Elmsworth, roughly six items in ten leave in working order, a rate that volunteers say has improved as they have shared knowledge with each other.",
+      "groups": [
+        {
+          "type": "grid",
+          "title": "Questions 14–16",
+          "instructions": "Look at the following statements and the list of people. Match each statement with the correct person.",
+          "cols": [
+            {"k": "A", "t": "Lena Osei"},
+            {"k": "B", "t": "Marco Vitale"},
+            {"k": "C", "t": "Priya Raman"}
+          ],
+          "items": [
+            {"n": 14, "q": "Obtaining components is more difficult than finding helpers."},
+            {"n": 15, "q": "The events work well because local people organise them."},
+            {"n": 16, "q": "The social side of the events is what keeps people coming back."}
+          ],
+          "answers": {"14": "B", "15": "C", "16": "A"}
+        },
+        {
+          "type": "drag",
+          "title": "Questions 17–19",
+          "instructions": "Complete the summary. Choose the correct answer and move it into the gap.",
+          "heading": "Repair cafés in Elmsworth",
+          "body": "Visitors to the monthly event do not pay, but they are expected to {{17}} while their item is fixed. The council has noticed a fall in electrical {{18}} and now covers the cost of the {{19}}.",
+          "options": [
+            {"k": "A", "t": "rent"},
+            {"k": "B", "t": "waste"},
+            {"k": "C", "t": "learn"},
+            {"k": "D", "t": "volunteers"},
+            {"k": "E", "t": "tools"},
+            {"k": "F", "t": "leave"}
+          ],
+          "answers": {"17": "C", "18": "B", "19": "A"}
+        },
+        {
+          "type": "mcq",
+          "title": "Question 20",
+          "instructions": "Choose the correct answer.",
+          "items": [
+            {"n": 20, "q": "What does the writer say about the success rate at Elmsworth?", "options": ["Most items cannot be repaired.", "It has improved over time.", "It is higher than at other cafés.", "Volunteers expect it to fall."], "a": "B"}
+          ]
+        }
+      ]
+    }
+  ]
+}

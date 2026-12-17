@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS GT mock tests</title>
+<meta name="claude:search" content="A personal IELTS General Training practice app that recreates the computer-delivered test screen: listening with audio, reading with a split passage, writing with a live word count, plus a speaking cue-card bank. Answers are marked automatically for listening and reading, and writing and speaking produce a strict examiner prompt to paste into a chat. Similar to a computer-based exam simulator or mock test player.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#fff,#0d0d0d);--ink:light-dark(#0d0d0d,#f2f2f2);--mute:light-dark(#5b5b5b,#a9a9a9);--line:light-dark(#dcdcdc,#2e2e2e);--mint:#b8f5d0;--mintink:light-dark(#0d0d0d,#b8f5d0);--card:light-dark(#f6f6f6,#171717);--bad:light-dark(#b3261e,#ff8a80);--good:light-dark(#11733f,#7be0a6)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid #2f6fbf;outline-offset:2px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.home{max-width:1240px;margin:0 auto;padding:0 20px 80px}
+.top{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.top b{font-family:"Space Grotesk";font-size:20px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{border:1px solid var(--line);background:none;border-radius:999px;padding:8px 16px;min-height:44px}
+.tabs button[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;margin:24px 0 8px;border:1px solid var(--line)}
+.hero .l{padding:32px}
+.hero h1{font-size:clamp(32px,5vw,52px)}
+.hero p{color:var(--mute);max-width:52ch;margin:14px 0 0}
+.hero .r{background:var(--mint);color:#0d0d0d;padding:28px 32px;display:grid;gap:10px;align-content:center}
+.hero .r .big{font:700 clamp(40px,7vw,72px)/1 "Space Grotesk"}
+.hero .r small{font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.sec{margin-top:36px}
+.sec>h2{font-size:28px;margin-bottom:6px}
+.sec>p{color:var(--mute);margin:0 0 14px;max-width:70ch}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.row .t{font-weight:600}
+.row .m{color:var(--mute);font-size:14px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.btn{border:1px solid var(--ink);background:none;border-radius:6px;padding:9px 16px;min-height:44px;font-weight:600}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn.m{background:var(--mint);color:#0d0d0d;border-color:var(--mint)}
+.btn.s{padding:6px 12px;min-height:36px;font-weight:500;font-size:14px}
+a.btn{color:inherit;text-decoration:none;display:inline-flex;align-items:center}
+.note{font-size:14px;color:var(--mute)}
+.panel{border:1px solid var(--line);border-radius:8px;padding:18px;background:var(--card)}
+textarea.big{width:100%;min-height:160px;border:1px solid var(--line);border-radius:6px;padding:10px;background:var(--bg);font:14px/1.45 ui-monospace,Menlo,monospace}
+.hist{display:grid;gap:0}
+.hist .row{grid-template-columns:minmax(0,1fr) auto auto auto}
+.band{font:700 22px "Space Grotesk";background:var(--mint);color:#0d0d0d;border-radius:6px;padding:2px 10px}
+details summary{cursor:pointer;font-weight:600;padding:8px 0}
+.libbar{display:flex;width:100%;align-items:center;gap:14px;justify-content:space-between;padding:14px 16px;border:1px solid var(--line,#ccc);border-radius:10px;background:transparent;font:600 18px Inter;cursor:pointer;text-align:left;color:inherit}.libbar .note{font-weight:400;flex:1}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:8px;z-index:99;font-size:15px}
+</style>
+
+<div id="home" class="home">
+  <div class="top">
+    <b>GT mock tests</b>
+    <nav class="tabs" id="tabs">
+      <button data-t="packs" aria-current="true">Tests</button>
+      <button data-t="speaking">Speaking</button>
+    </nav>
+  </div>
+
+  <div id="v-packs-wrap">
+    <div id="resume"></div>
+    <div class="sec" id="mock"></div>
+    <div id="v-packs"></div>
+    <div class="sec"><h2>Results</h2><div id="hist" class="hist"></div></div>
+    <p class="note" id="appver" style="margin:28px 0 8px"></p>
+    <div hidden><span id="hero-band"></span><span id="hero-sub"></span><div id="lib-listening"></div><div id="lib-reading"></div><div id="lib-writing"></div></div>
+  </div>
+
+  <div id="v-speaking" hidden></div>
+</div>
+
+<style>
+/* ===== Exam screen (recreates the computer-delivered test layout) ===== */
+.ex{--fs:16px;--eb:#fff;--ei:#000;--em:#535353;--eline:#c8c8c8;--esel:rgb(187,216,240);--ebar:#f0f1ec;--eblue:#2f6fbf;--ein:#fff;position:fixed;inset:0;z-index:50;background:var(--eb);color:var(--ei);font:var(--fs)/1.5 Arial,Helvetica,sans-serif;display:grid;grid-template-rows:56px minmax(0,1fr) 54px}
+.ex.c-wb{--eb:#000;--ei:#fff;--em:#ddd;--eline:#777;--esel:#24456e;--ebar:#1b1b1b;--eblue:#6fb0ff;--ein:#000}
+.ex.c-yb{--eb:#000;--ei:#ffe100;--em:#ffe100;--eline:#8a7a00;--esel:#4a4200;--ebar:#1b1b1b;--eblue:#ffe100;--ein:#000}
+.ex.s-2{--fs:18px}.ex.s-3{--fs:21px}
+.ex button{color:inherit;background:none;border:0;padding:0;font:inherit}
+.xh{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:0 16px;border-bottom:1px solid var(--eline)}
+.xl{display:flex;gap:14px;align-items:baseline}
+.xl .brand{font:900 22px/1 Arial;letter-spacing:-1px;color:#d4002a}
+.c-wb .xl .brand,.c-yb .xl .brand{color:var(--ei)}
+.xl span{font-size:14px;font-weight:700}
+.xt{text-align:center;font-weight:700;font-size:15px}
+.xt.warn{color:#d4002a}.c-wb .xt.warn,.c-yb .xt.warn{color:#ff6b6b}
+.xt.flash{animation:fl 1s steps(2) infinite}
+@keyframes fl{50%{opacity:.35}}
+.xi{display:flex;gap:6px}
+.xi button{width:40px;height:40px;display:grid;place-items:center;border-radius:4px;position:relative}
+.xi button:hover,.xi button[aria-pressed=true]{background:var(--ebar)}
+.xi svg{width:22px;height:22px}
+.xi .dot{position:absolute;top:8px;right:9px;width:8px;height:8px;border-radius:50%;background:#d4002a}
+.xb{display:grid;grid-template-columns:minmax(0,1fr) auto;min-height:0}
+.xm{overflow:auto;min-height:0;position:relative}
+.np{width:300px;background:#e9e9e9;color:#000;overflow:auto;padding:16px;border-left:1px solid var(--eline)}
+.c-wb .np,.c-yb .np{background:#1b1b1b;color:var(--ei)}
+.np .empty{text-align:center;margin-top:30vh}
+.np .empty b{display:block;font-size:20px;font-weight:400;margin-bottom:14px}
+.np .nt{background:var(--eb);border:1px solid var(--eline);border-radius:4px;padding:10px;margin-bottom:10px;font-size:14px}
+.np .nt q{display:block;font-style:italic;margin-bottom:6px}
+.np textarea{width:100%;min-height:70px;border:1px solid var(--eline);background:var(--ein);color:var(--ei);font:14px Arial}
+.np .nt button{font-size:13px;text-decoration:underline;margin-top:4px}
+.pt{display:none}.pt.on{display:block}
+.pb{background:var(--ebar);border:1px solid var(--eline);border-radius:3px;padding:12px 16px;margin:16px 16px 8px;font-size:calc(var(--fs)*.9)}
+.pb b{display:block}
+.qs{padding:8px 16px 140px;max-width:1100px}
+.rd.on{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%}
+.split{display:grid;grid-template-columns:var(--w,50%) 24px minmax(0,1fr);min-height:0;margin:8px 0 0}
+.pp,.qp{overflow:auto;min-height:0;padding:12px 16px 120px}
+.pp h3{font:700 calc(var(--fs)*1.15) Arial;margin:8px 0 12px}
+.pp p{margin:0 0 14px}
+.dv{position:relative;cursor:col-resize;display:flex;justify-content:center}
+.dv::before{content:"";width:2px;background:#9b9b9b;height:100%}
+.dv span{position:absolute;top:40%;width:34px;height:34px;left:-5px;border:1px solid #777;background:var(--eb);display:grid;place-items:center;font-size:18px}
+.grp{margin:20px 0 28px}
+.grp h4{font:700 calc(var(--fs)*.95) Arial;margin:0 0 4px}
+.grp .ins{margin:0 0 10px;font-size:calc(var(--fs)*.95)}
+.grp h5{font:700 calc(var(--fs)*1.02) Arial;margin:12px 0 10px}
+.body p{margin:0 0 14px}.body ul{margin:0 0 14px;padding-left:22px}.body li{margin:6px 0}
+.body table{border-collapse:collapse;margin:0 0 14px}.body td,.body th{border:1px solid var(--eline);padding:6px 10px;text-align:left}
+.gap{width:9.5em;height:30px;border:1px solid #808080;border-radius:3px;text-align:center;font-weight:700;background:var(--ein);color:var(--ei);margin:2px 4px;font-size:calc(var(--fs)*.95)}
+.gap::placeholder{color:var(--ei);opacity:1}
+.gap:focus{outline:none;border:2px solid var(--eblue)}
+select.sel{height:32px;border:1px solid #808080;border-radius:3px;background:var(--ein);color:var(--ei);margin:2px 4px;max-width:100%}
+.q{margin:0 0 22px}
+.qh{display:flex;gap:8px;align-items:flex-start}
+.qn{font-weight:700;min-width:26px;text-align:center;border:1px solid transparent;border-radius:2px;padding:0 3px;line-height:1.45}
+.cur>.qh>.qn,.qn.cur{border:2px solid var(--eblue)}
+.flag{width:26px;height:26px;opacity:0;flex:none;display:grid;place-items:center}
+.q:hover .flag,.cur .flag,.flag.on{opacity:1}
+.flag svg{width:18px;height:18px}.flag.on svg path{fill:#d4002a;stroke:#d4002a}
+.opts{display:grid;gap:2px;margin:8px 0 0}
+.opt{display:flex!important;gap:10px;align-items:center;text-align:left;width:100%;padding:9px 8px 9px 10px!important;border-radius:0}
+.opt[aria-checked=true]{background:var(--esel)!important}
+.rb{width:14px;height:14px;border:1px solid var(--ei);border-radius:50%;flex:none;display:grid;place-items:center}
+.opt[aria-checked=true] .rb::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--eblue)}
+.multi .rb{border-radius:2px}
+.multi .opt[aria-checked=true] .rb::after{border-radius:1px;background:none;width:9px;height:5px;border-left:2px solid var(--ei);border-bottom:2px solid var(--ei);transform:rotate(-45deg) translate(1px,-1px)}
+.legend{margin:0 0 10px;padding:0;list-style:none}
+.legend li{margin:3px 0}
+.grid{border-collapse:collapse;margin:6px 0 10px}
+.grid th,.grid td{border:1px solid var(--eline);padding:6px 10px}
+.grid th{font-weight:700;text-align:center;min-width:48px}
+.grid td.c{text-align:center}
+.grid .cell{width:34px;height:30px;display:inline-grid;place-items:center}
+.grid .cell .rb{width:16px;height:16px}
+.grid .cell[aria-checked=true] .rb::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--eblue)}
+.grid tr.cur td:first-child{outline:2px solid var(--eblue);outline-offset:-2px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,max-content);gap:24px;align-items:start}
+@media(max-width:700px){.dgrid{grid-template-columns:1fr}}
+.pool{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:40px;padding:4px;position:sticky;top:8px}
+.pool h5{margin:0 0 2px}
+.pool.over{background:var(--ebar)}
+.chip{display:inline-block;border:1px solid #8c8c8c;border-radius:3px;padding:2px 7px;background:var(--eb);cursor:grab;font-size:calc(var(--fs)*.9);user-select:none;max-width:34em}
+.pool .chip{font-weight:400}
+.chip.pick{outline:2px solid var(--eblue);outline-offset:1px}
+.dz{display:inline-flex;align-items:center;justify-content:center;min-width:11em;min-height:30px;border:1px dotted #777;border-radius:4px;vertical-align:middle;margin:2px 4px;padding:1px 4px;font-weight:700;cursor:pointer;background:var(--eb)}
+.dz.wide{display:flex;width:100%;margin:6px 0 4px}
+.dz.over,.dz.cur{border:1px dashed var(--eblue);box-shadow:0 0 0 1px var(--eblue)}
+.dz .chip{font-weight:400;border-color:transparent}
+.map{position:relative;display:inline-block;max-width:100%;justify-self:start;width:fit-content}
+.map img{display:block;max-width:100%;height:auto;background:#fff}
+.map .dz{position:absolute;transform:translate(-50%,-50%);min-width:7em;margin:0;font-size:calc(var(--fs)*.85)}
+.wtask{white-space:normal}
+.wta{width:100%;height:calc(100% - 40px);min-height:300px;resize:none;border:1px solid #808080;padding:12px;background:var(--ein);color:var(--ei);font:var(--fs)/1.55 Arial;border-radius:2px}
+.wc{text-align:right;padding:8px 0;font-size:15px}
+.wp{display:flex;flex-direction:column;height:100%}
+mark.hl{background:#ffef62;color:#000}
+mark.nt{background:#b9e2ff;color:#000;border-bottom:2px dotted #333;cursor:pointer}
+.c-wb mark.hl,.c-yb mark.hl{background:#ffef62;color:#000}
+.xf{display:grid;grid-template-columns:minmax(0,1fr) 96px;border-top:1px solid var(--eline);color:var(--em)}
+.parts{display:flex;align-items:stretch;overflow-x:auto;overflow-y:hidden}
+.fp{display:flex;align-items:center;gap:10px;padding:0 18px;white-space:nowrap;flex:1 1 0;justify-content:center}
+.fp.on{flex:0 0 auto;color:var(--ei)}
+.fp .pl{font-weight:400}.fp.on .pl{font-weight:700}
+.fp .ct{opacity:.85}
+.nums{display:flex;gap:2px;align-items:center}
+.nb{position:relative;padding:3px 5px!important;border:2px solid transparent!important;border-radius:2px;font-size:15px}
+.nb::before{content:"";position:absolute;left:1px;right:1px;top:-9px;height:3px;background:#c9c9c9}
+.nb.ans::before{background:#2e9b3a}
+.nb.cur{border-color:var(--eblue)!important;font-weight:700}
+.nb .fm{position:absolute;right:-3px;top:-3px;width:9px;height:9px}
+.chk{background:#e6e6e6!important;display:grid;place-items:center;color:#222}
+.c-wb .chk,.c-yb .chk{background:#333!important;color:var(--ei)}
+.arw{position:fixed;right:var(--arwr,32px);bottom:78px;display:flex;gap:2px;z-index:52}
+.arw button{width:56px;height:56px;color:#fff;background:#000;border-radius:3px;display:grid;place-items:center}
+.arw #pv{background:#4c4c4c}.arw button:disabled{background:#ddd;color:#fff}
+.c-wb .arw button,.c-yb .arw button{border:1px solid var(--ei)}
+.ov{position:fixed;inset:0;background:var(--eb);color:var(--ei);z-index:60;overflow:auto}
+.ovh{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px 20px}
+.ovh h2{font:400 22px Arial;text-align:center}
+.ovh .x{justify-self:end;font-size:22px;width:44px;height:44px}
+.ovh .bk{justify-self:start;font-size:18px;min-height:44px}
+.olist{max-width:500px;margin:10px auto;border:1px solid var(--eline);border-radius:4px}
+.olist button,.olist label{display:flex;justify-content:space-between;align-items:center;width:100%;padding:16px 20px;border-bottom:1px solid var(--eline)!important;min-height:52px;text-align:left;gap:12px}
+.olist>*:last-child{border-bottom:0!important}
+.olist .red{background:#e01a3c;color:#fff}
+.cm{position:fixed;z-index:70;background:#fff;color:#000;border:1px solid #bbb;box-shadow:0 2px 8px #0003;display:flex;padding:4px}
+.cm button{display:grid;justify-items:center;padding:6px 12px!important;font-size:12px;color:#444}
+.cm button:hover{background:#eee}
+.cm svg{width:18px;height:18px}
+.modal{position:fixed;inset:0;background:#0006;z-index:65;display:grid;place-items:center;padding:16px}
+.modal>div{background:var(--eb);color:var(--ei);max-width:560px;width:100%;border-radius:4px;padding:24px;border:1px solid var(--eline)}
+.modal h3{font:700 20px Arial;margin:0 0 10px}
+.mbtns{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+.mbtns button{border:1px solid var(--ei)!important;padding:10px 18px!important;border-radius:3px;min-height:44px}
+.mbtns .pri{background:var(--ei)!important;color:var(--eb)!important}
+.play{position:fixed;inset:56px 0 54px;background:#000b;z-index:58;display:grid;place-items:center;color:#fff;text-align:center;padding:20px}
+.play>div>svg{width:90px;height:90px}
+.play .pbtn{background:#000!important;color:#fff;border:1px solid #fff!important;padding:10px 22px!important;margin-top:16px;display:inline-flex!important;gap:8px;align-items:center;border-radius:3px}
+.play small{display:block;margin-top:14px;opacity:.8}
+.toastx{position:fixed;top:64px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:4px;z-index:70;font-size:15px}
+.rv{max-width:760px;margin:0 auto;padding:10px 20px 80px}
+.rv table{width:100%;border-collapse:collapse}.rv td,.rv th{border-bottom:1px solid var(--eline);padding:10px;text-align:left}
+.rv .qq{display:flex;flex-wrap:wrap;gap:6px}.rv .qq button{border:1px solid var(--eline)!important;padding:4px 10px!important;border-radius:3px;min-height:36px}
+@media(max-width:700px){.split{grid-template-columns:1fr;grid-template-rows:45% 0 minmax(0,1fr)}.dv{display:none}.np{position:fixed;right:0;top:56px;bottom:54px;width:85vw;z-index:55}.arw{right:12px;bottom:64px}.arw button{width:46px;height:46px}.fp{padding:0 10px;flex:0 0 auto}.xl span{display:none}}
+</style>
+<div id="exam" class="ex" hidden></div>
+
+<style>
+/* results + speaking (app pages) */
+.res{max-width:1240px;margin:0 auto;padding:0 20px 80px}
+.rhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);margin:24px 0}
+.rhead .a{padding:28px}.rhead .b{background:var(--mint);color:#0d0d0d;padding:28px;display:grid;align-content:center}
+.rhead .b .big{font:700 clamp(56px,9vw,96px)/1 "Space Grotesk"}
+@media(max-width:760px){.rhead{grid-template-columns:1fr}}
+.bars{display:grid;gap:10px;margin:12px 0 24px}
+.bar{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:15px}
+.bar .tr{height:14px;background:var(--card);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:var(--ink)}
+table.qt{width:100%;border-collapse:collapse;font-size:15px}
+table.qt th,table.qt td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+table.qt .ok{color:var(--good);font-weight:700}table.qt .no{color:var(--bad);font-weight:700}
+.wbox{white-space:pre-wrap;border:1px solid var(--line);border-radius:6px;padding:14px;background:var(--card);max-height:320px;overflow:auto;font-size:15px}
+.sp-grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px;margin-top:20px}
+@media(max-width:860px){.sp-grid{grid-template-columns:1fr}}
+.sp-list{border:1px solid var(--line);border-radius:8px;max-height:70vh;overflow:auto}
+.sp-list button{display:grid;grid-template-columns:3em minmax(0,1fr);gap:6px;text-align:left;width:100%;padding:10px 12px;border:0;border-bottom:1px solid var(--line);background:none;min-height:44px;font-size:15px}
+.sp-list button[aria-current=true]{background:var(--mint);color:#0d0d0d}
+.sp-list .n{color:var(--mute);font-variant-numeric:tabular-nums}
+.sp-list button[aria-current=true] .n{color:#0d0d0d}
+.search{width:100%;border:1px solid var(--line);border-radius:6px;padding:10px 12px;min-height:44px;background:var(--bg);margin-bottom:10px;font-size:16px}
+.cue{border:2px solid var(--ink);padding:22px 24px;border-radius:4px;font-size:17px}
+.cue h3{font-size:24px;margin-bottom:12px}
+.cue ul{margin:6px 0 0;padding-left:22px}
+.clock{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:18px 0}
+.clock .tm{font:700 56px/1 "Space Grotesk";font-variant-numeric:tabular-nums;min-width:3.2ch}
+.clock .lb{font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.seg label{padding:8px 14px;min-height:44px;display:flex;align-items:center;gap:6px;cursor:pointer;font-size:15px}
+.seg input{accent-color:#0d0d0d}
+ol.p3{padding-left:22px}ol.p3 li{margin:6px 0}
+.chips2{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips2 span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+</style>
+<div id="results" class="res" hidden></div>
+
+<script type="module">
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const LS={get(k,d){try{const v=localStorage.getItem('gtm:'+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('gtm:'+k,JSON.stringify(v))}catch{}},del(k){try{localStorage.removeItem('gtm:'+k)}catch{}}};
+const L=n=>String.fromCharCode(65+n);
+const fmtDate=t=>new Date(t).toLocaleString(undefined,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+const toast=(m,ms=2600)=>{$$('.toast').forEach(t=>t.remove());const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.append(d);setTimeout(()=>d.remove(),ms)};
+async function copy(txt,label='Copied'){try{await navigator.clipboard.writeText(txt);toast(label)}catch{showCopyBox(txt)}}
+function showCopyBox(txt){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div style="background:var(--bg);color:var(--ink)"><h3 style="font-family:Space Grotesk">Copy this text</h3><p class="note">Your browser blocked automatic copying. Select all in the box and copy.</p><textarea class="big" readonly></textarea><div class="mbtns"><button class="btn s">Close</button></div></div>`;$('textarea',m).value=txt;$('button',m).onclick=()=>m.remove();document.body.append(m);$('textarea',m).select()}
+
+const getJSON=async f=>{const E=window.__GTM_DATA;if(E&&E[f])return JSON.parse(JSON.stringify(E[f]));const r=await fetch(f);if(!r.ok)throw Error(f);return r.json()};
+const S={catalog:[],packs:[],history:LS.get('history',[]),set:Object.assign({contrast:'bw',size:1,strict:true,vol:1},LS.get('settings',{})),cards:null,p1:null,desc:null,tts:null};
+const saveSet=()=>LS.set('settings',S.set);
+
+/* ---------- IndexedDB for attached MP3s ---------- */
+const idb=(()=>{let p;const open=()=>p??=new Promise((res,rej)=>{const r=indexedDB.open('gtm',2);r.onupgradeneeded=()=>{const d=r.result;for(const n of ['audio','packs'])if(!d.objectStoreNames.contains(n))d.createObjectStore(n)};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
+ const tx=async(st,m,f)=>{const db=await open();return new Promise((res,rej)=>{const t=db.transaction(st,m);const q=f(t.objectStore(st));t.oncomplete=()=>res(q?.result);t.onerror=()=>rej(t.error)})};
+ return{get:k=>tx('audio','readonly',s=>s.get(k)).catch(()=>null),put:(k,v)=>tx('audio','readwrite',s=>s.put(v,k)),del:k=>tx('audio','readwrite',s=>s.delete(k)).catch(()=>{}),keys:()=>tx('audio','readonly',s=>s.getAllKeys()).catch(()=>[]),
+   allPacks:()=>tx('packs','readonly',s=>s.getAll()),putPack:x=>tx('packs','readwrite',s=>s.put(x,x.id)),delPack:id=>tx('packs','readwrite',s=>s.delete(id)).catch(()=>{})}})();
+const savePacks=async list=>{for(const x of list){try{await idb.putPack(x)}catch{toast('Could not save a test in this browser')}}};
+let audioKeys=new Set();
+
+/* ---------- text blocks: paragraphs, ## headings, - bullets, | tables, [A] section letters, {{n}} slots ---------- */
+function blocks(text,slot){
+  const fill=s=>inl(s).replace(/\{\{(\d+)\}\}/g,(_,n)=>slot?slot(+n):'');
+  return String(text||'').split(/\n\s*\n/).map(b=>{
+    const t=b.trim(); if(!t) return '';
+    const m=t.match(/^\{\{(\d+)\}\}$/); if(m&&slot) return slot(+m[1],true);
+    const im=t.match(/^!\[[^\]]*\]\((data:image\/[a-z]+;base64,[A-Za-z0-9+\/=]+)\)$/); if(im) return `<p class="pimg"><img src="${im[1]}" alt="Picture" style="max-width:100%;height:auto"></p>`;
+    if(t.startsWith('## ')) return `<h5>${fill(t.slice(3))}</h5>`;
+    const lines=t.split('\n');
+    if(lines.every(l=>/^\s*- /.test(l))) return `<ul>${lines.map(l=>`<li>${fill(l.replace(/^\s*- /,''))}</li>`).join('')}</ul>`;
+    if(lines.every(l=>/^\s*\|/.test(l))){const rows=lines.filter(l=>!/^\s*\|[\s|:-]+\|\s*$/.test(l)).map(l=>l.trim().replace(/^\||\|$/g,'').split('|'));return `<table>${rows.map((r,i)=>`<tr>${r.map(c=>i?`<td>${fill(c.trim())}</td>`:`<th>${fill(c.trim())}</th>`).join('')}</tr>`).join('')}</table>`}
+    let lab='';const sm=t.match(/^\[([A-Z])\]\s*/);let body=t;if(sm){lab=`<b>${sm[1]}</b> &nbsp;`;body=t.slice(sm[0].length)}
+    return `<p>${lab}${lines.length>1?body.split('\n').map(fill).join('<br>'):fill(body)}</p>`;
+  }).join('');
+}
+
+/* ---------- pack normalisation: build navigation units and answer keys ---------- */
+function normalise(pack){
+  const units=[];const groups={};
+  pack.parts.forEach((pt,p)=>{
+    if(pack.module==='writing'){units.push({id:'w'+p,nums:[p+1],label:String(p+1),p,kind:'write'});return}
+    (pt.groups||[]).forEach((g,j)=>{
+      const gid=`g${p}_${j}`;g._id=gid;g._p=p;groups[gid]=g;
+      const add=(n,kind,key,extra={})=>units.push(Object.assign({id:'q'+n,nums:[n],label:String(n),p,g:gid,kind,key,type:g.type},extra));
+      if(g.type==='tfng'||g.type==='mcq') g.items.forEach(it=>add(it.n,'choice',it.a,{item:it}));
+      else if(g.type==='grid') g.items.forEach(it=>add(it.n,'choice',g.answers[it.n],{item:it}));
+      else if(g.type==='multi'){const ns=g.n.map(Number);units.push({id:'q'+ns[0],nums:ns,label:ns.length>1?`${ns[0]}–${ns[ns.length-1]}`:String(ns[0]),p,g:gid,kind:'multi',key:g.a,pick:g.pick||0,type:'multi'})}
+      else{const ns=g.zones?g.zones.map(z=>+z.n):Object.keys(g.answers||{}).map(Number);ns.sort((a,b)=>a-b).forEach(n=>add(n,g.type==='gap'?'text':'choice',(g.answers||{})[n]))}
+    });
+  });
+  units.sort((a,b)=>a.nums[0]-b.nums[0]||a.p-b.p);
+  units.forEach((u,i)=>u.i=i);
+  return{units,groups};
+}
+function validatePack(o){
+  if(!o||typeof o!=='object') return 'Not a JSON object.';
+  if(!['listening','reading','writing'].includes(o.module)) return 'module must be listening, reading or writing.';
+  if(!Array.isArray(o.parts)||!o.parts.length) return 'parts must be a non-empty array.';
+  if(!o.title) return 'title is missing.';
+  try{const {units}=normalise(JSON.parse(JSON.stringify(o)));if(o.module!=='writing'&&!units.length) return 'No questions found in the groups.'}catch(e){return 'Could not read the groups: '+e.message}
+  return '';
+}
+
+/* ---------- marking ---------- */
+const norm=s=>String(s??'').toLowerCase().replace(/[‘’`]/g,"'").replace(/[“”]/g,'"').replace(/(\d),(\d{3})\b/g,'$1$2').replace(/\s+/g,' ').trim().replace(/^[\s"']+|[\s.,;:!?"']+$/g,'');
+function variants(alt){let out=[alt];while(out.some(v=>/\(([^)]*)\)/.test(v))){out=out.flatMap(v=>{const m=v.match(/\(([^)]*)\)/);if(!m)return[v];return[v.replace(m[0],m[1]),v.replace(m[0],'')]})}return out.map(norm)}
+function textOK(given,key){const g=norm(given);if(!g)return false;return String(key).split('|').some(a=>variants(a).includes(g))}
+function scoreUnit(u,v){
+  if(u.kind==='text') return textOK(v,u.key)?1:0;
+  if(u.kind==='choice') return v!=null&&String(v)===String(u.key)?1:0;
+  if(u.kind==='multi'){const sel=Array.isArray(v)?v:[];if(u.pick)return sel.length===u.key.length&&sel.every(x=>u.key.includes(x))?1:0;return Math.min(u.nums.length,sel.filter(x=>u.key.includes(x)).length)}
+  return 0;
+}
+const LBAND=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[10,4],[8,3.5],[6,3],[4,2.5],[2,2],[1,1],[0,0]];
+const RBAND_GT=[[40,9],[39,8.5],[37,8],[36,7.5],[34,7],[32,6.5],[30,6],[27,5.5],[23,5],[19,4.5],[15,4],[12,3.5],[9,3],[6,2.5],[3,2],[1,1],[0,0]];
+const toBand=(raw40,mod)=>(mod==='listening'?LBAND:RBAND_GT).find(([m])=>raw40>=m)[1];
+const bandStr=b=>Number.isInteger(b)?b+'.0':String(b);
+const TYPEN={gap:'Completion (typed)',tfng:'True / False / Not given',mcq:'Multiple choice',multi:'Choose TWO / THREE',grid:'Matching (grid)',drag:'Matching (drag and drop)',select:'Drop-down completion'};
+
+/* ================= EXAM ================= */
+let T=null;
+const ICON={
+ wifi:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 18.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM2 8.6a14.5 14.5 0 0 1 20 0l-2 2.1a11.6 11.6 0 0 0-16 0zM5.6 12.3a9.4 9.4 0 0 1 12.8 0l-2 2.1a6.5 6.5 0 0 0-8.8 0z"/></svg>',
+ bell:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg>',
+ menu:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="5" width="18" height="2.6" rx="1"/><rect x="3" y="10.7" width="18" height="2.6" rx="1"/><rect x="3" y="16.4" width="18" height="2.6" rx="1"/></svg>',
+ notes:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9"/><path d="M19.5 3.5l1 1-8 8-2 .9.9-2z"/></svg>',
+ flag:'<svg viewBox="0 0 24 24"><path d="M5 21V4h11l-2 4 2 4H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+ left:'<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 12H5M11 5l-7 7 7 7"/></svg>',
+ right:'<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12h15M13 5l7 7-7 7"/></svg>',
+ check:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12.5l5 5L20 6.5"/></svg>',
+ pause:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
+ play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+ restart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>',
+ head:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5" fill="#fff"/><rect x="17" y="14" width="4" height="7" rx="1.5" fill="#fff"/></svg>'
+};
+const FLAGMINI='<svg class="fm" viewBox="0 0 10 10"><path d="M1 10V0h8L7 2.5 9 5H2" fill="#d4002a"/></svg>';
+
+const newMid=()=>{const d=new Date();const p=n=>String(n).padStart(2,'0');return `GTM-${String(d.getFullYear()).slice(2)}${p(d.getMonth()+1)}${p(d.getDate())}-${Math.random().toString(36).slice(2,6).toUpperCase()}`};
+function chooseMode(title,cb){cb(LS.get('lastMode','exam'))}
+async function openTest(id){
+  const meta0=[...S.catalog,...S.packs].find(m=>m.id===id);
+  chooseMode(meta0?.title?'“'+meta0.title+'”':'this test',mode=>openTest2(id,mode));
+}
+async function openTest2(id,mode){
+  MOCK=null;LS.del('mock');
+  const meta=[...S.catalog,...S.packs.map(p=>({id:p.id,module:p.module,pack:p}))].find(m=>m.id===id);
+  if(!meta) return toast('Test not found');
+  let pack;try{pack=meta.pack?JSON.parse(JSON.stringify(meta.pack)):await getJSON(meta.file)}catch(e){return toast('Could not load the test file')}
+  startExam(pack,{mode,mid:newMid(),fresh:true});
+}
+async function startExam(pack,saved){await prepImages(pack);startExam0(pack,saved)}
+function startExam0(pack,saved){
+  const {units,groups}=normalise(pack);
+  const mins=pack.module==='listening'?null:(pack.minutes||(pack.module==='writing'&&pack.parts.length===1?20:60));
+  const fresh=saved?.fresh;const mode=saved?.mode||(MOCK?.mode)||'exam',mid=saved?.mid||MOCK?.mid||newMid();if(fresh)saved=null;
+  T={mode,mid,paused:false,pack,units,groups,ans:saved?.ans||{},flags:saved?.flags||{},cur:saved?.cur||0,notes:saved?.notes||[],started:saved?.started||Date.now(),
+     remain:saved?.remain??(mins?mins*60:null),deadline:null,audioState:'idle',warned:{},msgs:[],newMsg:false,done:false};
+  if(mins&&T.remain!=null) T.deadline=Date.now()+T.remain*1000;
+  buildExam();
+  if(pack.module==='listening') showPlay(saved);
+  tick();T.timer=setInterval(tick,500);
+  goTo(T.cur,true);
+}
+function contrastClass(){let c=S.set.contrast;if(c==='auto')c='bw';return 'c-'+c}
+function buildExam(){
+  const ex=$('#exam');const pk=T.pack;
+  ex.className=`ex ${contrastClass()} s-${S.set.size} m-${pk.module}`;
+  const parts=pk.parts.map((pt,p)=>{
+    const ban=`<div class="pb"><b>${esc(pt.title||'Part '+(p+1))}</b><div>${inl(pt.instruction||'')}</div></div>`;
+    if(pk.module==='writing'){
+      return `<section class="pt rd" data-p="${p}">${ban}<div class="split"><div class="pp hz wtask">${blocks(pt.task)}</div><div class="dv"><span>⟷</span></div><div class="qp"><div class="wp q" data-u="w${p}"><textarea class="wta" id="wt${p}" data-u="w${p}" spellcheck="false" autocomplete="off" aria-label="Write your answer for ${esc(pt.title)}"></textarea><div class="wc">Word count: <b id="wc${p}">0</b></div></div></div></div></section>`;
+    }
+    const pzones=new Set();(pt.groups||[]).forEach(g=>{if(g.zonesIn==='passage')Object.keys(g.answers).forEach(n=>pzones.add(+n))});
+    const gs=(pt.groups||[]).map(g=>groupHTML(g)).join('');
+    if(pk.module==='reading'){
+      const pg=(pt.groups||[]).find(g=>g.zonesIn==='passage');
+      const passage=blocks(pt.passage,(n,wide)=>pzones.has(n)?dzHTML(pg._id,n,true):'');
+      return `<section class="pt rd" data-p="${p}">${ban}<div class="split"><div class="pp hz">${pt.passageTitle?`<h3>${inl(pt.passageTitle)}</h3>`:''}${passage}</div><div class="dv"><span>⟷</span></div><div class="qp hz">${gs}</div></div></section>`;
+    }
+    return `<section class="pt" data-p="${p}">${ban}<div class="qs hz">${gs}</div></section>`;
+  }).join('');
+  ex.innerHTML=`<header class="xh"><div class="xl"><span class="brand">GT&nbsp;MOCK</span><span>Mock ID: ${esc(T.mid)}${T.mode==='practice'?' · practice':''}</span></div><div class="xt" id="xt" role="timer" aria-live="off"></div>
+   <div class="xi">${T.mode==='practice'?`<button id="b-pause" title="Pause" aria-label="Pause" aria-pressed="false">${ICON.pause}</button>`:''}<button id="b-restart" title="Restart this test" aria-label="Restart this test">${ICON.restart}</button><button id="b-wifi" title="Connection" aria-label="Connection status">${ICON.wifi}</button><button id="b-bell" title="Messages" aria-label="Messages">${ICON.bell}<span class="dot" hidden></span></button><button id="b-menu" title="Options" aria-label="Options">${ICON.menu}</button><button id="b-notes" title="Notes" aria-label="Notes" aria-pressed="false">${ICON.notes}</button></div></header>
+   <div class="xb"><div class="xm" id="xm">${parts}</div><aside class="np" id="np" hidden></aside></div>
+   <footer class="xf"><nav class="parts" id="parts" aria-label="Questions"></nav><button class="chk" id="b-sub" title="Review and submit" aria-label="Review and submit">${ICON.check}</button></footer>
+   <div class="arw"><button id="pv" aria-label="Previous">${ICON.left}</button><button id="nx" aria-label="Next">${ICON.right}</button></div>`;
+  ex.hidden=false;$('#home').hidden=true;$('#results').hidden=true;document.body.style.overflow='hidden';if(window.claude)ex.style.setProperty('--arwr','96px');
+  // restore answers
+  T.units.forEach(u=>paintUnit(u));
+  Object.values(T.groups).filter(g=>g.type==='drag').forEach(paintDrag);
+  if(pk.module==='writing') pk.parts.forEach((_,p)=>{const ta=$('#wt'+p);ta.value=T.ans['w'+p]||'';wc(p)});
+  renderNotes();renderFooter();
+}
+function qhead(u,text){return `<div class="qh"><span class="qn">${u.label}</span><span class="qt">${text}</span><button class="flag" data-flag="${u.id}" aria-label="Flag question ${u.label} for review">${ICON.flag}</button></div>`}
+const unitBy=id=>T.units.find(u=>u.id===id);
+function dzHTML(gid,n,wide){return `<span class="dz${wide?' wide':''}" data-g="${gid}" data-u="q${n}" tabindex="0" role="button" aria-label="Gap ${n}"><span class="ph">${n}</span></span>`}
+function groupHTML(g){
+  const gid=g._id;let w='';
+  const head=`<h4>${inl(g.title||'')}</h4>${g.instructions?`<p class="ins">${inl(g.instructions)}</p>`:''}${g.heading?`<h5>${inl(g.heading)}</h5>`:''}`;
+  if(g.type==='gap') w=`<div class="body">${blocks(g.body,n=>`<input class="gap" id="in${n}" data-u="q${n}" placeholder="${n}" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Question ${n}">`)}</div>`;
+  else if(g.type==='select') w=`<div class="body">${blocks(g.body,n=>`<select class="sel" id="in${n}" data-u="q${n}" aria-label="Question ${n}"><option value="">${n}</option>${g.options.map((o,i)=>`<option value="${L(i)}">${esc(o)}</option>`).join('')}</select>`)}</div>`;
+  else if(g.type==='tfng'||g.type==='mcq') w=g.items.map(it=>{const u=unitBy('q'+it.n);const ops=g.type==='tfng'?(g.options||['TRUE','FALSE','NOT GIVEN']).map(o=>[o,o]):it.options.map((o,i)=>[L(i),o]);
+     return `<div class="q" data-u="${u.id}">${qhead(u,inl(it.q))}<div class="opts" role="radiogroup">${ops.map(([v,t])=>`<button class="opt" role="radio" aria-checked="false" data-u="${u.id}" data-v="${esc(v)}"><span class="rb"></span><span>${inl(t)}</span></button>`).join('')}</div></div>`}).join('');
+  else if(g.type==='multi'){const u=unitBy('q'+g.n[0]);w=`<div class="q multi" data-u="${u.id}">${qhead(u,inl(g.q))}<div class="opts">${g.options.map((o,i)=>`<button class="opt" role="checkbox" aria-checked="false" data-u="${u.id}" data-v="${L(i)}" data-max="${g.pick||g.n.length}"><span class="rb"></span><span>${inl(o)}</span></button>`).join('')}</div></div>`}
+  else if(g.type==='grid') w=`${g.cols.some(c=>c.t)?`<ul class="legend">${g.cols.map(c=>`<li><b>${esc(c.k)}</b>&nbsp; ${inl(c.t)}</li>`).join('')}</ul>`:''}<div class="scroll"><table class="grid"><tr><th></th>${g.cols.map(c=>`<th>${esc(c.k)}</th>`).join('')}</tr>${g.items.map(it=>{const u=unitBy('q'+it.n);return `<tr class="q" data-u="${u.id}"><td><div class="qh"><span class="qn">${u.label}</span><span>${inl(it.q)}</span><button class="flag" data-flag="${u.id}" aria-label="Flag question ${u.label}">${ICON.flag}</button></div></td>${g.cols.map(c=>`<td class="c"><button class="cell" role="radio" aria-checked="false" data-u="${u.id}" data-v="${esc(c.k)}" aria-label="${u.label} ${esc(c.k)}"><span class="rb"></span></button></td>`).join('')}</tr>`}).join('')}</table></div>`;
+  else if(g.type==='drag'){
+    const pool=`<div class="pool" data-g="${gid}" aria-label="Answer options">${g.optionsTitle?`<h5>${inl(g.optionsTitle)}</h5>`:''}<div class="pl" data-g="${gid}" style="display:contents"></div></div>`;
+    let left='';
+    if(g.zonesIn==='passage') left=`<p class="note" style="margin:0">Move each heading into the gaps in the text.</p>`;
+    else if(g.zones&&(g._src||g.image)) left=`<div class="map"><img src="${esc(g._src||g.image)}" alt="Map for questions ${esc(g.title||'')}" width="${g.imageWidth||600}">${g.zones.map(z=>dzHTML(gid,z.n).replace('class="dz"',`class="dz" style="left:${+z.x}%;top:${+z.y}%"`)).join('')}</div>`;
+    else if(g.zones) left=`<p class="note" style="margin:0 0 8px">No picture attached to this test yet — attach it from the test's row on the home screen.</p><div class="body">${g.zones.map(z=>`<p>${z.label?inl(z.label)+' ':''}${dzHTML(gid,z.n)}</p>`).join('')}</div>`;
+    else left=`<div class="body">${blocks(g.body,n=>dzHTML(gid,n))}</div>`;
+    w=`<div class="dgrid">${left}${pool}</div><button class="hlp" data-help="1" style="font-size:14px;text-decoration:underline;margin-top:6px">Help: how to move answers</button>`;
+  }
+  const pic=g.type!=='drag'&&(g._src||g.image)?`<div class="map" style="margin:0 0 12px"><img src="${esc(g._src||g.image)}" alt="Picture for ${esc(g.title||'these questions')}" width="${g.imageWidth||600}"></div>`:'';
+  return `<div class="grp" data-g="${gid}">${head}${pic}${w}</div>`;
+}
+const labelOf=(g,k)=>{if(k==null||k==='')return '';if(g.type==='drag'){const o=g.options.find(o=>o.k===k);return o?o.t:k}if(g.type==='grid'){const c=g.cols.find(c=>c.k===k);return c?.t?`${k} – ${c.t}`:k}if(g.type==='select'){return g.options[k.charCodeAt(0)-65]??k}return k};
+function paintUnit(u){
+  const v=T.ans[u.id];
+  if(u.kind==='text'){const el=$('#in'+u.nums[0]);if(el&&el.value!==(v||''))el.value=v||''}
+  else if(u.type==='select'){const el=$('#in'+u.nums[0]);if(el)el.value=v||''}
+  else $$(`[data-u="${u.id}"][data-v]`).forEach(b=>b.setAttribute('aria-checked',String(u.kind==='multi'?(v||[]).includes(b.dataset.v):v===b.dataset.v)));
+}
+function paintDrag(g){
+  const used=new Set();
+  $$(`.dz[data-g="${g._id}"]`).forEach(z=>{const v=T.ans[z.dataset.u];const n=z.dataset.u.slice(1);
+    if(v){used.add(v);const o=g.options.find(o=>o.k===v);z.innerHTML=`<span class="chip" draggable="true" data-g="${g._id}" data-k="${esc(v)}" data-from="${z.dataset.u}">${inl(o?o.t:v)}</span>`;z.setAttribute('aria-label',`Gap ${n}: ${o?o.t:v}`)}
+    else{z.innerHTML=`<span class="ph">${n}</span>`;z.setAttribute('aria-label',`Gap ${n}, empty`)}});
+  const pl=$(`.pl[data-g="${g._id}"]`);
+  if(pl) pl.innerHTML=g.options.filter(o=>g.reuse||!used.has(o.k)).map(o=>`<span class="chip" draggable="true" tabindex="0" role="button" data-g="${g._id}" data-k="${esc(o.k)}">${inl(o.t)}</span>`).join('');
+}
+function setAns(id,v){if(v==null||v===''||(Array.isArray(v)&&!v.length))delete T.ans[id];else T.ans[id]=v;renderFooter();persist()}
+function wc(p){const t=($('#wt'+p)?.value||'').trim();const n=t?t.split(/\s+/).length:0;$('#wc'+p).textContent=n;return n}
+
+/* footer */
+function renderFooter(){
+  const cur=T.units[T.cur];const P=T.pack.parts;
+  $('#parts').innerHTML=P.map((pt,p)=>{const us=T.units.filter(u=>u.p===p);const done=us.filter(u=>T.ans[u.id]!=null&&String(T.ans[u.id]).trim()!=='').length;const qn=T.pack.module==='writing'?us.length:us.reduce((a,u)=>a+u.nums.length,0);
+    const on=cur&&cur.p===p;
+    return `<div class="fp${on?' on':''}"><button class="pl" data-part="${p}">${esc(pt.title||'Part '+(p+1))}</button>${on?`<span class="nums">${us.map(u=>`<button class="nb${T.ans[u.id]!=null&&String(T.ans[u.id]).trim()!==''?' ans':''}${u.i===T.cur?' cur':''}" data-go="${u.i}" aria-label="Question ${u.label}${T.flags[u.id]?', flagged':''}">${u.label}${T.flags[u.id]?FLAGMINI:''}</button>`).join('')}</span>`:`<span class="ct">${done} of ${us.length}</span>`}</div>`}).join('');
+  $('#pv').disabled=T.cur<=0;$('#nx').disabled=T.cur>=T.units.length-1;
+}
+function goTo(i,instant){
+  i=Math.max(0,Math.min(T.units.length-1,i));T.cur=i;const u=T.units[i];
+  $$('.pt').forEach(s=>s.classList.toggle('on',+s.dataset.p===u.p));
+  $$('.cur').forEach(e=>e.classList.remove('cur'));
+  const el=$(`.q[data-u="${u.id}"]`)||$(`.dz[data-u="${u.id}"]`)||$('#in'+u.nums[0]);
+  if(el){el.classList.add('cur');if(!instant||true)el.scrollIntoView({block:'center',behavior:'auto'});
+    if(u.kind==='text'||u.type==='select')$('#in'+u.nums[0])?.focus({preventScroll:true});else if(u.kind==='write')$('#wt'+u.p)?.focus({preventScroll:true})}
+  renderFooter();persist();
+}
+function setCurById(id){const u=unitBy(id);if(u&&u.i!==T.cur){T.cur=u.i;$$('.cur').forEach(e=>e.classList.remove('cur'));($(`.q[data-u="${id}"]`)||$(`.dz[data-u="${id}"]`))?.classList.add('cur');renderFooter()}}
+
+/* timer + messages */
+function setPause(on){
+  if(!T||T.mode!=='practice'||T.done||on===T.paused)return;T.paused=on;
+  const b=$('#b-pause');if(b){b.innerHTML=on?ICON.play:ICON.pause;b.title=b.ariaLabel=on?'Resume':'Pause';b.setAttribute('aria-pressed',String(on))}
+  if(on){T.pausedAt=Date.now();try{T.audios?.[T.ai]?.pause()}catch{}try{S.tts?.pause?.()}catch{}try{speechSynthesis.pause()}catch{}}
+  else{const d=Date.now()-(T.pausedAt||Date.now());if(T.deadline!=null)T.deadline+=d;try{T.audios?.[T.ai]?.play()}catch{}try{S.tts?.resume?.()}catch{}try{speechSynthesis.resume()}catch{}}
+  tick();
+}
+function tick(){
+  if(!T||T.done) return;
+  if(T.paused){const xt=$('#xt');if(xt){const l=T.remain??0;xt.textContent=`Paused · ${Math.floor(l/60)}:${String(l%60).padStart(2,'0')} left`;xt.classList.remove('flash')}return}
+  if(T.pack.module==='listening') listenTick();
+  const xt=$('#xt');if(!xt) return;
+  if(T.deadline==null){xt.textContent=T.audioState==='idle'?'Press Play to begin':'';return}
+  const left=Math.max(0,Math.round((T.deadline-Date.now())/1000));T.remain=left;
+  const m=Math.floor(left/60),s=left%60;
+  xt.textContent=left<=120?`${m}:${String(s).padStart(2,'0')} left`:`${Math.ceil(left/60)} minutes left`;
+  xt.classList.toggle('warn',left<=300);xt.classList.toggle('flash',left<=120&&left>0);
+  if(left<=600&&!T.warned[10]&&T.pack.module!=='listening'){T.warned[10]=1;msg('10 minutes remaining.')}
+  if(left<=300&&!T.warned[5]){T.warned[5]=1;msg('5 minutes remaining.')}
+  if(left<=0){finish(true)}
+  if(Date.now()-(T._ps||0)>5000)persist();
+}
+function msg(t){T.msgs.unshift({t,at:Date.now()});T.newMsg=true;$('#b-bell .dot').hidden=false;const d=document.createElement('div');d.className='toastx';d.textContent=t;$('#exam').append(d);setTimeout(()=>d.remove(),4000)}
+
+/* listening audio */
+const audioURL=name=>{const d=String(LS.get('audioDir','')||'').trim().replace(/^"|"$/g,'');if(!name||!d||/^(https?:|data:|blob:|file:)/i.test(name))return name;
+  const base=d.replace(/\\/g,'/').replace(/\/+$/,'');const enc=x=>x.split('/').map((s,i)=>i===0&&/^[A-Za-z]:$/.test(s)?s:encodeURIComponent(s)).join('/');
+  if(/^file:/i.test(base))return base+'/'+encodeURIComponent(name);
+  if(/^[A-Za-z]:\//.test(base))return 'file:///'+enc(base)+'/'+encodeURIComponent(name);
+  if(base.startsWith('/'))return 'file://'+enc(base)+'/'+encodeURIComponent(name);
+  return base+'/'+name};
+async function showPlay(saved){
+  const pk=T.pack;let src='none';
+  const blob=audioKeys.has(pk.id)?await idb.get(pk.id):null;
+  const paths=(pk.audio?[pk.audio]:pk.parts.map(p=>p.audio).filter(Boolean)).map(audioURL);
+  const hasTx=pk.parts.some(p=>p.transcript?.length);
+  if(blob) src='file';else if(paths.length) src='paths';else if(hasTx&&S.tts) src='tts';else if(hasTx&&'speechSynthesis' in window) src='speech';
+  T.src=src;T.blob=blob;T.paths=paths;
+  const how={file:'Audio: the MP3 you attached.',paths:'Audio: the test’s recording'+(LS.get('audioDir','')?' from your audio folder.':'.'),tts:'Audio: read aloud by a Claude voice (sample only — real tests use the recording).',speech:'Audio: read aloud by your computer’s built-in voice (sample only — real tests use the recording).',none:'No audio is attached to this test. Attach the MP3 from the home screen, or continue to practise the screen without sound (30 minutes).'}[src];
+  const d=document.createElement('div');d.className='play';d.id='playov';
+  d.innerHTML=`<div>${ICON.head}<p>You will be listening to an audio clip during this test. You will not be permitted to pause or rewind the audio while answering the questions.</p><p>To continue, click Play.</p><button class="pbtn" id="b-play"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M10 7.5v9l7-4.5z" fill="#000"/></svg> Play</button><small>${esc(how)}</small>${saved?'<small>Resumed test: audio restarts from where it stopped where possible.</small>':''}</div>`;
+  $('#exam').append(d);
+  $('#b-play').onclick=()=>{d.remove();startAudio(saved)};
+}
+async function startAudio(saved){
+  T.audioState='playing';const review=120;
+  if(T.src==='file'||T.src==='paths'){
+    const list=T.src==='file'?[URL.createObjectURL(T.blob)]:T.paths;
+    const els=list.map(s=>{const a=new Audio(s);a.preload='auto';a.volume=S.set.vol;return a});T.audios=els;T.ai=0;
+    await Promise.all(els.map(a=>new Promise(r=>{if(a.readyState>=1)return r();a.onloadedmetadata=r;a.onerror=r;setTimeout(r,8000)})));
+    T.durs=els.map(a=>isFinite(a.duration)?a.duration:0);
+    if(T.src==='paths'&&T.durs.every(x=>!x)){T.audios=null;T.audioState='none';T.deadline=Date.now()+30*60*1000;
+      const nm=(T.pack.audio||'').split('/').pop();const m=document.createElement('div');m.className='modal';
+      m.innerHTML=`<div><h3>Recording not found</h3><p>${esc(nm||'The MP3')} could not be played${LS.get('audioDir','')?` from <b>${esc(LS.get('audioDir',''))}</b>`:''}. ${location.protocol==='file:'?'On the Add tests page, open the Listening tab and set <b>Audio folder</b> to the folder that holds your MP3s (for example E:\\IELTS Audio), or use <b>Attach MP3</b> on this test.':'The Claude version cannot open files on your computer: use the app file on your desktop, or <b>Attach MP3</b> on this test.'} You can keep answering without sound (30 minutes).</p><div class="mbtns"><button class="pri" data-x>OK</button></div></div>`;
+      m.onclick=e=>{if(e.target.closest('[data-x]')||e.target===m)m.remove()};$('#exam').append(m);tick();return}
+    let off=saved?.audioPos||0;let k=0;while(k<els.length-1&&off>T.durs[k]){off-=T.durs[k];k++}T.ai=k;els[k].currentTime=off;
+    els.forEach((a,i)=>a.onended=()=>{if(i+1<els.length){T.ai=i+1;els[i+1].play().catch(()=>{})}else audioDone()});
+    els[k].play().catch(()=>{msg('The browser blocked audio. Press any key or click to start it.');const go=()=>{els[T.ai].play().catch(()=>{});removeEventListener('pointerdown',go,true)};addEventListener('pointerdown',go,true)});
+  }else if(T.src==='tts'){
+    const lines=[];T.pack.parts.forEach((pt,p)=>{lines.push({text:`${pt.title||'Part '+(p+1)}.`,voice:'airy',language:'en'});(pt.transcript||[]).forEach(l=>lines.push({text:l.t,voice:l.v||'buttery',language:'en'}));lines.push({text:`That is the end of ${pt.title||'this part'}.`,voice:'airy',language:'en'})});
+    const words=lines.reduce((a,l)=>a+l.text.split(/\s+/).length,0);
+    T.deadline=Date.now()+(words/2.4+lines.length*0.8)*1000+review*1000;
+    S.tts.speak(lines).then(()=>audioDone()).catch(e=>{msg('The voice reading stopped'+(e?.code?` (${e.code})`:'')+'. You can keep answering.');audioDone()});
+  }else if(T.src==='speech'){
+    const ss=speechSynthesis;const vs=ss.getVoices().filter(v=>/^en/i.test(v.lang));const map={};let vi=0;
+    const lines=[];T.pack.parts.forEach((pt,p)=>{lines.push(['airy',`${pt.title||'Part '+(p+1)}.`]);(pt.transcript||[]).forEach(l=>lines.push([l.v||'buttery',l.t]));lines.push(['airy',`That is the end of ${pt.title||'this part'}.`])});
+    const words=lines.reduce((a,l)=>a+l[1].split(/\s+/).length,0);T.deadline=Date.now()+(words/2.4+lines.length*0.8)*1000+review*1000;
+    ss.cancel();lines.forEach(([v,t],i)=>{const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';if(vs.length){map[v]=map[v]??vs[(vi++)%vs.length];u.voice=map[v]}u.rate=0.95;u.volume=S.set.vol;if(i===lines.length-1)u.onend=()=>audioDone();ss.speak(u)});
+  }else{T.deadline=Date.now()+30*60*1000;T.audioState='none'}
+}
+function listenTick(){
+  if(T.audioState!=='playing'||!T.audios) return;
+  const done=T.durs.slice(0,T.ai).reduce((a,b)=>a+b,0)+(T.audios[T.ai]?.currentTime||0);T.audioPos=done;
+  const total=T.durs.reduce((a,b)=>a+b,0);
+  if(total>0) T.deadline=Date.now()+(total-done)*1000+120000;
+}
+function audioDone(){if(T.audioState==='finished'||T.done)return;T.audioState='finished';T.deadline=Math.min(T.deadline??Infinity,Date.now()+120000);msg('The recording has finished. You have 2 minutes to check your answers.')}
+function stopAudio(){try{T?.audios?.forEach(a=>{a.pause();a.src=''})}catch{}try{S.tts?.stop()}catch{}try{speechSynthesis.cancel()}catch{}}
+
+/* persistence of the running test (survives reloads) */
+function snap(){if(!T||T.done)return null;return{mode:T.mode,mid:T.mid,pid:T.pack.id,pack:S.catalog.some(c=>c.id===T.pack.id)?null:T.pack,ans:T.ans,flags:T.flags,cur:T.cur,notes:T.notes.map(n=>({id:n.id,q:n.q,note:n.note})),started:T.started,remain:T.remain,audioPos:T.audioPos||0,at:Date.now()}}
+function persist(){if(!T||T.done)return;T._ps=Date.now();LS.set('session',snap())}
+
+/* options overlay */
+function openOptions(page='main'){
+  let o=$('#ovx');if(!o){o=document.createElement('div');o.className='ov';o.id='ovx';$('#exam').append(o)}
+  const mod=T.pack.module;
+  const pages={
+    main:`<div class="ovh"><span></span><h2>Options</h2><button class="x" data-ov="close" aria-label="Close">✕</button></div><div class="olist"><button class="red" data-ov="submit">➤&nbsp; Go to submission page <span>›</span></button></div><div class="olist"><button data-ov="contrast">Contrast <span>›</span></button><button data-ov="size">Text size <span>›</span></button>${mod==='listening'?'<button data-ov="vol">Volume <span>›</span></button>':''}${mod==='writing'?'<button data-ov="copyw">Copy questions + my answers + marking guide (for AI marking) <span>›</span></button>':''}<button data-ov="mode">Mode: ${T.mode==='practice'?'practice':'exam'} <span>›</span></button></div><div class="olist"><button data-ov="restart">Restart this test from the beginning <span>›</span></button><button data-ov="quit">Leave test (answers are kept for resuming) <span>›</span></button></div>`,
+    contrast:`<div class="ovh"><button class="bk" data-ov="main">‹ Options</button><h2>Contrast</h2><button class="x" data-ov="close" aria-label="Close">✕</button></div><div class="olist">${[['bw','Black on white'],['wb','White on black'],['yb','Yellow on black']].map(([k,t])=>`<button data-set="contrast" data-val="${k}">${S.set.contrast===k?'✓ ':''}${t}<span></span></button>`).join('')}</div>`,
+    size:`<div class="ovh"><button class="bk" data-ov="main">‹ Options</button><h2>Text size</h2><button class="x" data-ov="close" aria-label="Close">✕</button></div><div class="olist">${[[1,'Standard'],[2,'Large'],[3,'Extra large']].map(([k,t])=>`<button data-set="size" data-val="${k}">${+S.set.size===k?'✓ ':''}${t}<span></span></button>`).join('')}</div>`,
+    vol:`<div class="ovh"><button class="bk" data-ov="main">‹ Options</button><h2>Volume</h2><button class="x" data-ov="close" aria-label="Close">✕</button></div><div class="olist"><label>Volume <input type="range" id="volr" min="0" max="1" step="0.05" value="${S.set.vol}" style="width:60%"></label></div><p style="text-align:center;font-size:14px">The Claude voice used for the sample follows your device volume.</p>`,
+    mode:`<div class="ovh"><button class="bk" data-ov="main">‹ Options</button><h2>Mode</h2><button class="x" data-ov="close" aria-label="Close">✕</button></div><div class="olist"><button data-setmode="exam">${T.mode!=='practice'?'✓ ':''}Exam mode — like the real test<span></span></button><button data-setmode="practice">${T.mode==='practice'?'✓ ':''}Practice mode — pause button, search allowed<span></span></button></div><p style="max-width:500px;margin:12px auto;font-size:14px;padding:0 16px">In both modes copy and paste work, as in the test centre. Exam mode blocks Ctrl+F search and has no pause. Practice mode adds a pause button (top right) that stops the audio and the clock.</p>`
+  };
+  o.innerHTML=pages[page];o.hidden=false;
+}
+
+/* submission review */
+function openReview(){
+  $('#ovx')?.remove();
+  const o=document.createElement('div');o.className='ov';o.id='ovx';
+  const P=T.pack.parts;
+  o.innerHTML=`<div class="ovh"><span></span><h2>Submission</h2><button class="x" data-ov="close" aria-label="Close">✕</button></div><div class="rv"><p>Check your answers before you finish. Select a question number to go back to it.</p><table><tr><th>Part</th><th>Answered</th><th>Not answered</th><th>Flagged</th></tr>${P.map((pt,p)=>{const us=T.units.filter(u=>u.p===p);const un=us.filter(u=>T.ans[u.id]==null||String(T.ans[u.id]).trim()==='');const fl=us.filter(u=>T.flags[u.id]);
+    return `<tr><td>${esc(pt.title||'Part '+(p+1))}</td><td>${us.length-un.length} of ${us.length}</td><td><div class="qq">${un.map(u=>`<button data-rgo="${u.i}">${u.label}</button>`).join('')||'–'}</div></td><td><div class="qq">${fl.map(u=>`<button data-rgo="${u.i}">${u.label}</button>`).join('')||'–'}</div></td></tr>`}).join('')}</table>
+    <div class="mbtns"><button data-ov="close">Return to test</button><button class="pri" data-ov="finish">Submit test</button></div><p style="font-size:14px">${T.remain!=null?`Time left: ${Math.floor(T.remain/60)} min ${T.remain%60} s.`:''} Once submitted you cannot change your answers.</p></div>`;
+  $('#exam').append(o);
+}
+function confirmBox(title,text,ok,okLabel='Yes'){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div><h3>${esc(title)}</h3><p>${esc(text)}</p><div class="mbtns"><button data-x>Cancel</button><button class="pri" data-ok>${esc(okLabel)}</button></div></div>`;m.onclick=e=>{if(e.target.closest('[data-ok]')){m.remove();ok()}else if(e.target.closest('[data-x]')||e.target===m)m.remove()};$('#exam').append(m)}
+
+/* notes + highlights */
+function renderNotes(){
+  const np=$('#np');if(!np)return;
+  np.innerHTML=T.notes.length?T.notes.map(n=>`<div class="nt" data-nid="${n.id}"><q>${esc(n.q)}</q><textarea data-note="${n.id}" aria-label="Note">${esc(n.note||'')}</textarea><button data-delnote="${n.id}">Delete note</button></div>`).join(''):`<div class="empty"><b>Your private notes will show here</b>Select text to highlight or create a note.</div>`;
+}
+function markRange(r,cls,id){
+  let root=r.commonAncestorContainer;if(root.nodeType!==1)root=root.parentNode;
+  const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const nodes=[];
+  while(tw.nextNode()){const t=tw.currentNode;if(r.intersectsNode(t)&&t.data.trim()&&!t.parentNode.closest('.dz,.chip,.qn,button,select,option,mark'))nodes.push(t)}
+  nodes.forEach(t=>{let s=0,e=t.data.length;if(t===r.startContainer)s=r.startOffset;if(t===r.endContainer)e=r.endOffset;if(s>=e)return;let x=t;if(s>0)x=x.splitText(s);if(e-s<x.data.length)x.splitText(e-s);const m=document.createElement('mark');m.className=cls;m.dataset.id=id;x.parentNode.insertBefore(m,x);m.appendChild(x)});
+  return nodes.length;
+}
+function unmark(id){$$(`mark[data-id="${id}"]`).forEach(m=>{const p=m.parentNode;while(m.firstChild)p.insertBefore(m.firstChild,m);m.remove();p.normalize()})}
+let ctxRange=null;
+function showCtx(x,y,items){hideCtx();const c=document.createElement('div');c.className='cm';c.id='cm';c.innerHTML=items.map(([k,t,svg])=>`<button data-cm="${k}">${svg}<span>${t}</span></button>`).join('');$('#exam').append(c);const r=c.getBoundingClientRect();c.style.left=Math.min(x,innerWidth-r.width-8)+'px';c.style.top=Math.min(y+6,innerHeight-r.height-8)+'px'}
+function hideCtx(){$('#cm')?.remove()}
+const SVG_NOTE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="13" rx="1"/><path d="M8 21l3-4"/></svg>',SVG_HL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M7 16l9-9 3 3-9 9H7z"/></svg>',SVG_CLR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+
+/* finish + results */
+let MOCK=LS.get('mock',null);
+function finish(auto){
+  if(!T||T.done)return;
+  if(T.pack.module==='writing') T.pack.parts.forEach((_,p)=>{T.ans['w'+p]=$('#wt'+p).value});
+  T.done=true;clearInterval(T.timer);stopAudio();LS.del('session');
+  const used=Math.round((Date.now()-T.started)/1000);
+  if(auto) toast('Time is up — your answers were submitted.',4000);
+  const d=record(T,used);
+  if(MOCK&&MOCK.queue[MOCK.i]?.id===T.pack.id){MOCK.out.push(d.sum);MOCK.i++;LS.set('mock',MOCK);
+    if(MOCK.i<MOCK.queue.length){between();return}
+    $('#exam').hidden=true;$('#exam').innerHTML='';document.body.style.overflow='';finishMock();return}
+  $('#exam').hidden=true;$('#exam').innerHTML='';document.body.style.overflow='';
+  showResults(d);
+}
+function wsFrom(pk,ans){return pk.parts.map((pt,p)=>{const tx=ans['w'+p]||'';const n=tx.trim()?tx.trim().split(/\s+/).length:0;return{pt,tx,n,min:pt.minWords||(p?250:150)}})}
+function pushHist(rec){rec.hid=rec.hid||rec.id&&rec.module==='mock'&&rec.id||'h'+Date.now();S.history.unshift(rec);S.history=S.history.slice(0,150);LS.set('history',S.history)}
+/* score a finished test, store it, and return everything the results views need */
+function record(t,used){
+  const pk=t.pack;
+  if(pk.module==='writing'){
+    const ws=wsFrom(pk,t.ans);
+    const rec={hid:'h'+t.started,mid:t.mid,id:pk.id,ids:pk.ids||[pk.id],title:pk.title,module:'writing',at:Date.now(),used,words:ws.map(w=>w.n),tasks:pk.parts.map(p=>({title:p.title,task:p.task,minWords:p.minWords})),texts:ws.map(w=>w.tx)};pushHist(rec);
+    return{pk,used,ws,rec,sum:{module:'writing',title:pk.title,words:rec.words,tasks:rec.tasks,texts:rec.texts,used}};
+  }
+  const rows=t.units.map(u=>{const g=t.groups[u.g];const v=t.ans[u.id];const sc=scoreUnit(u,v);const max=u.nums.length;
+    const lab=k=>u.item?.options&&k?`${k} – ${u.item.options[k.charCodeAt(0)-65]??''}`:labelOf(g,k);
+    const yours=u.kind==='multi'?(v||[]).map(k=>`${k} – ${g.options[k.charCodeAt(0)-65]||''}`).join('; '):u.kind==='text'?(v||''):lab(v);
+    const key=u.kind==='multi'?u.key.map(k=>`${k} – ${g.options[k.charCodeAt(0)-65]||''}`).join('; '):u.kind==='text'?String(u.key).split('|').join(' / '):lab(u.key);
+    return{label:u.label,p:u.p,sc,max,yours,key,type:u.type}});
+  const raw=rows.reduce((a,r)=>a+r.sc,0),total=rows.reduce((a,r)=>a+r.max,0);
+  const raw40=total===40?raw:Math.round(raw*40/total);const band=toBand(raw40,pk.module);
+  const rec={hid:'h'+t.started,mid:t.mid,id:pk.id,title:pk.title,module:pk.module,at:Date.now(),raw,total,band,used};pushHist(rec);
+  const byPart=pk.parts.map((pt,p)=>{const rs=rows.filter(r=>r.p===p);return{t:pt.title||'Part '+(p+1),a:rs.reduce((x,r)=>x+r.sc,0),b:rs.reduce((x,r)=>x+r.max,0)}});
+  return{pk,used,rows,raw,total,raw40,band,byPart,rec,sum:{module:pk.module,title:pk.title,raw,total,raw40,band,rows,byPart,used}};
+}
+const mmss=u=>Math.floor(u/60)+' min '+(u%60)+' s';
+const bar=(t,a,b)=>`<div class="bar"><span>${esc(t)}</span><span class="tr"><i style="width:${b?Math.round(a/b*100):0}%"></i></span><b>${a}/${b}</b></div>`;
+function lrDetail(d){
+  const types={};d.rows.forEach(r=>{const k=TYPEN[r.type]||r.type;types[k]=types[k]||{a:0,b:0};types[k].a+=r.sc;types[k].b+=r.max});
+  return `<div class="sec"><h2>By part</h2><div class="bars">${d.byPart.map(x=>bar(x.t,x.a,x.b)).join('')}</div></div>
+   <div class="sec"><h2>By question type</h2><div class="bars">${Object.entries(types).map(([k,x])=>bar(k,x.a,x.b)).join('')}</div></div>
+   <div class="sec"><h2>Every answer</h2><div class="scroll"><table class="qt stack"><thead><tr><th>Q</th><th>Your answer</th><th>Correct answer</th><th>Mark</th></tr></thead><tbody>${d.rows.map(r=>`<tr><td><b>${r.label}</b></td><td>${esc(r.yours)||'<i>blank</i>'}</td><td>${esc(r.key)}</td><td class="${r.sc===r.max?'ok':'no'}">${r.sc===r.max?'✓':r.sc?r.sc+'/'+r.max:'✗'}</td></tr>`).join('')}</tbody></table></div></div>`;
+}
+const lrCopy=d=>`My IELTS ${d.module} practice result: ${d.raw}/${d.total} (estimated band ${bandStr(d.band)}). Here are the questions I got wrong — explain each correct answer directly and tell me which skill I should practise.\n\n`+d.rows.filter(r=>r.sc<r.max).map(r=>`Q${r.label} [${TYPEN[r.type]||r.type}] my answer: ${r.yours||'(blank)'} | correct: ${r.key}`).join('\n');
+const bandNote=d=>`${d.module==='listening'?'Listening':'General Training reading'} band from the commonly published conversion table${d.total!==40?`, after scaling your score to 40 (≈${d.raw40}/40) because this test has ${d.total} questions`:''}. Treat it as an estimate: the official table shifts slightly between test versions.`;
+function wDetail(ws){return ws.map((w,p)=>`<div class="sec"><h2>${esc(w.pt.title||'Task '+(p+1))}: ${w.n} words ${w.n<w.min?`<span style="color:var(--bad)">— under ${w.min}, this is penalised</span>`:''}</h2><div class="wbox">${esc(w.tx)||'<i>No answer</i>'}</div></div>`).join('')}
+function showResults(d){
+  const pk=d.pk,R=$('#results');R.hidden=false;$('#home').hidden=true;scrollTo(0,0);
+  if(pk.module==='writing'){
+    const ws=d.ws;
+    R.innerHTML=`<div class="top"><b>Writing submitted${d.rec.mid?' · '+esc(d.rec.mid):''}</b><button class="btn s" data-home>Back</button></div>
+     <div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">Now get it marked against the descriptors.</h1><p class="note">Copy the examiner prompt and paste it into a new chat. It carries the task${ws.length>1?'s':''}, your answer${ws.length>1?'s':''}, the word counts and the full official band descriptors, with instructions to mark strictly.</p><div class="acts" style="justify-content:flex-start;margin-top:16px"><button class="btn p" id="cp-w">Copy questions + answers + marking guide</button><button class="btn" id="cp-a">Copy my answers only</button>${MARKBTN()}</div><p class="note" style="margin-top:8px">The chat returns a marking file instead of showing your score. Add it here to see the result.</p></div>
+     <div class="b"><small>Words written</small><div class="big">${ws.map(w=>w.n).join(' / ')}</div><small>${ws.length>1?'Task 1 / Task 2 · ':''}time used ${mmss(d.used)}</small></div></div>${wDetail(ws)}`;
+    $('#cp-w').onclick=()=>copy(writingPrompt(pk,ws,d.used,d.rec.hid),'Examiner prompt copied — paste it into a new chat');
+    $('#cp-a').onclick=()=>copy(ws.map((w,p)=>`TASK ${p+1} (${w.n} words)\n${w.tx}`).join('\n\n'));
+    return;
+  }
+  R.innerHTML=`<div class="top"><b>${esc(pk.title)}${d.rec.mid?' · '+esc(d.rec.mid):''}</b><button class="btn s" data-home>Back</button></div>
+   <div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">${d.raw} of ${d.total} correct.</h1><p class="note">${bandNote(d.sum)}</p><p class="note">Time used: ${mmss(d.used)}.</p><div class="acts" style="justify-content:flex-start;margin-top:12px"><button class="btn" id="cp-r">Copy results for a chat review</button></div></div><div class="b"><small>Estimated band</small><div class="big">${bandStr(d.band)}</div><small>${pk.module==='listening'?'Listening':'Reading (GT)'}</small></div></div>${lrDetail(d.sum)}`;
+  $('#cp-r').onclick=()=>copy(lrCopy(d.sum));
+}
+
+/* ---------- marking results returned by Claude as a JSON file ---------- */
+const MARKBTN=(lab='Add marking result (.json)')=>`<label class="btn s" style="display:inline-flex;align-items:center">${lab}<input type="file" accept=".json,application/json" data-markfile hidden></label>`;
+function importMark(txt){
+  let m;try{m=JSON.parse(String(txt).trim().replace(/^```(json)?\s*|\s*```$/g,''))}catch(e){return toast('That file is not valid JSON')}
+  if(m&&m.mock!==undefined&&Array.isArray(m.history)){ // a backup made from the browser console
+    if(m.mock&&!MOCK){MOCK=m.mock;LS.set('mock',MOCK)}const have=new Set(S.history.map(h=>h.hid||h.at));m.history.forEach(h=>{if(!have.has(h.hid||h.at))S.history.push(h)});S.history.sort((a,b)=>b.at-a.at);LS.set('history',S.history);toast('Backup restored');renderResume();renderHist();return}
+  if(!m||!/ielts-(writing|speaking)-result/.test(m.type)||typeof m.overall!=='number')return toast('This is not a marking result file');
+  const kind=m.type.includes('writing')?'writing':'speaking';
+  let h=S.history.find(x=>x.hid===m.ref||x.id===m.ref);
+  if(h&&h.module==='mock'){if(kind==='writing'){h.w=m.overall;h.wMark=m}else{h.s=m.overall;h.sMark=m}}
+  else if(h&&kind==='writing'){h.marking=m;h.wband=m.overall}
+  else{h={hid:m.ref||'h'+Date.now(),module:kind,title:kind==='writing'?'Writing (marked)':'Speaking test',at:Date.now(),used:0,marking:m,[kind==='writing'?'wband':'band']:m.overall};S.history.unshift(h)}
+  LS.set('history',S.history);renderHist();
+  if(h.module==='mock')showMockResults(h,null);else showMarking(m,h.title);
+}
+function markHTML(m){
+  const crit=cs=>`<div class="scroll"><table class="qt"><thead><tr><th>Criterion</th><th>Band</th><th>Evidence</th><th>What you showed</th><th>Missing for the next band</th></tr></thead><tbody>${(cs||[]).map(c=>`<tr><td><b>${esc(c.name)}</b></td><td><b>${c.band==null?'–':esc(c.band)}</b></td><td>${esc(c.evidence)}</td><td>${esc(c.met)}</td><td>${esc(c.missing)}</td></tr>`).join('')}</tbody></table></div>`;
+  const corr=cs=>cs?.length?`<h3 style="font-size:20px;margin:18px 0 8px">Corrections</h3><ul style="padding-left:20px">${cs.map(c=>`<li style="margin:6px 0"><b>${esc(c.corrected)}</b>${c.why?` — ${esc(c.why)}`:''}${c.original?`<br><span class="note">You wrote: ${esc(c.original)}</span>`:''}</li>`).join('')}</ul>`:'';
+  let h='';
+  if(m.tasks)h+=m.tasks.map(t=>`<div class="sec"><h2>Task ${esc(t.task)} · band ${esc(t.band)}${t.words?` · ${esc(t.words)} words`:''}</h2>${crit(t.criteria)}${corr(t.corrections)}${t.rewrite?`<h3 style="font-size:20px;margin:18px 0 8px">Band 8+ rewrite of your weakest paragraph</h3><div class="wbox">${esc(t.rewrite)}</div>`:''}</div>`).join('');
+  else h+=`<div class="sec"><h2>Criteria</h2>${m.pronunciationAssessed===false?'<p class="note">Pronunciation was not assessed (the examiner only had text).</p>':''}${crit(m.criteria)}${corr(m.corrections)}${m.models?.length?`<h3 style="font-size:20px;margin:18px 0 8px">Band 8+ model answers</h3>${m.models.map(x=>`<p><b>${esc(x.question)}</b></p><div class="wbox">${esc(x.answer)}</div>`).join('')}`:''}</div>`;
+  if(m.calculation)h+=`<p class="note">${esc(m.calculation)}</p>`;
+  if(m.priorities?.length)h+=`<div class="sec"><h2>Three things to work on</h2><ol>${m.priorities.map(x=>`<li style="margin:6px 0">${esc(x)}</li>`).join('')}</ol></div>`;
+  return h;
+}
+function showMarking(m,title){const R=$('#results');R.hidden=false;$('#home').hidden=true;scrollTo(0,0);
+  R.innerHTML=`<div class="top"><b>${esc(title||'Marking')}</b><button class="btn s" data-home>Back</button></div><div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">${m.type.includes('writing')?'Writing':'Speaking'} marked against the descriptors.</h1><p class="note">From the marking file Claude produced.</p></div><div class="b"><small>Band</small><div class="big">${esc(bandStr(m.overall))}</div></div></div>${markHTML(m)}`}
+document.addEventListener('change',async e=>{const i=e.target;if(i.dataset?.markfile==null)return;const f=i.files[0];if(f)importMark(await f.text());i.value=''});
+
+/* ---------- full mock exam: Listening → Reading → Writing with no break, like the computer-delivered test ---------- */
+const MODN={listening:'Listening',reading:'Reading',writing:'Writing'};
+function between(){
+  const nx=MOCK.queue[MOCK.i];const ex=$('#exam');
+  const mins=nx.module==='writing'?60:(nx.minutes||60);
+  ex.innerHTML=`<header class="xh"><div class="xl"><span class="brand">GT&nbsp;MOCK</span><span>Mock ID: ${esc(MOCK.mid||'')}</span></div><div class="xt">${MODN[MOCK.queue[MOCK.i-1].module]} complete</div><div></div></header>
+   <div style="overflow:auto;display:grid;place-items:center;padding:24px"><div style="max-width:620px"><h2 style="font:700 26px Arial;margin:0 0 12px">${MODN[nx.module]}</h2>
+   <p>Time allowed: <b>${mins} minutes</b>. ${nx.module==='reading'?`There are ${nx.parts.length} parts. Read the texts and answer all the questions.`:'There are two tasks. Task 2 carries more weight than Task 1. Write your answers in the boxes provided.'}</p>
+   <p>The clock starts when you select Start. In the real test this screen moves on almost at once, so start promptly.</p>
+   <div class="mbtns" style="justify-content:flex-start"><button class="pri" id="mk-next">Start ${MODN[nx.module].toLowerCase()}</button><button id="mk-see">See ${MODN[MOCK.queue[MOCK.i-1].module].toLowerCase()} results</button><button id="mk-end">End the mock here</button></div>
+   <p style="font-size:14px;margin-top:22px">Mock exam: ${MOCK.queue.map((q,i)=>`${i<MOCK.i?'✓ ':''}${MODN[q.module]}`).join(' → ')}</p></div></div><div></div>`;
+  $('#mk-next').onclick=()=>startExam(JSON.parse(JSON.stringify(nx)),null);
+  $('#mk-see').onclick=()=>{const d=MOCK.out[MOCK.out.length-1];const o=document.createElement('div');o.className='ov';o.id='ovx';
+    o.innerHTML=`<div class="ovh"><span></span><h2>${MODN[d.module]} results</h2><button class="x" data-ovx aria-label="Close">✕</button></div><div class="res" style="max-width:1000px">${d.rows?`<h2 style="font:700 28px Arial;margin:6px 0">${d.raw} of ${d.total} correct · band ${bandStr(d.band)}</h2><p style="font-size:14px">${esc(bandNote(d))}</p><div class="mbtns" style="justify-content:flex-start"><button id="mk-cpy">Copy mistakes for a chat review</button><button class="pri" data-ovx>Back to the mock</button></div>${lrDetail(d)}`:`<p>Writing is marked by Claude: use “Copy questions + answers + marking guide” in the ☰ menu during Writing, or on the results page.</p><div class="mbtns"><button class="pri" data-ovx>Back</button></div>`}</div>`;
+    o.onclick=e=>{if(e.target.closest('[data-ovx]'))o.remove();if(e.target.closest('#mk-cpy'))copy(lrCopy(d))};$('#exam').append(o)};
+  $('#mk-end').onclick=()=>confirmBox('End the mock here?','The parts you have finished are kept and marked; the rest are skipped. You can still sit those tests on their own later.',()=>{$('#exam').hidden=true;$('#exam').innerHTML='';document.body.style.overflow='';finishMock()},'End and see results');
+}
+function overallBand(arr){const v=arr.filter(x=>x!=null&&x!=='').map(Number).filter(x=>!isNaN(x));if(v.length<4)return null;const m=v.reduce((a,b)=>a+b,0)/4;const f=m-Math.floor(m);return Math.floor(m)+(f<.25?0:f<.75?.5:1)}
+function finishMock(){
+  const m=MOCK;MOCK=null;LS.del('mock');
+  const L=m.out.find(x=>x.module==='listening'),Rd=m.out.find(x=>x.module==='reading'),W=m.out.find(x=>x.module==='writing');
+  const rec={module:'mock',mid:m.mid,id:'mock-'+(m.at||Date.now()),title:'Full mock exam',at:Date.now(),used:m.out.reduce((a,x)=>a+x.used,0),l:L?.band??null,r:Rd?.band??null,w:null,s:null,
+    parts:m.queue.map(q=>q.title),wTasks:W?.tasks,wTexts:W?.texts};
+  pushHist(rec);showMockResults(rec,m.out);
+}
+function showMockResults(rec,out){
+  const R=$('#results');R.hidden=false;$('#home').hidden=true;scrollTo(0,0);
+  const L=out?.find(x=>x.module==='listening'),Rd=out?.find(x=>x.module==='reading'),W=out?.find(x=>x.module==='writing');
+  const ov=overallBand([rec.l,rec.r,rec.w,rec.s]);
+  const cell=(k,lab,val,edit)=>`<div class="panel" style="display:grid;gap:4px"><small>${lab}</small>${edit?`<input class="search" style="margin:0;font:700 28px 'Space Grotesk';max-width:7em" inputmode="decimal" id="mk-${k}" value="${val??''}" placeholder="–" aria-label="${lab} band">`:`<div style="font:700 36px/1 'Space Grotesk'">${val!=null?bandStr(val):'–'}</div>`}</div>`;
+  R.innerHTML=`<div class="top"><b>Full mock exam · ${rec.mid?esc(rec.mid)+' · ':''}${fmtDate(rec.at)}</b><button class="btn s" data-home>Back</button></div>
+   <div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">${ov!=null?'Your overall band':(()=>{const d=[rec.l!=null&&'Listening',rec.r!=null&&'Reading'].filter(Boolean);return d.length?d.join(' and ')+(d.length>1?' are':' is')+' marked.':'Your mock exam'})()}</h1><p class="note">${esc(rec.parts.join(' · '))}</p><p class="note">Writing and Speaking need an examiner: copy the prompts below into new Claude chats, then type the bands they give you here. The overall band is the mean of the four, rounded the official way (.25 up to .5, .75 up to the next band).</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:14px">${cell('l','Listening',rec.l)}${cell('r','Reading',rec.r)}${cell('w','Writing',rec.w,true)}${cell('s','Speaking',rec.s,true)}</div>
+    <div class="acts" style="justify-content:flex-start;margin-top:14px">${rec.wTexts?'<button class="btn p" id="mk-cw">Copy writing for AI marking</button>':''}<button class="btn" id="mk-cs">Copy a full speaking test prompt</button>${MARKBTN()}</div><p class="note" style="margin-top:8px">The chats return marking files instead of showing your scores. Add each file here: the Writing and Speaking bands fill in by themselves.</p>${rec.wMark?'<button class="btn s" id="mk-vw" style="margin-top:8px">View writing marking</button> ':''}${rec.sMark?'<button class="btn s" id="mk-vs" style="margin-top:8px">View speaking marking</button>':''}</div>
+    <div class="b"><small>Overall band</small><div class="big" id="mk-ov">${ov!=null?bandStr(ov):'–'}</div><small id="mk-ovs">${ov!=null?'from all four modules':'add Writing and Speaking'}</small></div></div>
+   ${L?`<div class="sec"><h2>Listening: ${L.raw}/${L.total} · band ${bandStr(L.band)}</h2><p class="note">${bandNote(L)}</p><div class="acts" style="justify-content:flex-start"><button class="btn s" id="mk-cl">Copy listening mistakes for a chat review</button></div>${lrDetail(L)}</div>`:''}
+   ${Rd?`<div class="sec"><h2>Reading: ${Rd.raw}/${Rd.total} · band ${bandStr(Rd.band)}</h2><p class="note">${bandNote(Rd)}</p><div class="acts" style="justify-content:flex-start"><button class="btn s" id="mk-cr">Copy reading mistakes for a chat review</button></div>${lrDetail(Rd)}</div>`:''}
+   ${W?`<div class="sec"><h2>Writing</h2>${wDetail(wsFrom({parts:W.tasks},Object.fromEntries(W.texts.map((t,i)=>['w'+i,t]))))}</div>`:''}`;
+  const upd=()=>{for(const k of ['w','s']){const v=parseFloat($('#mk-'+k).value);rec[k]=isNaN(v)?null:Math.max(0,Math.min(9,Math.round(v*2)/2))}
+    const h=S.history.find(x=>x.id===rec.id);if(h){h.w=rec.w;h.s=rec.s;LS.set('history',S.history)}
+    const o=overallBand([rec.l,rec.r,rec.w,rec.s]);$('#mk-ov').textContent=o!=null?bandStr(o):'–';$('#mk-ovs').textContent=o!=null?'from all four modules':'add Writing and Speaking'};
+  $('#mk-w').oninput=upd;$('#mk-s').oninput=upd;
+  if($('#mk-cw'))$('#mk-cw').onclick=async()=>{if(!S.desc)try{S.desc=await getJSON('data/descriptors.json')}catch{}const pk={title:'Mock exam writing',parts:rec.wTasks};copy(writingPrompt(pk,wsFrom(pk,Object.fromEntries(rec.wTexts.map((t,i)=>['w'+i,t]))),W?.used||0,rec.id),'Copied — paste it into a new Claude chat')};
+  $('#mk-cs').onclick=async()=>{if(!S.cards)try{[S.cards,S.p1,S.desc]=await Promise.all(['data/cards.json','data/part1.json','data/descriptors.json'].map(getJSON))}catch{}if(!S.cards)return toast('Could not load the cue cards');newFullSet();const f=SP.full;copy(speakingPrompt({p1:f.p1,card:f.card,p3:f.card.p3.slice(0,6),mode:SP.mode,ref:rec.id}),'Speaking prompt copied — paste it into a new chat')};
+  if($('#mk-vw'))$('#mk-vw').onclick=()=>showMarking(rec.wMark,'Mock exam — Writing');if($('#mk-vs'))$('#mk-vs').onclick=()=>showMarking(rec.sMark,'Mock exam — Speaking');
+  if(L)$('#mk-cl').onclick=()=>copy(lrCopy(L));if(Rd)$('#mk-cr').onclick=()=>copy(lrCopy(Rd));
+}
+/* exam event wiring (delegated) */
+function wireExam(){
+  const ex=$('#exam');
+  ex.addEventListener('input',e=>{const t=e.target;
+    if(t.classList.contains('gap')){setAns(t.dataset.u,t.value);}
+    else if(t.classList.contains('wta')){const p=+t.id.slice(2);T.ans['w'+p]=t.value;wc(p);renderFooter();persist()}
+    else if(t.dataset.note){const n=T.notes.find(n=>n.id===t.dataset.note);if(n){n.note=t.value;persist()}}
+    else if(t.id==='volr'){S.set.vol=+t.value;saveSet();T.audios?.forEach(a=>a.volume=S.set.vol)}
+  });
+  ex.addEventListener('change',e=>{const t=e.target;if(t.classList.contains('sel')){setAns(t.dataset.u,t.value);setCurById(t.dataset.u)}});
+  ex.addEventListener('focusin',e=>{const u=e.target.closest('[data-u]');if(u&&T&&!T.done)setCurById(u.dataset.u)});
+  ex.addEventListener('click',e=>{
+    const t=e.target;if(!T)return;
+    if(!t.closest('#cm'))hideCtx();
+    const b=t.closest('button,[data-help],.dz,.chip,mark.nt');if(!b)return;
+    if(b.matches('.opt,.cell')){const u=unitBy(b.dataset.u);const v=b.dataset.v;
+      if(u.kind==='multi'){let arr=[...(T.ans[u.id]||[])];if(arr.includes(v))arr=arr.filter(x=>x!==v);else{if(arr.length>=+b.dataset.max){msg(`Choose no more than ${b.dataset.max} options.`);return}arr.push(v)}setAns(u.id,arr.sort())}
+      else setAns(u.id,T.ans[u.id]===v?null:v);
+      paintUnit(u);setCurById(u.id);return}
+    if(b.dataset.flag){const id=b.dataset.flag;T.flags[id]=!T.flags[id];if(!T.flags[id])delete T.flags[id];b.classList.toggle('on',!!T.flags[id]);renderFooter();persist();return}
+    if(b.dataset.go!=null){goTo(+b.dataset.go);return}
+    if(b.dataset.part!=null){const u=T.units.find(u=>u.p===+b.dataset.part);if(u)goTo(u.i);return}
+    if(b.dataset.rgo!=null){$('#ovx')?.remove();goTo(+b.dataset.rgo);return}
+    if(b.id==='pv'){goTo(T.cur-1);return}
+    if(b.id==='nx'){goTo(T.cur+1);return}
+    if(b.id==='b-sub'){openReview();return}
+    if(b.id==='b-menu'){openOptions();return}
+    if(b.id==='b-notes'){const np=$('#np');np.hidden=!np.hidden;b.setAttribute('aria-pressed',String(!np.hidden));return}
+    if(b.id==='b-wifi'){msg('Connected.');return}
+    if(b.id==='b-restart'){askRestart();return}
+    if(b.id==='b-pause'){setPause(!T.paused);return}
+    if(b.id==='b-bell'){$('#b-bell .dot').hidden=true;const m=document.createElement('div');m.className='modal';m.innerHTML=`<div><h3>Messages</h3>${T.msgs.length?T.msgs.map(x=>`<p><b>${new Date(x.at).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}</b> ${esc(x.t)}</p>`).join(''):'<p>No messages.</p>'}<div class="mbtns"><button class="pri" data-x>Close</button></div></div>`;m.onclick=e=>{if(e.target.closest('[data-x]')||e.target===m)m.remove()};ex.append(m);return}
+    if(b.dataset.ov){const k=b.dataset.ov;
+      if(k==='close'){$('#ovx')?.remove();return}
+      if(k==='submit'){openReview();return}
+      if(k==='copyw'){const ws=wsFrom(T.pack,Object.fromEntries(T.pack.parts.map((_,p)=>['w'+p,$('#wt'+p).value])));copy(writingPrompt(T.pack,ws,Math.round((Date.now()-T.started)/1000),MOCK&&MOCK.queue[MOCK.i]?.id===T.pack.id?'mock-'+MOCK.at:'h'+T.started),'Copied — paste it into a new Claude chat');return}
+      if(k==='finish'){confirmBox('Submit test?','You will not be able to change your answers after this.',()=>finish(false),'Submit');return}
+      if(k==='restart'){askRestart();return}
+      if(k==='quit'){confirmBox('Leave this test?','Your answers and remaining time are saved on this device, and you can resume from the home screen. Listening audio cannot be paused in the real test.',()=>{persist();T.done=true;clearInterval(T.timer);stopAudio();$('#exam').hidden=true;$('#exam').innerHTML='';document.body.style.overflow='';showHome()},'Leave');return}
+      openOptions(k);return}
+    if(b.dataset.setmode){const md=b.dataset.setmode;if(md==='exam')setPause(false);T.mode=md;const xi=$('.xi');$('#b-pause')?.remove();if(md==='practice')xi.insertAdjacentHTML('afterbegin',`<button id="b-pause" title="Pause" aria-label="Pause" aria-pressed="false">${ICON.pause}</button>`);$('.xl span:last-child').textContent=`Mock ID: ${T.mid}${md==='practice'?' · practice':''}`;persist();openOptions('mode');return}
+    if(b.dataset.set){const k=b.dataset.set;if(k==='contrast')LS.set('contrastPicked',true);let v=b.dataset.val;if(k==='size')v=+v;if(k==='strict')v=v==='1';S.set[k]=v;saveSet();$('#exam').className=`ex ${contrastClass()} s-${S.set.size} m-${T.pack.module}`;openOptions(k);return}
+    if(b.dataset.help){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div><h3>Moving answers</h3><p>Drag an answer from the list and drop it on a gap. To change an answer, drop a different one on top — the old one goes back to the list. Drag an answer out of a gap back to the list to remove it.</p><p>Without a mouse: select an answer (click or Enter), then select the gap. Select a filled gap to clear it.</p><div class="mbtns"><button class="pri" data-x>Close</button></div></div>`;m.onclick=e=>{if(e.target.closest('[data-x]')||e.target===m)m.remove()};ex.append(m);return}
+    if(b.dataset.delnote){const id=b.dataset.delnote;unmark(id);T.notes=T.notes.filter(n=>n.id!==id);renderNotes();persist();return}
+    if(b.matches('mark.nt')){const np=$('#np');np.hidden=false;$('#b-notes').setAttribute('aria-pressed','true');$(`[data-note="${b.dataset.id}"]`)?.focus();return}
+    if(b.dataset.cm){const k=b.dataset.cm;hideCtx();
+      if(k==='hl'&&ctxRange){markRange(ctxRange,'hl','h'+Date.now());getSelection().removeAllRanges()}
+      else if(k==='note'&&ctxRange){const id='n'+Date.now();const q=ctxRange.toString().trim().slice(0,160);if(markRange(ctxRange,'nt',id)){T.notes.push({id,q,note:''});renderNotes();$('#np').hidden=false;$('#b-notes').setAttribute('aria-pressed','true');setTimeout(()=>$(`[data-note="${id}"]`)?.focus(),0);persist()}getSelection().removeAllRanges()}
+      else if(k.startsWith('clr:')){const id=k.slice(4);unmark(id);T.notes=T.notes.filter(n=>n.id!==id);renderNotes();persist()}
+      ctxRange=null;return}
+    // click-to-place for drag and drop
+    if(b.matches('.chip')&&!b.closest('.dz')){const was=b.classList.contains('pick');$$('.chip.pick').forEach(c=>c.classList.remove('pick'));if(!was)b.classList.add('pick');return}
+    const dz=b.closest('.dz');if(dz){const pick=$('.chip.pick');setCurById(dz.dataset.u);
+      if(pick&&pick.dataset.g===dz.dataset.g){place(dz.dataset.g,pick.dataset.k,dz.dataset.u,pick.dataset.from);pick.classList.remove('pick')}
+      else if(T.ans[dz.dataset.u]){setAns(dz.dataset.u,null);paintDrag(T.groups[dz.dataset.g])}
+      return}
+  });
+  ex.addEventListener('keydown',e=>{
+    if(T?.mode!=='practice'&&(e.ctrlKey||e.metaKey)&&['f','g'].includes(e.key.toLowerCase())){e.preventDefault();msg('Search is not available in the test.');return}
+    if((e.key==='Enter'||e.key===' ')&&e.target.matches('.chip,.dz')){e.preventDefault();e.target.click()}
+    if(e.key==='Escape'){hideCtx();$$('.chip.pick').forEach(c=>c.classList.remove('pick'))}
+  });
+  ex.addEventListener('contextmenu',e=>{
+    if(e.target.closest('textarea,input'))return;
+    e.preventDefault();
+    const mk=e.target.closest('mark');if(mk){showCtx(e.clientX,e.clientY,[['clr:'+mk.dataset.id,mk.classList.contains('nt')?'Delete note':'Clear',SVG_CLR]]);return}
+    const sel=getSelection();if(!sel.rangeCount||sel.isCollapsed)return;
+    const r=sel.getRangeAt(0);const host=(r.commonAncestorContainer.nodeType===1?r.commonAncestorContainer:r.commonAncestorContainer.parentNode).closest('.hz');
+    if(!host)return;ctxRange=r.cloneRange();showCtx(e.clientX,e.clientY,[['note','Note',SVG_NOTE],['hl','Highlight',SVG_HL]]);
+  });
+  // drag and drop
+  let drag=null;
+  ex.addEventListener('dragstart',e=>{const c=e.target.closest?.('.chip');if(!c)return;drag={g:c.dataset.g,k:c.dataset.k,from:c.dataset.from||null};e.dataTransfer.setData('text/plain',c.dataset.k);e.dataTransfer.effectAllowed='move'});
+  ex.addEventListener('dragover',e=>{const z=e.target.closest?.('.dz,.pool');if(z&&drag&&z.dataset.g===drag.g){e.preventDefault();$$('.over').forEach(x=>x!==z&&x.classList.remove('over'));z.classList.add('over')}});
+  ex.addEventListener('dragleave',e=>{const z=e.target.closest?.('.dz,.pool');if(z&&!z.contains(e.relatedTarget))z.classList.remove('over')});
+  ex.addEventListener('drop',e=>{const z=e.target.closest?.('.dz,.pool');$$('.over').forEach(x=>x.classList.remove('over'));if(!z||!drag||z.dataset.g!==drag.g)return;e.preventDefault();
+    if(z.classList.contains('dz')){place(drag.g,drag.k,z.dataset.u,drag.from);setCurById(z.dataset.u)}else if(drag.from){setAns(drag.from,null);paintDrag(T.groups[drag.g])}drag=null});
+  ex.addEventListener('dragend',()=>{drag=null;$$('.over').forEach(x=>x.classList.remove('over'))});
+  // resizable divider
+  ex.addEventListener('pointerdown',e=>{const dv=e.target.closest('.dv');if(!dv)return;e.preventDefault();const sp=dv.parentNode;const box=sp.getBoundingClientRect();
+    const mv=ev=>{const w=Math.min(80,Math.max(20,(ev.clientX-box.left)/box.width*100));$$('.split').forEach(s=>s.style.setProperty('--w',w+'%'))};
+    const up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up)};addEventListener('pointermove',mv);addEventListener('pointerup',up)});
+}
+function askRestart(){const lis=T.pack.module==='listening';confirmBox('Restart this test?',`All your answers, flags, notes and highlights are cleared and the timer starts again from the beginning${lis?'. The recording also starts again from the start':''}.`,restartExam,'Restart')}
+function restartExam(){if(!T)return;const pk=JSON.parse(JSON.stringify(T.pack));$('#ovx')?.remove();T.done=true;clearInterval(T.timer);stopAudio();LS.del('session');startExam(pk,{mode:T.mode,mid:T.mid,fresh:true});toast('Test restarted')}
+/* protect against closing the window by accident while a test is running */
+addEventListener('beforeunload',e=>{if(T&&!T.done){persist();e.preventDefault();e.returnValue='';return ''}});
+function place(gid,k,uid,from){const g=T.groups[gid];if(from&&from!==uid)delete T.ans[from];setAns(uid,k);paintDrag(g)}
+
+/* ================= HOME ================= */
+function showHome(){T=null;$('#results').hidden=true;$('#home').hidden=false;renderLibrary();renderResume();renderHist()}
+/* ---------- test bank (practicepteonline.com index) + taken status ---------- */
+const PPO='https://practicepteonline.com/';
+const BANK={
+  listening:{label:'Listening',count:208,url:n=>PPO+({6:'ielts-listening-6/',15:'listening-15/',83:'ielts-listening-83/',85:'ielts-listening-85/',88:'ielts-listening-88/',111:'ielts-listening-test-111',123:'listening-test-123/',131:'listening-test-131/',150:'listening-150/',185:'ielts-listening-185/',186:'ielts-listening-186/'}[n]||`ielts-listening-test-${n}/`),name:n=>`Listening test ${n}`},
+  reading:{label:'GT reading',count:126,url:n=>PPO+({16:'ielts-general-reading-16/',111:'ielts-general-reading-test-111'}[n]||`ielts-general-reading-test-${n}/`),name:n=>`GT reading test ${n}`},
+  writing:{label:'Task 1 letters',count:100,url:n=>n>29?'':PPO+'ielts-general-writing-tasks-1-letters/',name:n=>n>29?`Letter ${n} (original)`:`Letter ${n}`}
+};
+const bankId=(mod,n)=>mod==='writing'&&n>29?`gen-writing-${n}`:`ppo-${mod}-${n}`;
+const lastOf=id=>S.history.find(h=>h.id===id||(h.ids||[]).includes(id));
+const packOf=id=>S.packs.find(p=>p.id===id);
+const hasAudio=m=>audioKeys.has(m.id)||!!(m.audio||m.pack?.audio||m.pack?.parts?.some(p=>p.audio||p.transcript?.length)||m.transcript);
+function libItems(){return[...S.catalog.map(c=>({...c,builtin:true})),...S.packs.map(p=>({id:p.id,module:p.module,title:p.title,pack:p,parts:p.parts.length,questions:normalise(JSON.parse(JSON.stringify(p))).units.reduce((a,u)=>a+u.nums.length,0)}))]}
+function libRow(m){const attached=audioKeys.has(m.id);const last=lastOf(m.id);
+  const pack=packOf(m.id);
+  return `<div class="row"><div><div class="t">${last?'✓ ':''}${esc(m.title)}</div><div class="m">${m.module==='writing'?((m.parts||2)>1?'Task 1 + Task 2':'Task 1 letter'):`${m.questions||'?'} questions`}${pack&&!pack.builtin?' · added by you':' · built in'}${m.module==='listening'?(attached?' · MP3 attached':(pack?.audio||pack?.parts?.some(p=>p.audio)?' · recording included':pack?' · <b>no audio yet</b>':'')):''}${last?` · last: ${last.band!=null?'band '+bandStr(last.band):last.words?last.words.join('/')+' words':'mock exam'} (${fmtDate(last.at)})`:''}</div></div>
+   <div class="acts">${m.module==='listening'?(attached?`<button class="btn s" data-rmaudio="${esc(m.id)}">Remove MP3</button>`:`<label class="btn s" style="display:inline-flex;align-items:center">Attach MP3<input type="file" accept="audio/*" data-audio="${esc(m.id)}" hidden></label>`):''}${pack?.audioUrl&&/^https:\/\//.test(pack.audioUrl)&&!attached?`<a class="btn s" href="${esc(pack.audioUrl)}" target="_blank" rel="noopener">Get MP3</a>`:''}${pack&&needsPic(pack)?`<button class="btn s" data-addimg="${esc(m.id)}">Attach picture</button>`:''}${pack&&!pack.builtin?`<button class="btn s" data-delpack="${esc(m.id)}">Delete</button>`:''}<button class="btn p" data-start="${esc(m.id)}">Start</button></div></div>`}
+function renderLibrary(){
+  const all=libItems();
+  for(const mod of ['listening','reading','writing']){const list=all.filter(m=>m.module===mod);$('#lib-'+mod).innerHTML=list.length?list.map(libRow).join(''):'<p class="note">No tests yet.</p>'}
+  renderMock();
+}
+function renderHist(){
+  const h=S.history;const last=h.find(x=>x.band!=null);
+  $('#hero-band').textContent=last?bandStr(last.band):'–';$('#hero-sub').textContent=last?`${last.module==='listening'?'Listening':'Reading'} · ${last.raw}/${last.total} · ${fmtDate(last.at)}`:'No tests taken yet';
+  const row=x=>{const i=h.indexOf(x);
+    if(x.module==='mock'){const o=overallBand([x.l,x.r,x.w,x.s]);return `<div class="row"><div><div class="t">Full mock exam${x.mid?' · '+esc(x.mid):''}</div><div class="m">${fmtDate(x.at)} · L ${x.l!=null?bandStr(x.l):'–'} · R ${x.r!=null?bandStr(x.r):'–'} · W ${x.w!=null?bandStr(x.w):'–'} · S ${x.s!=null?bandStr(x.s):'–'}</div></div><button class="btn s" data-hmock="${i}">${o!=null?'Open':'Add W/S bands'}</button>${o!=null?`<span class="band">${bandStr(o)}</span>`:'<span class="m">overall –</span>'}</div>`}
+    return `<div class="row"><div><div class="t">${esc(x.title)}</div><div class="m">${x.mid?esc(x.mid)+' · ':''}${fmtDate(x.at)} · ${Math.round(x.used/60)} min</div></div><div class="m">${x.raw!=null?`${x.raw}/${x.total}`:x.words?x.words.join(' / ')+' words':''}</div>${x.marking?`<button class="btn s" data-hmark="${i}">View marking</button>`:x.texts?`<button class="btn s" data-hcopy="${i}">Copy for AI marking</button>`:''}${x.band!=null?`<span class="band">${bandStr(x.band)}</span>`:x.wband!=null?`<span class="band">${bandStr(x.wband)}</span>`:'<span class="m">writing</span>'}</div>`};
+  $('#hist').innerHTML=`<div class="acts" style="justify-content:flex-start;margin-bottom:6px">${MARKBTN()}</div>`+(h.length?h.slice(0,20).map(row).join('')+`<div class="row" style="grid-template-columns:1fr"><div><button class="btn s" id="clrhist">Clear results</button></div></div>`:'<p class="note">Your scores will appear here after each test.</p>');
+}
+function renderResume(){
+  const s=LS.get('session',null);const box=$('#resume');
+  if(s&&Date.now()-s.at<6*3600e3){
+    const meta=S.catalog.find(c=>c.id===s.pid)||S.packs.find(p=>p.id===s.pid)||s.pack;const inMock=MOCK&&MOCK.queue[MOCK.i]?.id===s.pid;
+    box.innerHTML=`<div class="panel" style="margin-top:16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div><b>Unfinished ${inMock?'mock exam — '+MODN[MOCK.queue[MOCK.i].module]:'test'}: ${esc(meta?.title||s.pid)}</b><div class="note">${Object.keys(s.ans||{}).length} answers saved${s.remain!=null?` · ${Math.ceil(s.remain/60)} minutes left`:''} · ${fmtDate(s.at)}</div></div><div class="acts"><button class="btn s" id="rs-drop">Discard</button><button class="btn m" id="rs-go">Resume</button></div></div>`;
+    $('#rs-drop').onclick=()=>{LS.del('session');if(inMock){MOCK=null;LS.del('mock')}renderResume()};
+    $('#rs-go').onclick=()=>resume(s);return}
+  if(MOCK&&MOCK.i>0&&MOCK.i<MOCK.queue.length){
+    box.innerHTML=`<div class="panel" style="margin-top:16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div><b>Unfinished mock exam</b><div class="note">Done: ${MOCK.queue.slice(0,MOCK.i).map(q=>MODN[q.module]).join(', ')} · next: ${MODN[MOCK.queue[MOCK.i].module]}</div></div><div class="acts"><button class="btn s" id="rs-drop">Discard</button><button class="btn m" id="rs-go">Continue</button></div></div>`;
+    $('#rs-drop').onclick=()=>{MOCK=null;LS.del('mock');renderResume()};
+    $('#rs-go').onclick=()=>{const ex=$('#exam');ex.className=`ex ${contrastClass()} s-${S.set.size}`;ex.hidden=false;$('#home').hidden=true;document.body.style.overflow='hidden';between()};return}
+  box.innerHTML='';
+}
+async function resume(s){
+  let pack=s.pack;if(!pack){const m=S.catalog.find(c=>c.id===s.pid);if(m)try{pack=await getJSON(m.file)}catch{}}
+  if(!pack){const p=S.packs.find(p=>p.id===s.pid);if(p)pack=JSON.parse(JSON.stringify(p))}
+  if(!pack){toast('That test is no longer available');LS.del('session');renderResume();return}
+  startExam(pack,s);
+}
+
+/* ---------- mock exam builder ---------- */
+const T2HEAD='Write about the following topic:',T2TAIL='Give reasons for your answer and include any relevant examples from your own knowledge or experience.';
+const t2task=q=>`${T2HEAD}\n\n${q.split(/\n\s*\n/).map(x=>`**${x.trim()}**`).join('\n\n')}\n\n${T2TAIL}`;
+async function writingPieces(){
+  const t1=[],t2=[];
+  for(const m of libItems().filter(m=>m.module==='writing')){
+    let pk=m.pack;if(!pk)try{pk=await getJSON(m.file)}catch{continue}
+    if(pk.parts[0])t1.push({id:pk.parts.length>1?pk.id+'#1':pk.id,title:pk.parts.length>1?pk.title+' — Task 1':pk.title,part:pk.parts[0]});
+    if(pk.parts[1])t2.push({id:pk.id+'#2',title:pk.title+' — Task 2',part:pk.parts[1]});
+  }
+  for(const q of (S.t2||[]))t2.push({id:q.id,title:`${q.type}: ${q.q.split('\n')[0].slice(0,70)}…`,part:{task:t2task(q.q)}});
+  return{t1,t2};
+}
+const numOf=id=>{const m=String(id).match(/(\d+)(?:#\d)?$/);return m?+m[1]:1e9};
+const realOnly=list=>{const r=list.filter(m=>!m.builtin&&!String(m.id).startsWith('sample-'));return (r.length?r:list).slice().sort((x,y)=>numOf(x.id)-numOf(y.id)||String(x.id).localeCompare(String(y.id)))};
+function nextOf(items){if(!items.length)return null;
+  let k=-1;for(const h of S.history){const ids=[h.id,...(h.ids||[])];const i=items.findIndex(x=>ids.includes(x.id));if(i>=0){k=i;break}}
+  for(let j=1;j<=items.length;j++){const x=items[(k+j)%items.length];if(!lastOf(x.id))return x}
+  return items[(k+1)%items.length]}
+async function mockLists(){
+  if(!S.t2)try{S.t2=await getJSON('data/task2.json')}catch{S.t2=[]}
+  const all=libItems();const{t1,t2}=await writingPieces();
+  return{L:realOnly(all.filter(m=>m.module==='listening')),R:realOnly(all.filter(m=>m.module==='reading')),W1:realOnly(t1.map(x=>({...x}))),W2:realOnly(t2)}}
+async function renderMock(){
+  const box=$('#mock');if(!box)return;
+  const keep={};['L','R','W1','W2'].forEach(k=>{const el=$('#mk-'+k);if(el)keep[k]=el.value});
+  const tok=renderMock.n=(renderMock.n||0)+1;
+  const M=await mockLists();if(tok!==renderMock.n)return;
+  const opt=m=>`<option value="${esc(m.id)}">${lastOf(m.id)?'✓ ':''}${esc(m.title)}</option>`;
+  const sel=(k,label,list)=>{const nx=nextOf(list);return `<label>${label}<select class="search" id="mk-${k}" style="margin:4px 0 0"><option value="*next">Next in line${nx?' — '+esc(nx.title.replace(/ — Task \d$/,'')):''}</option><option value="*new">Random</option>${list.map(opt).join('')}</select></label>`};
+  const mode=LS.get('lastMode','exam');
+  box.innerHTML=`<h2>Mock exam</h2>
+   <div class="panel"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+    ${sel('L','Listening',M.L)}${sel('R','Reading',M.R)}${sel('W1','Writing Task 1 (letter)',M.W1)}${sel('W2','Writing Task 2 (essay)',M.W2)}</div>
+    <div class="acts" style="justify-content:flex-start;margin-top:14px;align-items:center"><button class="btn p" id="mk-go">Start mock exam</button>
+     <label style="display:flex;align-items:center;gap:8px">Mode<select class="search" id="mk-mode" style="margin:0;width:auto"><option value="exam"${mode==='exam'?' selected':''}>Real exam</option><option value="practice"${mode==='practice'?' selected':''}>Practice (pause allowed)</option></select></label></div></div>`;
+  for(const k in keep){const el=$('#mk-'+k);if(el&&[...el.options].some(o=>o.value===keep[k]))el.value=keep[k]}
+  $('#mk-mode').onchange=e=>LS.set('lastMode',e.target.value);
+  $('#mk-go').onclick=startMock;
+}
+function pick(sel,items){const v=$(sel).value;if(v==='*next')return nextOf(items);if(!v.startsWith('*'))return items.find(x=>x.id===v);
+  const fresh=items.filter(x=>!lastOf(x.id));const pool=fresh.length?fresh:items;return pool[Math.floor(Math.random()*pool.length)]}
+async function loadPack(m){return m.pack?JSON.parse(JSON.stringify(m.pack)):await getJSON(m.file)}
+async function startMock(){
+  const M=await mockLists();
+  const Lm=pick('#mk-L',M.L),Rm=pick('#mk-R',M.R),W1=pick('#mk-W1',M.W1),W2=pick('#mk-W2',M.W2);
+  if(!Lm||!Rm||!W1||!W2)return toast('The library is still loading — try again in a moment');
+  let L,R;try{[L,R]=await Promise.all([loadPack(Lm),loadPack(Rm)])}catch{return toast('Could not load a test')}
+  const W={id:`mock-w-${W1.id}-${W2.id}`,ids:[W1.id,W2.id],module:'writing',title:`Writing: ${W1.title.replace(/ — Task 1$/,'')} + ${W2.id.startsWith('t2-')?'essay '+W2.id.slice(3):W2.title.replace(/ — Task 2$/,'')}`,minutes:60,
+    parts:[{title:'Part 1',instruction:'You should spend about 20 minutes on this task. Write at least 150 words.',task:W1.part.task,minWords:150},{title:'Part 2',instruction:'You should spend about 40 minutes on this task. Write at least 250 words.',task:W2.part.task,minWords:250}]};
+  chooseMode('this mock exam',mode=>{MOCK={queue:[L,R,W],i:0,out:[],at:Date.now(),mode,mid:newMid()};LS.set('mock',MOCK);LS.del('session');
+  startExam(JSON.parse(JSON.stringify(L)),null)});
+}
+
+/* packs view */
+const SCHEMA=`{
+  "id": "ppo-listening-1",            // unique, letters/digits/hyphens
+  "module": "listening",              // listening | reading | writing
+  "title": "IELTS Listening Test 1",
+  "source": "https://...",            // where it came from (for you)
+  "minutes": 60,                      // reading/writing only
+  "audio": "audio/test1.mp3",         // optional: a file published with the app
+  "parts": [{
+    "title": "Part 1",
+    "instruction": "Listen and answer questions 1–10.",
+    "passageTitle": "…", "passage": "Paragraphs…\\n\\n## Sub-heading\\n\\n[A] Section text…",   // reading
+    "task": "Task text…",  "minWords": 150,                                            // writing
+    "groups": [
+      {"type":"gap","title":"Questions 1–5","instructions":"Write ONE WORD AND/OR A NUMBER for each answer.",
+       "heading":"Booking form","body":"Name: Daniel {{1}}\\n\\n- Date: {{2}}\\n\\n| Item | Price |\\n| Lamp | {{3}} |",
+       "answers":{"1":"Whitford","2":"14(th) March|March 14(th)","3":"25"}},
+      {"type":"tfng","options":["TRUE","FALSE","NOT GIVEN"],"items":[{"n":6,"q":"…","a":"FALSE"}]},
+      {"type":"mcq","items":[{"n":7,"q":"…","options":["…","…","…"],"a":"B"}]},
+      {"type":"multi","n":[8,9],"q":"Which TWO …?","options":["…","…","…","…","…"],"a":["A","D"]},
+      {"type":"grid","cols":[{"k":"A","t":"…"},{"k":"B","t":"…"}],"items":[{"n":10,"q":"…"}],"answers":{"10":"A"}},
+      {"type":"select","body":"Sentence with {{11}}.","options":["…","…"],"answers":{"11":"A"}},
+      {"type":"drag","body":"Flow-chart or summary with {{12}} …","options":[{"k":"A","t":"…"}],"answers":{"12":"A"},"reuse":false},
+      {"type":"drag","image":"images/map.svg","zones":[{"n":13,"x":40,"y":60}],"options":[…],"answers":{"13":"C"}},
+      {"type":"drag","zonesIn":"passage","optionsTitle":"List of Headings","options":[{"k":"i","t":"…"}],"answers":{"14":"iii"}}
+    ]
+  }]
+}
+// Gaps: {{n}} marks where an answer goes. For headings, put {{n}} on its own line in the passage above the paragraph.
+// Answers: alternatives with | ; optional words in ( ).  Letters for choices.`;
+const ghUpload=()=>{const L=LIB();if(!L.repo)return '';const repo=L.repo.replace(/^https?:\/\/github\.com\//,'').replace(/\.git$/,'');return `https://github.com/${repo}/upload/${encodeURIComponent(L.branch||'main')}${L.path?'/'+ghPath(L.path.replace(/^\/+|\/+$/g,'')):''}`};
+function converterPrompt(url,mod,id,text){const up=ghUpload();
+  const src=text?`Below is the text of an IELTS ${mod} practice test that I copied from ${url} for my own study. Convert it into ONE JSON object for my personal mock-test app.`:`Open this page and convert the IELTS ${mod} practice test on it into ONE JSON object for my personal mock-test app:\n${url}`;
+  return `${src}
+
+Output
+- Create a downloadable file named "${id}.json" that contains only the JSON (valid JSON, no comments, UTF-8). Give me that file and nothing else: do not paste the JSON into the chat, do not explain or summarise the test. The only text you may add is one short line listing any questions that need a picture I didn't attach.
+- If you cannot create files in this chat, output only the JSON in one code block with no other text.${up?`
+- After the file, add one last line exactly: "Upload it here: ${up}"`:''}
+
+Check first (before doing anything else)
+- If the text has no answer key (a numbered list of answers, usually after "Show answers" / "Hide answers"), do not make a file. Reply only: "The answer key is missing — copy the page again down to the last answer."
+- If any question depends on a picture — e.g. "match the pictures", "label the map / plan / diagram", "look at the picture/drawing/chart", or a gap in the text where a picture should be — and I have not attached a screenshot for it in this message, do not make the file and do not start converting. Reply only: "⚠️ Questions X–Y need a picture. Paste a screenshot of it here and I'll make the file." (name the question numbers), then wait for my screenshot. When it arrives, make the file.
+
+Pictures
+- If I attached pictures (screenshots of maps, plans, diagrams or drawings), put each one inside the file: read the uploaded image file and set that question group's "image" to a data URI ("data:image/png;base64,…" or "data:image/jpeg;base64,…"), so the test file carries its own picture. Use code to do the base64 conversion. If several separate screenshots belong to one group, combine them into one image first.
+- For matching questions answered with a letter shown in the text (e.g. "match the pictures to sections A–F"), use "grid" with the picture in "image".
+
+Rules
+- Follow the schema below exactly.
+- Set "id" to "${id}", "title" to a short name such as "${id.replace(/^ppo-/,'').replace(/-/g,' ').replace(/^./,c=>c.toUpperCase())}", and "source" to "${url}".
+- Keep every question number, instruction and word limit exactly as written.
+- Put the answer key (the "Show answers" section) into the answers. Where several answers are accepted, join them with | ; put optional words in ( ).
+- Copied text never contains pictures. Use the screenshots I attach for zone positions too.
+- Map question types: form/note/table/flow-chart/sentence/summary completion that the candidate types → "gap" with {{n}} placed where each blank is (keep the surrounding text; use "| a | b |" lines for tables). True/False/Not Given or Yes/No/Not Given → "tfng" (set "options" for Y/N/NG). Single-answer multiple choice → "mcq". "Choose TWO/THREE letters" → "multi". Matching statements to a lettered list → "grid". Map, plan or diagram labelling where answers are moved from a list → "drag" with "image": "" and "zones" (each zone's x/y = the centre of its answer box as a percentage of the picture's width/height, measured on the screenshot I attach). If the candidate instead writes/chooses a letter that appears on the picture, use "grid" (or "gap") and add "image": "" to that group so I can attach the picture. Any other group that needs a picture also gets "image": "". Completion from a box of words → "drag". Matching headings → "drag" with "zonesIn":"passage" and {{n}} on its own line before each paragraph.
+${mod==='listening'?'- Split the test into its 4 parts. Add "audioUrl" with the MP3 link if it appears in the text or on the page; otherwise leave it out.\n':''}${mod==='reading'?'- Each section becomes one part: copy the section\'s text into "passage" (paragraphs separated by blank lines) and its title into "passageTitle". Set "minutes": 60.\n':''}${text?'':'- If you cannot open the page, tell me and I will paste its text instead.\n'}
+Schema
+${SCHEMA.replace(/\s*\/\/[^\n]*/g,'')}${text?`
+
+TEST TEXT
+${text}`:''}`}
+function lettersPrompt(text){return `Below is the text of a page of IELTS General Training Writing Task 1 letter tasks that I copied from ${BANK.writing.url()} for my own study. Turn every numbered letter task into my app's format.
+
+Create a downloadable file named "ppo-writing-letters.json" that contains only one JSON array (valid JSON, no comments). Give me that file and nothing else: do not paste the JSON into the chat. If you cannot create files in this chat, output only the JSON array in one code block with no other text.
+One object per letter, in order:
+{"id":"ppo-writing-N","module":"writing","title":"Letter N","source":"${BANK.writing.url()}","parts":[{"title":"Part 1","instruction":"You should spend about 20 minutes on this task. Write at least 150 words.","task":"…","minWords":150}]}
+- N is the letter's number on the page.
+- "task" is the full task wording exactly as written, with line breaks as \\n, the bullet points as lines starting "- ", and end with: "\\n\\nYou do **NOT** need to write any addresses.\\n\\nBegin your letter as follows:\\n\\n**Dear ………………,**" (use the greeting the task gives if it gives one).
+
+PAGE TEXT
+${text}`}
+/* ---------- shared library on GitHub: every .json test in a repo folder is added automatically ---------- */
+const LIB=()=>({repo:'iamarasinghe96/ielts-library',branch:'main',path:'',token:LS.get('libtok','')});
+const ghPath=pth=>pth.split('/').map(encodeURIComponent).join('/');
+async function syncLib(quiet){
+  const L=LIB();if(!L.repo)return null;
+  const [o,r]=L.repo.replace(/^https?:\/\/github\.com\//,'').replace(/\.git$/,'').split('/');const br=L.branch||'main';const base=(L.path||'').replace(/^\/+|\/+$/g,'');
+  const H=L.token?{Authorization:'Bearer '+L.token}:{};
+  let tr;try{tr=await fetch(`https://api.github.com/repos/${o}/${r}/git/trees/${encodeURIComponent(br)}?recursive=1`,{headers:H})}catch{throw Error(location.protocol==='file:'?'Could not reach GitHub. Check the internet connection.':'This copy of the app can’t reach GitHub (the Claude page blocks outside sites). Use the desktop file for syncing.')}
+  if(!tr.ok){if(tr.status===404||tr.status===401)LS.set('libNeedTok',true);throw Error(tr.status===409?'Your library is empty — upload your first test file, then sync.':tr.status===404?'Library not found. If the repository is private, enter an access token below.':tr.status===401?'The access token was refused — check it and try again.':tr.status===403?'GitHub rate limit reached — try again in an hour, or add a token.':'GitHub answered '+tr.status)}LS.del('libNeedTok');
+  const tree=(await tr.json()).tree||[];
+  const files=tree.filter(t=>t.type==='blob'&&/\.json$/i.test(t.path)&&!/^(app|source)\//.test(t.path)&&(!base||t.path.startsWith(base+'/')));
+  const get=async(pth,blob)=>{const res=await fetch(L.token?`https://api.github.com/repos/${o}/${r}/contents/${ghPath(pth)}?ref=${encodeURIComponent(br)}`:`https://raw.githubusercontent.com/${o}/${r}/${encodeURIComponent(br)}/${ghPath(pth)}`,{headers:L.token?{...H,Accept:'application/vnd.github.raw'}:{}});if(!res.ok)throw Error(res.status);return blob?res.blob():res.text()};
+  const shas=LS.get('libsha',{});let added=0,failed=[];
+  for(const f of files){if(shas[f.path]===f.sha)continue;
+    try{const o2=JSON.parse(await get(f.path));const list=(Array.isArray(o2)?o2:[o2]).filter(x=>!validatePack(x));
+      if(!list.length){failed.push(f.path);continue}
+      const dir=f.path.includes('/')?f.path.slice(0,f.path.lastIndexOf('/')+1):'';
+      await storeImages(list,rel=>get(dir+rel.replace(/^\.\//,''),true));
+      for(const x of list){x.id=String(x.id||x.title).toLowerCase().replace(/[^a-z0-9#]+/g,'-').slice(0,60);x.fromLib=true;S.packs=S.packs.filter(p=>p.id!==x.id);S.packs.push(x);added++}
+      await savePacks(list);shas[f.path]=f.sha}catch{failed.push(f.path)}}
+  LS.set('libsha',shas);LS.set('libAt',Date.now());renderLibrary();if(!$('#v-packs-wrap').hidden)renderPacks();
+  const msg=`${files.length} file${files.length===1?'':'s'} in the library · ${added} test${added===1?'':'s'} added or updated${failed.length?` · ${failed.length} could not be read (${failed.slice(0,3).join(', ')})`:''}`;
+  LS.set('libMsg',msg);if(!$('#v-packs-wrap').hidden)renderPacks();if(!quiet||added)toast('Library synced: '+added+' new or updated',3500);return msg;
+}
+async function exportPacks(){
+  const out=[];for(const x of S.packs.filter(p=>!p.builtin)){const c=JSON.parse(JSON.stringify(x));delete c.fromLib;
+    for(const {g,p,j} of picGroups(c)){if(audioKeys.has(imgKey(x.id,p,j))){const b=await idb.get(imgKey(x.id,p,j));if(b)g.image=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(fr.result);fr.readAsDataURL(b)})}}
+    out.push(c)}
+  const txt=JSON.stringify(out,null,1);
+  if(location.protocol==='file:'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download='library.json';document.body.append(a);a.click();a.remove();toast('library.json saved to your Downloads folder')}
+  else copy(txt,`Copied ${out.length} tests — paste into a file named library.json`);
+}
+const BK={mod:'listening',filter:'all'};
+function bankStatus(mod,n){const id=bankId(mod,n);const last=lastOf(id);const added=!!packOf(id);return{id,last,added}}
+function renderPacks(){
+  const B=BANK[BK.mod];const open=LS.get('libOpen',false);
+  const counts=Object.fromEntries(Object.keys(BANK).map(k=>{let a=0,t=0;for(let n=1;n<=BANK[k].count;n++){const st=bankStatus(k,n);if(st.added)a++;if(st.last)t++}return[k,{a,t}]}));
+  const ns=[...Array(B.count)].map((_,i)=>i+1).filter(n=>{const st=bankStatus(BK.mod,n);return BK.filter==='all'||(BK.filter==='todo'&&!st.last)||(BK.filter==='taken'&&st.last)});
+  const row=n=>{const st=bankStatus(BK.mod,n);
+    const info=st.last?`taken ${fmtDate(st.last.at)}${st.last.band!=null?' · band '+bandStr(st.last.band):''}`:st.added?'not taken yet':'not in the library yet';
+    return `<div class="row"><div><div class="t">${st.last?'✓ ':''}${esc(B.name(n))}</div><div class="m">${info}</div></div><div class="acts">${st.added?`<button class="btn s" data-usemock="${esc(st.id)}">Use in mock</button><button class="btn p" data-start="${esc(st.id)}">Start</button>`:''}</div></div>`};
+  const ad=LS.get('audioDir','');
+  $('#v-packs').innerHTML=`<div class="sec"><button class="libbar" id="lib-tg" aria-expanded="${open}"><span>${open?'Hide library':'Show library'}</span><span class="note">Listening ${counts.listening.t}/${BANK.listening.count} · Reading ${counts.reading.t}/${BANK.reading.count} · Letters ${counts.writing.t}/${BANK.writing.count} taken</span><span aria-hidden="true">${open?'▴':'▾'}</span></button>
+   ${open?`<div style="margin-top:12px">
+   <div class="tabs" id="bk-mod">${Object.entries(BANK).map(([k,v])=>`<button data-bkmod="${k}" aria-current="${BK.mod===k}">${v.label} · ${counts[k].t}/${v.count} taken</button>`).join('')}</div>
+   ${BK.mod==='listening'?`<div class="acts" style="justify-content:flex-start;margin:12px 0 0;align-items:center"><span class="note">Audio folder</span><input class="search" id="ad-dir" style="margin:0;max-width:300px" placeholder="E:\\IELTS Audio" value="${esc(ad)}" spellcheck="false" autocomplete="off"><button class="btn s" id="ad-save">Save</button><button class="btn s" id="ad-test">Check</button><span id="ad-msg" class="note">${ad?'':'Type the folder that holds 1_we.mp3, 2_we.mp3 …'}</span></div>`:''}
+   <div class="seg" style="margin:12px 0">${[['all','All'],['todo','Not taken'],['taken','Taken']].map(([k,t])=>`<label><input type="radio" name="bkf" value="${k}" ${BK.filter===k?'checked':''}>${t}</label>`).join('')}</div>
+   <div id="bk-list">${ns.map(row).join('')||'<p class="note">Nothing here.</p>'}</div>
+   <p class="note" style="margin-top:10px">${esc(LS.get('libMsg',''))} <button class="btn s" id="lb-sync2" style="min-height:30px">Sync now</button></p></div>`:''}</div>`;
+  const V=$('#v-packs');
+  V.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.id==='lib-tg'){LS.set('libOpen',!open);renderPacks();return}
+    if(b.dataset.bkmod){BK.mod=b.dataset.bkmod;renderPacks();return}
+    if(b.dataset.usemock){const id=b.dataset.usemock;const k=id.includes('listening')?'L':id.includes('reading')?'R':'W1';const el=$('#mk-'+k);if(el){el.value=id;$('#mock').scrollIntoView({behavior:'smooth'});toast('Selected for the mock exam')}return}
+    if(b.id==='ad-save'||b.id==='ad-test'){const v=$('#ad-dir').value.trim().replace(/^"|"$/g,'');LS.set('audioDir',v);if(b.id==='ad-save')toast(v?'Audio folder saved':'Audio folder cleared');
+      const out=$('#ad-msg');if(!v){out.textContent='';return}out.textContent='Checking…';const a=new Audio(audioURL('1_we.mp3'));let done=false;const fin=t=>{if(done)return;done=true;out.textContent=t};
+      a.onloadedmetadata=()=>fin(`Found 1_we.mp3 (${Math.round(a.duration/60)} min). Listening tests will play from this folder.`);a.onerror=()=>fin('1_we.mp3 was not found in that folder. Copy the path from the File Explorer address bar.');setTimeout(()=>fin('No answer from that folder. Check the path.'),6000);return}
+    if(b.id==='lb-sync2'){b.textContent='Syncing…';syncLib(false).then(()=>renderPacks()).catch(e=>{LS.set('libMsg',e.message);renderPacks()});return}
+  };
+  $$('input[name=bkf]').forEach(r=>r.onchange=()=>{BK.filter=r.value;renderPacks()});
+}
+function addPacks(raw,forceId,forceMod){
+  let o;raw=String(raw||'').trim().replace(/^```(json)?\s*|\s*```$/g,'');try{o=JSON.parse(raw)}catch(e){return{err:'That is not valid JSON: '+e.message}}
+  const list=Array.isArray(o)?o:[o];
+  for(const x of list){if(forceId&&list.length===1){x.id=forceId;if(forceMod&&!x.module)x.module=forceMod}const err=validatePack(x);if(err)return{err:(x.title?x.title+': ':'')+err}}
+  for(const x of list){x.id=String(x.id||x.title).toLowerCase().replace(/[^a-z0-9#]+/g,'-').slice(0,60);if(S.catalog.some(c=>c.id===x.id))x.id+='-mine';S.packs=S.packs.filter(p=>p.id!==x.id);S.packs.push(x)}
+  storeImages(list).then(()=>savePacks(list)).then(()=>renderLibrary());renderLibrary();return{n:list.length};
+}
+/* pictures: a group may carry "image" as a data: URI or a path in the GitHub library; pictures are kept in IndexedDB, not in the test */
+const imgKey=(id,p,j)=>`img:${id}:${p}_${j}`;
+const picGroups=pk=>(pk.parts||[]).flatMap((pt,p)=>(pt.groups||[]).map((g,j)=>({g,p,j}))).filter(x=>'image' in x.g||x.g.zones);
+async function storeImages(list,fetcher){
+  for(const x of list)for(const {g,p,j} of picGroups(x)){const v=g.image;if(!v)continue;
+    try{let blob=null;if(/^data:image\//.test(v))blob=await (await fetch(v)).blob();else if(fetcher&&!/^https?:/.test(v))blob=await fetcher(v);
+      if(blob){await idb.put(imgKey(x.id,p,j),blob);audioKeys.add(imgKey(x.id,p,j));g.image=''}}catch{}}
+}
+async function prepImages(pk){for(const {g,p,j} of picGroups(pk)){const b=audioKeys.has(imgKey(pk.id,p,j))?await idb.get(imgKey(pk.id,p,j)):null;if(b)g._src=URL.createObjectURL(b)}}
+function attachImage(id){const pk=packOf(id);if(!pk)return;const miss=picGroups(pk).filter(({g,p,j})=>!g.image&&!audioKeys.has(imgKey(id,p,j)));const tgt=miss[0]||picGroups(pk)[0];if(!tgt)return;
+  const m=document.createElement('div');m.className='modal';m.innerHTML=`<div style="background:var(--bg);color:var(--ink)"><h3 style="font-family:Space Grotesk">Picture for ${esc(tgt.g.title||'this question group')}</h3><p class="note">Take a screenshot of the map or diagram on the test page (Windows: <b>Win+Shift+S</b>), then press <b>Ctrl+V</b> here — or choose a saved image.</p><div id="pz" tabindex="0" style="border:2px dashed var(--line);border-radius:8px;min-height:140px;display:grid;place-items:center;padding:12px;margin:10px 0">Click here, then Ctrl+V</div><div class="acts" style="justify-content:flex-start"><label class="btn s" style="display:inline-flex;align-items:center">Choose image<input type="file" accept="image/*" hidden id="pzf"></label><button class="btn s" data-x>Cancel</button></div></div>`;
+  const save=async blob=>{await idb.put(imgKey(id,tgt.p,tgt.j),blob);audioKeys.add(imgKey(id,tgt.p,tgt.j));m.remove();toast('Picture attached');renderLibrary();if(!$('#v-packs-wrap').hidden)renderPacks()};
+  m.addEventListener('paste',e=>{const it=[...(e.clipboardData?.items||[])].find(i=>i.type.startsWith('image/'));if(it){e.preventDefault();save(it.getAsFile())}else toast('No picture on the clipboard — take the screenshot first')});
+  m.onclick=e=>{if(e.target.closest('[data-x]')||e.target===m)m.remove()};document.body.append(m);$('#pzf',m).onchange=e=>{const f=e.target.files[0];if(f)save(f)};$('#pz',m).focus()}
+const needsPic=pk=>picGroups(pk).some(({g,p,j})=>!g.image&&!audioKeys.has(imgKey(pk.id,p,j)));
+
+/* ================= SPEAKING ================= */
+const SP={sel:1,q:'',mode:'voice',full:null,timer:null};
+function descTable(key){const d=S.desc[key];return d.criteria.map((c,ci)=>`### ${c}\n`+d.rows.map(r=>`Band ${r[0]}: ${r[ci+1]||r[1]}`).join('\n')).join('\n\n')}
+function speakingPrompt({p1,card,p3,mode,ref,cardInApp}){ref=ref||'speaking-'+Date.now();
+  const modeTxt={voice:'I will answer by speaking in Claude voice mode.',transcript:'I will paste a transcript of my recorded spoken answer after each question.',typed:'I will type my answers (pronunciation practice is not possible this way).'}[mode];
+  return `You are a certified IELTS Speaking examiner. Run a complete IELTS Speaking test with me (the test is the same for General Training and Academic), then mark it strictly against the official IELTS Speaking band descriptors given below — apply them exactly, never more leniently. I am aiming for band 8 or higher, so I need an honest score, not encouragement.
+
+HOW I WILL ANSWER: ${modeTxt}
+
+CONDUCT THE TEST EXACTLY LIKE THE REAL ONE
+- Ask ONE question per message, then wait for my answer. Use neutral examiner wording.
+- During the test give no feedback, praise, hints, corrections or scores. Do not comment on my answers.
+- If I ask you to repeat a question, repeat it once with the same wording. Do not explain words in Part 1 or Part 2.
+${p1&&p1.length?`- PART 1 (4–5 minutes): Start with "Good morning/afternoon. Can you tell me your full name, please?" then ask the questions below in order, frame by frame. You may add a short "Why?" / "Why not?" follow-up.\n${p1.map(t=>`  Topic: ${t.topic}\n${t.q.map(q=>'   - '+q).join('\n')}`).join('\n')}`:'- (Part 1 is skipped in this session.)'}
+- PART 2 (3–4 minutes): Say "Now I'm going to give you a topic and I'd like you to talk about it for one to two minutes. Before you talk you'll have one minute to think about what you're going to say. You can make some notes if you wish." ${cardInApp?`Do NOT show or read out the task card: I see it in my practice app. Say "Please press Reveal cue card in your app now. You have one minute to prepare — the app will beep when the time is up. Tell me when you are ready." Use the card below only to follow and assess my talk.`:`Then show the task card exactly as below and say "You have one minute. Tell me when you are ready."`} After I finish, ask ONE short rounding-off question about the same topic.
+  TASK CARD
+  ${card.title}
+  You should say:
+${card.say.map(s=>'   - '+s).join('\n')}
+${p3&&p3.length?`- PART 3 (4–5 minutes): Say "We've been talking about ${card.title.replace(/^Describe\s+/i,'').replace(/\.$/,'')}. I'd like to discuss with you one or two more general questions related to this." Ask these, one at a time, and add follow-ups that push me to explain, justify, compare and speculate, as a real examiner does:\n${p3.map(q=>'   - '+q).join('\n')}`:''}
+- After the last Part 3 question, say "Thank you. That is the end of the speaking test." and then produce the result file described under OUTPUT. If I type END TEST at any point, stop and assess what you have.
+
+MARKING RULES (apply all of them)
+1. Rate each criterion separately in whole bands 0–9: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, Pronunciation.
+2. A band is awarded only when my performance FULLY fits the positive features of that band's descriptor. If any positive feature of a band is missing, award the band below.
+3. Rate my average performance across all three parts, not my best moments.
+4. Memorised or rehearsed-sounding answers do not earn credit: judge only spontaneous language, as examiners do.
+5. Pronunciation: only rate it if you can actually hear my voice. If you are working from a transcription or typed text, say clearly that Pronunciation cannot be assessed, do not guess a band for it, and give the overall from the other three criteria with that caveat.
+6. Overall Speaking band = the mean of the criterion bands, rounded DOWN to the nearest half band (6.25 → 6.0, 6.75 → 6.5). Use this conservative rounding.
+7. Quote my own words as evidence for every judgement.
+
+OUTPUT (after the test — do not show the result in the chat)
+- Do not write the bands, the overall score or any feedback in the chat. Create a downloadable file named "speaking-result-${ref}.json" and give me only that file, with the single line "Your marking file is ready — add it in the app."
+- If you cannot create files in this chat, output only the JSON in one code block with no other text.
+- The file must be valid JSON in exactly this shape:
+{
+  "type": "ielts-speaking-result",
+  "ref": "${ref}",
+  "overall": 0,
+  "pronunciationAssessed": false,
+  "criteria": [
+    {"name": "Fluency and coherence", "band": 0, "evidence": "quotes from my answers", "met": "descriptor features I showed", "missing": "features of the next band up that I did not show"},
+    {"name": "Lexical resource", "band": 0, "evidence": "", "met": "", "missing": ""},
+    {"name": "Grammatical range and accuracy", "band": 0, "evidence": "", "met": "", "missing": ""},
+    {"name": "Pronunciation", "band": null, "evidence": "", "met": "", "missing": ""}
+  ],
+  "calculation": "how the overall band was worked out",
+  "corrections": [{"original": "short quote of what I said", "corrected": "the correct version", "why": "short reason"}],
+  "models": [{"question": "one of my two weakest questions", "answer": "a band-8+ model answer in natural spoken English"}],
+  "priorities": ["the three changes that would raise my score most, in order of impact"]
+}
+- "band" is a whole number 0–9 (Pronunciation null when it was not assessed). "overall" uses the rounding rule above. List every grammar and vocabulary error in "corrections".
+
+OFFICIAL IELTS SPEAKING BAND DESCRIPTORS (public version)
+Notes: (i) A candidate must fully fit the positive features of the descriptor at a particular level. (ii) A candidate will be rated on their average performance across all parts of the test.
+
+${descTable('sp')}
+
+OFFICIAL KEY ASSESSMENT CRITERIA
+${S.desc.keyS}
+
+Begin the test now with Part ${p1&&p1.length?'1':'2'}.`;
+}
+function writingPrompt(pk,ws,used,ref){ref=ref||'writing-'+Date.now();
+  return `You are a senior IELTS Writing examiner. Mark my IELTS General Training Writing test strictly against the official IELTS Writing band descriptors given below — apply them exactly, never more leniently. I am aiming for band 8 or higher, so I need an honest score, not encouragement.
+
+MARKING RULES (apply all of them)
+1. Mark Task 1 (letter) on Task Achievement, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy. Mark Task 2 (essay) on Task Response, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy. Whole bands 0–9 for each criterion.
+2. A band is awarded only when the script FULLY fits the positive features of that band. Text in **bold** in the descriptors is a negative feature that limits the rating: if it applies, the band cannot go above that level.
+3. General Training Task 1: check that the purpose is clear, all three bullet points are covered and extended, the format suits a letter, and the tone is consistent and appropriate to the reader.
+4. Word count: count the words yourself. Task 1 under 150 words or Task 2 under 250 words must be penalised under Task Achievement / Task Response. A response of 20 words or fewer is Band 1. Copied rubric does not count.
+5. Bullet points or note form anywhere in the response, memorised or off-topic material, and plagiarised text are penalised as the official criteria state.
+6. Each task's band = mean of its four criteria, rounded DOWN to the nearest half band. Task 2 carries more weight than Task 1: Writing band = (Task 1 + 2 × Task 2) ÷ 3, rounded DOWN to the nearest half band. Use this conservative rounding.
+7. Quote my own words as evidence for every judgement.
+
+OUTPUT (do not show the result in the chat)
+- Do not write the bands, the overall score or any feedback in the chat. Create a downloadable file named "writing-result-${ref}.json" and give me only that file, with the single line "Your marking file is ready — add it in the app."
+- If you cannot create files in this chat, output only the JSON in one code block with no other text.
+- The file must be valid JSON in exactly this shape (one entry in "tasks" per task I wrote):
+{
+  "type": "ielts-writing-result",
+  "ref": "${ref}",
+  "overall": 0,
+  "calculation": "how the task bands and the overall band were worked out",
+  "tasks": [
+    {"task": 1, "band": 0, "words": 0,
+     "criteria": [
+       {"name": "Task Achievement", "band": 0, "evidence": "quotes from my answer", "met": "descriptor features met", "missing": "features of the next band up that are missing"},
+       {"name": "Coherence and Cohesion", "band": 0, "evidence": "", "met": "", "missing": ""},
+       {"name": "Lexical Resource", "band": 0, "evidence": "", "met": "", "missing": ""},
+       {"name": "Grammatical Range and Accuracy", "band": 0, "evidence": "", "met": "", "missing": ""}],
+     "corrections": [{"original": "short quote", "corrected": "the correct version", "why": "short reason"}],
+     "rewrite": "a band-8+ rewrite of my weakest paragraph"}
+  ],
+  "priorities": ["the three changes that would raise my score most, in order of impact"]
+}
+- Task 2 uses "Task Response" instead of "Task Achievement". Criterion bands are whole numbers 0–9. "overall" follows the rounding and weighting rules above (Task 1 only: overall = the Task 1 band). List every grammar, vocabulary, spelling and punctuation error in "corrections".
+
+=== TASK 1 PROMPT ===
+${ws[0].pt.task}
+
+=== MY TASK 1 ANSWER (${ws[0].n} words counted by the app) ===
+${ws[0].tx||'(no answer)'}
+
+${ws[1]?`=== TASK 2 PROMPT ===
+${ws[1].pt.task}
+
+=== MY TASK 2 ANSWER (${ws[1].n} words counted by the app) ===
+${ws[1].tx||'(no answer)'}
+`:'(This was a Task 1 practice only: mark Task 1 and report the Task 1 band; skip the overall Writing band.)\n'}
+Time used: ${Math.round(used/60)} minutes of 60.
+
+OFFICIAL IELTS WRITING TASK 1 BAND DESCRIPTORS (updated May 2023; ignore the Academic-only lines)
+A script must fully fit the positive features of the descriptor at a particular level. Bolded text indicates negative features that will limit a rating.
+
+${descTable('w1')}
+
+OFFICIAL IELTS WRITING TASK 2 BAND DESCRIPTORS (updated May 2023)
+A script must fully fit the positive features of the descriptor at a particular level. Bolded text indicates negative features that will limit a rating.
+
+${descTable('w2')}
+
+OFFICIAL KEY ASSESSMENT CRITERIA
+${S.desc.keyW}`.replace(/\*\*/g,'**');
+}
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function newFullSet(){
+  const p1=S.p1;const work=p1.find(t=>/work/i.test(t.topic)&&t.q.length>=4)||p1[0];const home=p1.find(t=>/home|accommodation/i.test(t.topic));
+  const others=shuffle(p1.filter(t=>t!==work&&t!==home&&t.q.length>=3)).slice(0,2);
+  const first=Math.random()<.5?work:(home||work);
+  SP.full={p1:[first,...others].map(t=>({topic:t.topic,q:t.q.slice(0,first===t?4:4)})),card:shuffle(S.cards)[0]};
+}
+function part2Prompt(card){
+  return `You are a certified IELTS Speaking examiner. I am practising IELTS Speaking Part 2 (the long turn). I am aiming for band 8 or higher, so mark strictly against the official band descriptors below — never more leniently.
+
+RIGHT NOW: reply with the single word "Ready." and nothing else. Do not mention or show the topic.
+
+WHAT HAPPENS NEXT
+- My practice app shows me the topic card below and gives me one minute to prepare.
+- My next message will be my talk (one to two minutes), spoken with dictation, so it arrives as text.
+- When it arrives, mark it as described under MARKING and OUTPUT. Do not ask me anything first.
+
+TOPIC CARD (I can see it in my app)
+${card.title}
+You should say:
+${card.say.map(x=>'- '+x).join('\n')}
+
+MARKING
+1. Rate each criterion separately in whole bands 0–9: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy.
+2. A band is awarded only when my talk FULLY fits the positive features of that band's descriptor. If any positive feature is missing, award the band below.
+3. Pronunciation cannot be judged from dictated text: say so, and do not give it a band.
+4. The text comes from speech recognition. If a word is clearly a dictation error rather than my mistake, do not penalise it — mention it briefly.
+5. Judge relevance to the card, how fully I covered every point, and the length: under about 1 minute (roughly 130 words) counts against Fluency and Coherence.
+6. Estimated Part 2 band = the mean of the three criterion bands, rounded DOWN to the nearest half band (6.25 → 6.0, 6.75 → 6.5).
+7. Quote my own words as evidence for every judgement.
+
+OUTPUT (in the chat, in this order)
+1. Estimated band: the overall figure and the three criterion bands.
+2. For each criterion: what I did that matches the band, quoted evidence, and what is missing for the next band up.
+3. Corrections: every grammar and vocabulary error as "what I said → correct version (why)".
+4. A band 8+ version of my talk: the same ideas in natural spoken English, about 250 words.
+5. Three priorities that would raise my score most, in order.
+
+OFFICIAL IELTS SPEAKING BAND DESCRIPTORS (public version)
+Note: a candidate must fully fit the positive features of the descriptor at a particular level.
+
+${descTable('sp')}
+
+OFFICIAL KEY ASSESSMENT CRITERIA
+${S.desc.keyS}`;
+}
+function spCard(fresh){
+  let st=LS.get('spState',null);
+  if(fresh||!st||!S.cards.some(c=>c.n===st.n)){
+    const used=LS.get('spUsed',[]);let pool=S.cards.filter(c=>!used.includes(c.n));if(!pool.length){LS.set('spUsed',[]);pool=S.cards}
+    const c=pool[Math.floor(Math.random()*pool.length)];st={n:c.n,copied:false,revealed:false};LS.set('spState',st)}
+  return st}
+async function renderSpeaking(){
+  const v=$('#v-speaking');
+  if(!S.cards){v.innerHTML='<p class="note" style="margin-top:24px">Loading…</p>';try{[S.cards,S.desc]=await Promise.all(['data/cards.json','data/descriptors.json'].map(getJSON))}catch{v.innerHTML='<p class="note">Could not load the topics.</p>';return}}
+  const big='min-height:64px;font-size:19px;justify-content:center;width:100%';
+  v.innerHTML=`<div class="sec" style="max-width:460px;margin:0 auto;padding-top:28px">
+    <h2 style="margin-bottom:18px">Speaking · Part 2</h2>
+    <div style="display:grid;gap:14px">
+      <div><button class="btn p" id="sp-copy" style="${big}">1 · Copy prompt</button><p class="note" style="margin:6px 2px 0">Paste it into a new Claude chat and send. Claude only replies “Ready.”</p></div>
+      <div><button class="btn m" id="sp-reveal" style="${big}">2 · Reveal topic</button><p class="note" style="margin:6px 2px 0">One minute to prepare, then three beeps. Dictate your talk in the chat and send it.</p></div>
+      <div><a class="btn" href="https://claude.ai/new" target="_blank" rel="noopener" style="${big}">3 · Open a new Claude chat</a><p class="note" style="margin:6px 2px 0">For a computer without the Claude app.</p></div>
+    </div></div>`;
+  $('#sp-copy').onclick=()=>{let st=spCard(false);if(st.copied&&st.revealed)st=spCard(true);st.copied=true;LS.set('spState',st);
+    copy(part2Prompt(S.cards.find(c=>c.n===st.n)),'Prompt copied — paste it into a new Claude chat and send')};
+  $('#sp-reveal').onclick=()=>{let st=spCard(false);if(st.revealed&&!st.copied)st=spCard(true);
+    if(!st.copied)toast('Copy the prompt first — it carries this topic',4000);
+    st.revealed=true;LS.set('spState',st);const u=LS.get('spUsed',[]);if(!u.includes(st.n)){u.push(st.n);LS.set('spUsed',u)}
+    revealCard(S.cards.find(c=>c.n===st.n))};
+}
+function revealCard(card){
+  const m=document.createElement('div');m.className='modal';
+  m.innerHTML=`<div style="background:var(--bg);color:var(--ink);max-width:600px"><div class="cue"><h3>${esc(card.title)}</h3><div>You should say:</div><ul>${card.say.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+    <div class="clock"><div><div class="lb" id="rc-lb">Preparation</div><div class="tm" id="rc-t">1:00</div></div></div>
+    <p id="rc-go" style="font-weight:600" hidden>Speak now: dictate your talk in the Claude chat (one to two minutes), then send it.</p>
+    <div class="mbtns"><button class="btn s" data-x>Close</button></div></div>`;
+  document.body.append(m);
+  const end=Date.now()+60000;const iv=setInterval(()=>{const t=$('#rc-t',m);if(!t){clearInterval(iv);return}const left=Math.max(0,Math.ceil((end-Date.now())/1000));
+    t.textContent=left>=60?'1:00':`0:${String(left).padStart(2,'0')}`;
+    if(!left){clearInterval(iv);beep();setTimeout(beep,450);setTimeout(beep,900);$('#rc-lb',m).textContent='Time is up';t.textContent='Speak now';$('#rc-go',m).hidden=false}},250);
+  m.onclick=e=>{if(e.target.closest('[data-x]')){clearInterval(iv);m.remove()}};
+}
+let actx=null;function beep(){try{actx=actx||new AudioContext();const o=actx.createOscillator(),g=actx.createGain();o.frequency.value=880;g.gain.value=.15;o.connect(g).connect(actx.destination);o.start();o.stop(actx.currentTime+.35)}catch{}}
+function startClock(){stopClock();let phase='prep',end=Date.now()+60000;$('#ck-go').hidden=true;$('#ck-stop').hidden=false;$('#ck-lb').textContent='Preparation';beep();
+  SP.timer=setInterval(()=>{let left=Math.max(0,Math.ceil((end-Date.now())/1000));if(!left){beep();if(phase==='prep'){phase='talk';end=Date.now()+120000;$('#ck-lb').textContent='Speak now (1–2 minutes)';left=120}else{stopClock();$('#ck-lb').textContent='Time is up';$('#ck').textContent='0:00';return}}
+   const el=$('#ck');if(el)el.textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`;else stopClock()},250)}
+function stopClock(){clearInterval(SP.timer);SP.timer=null;const g=$('#ck-go'),s=$('#ck-stop');if(g){g.hidden=false;s.hidden=true;$('#ck').textContent='1:00';$('#ck-lb').textContent='Preparation'}}
+
+/* ================= ROUTING + BOOT ================= */
+function view(t){
+  $$('#tabs button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.t===t)));
+  $('#v-packs-wrap').hidden=t!=='packs';$('#v-speaking').hidden=t!=='speaking';
+  if(t==='speaking')renderSpeaking();if(t==='packs'){renderPacks();renderResume();renderHist();renderMock()}
+  const h=t==='packs'?'':'#'+t;if(location.hash!==h)history.replaceState(null,'',h||location.pathname+location.search);
+}
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b)view(b.dataset.t)};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);view(h==='speaking'?'speaking':'packs')});
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-start],[data-rmaudio],[data-delpack],[data-home],#clrhist,[data-hcopy],[data-hmock],[data-addimg],[data-hmark]');if(!b)return;
+  if(b.dataset.hmark!=null){const x=S.history[+b.dataset.hmark];if(x?.marking)showMarking(x.marking,x.title);return}
+  if(b.dataset.hmock!=null){const x=S.history[+b.dataset.hmock];if(x)showMockResults(x,null);return}
+  if(b.dataset.hcopy!=null){const x=S.history[+b.dataset.hcopy];if(!x?.texts)return;if(!S.desc)try{S.desc=await getJSON('data/descriptors.json')}catch{}
+    if(!x.hid){x.hid='h'+x.at;LS.set('history',S.history)}const pk={title:x.title,parts:x.tasks};copy(writingPrompt(pk,wsFrom(pk,Object.fromEntries(x.texts.map((t,i)=>['w'+i,t]))),x.used,x.hid),'Copied — paste it into a new Claude chat');return}
+  if(b.dataset.start!=null){openTest(b.dataset.start)}
+  else if(b.dataset.rmaudio!=null){await idb.del(b.dataset.rmaudio);audioKeys.delete(b.dataset.rmaudio);renderLibrary();renderPacks()}
+  else if(b.dataset.delpack!=null){S.packs=S.packs.filter(p=>p.id!==b.dataset.delpack);idb.delPack(b.dataset.delpack);const sh=LS.get('libsha',{});for(const k in sh)if(k.includes(b.dataset.delpack))delete sh[k];LS.set('libsha',sh);renderLibrary();renderPacks()}
+  else if(b.dataset.addimg!=null){attachImage(b.dataset.addimg)}
+  else if(b.dataset.home!=null){showHome();view('packs')}
+  else if(b.id==='clrhist'){if(!b.dataset.sure){b.dataset.sure='1';b.textContent='Press again to delete all results';return}S.history=[];LS.set('history',[]);renderHist()}
+});
+document.addEventListener('change',async e=>{const i=e.target;if(i.dataset?.audio==null)return;const f=i.files[0];if(!f)return;
+  try{await idb.put(i.dataset.audio,f);audioKeys.add(i.dataset.audio);toast('MP3 attached to this test');renderLibrary();renderPacks()}catch{toast('Could not store the MP3 in this browser')}});
+wireExam();
+
+async function start(d){
+  try{S.catalog=await getJSON('tests/index.json')}catch{S.catalog=[]}
+  try{audioKeys=new Set(await idb.keys()||[])}catch{}
+  try{S.packs=await idb.allPacks()||[]}catch{S.packs=[]}
+  const old=LS.get('packs',null);if(Array.isArray(old)&&old.length){const ids=new Set(S.packs.map(p=>p.id));const add=old.filter(p=>!ids.has(p.id));S.packs.push(...add);await savePacks(add);LS.del('packs')}
+  try{const gl=await getJSON('data/letters.json');const ids=new Set(S.packs.map(p=>p.id));S.packs.push(...gl.filter(x=>!ids.has(x.id)))}catch{}
+  if(S.set.contrast==='auto'&&!LS.get('contrastPicked',false)){S.set.contrast='bw';saveSet()}
+  renderLibrary();
+  {const v=window.__APP_BUILD;const el=$('#appver');if(el&&v)el.textContent='App version '+v.replace(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d).*/,'$3/$2/$1 $4:$5')+(window.__FROM_LIB?' · updates itself from your library':'')}
+  if(LIB().repo)syncLib(true).catch(e=>{LS.set('libMsg',e.message);if(!$('#v-packs-wrap').hidden)renderPacks()});renderHist();renderResume();
+  const h=location.hash.slice(1);view(h==='speaking'?'speaking':'packs');
+  if(d?.session&&!d.session.done)resume(d.session);
+  try{window.claude?.use?.('tts').then(t=>{S.tts=t}).catch(()=>{})}catch{}
+  getJSON('data/descriptors.json').then(x=>{S.desc=S.desc||x}).catch(()=>{})
+}
+const hot=window.claude?.hot;
+try{hot?.snapshot?.(()=>({session:snap()}))}catch{}
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+</body>
+</html>
