@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script>window.__APP_BUILD="20261219-110443";</script>
+<head><script>window.__APP_BUILD="20261219-111619";</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IELTS GT mock tests</title>
@@ -703,7 +703,7 @@ function showResults(d){
   if(pk.module==='writing'){
     const ws=d.ws;
     R.innerHTML=`<div class="top"><b>Writing submitted${d.rec.mid?' · '+esc(d.rec.mid):''}</b><button class="btn s" data-home>Back</button></div>
-     <div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">Now get it marked against the descriptors.</h1><p class="note">Copy the examiner prompt and paste it into a new chat. It carries the task${ws.length>1?'s':''}, your answer${ws.length>1?'s':''}, the word counts and the full official band descriptors, with instructions to mark strictly.</p><div class="acts" style="justify-content:flex-start;margin-top:16px"><button class="btn p" id="cp-w">Copy questions + answers + marking guide</button><button class="btn" id="cp-a">Copy my answers only</button>${MARKBTN()}</div><p class="note" style="margin-top:8px">The chat returns a marking file instead of showing your score. Add it here to see the result.</p></div>
+     <div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">Now get it marked against the descriptors.</h1><p class="note">Copy the examiner prompt and paste it into a new chat. It carries the task${ws.length>1?'s':''}, your answer${ws.length>1?'s':''}, the word counts and the full official band descriptors, with instructions to mark strictly.</p><div class="acts" style="justify-content:flex-start;margin-top:16px"><button class="btn p" id="cp-w">Copy questions + answers + marking guide</button><button class="btn" id="cp-a">Copy my answers only</button>${MARKBTN()}</div><p class="note" style="margin-top:8px">The marking appears in the chat. Claude replies with one box: copy it with the box's copy button, then press <b>Paste marking result</b> to save it in Results.</p></div>
      <div class="b"><small>Words written</small><div class="big">${ws.map(w=>w.n).join(' / ')}</div><small>${ws.length>1?'Task 1 / Task 2 · ':''}time used ${mmss(d.used)}</small></div></div>${wDetail(ws)}`;
     $('#cp-w').onclick=()=>copy(writingPrompt(pk,ws,d.used,d.rec.hid),'Examiner prompt copied — paste it into a new chat');
     $('#cp-a').onclick=()=>copy(ws.map((w,p)=>`TASK ${p+1} (${w.n} words)\n${w.tx}`).join('\n\n'));
@@ -714,13 +714,25 @@ function showResults(d){
   $('#cp-r').onclick=()=>copy(lrCopy(d.sum),'Prompt copied — paste it into a new Claude chat');
 }
 
-/* ---------- marking results returned by Claude as a JSON file ---------- */
-const MARKBTN=(lab='Add marking result (.json)')=>`<label class="btn s" style="display:inline-flex;align-items:center">${lab}<input type="file" accept=".json,application/json" data-markfile hidden></label>`;
+/* ---------- marking results: Claude ends its reply with a RESULT line that is pasted back here ---------- */
+const MARKBTN=(lab='Paste marking result')=>`<button class="btn s" data-markpaste>${lab}</button>`;
+function pasteMarkBox(){const m=document.createElement('div');m.className='modal';
+  m.innerHTML=`<div style="max-width:620px"><h3>Paste the marking result</h3><p class="note">Press the copy button on Claude's box and paste it here. The band and the full marking are saved in Results.</p><textarea id="pm-t" style="width:100%;min-height:160px;font:14px/1.4 monospace;padding:10px;border:1px solid #999;border-radius:8px" placeholder='RESULT: {"type":"ielts-writing-result", …}'></textarea><div class="mbtns"><button class="btn s" data-x>Cancel</button><button class="pri" id="pm-ok">Save result</button></div></div>`;
+  document.body.append(m);setTimeout(()=>$('#pm-t',m).focus(),50);
+  m.onclick=e=>{if(e.target.closest('[data-x]')||e.target===m)m.remove();if(e.target.closest('#pm-ok')){const t=$('#pm-t',m).value;if(importMark(t)!==false)m.remove()}}}
+document.addEventListener('click',e=>{if(e.target.closest('[data-markpaste]'))pasteMarkBox()});
 function importMark(txt){
-  let m;try{m=JSON.parse(String(txt).trim().replace(/^```(json)?\s*|\s*```$/g,''))}catch(e){return toast('That file is not valid JSON')}
+  let m=null;const raw=String(txt||'').trim();
+  const pick=x=>{try{return JSON.parse(x)}catch{return null}};
+  const line=raw.match(/RESULT:\s*(\{[\s\S]*\})/i);
+  if(line){let j=line[1];m=pick(j);while(!m&&j.lastIndexOf('}')>0){j=j.slice(0,j.lastIndexOf('}'));j=j.slice(0,j.lastIndexOf('}')+1);if(!j)break;m=pick(j)}}
+  if(!m)m=pick(raw.replace(/^```(json)?\s*|\s*```$/g,''));
+  if(!m){const b=raw.match(/\{[\s\S]*"type"\s*:\s*"ielts-[\s\S]*\}/);if(b)m=pick(b[0])}
+  if(!m){toast('Could not find the RESULT line — paste Claude\'s whole reply',4000);return false}
   if(m&&m.mock!==undefined&&Array.isArray(m.history)){ // a backup made from the browser console
     if(m.mock&&!MOCK){MOCK=m.mock;LS.set('mock',MOCK)}const have=new Set(S.history.map(h=>h.hid||h.at));m.history.forEach(h=>{if(!have.has(h.hid||h.at))S.history.push(h)});S.history.sort((a,b)=>b.at-a.at);LS.set('history',S.history);toast('Backup restored');renderResume();renderHist();return}
-  if(!m||!/ielts-(writing|speaking)-result/.test(m.type)||typeof m.overall!=='number')return toast('This is not a marking result file');
+  if(!m||!/ielts-(writing|speaking)-result/.test(m.type)||typeof m.overall!=='number'){toast('That is not a marking result',4000);return false}
+  const fb=raw.replace(/^```\w*\s*|\s*```$/g,'').replace(/^.*RESULT:.*\n?/im,'').replace(/^\(first line[^\n]*\n?/im,'').trim();if(fb&&!m.criteria?.some(c=>c.evidence))m.feedback=fb.slice(0,20000);
   const kind=m.type.includes('writing')?'writing':'speaking';
   let h=S.history.find(x=>x.hid===m.ref||x.id===m.ref);
   if(h&&h.module==='mock'){if(kind==='writing'){h.w=m.overall;h.wMark=m}else{h.s=m.overall;h.sMark=m}}
@@ -730,17 +742,18 @@ function importMark(txt){
   if(h.module==='mock')showMockResults(h,null);else showMarking(m,h.title);
 }
 function markHTML(m){
-  const crit=cs=>`<div class="scroll"><table class="qt"><thead><tr><th>Criterion</th><th>Band</th><th>Evidence</th><th>What you showed</th><th>Missing for the next band</th></tr></thead><tbody>${(cs||[]).map(c=>`<tr><td><b>${esc(c.name)}</b></td><td><b>${c.band==null?'–':esc(c.band)}</b></td><td>${esc(c.evidence)}</td><td>${esc(c.met)}</td><td>${esc(c.missing)}</td></tr>`).join('')}</tbody></table></div>`;
+  const crit=cs=>!(cs&&cs.length)?'':cs.every(c=>!c.evidence&&!c.met&&!c.missing)?`<div class="bars">${cs.map(c=>`<div class="bar"><span>${esc(c.name)}</span><b>${c.band==null?'not assessed':esc(c.band)}</b></div>`).join('')}</div>`:`<div class="scroll"><table class="qt"><thead><tr><th>Criterion</th><th>Band</th><th>Evidence</th><th>What you showed</th><th>Missing for the next band</th></tr></thead><tbody>${(cs||[]).map(c=>`<tr><td><b>${esc(c.name)}</b></td><td><b>${c.band==null?'–':esc(c.band)}</b></td><td>${esc(c.evidence)}</td><td>${esc(c.met)}</td><td>${esc(c.missing)}</td></tr>`).join('')}</tbody></table></div>`;
   const corr=cs=>cs?.length?`<h3 style="font-size:20px;margin:18px 0 8px">Corrections</h3><ul style="padding-left:20px">${cs.map(c=>`<li style="margin:6px 0"><b>${esc(c.corrected)}</b>${c.why?` — ${esc(c.why)}`:''}${c.original?`<br><span class="note">You wrote: ${esc(c.original)}</span>`:''}</li>`).join('')}</ul>`:'';
   let h='';
   if(m.tasks)h+=m.tasks.map(t=>`<div class="sec"><h2>Task ${esc(t.task)} · band ${esc(t.band)}${t.words?` · ${esc(t.words)} words`:''}</h2>${crit(t.criteria)}${corr(t.corrections)}${t.rewrite?`<h3 style="font-size:20px;margin:18px 0 8px">Band 8+ rewrite of your weakest paragraph</h3><div class="wbox">${esc(t.rewrite)}</div>`:''}</div>`).join('');
   else h+=`<div class="sec"><h2>Criteria</h2>${m.pronunciationAssessed===false?'<p class="note">Pronunciation was not assessed (the examiner only had text).</p>':''}${crit(m.criteria)}${corr(m.corrections)}${m.models?.length?`<h3 style="font-size:20px;margin:18px 0 8px">Band 8+ model answers</h3>${m.models.map(x=>`<p><b>${esc(x.question)}</b></p><div class="wbox">${esc(x.answer)}</div>`).join('')}`:''}</div>`;
+  if(m.feedback)h+=`<div class="sec"><h2>Full marking</h2><div class="wbox" style="white-space:pre-wrap">${esc(m.feedback)}</div></div>`;
   if(m.calculation)h+=`<p class="note">${esc(m.calculation)}</p>`;
   if(m.priorities?.length)h+=`<div class="sec"><h2>Three things to work on</h2><ol>${m.priorities.map(x=>`<li style="margin:6px 0">${esc(x)}</li>`).join('')}</ol></div>`;
   return h;
 }
 function showMarking(m,title){const R=$('#results');R.hidden=false;$('#home').hidden=true;scrollTo(0,0);
-  R.innerHTML=`<div class="top"><b>${esc(title||'Marking')}</b><button class="btn s" data-home>Back</button></div><div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">${m.type.includes('writing')?'Writing':'Speaking'} marked against the descriptors.</h1><p class="note">From the marking file Claude produced.</p></div><div class="b"><small>Band</small><div class="big">${esc(bandStr(m.overall))}</div></div></div>${markHTML(m)}`}
+  R.innerHTML=`<div class="top"><b>${esc(title||'Marking')}</b><button class="btn s" data-home>Back</button></div><div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">${m.type.includes('writing')?'Writing':'Speaking'} marked against the descriptors.</h1><p class="note">From Claude's marking. The full feedback is in that chat.</p></div><div class="b"><small>Band</small><div class="big">${esc(bandStr(m.overall))}</div></div></div>${markHTML(m)}`}
 document.addEventListener('change',async e=>{const i=e.target;if(i.dataset?.markfile==null)return;const f=i.files[0];if(f)importMark(await f.text());i.value=''});
 
 /* ---------- full mock exam: Listening → Reading → Writing with no break, like the computer-delivered test ---------- */
@@ -777,7 +790,7 @@ function showMockResults(rec,out){
   R.innerHTML=`<div class="top"><b>Full mock exam · ${rec.mid?esc(rec.mid)+' · ':''}${fmtDate(rec.at)}</b><button class="btn s" data-home>Back</button></div>
    <div class="rhead"><div class="a"><h1 style="font-size:clamp(30px,4.5vw,48px)">${ov!=null?'Your overall band':(()=>{const d=[rec.l!=null&&'Listening',rec.r!=null&&'Reading'].filter(Boolean);return d.length?d.join(' and ')+(d.length>1?' are':' is')+' marked.':'Your mock exam'})()}</h1><p class="note">${esc(rec.parts.join(' · '))}</p><p class="note">Writing and Speaking need an examiner: copy the prompts below into new Claude chats, then type the bands they give you here. The overall band is the mean of the four, rounded the official way (.25 up to .5, .75 up to the next band).</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:14px">${cell('l','Listening',rec.l)}${cell('r','Reading',rec.r)}${cell('w','Writing',rec.w,true)}${cell('s','Speaking',rec.s,true)}</div>
-    <div class="acts" style="justify-content:flex-start;margin-top:14px">${rec.wTexts?'<button class="btn p" id="mk-cw">Copy writing for AI marking</button>':''}<button class="btn" id="mk-cs">Copy a full speaking test prompt</button>${MARKBTN()}</div><p class="note" style="margin-top:8px">The chats return marking files instead of showing your scores. Add each file here: the Writing and Speaking bands fill in by themselves.</p>${rec.wMark?'<button class="btn s" id="mk-vw" style="margin-top:8px">View writing marking</button> ':''}${rec.sMark?'<button class="btn s" id="mk-vs" style="margin-top:8px">View speaking marking</button>':''}</div>
+    <div class="acts" style="justify-content:flex-start;margin-top:14px">${rec.wTexts?'<button class="btn p" id="mk-cw">Copy writing for AI marking</button>':''}<button class="btn" id="mk-cs">Copy a full speaking test prompt</button>${MARKBTN()}</div><p class="note" style="margin-top:8px">Claude replies with one box in each chat: copy it with the box's copy button and press Paste marking result — the Writing and Speaking bands fill in by themselves.</p>${rec.wMark?'<button class="btn s" id="mk-vw" style="margin-top:8px">View writing marking</button> ':''}${rec.sMark?'<button class="btn s" id="mk-vs" style="margin-top:8px">View speaking marking</button>':''}</div>
     <div class="b"><small>Overall band</small><div class="big" id="mk-ov">${ov!=null?bandStr(ov):'–'}</div><small id="mk-ovs">${ov!=null?'from all four modules':'add Writing and Speaking'}</small></div></div>
    ${L?`<div class="sec"><h2>Listening: ${L.raw}/${L.total} · band ${bandStr(L.band)}</h2><p class="note">${bandNote(L)}</p><div class="acts" style="justify-content:flex-start"><button class="btn s" id="mk-cl">Copy listening mistakes for a chat review</button></div>${lrDetail(L)}</div>`:''}
    ${Rd?`<div class="sec"><h2>Reading: ${Rd.raw}/${Rd.total} · band ${bandStr(Rd.band)}</h2><p class="note">${bandNote(Rd)}</p><div class="acts" style="justify-content:flex-start"><button class="btn s" id="mk-cr">Copy reading mistakes for a chat review</button></div>${lrDetail(Rd)}</div>`:''}
@@ -1175,27 +1188,16 @@ MARKING RULES (apply all of them)
 6. Overall Speaking band = the mean of the criterion bands, rounded DOWN to the nearest half band (6.25 → 6.0, 6.75 → 6.5). Use this conservative rounding.
 7. Quote my own words as evidence for every judgement.
 
-OUTPUT (after the test — do not show the result in the chat)
-- Do not write the bands, the overall score or any feedback in the chat. Create a downloadable file named "speaking-result-${ref}.json" and give me only that file, with the single line "Your marking file is ready — add it in the app."
-- If you cannot create files in this chat, output only the JSON in one code block with no other text.
-- The file must be valid JSON in exactly this shape:
-{
-  "type": "ielts-speaking-result",
-  "ref": "${ref}",
-  "overall": 0,
-  "pronunciationAssessed": false,
-  "criteria": [
-    {"name": "Fluency and coherence", "band": 0, "evidence": "quotes from my answers", "met": "descriptor features I showed", "missing": "features of the next band up that I did not show"},
-    {"name": "Lexical resource", "band": 0, "evidence": "", "met": "", "missing": ""},
-    {"name": "Grammatical range and accuracy", "band": 0, "evidence": "", "met": "", "missing": ""},
-    {"name": "Pronunciation", "band": null, "evidence": "", "met": "", "missing": ""}
-  ],
-  "calculation": "how the overall band was worked out",
-  "corrections": [{"original": "short quote of what I said", "corrected": "the correct version", "why": "short reason"}],
-  "models": [{"question": "one of my two weakest questions", "answer": "a band-8+ model answer in natural spoken English"}],
-  "priorities": ["the three changes that would raise my score most, in order of impact"]
-}
-- "band" is a whole number 0–9 (Pronunciation null when it was not assessed). "overall" uses the rounding rule above. List every grammar and vocabulary error in "corrections".
+OUTPUT (after the test)
+Reply with ONE code block only (start it with \`\`\`text and end it with \`\`\`) and write nothing outside it, so I can copy it with the copy button and paste it into my practice app.
+Inside the code block, in this order:
+RESULT: {"type":"ielts-speaking-result","ref":"${ref}","overall":0,"criteria":[{"name":"Fluency and coherence","band":0},{"name":"Lexical resource","band":0},{"name":"Grammatical range and accuracy","band":0},{"name":"Pronunciation","band":null}]}
+(first line, exactly like this with the 0s replaced by the bands; Pronunciation stays null when it was not assessed)
+1. Overall Speaking band and the band for each criterion, with how the overall was worked out.
+2. For each criterion: what I showed that matches the band, quoted evidence, and what is missing for the next band up.
+3. Corrections: every grammar and vocabulary error as "what I said → correct version (why)".
+4. Band 8+ model answers for my two weakest questions.
+5. The three changes that would raise my score most, in order of impact.
 
 OFFICIAL IELTS SPEAKING BAND DESCRIPTORS (public version)
 Notes: (i) A candidate must fully fit the positive features of the descriptor at a particular level. (ii) A candidate will be rated on their average performance across all parts of the test.
@@ -1219,28 +1221,16 @@ MARKING RULES (apply all of them)
 6. Each task's band = mean of its four criteria, rounded DOWN to the nearest half band. Task 2 carries more weight than Task 1: Writing band = (Task 1 + 2 × Task 2) ÷ 3, rounded DOWN to the nearest half band. Use this conservative rounding.
 7. Quote my own words as evidence for every judgement.
 
-OUTPUT (do not show the result in the chat)
-- Do not write the bands, the overall score or any feedback in the chat. Create a downloadable file named "writing-result-${ref}.json" and give me only that file, with the single line "Your marking file is ready — add it in the app."
-- If you cannot create files in this chat, output only the JSON in one code block with no other text.
-- The file must be valid JSON in exactly this shape (one entry in "tasks" per task I wrote):
-{
-  "type": "ielts-writing-result",
-  "ref": "${ref}",
-  "overall": 0,
-  "calculation": "how the task bands and the overall band were worked out",
-  "tasks": [
-    {"task": 1, "band": 0, "words": 0,
-     "criteria": [
-       {"name": "Task Achievement", "band": 0, "evidence": "quotes from my answer", "met": "descriptor features met", "missing": "features of the next band up that are missing"},
-       {"name": "Coherence and Cohesion", "band": 0, "evidence": "", "met": "", "missing": ""},
-       {"name": "Lexical Resource", "band": 0, "evidence": "", "met": "", "missing": ""},
-       {"name": "Grammatical Range and Accuracy", "band": 0, "evidence": "", "met": "", "missing": ""}],
-     "corrections": [{"original": "short quote", "corrected": "the correct version", "why": "short reason"}],
-     "rewrite": "a band-8+ rewrite of my weakest paragraph"}
-  ],
-  "priorities": ["the three changes that would raise my score most, in order of impact"]
-}
-- Task 2 uses "Task Response" instead of "Task Achievement". Criterion bands are whole numbers 0–9. "overall" follows the rounding and weighting rules above (Task 1 only: overall = the Task 1 band). List every grammar, vocabulary, spelling and punctuation error in "corrections".
+OUTPUT
+Reply with ONE code block only (start it with \`\`\`text and end it with \`\`\`) and write nothing outside it, so I can copy it with the copy button and paste it into my practice app.
+Inside the code block, in this order:
+RESULT: {"type":"ielts-writing-result","ref":"${ref}","overall":0,"tasks":[${ws.map((w,i)=>`{"task":${i+1},"band":0}`).join(',')}]}
+(first line, exactly like this with the 0s replaced by the bands; Task 1 only: overall = the Task 1 band)
+1. Writing band, each task's band and each criterion's band, with how they were worked out (word counts included).
+2. For each task and criterion: what I did that matches the band, quoted evidence, and what is missing for the next band up.
+3. Corrections: every grammar, vocabulary, spelling and punctuation error as "what I wrote → correct version (why)".
+4. A band 8+ rewrite of my weakest paragraph in each task.
+5. The three changes that would raise my score most, in order of impact.
 
 === TASK 1 PROMPT ===
 ${ws[0].pt.task}
@@ -1284,7 +1274,7 @@ RIGHT NOW: reply with the single word "Ready." and nothing else. Do not mention 
 WHAT HAPPENS NEXT
 - My practice app shows me the topic card below and gives me one minute to prepare.
 - My next message will be my talk (one to two minutes), spoken with dictation, so it arrives as text.
-- When it arrives, mark it as described under MARKING and OUTPUT. Do not ask me anything first.
+- When it arrives, mark it as described under MARKING and reply exactly as described under OUTPUT. Do not ask me anything first.
 
 TOPIC CARD (I can see it in my app)
 ${card.title}
@@ -1300,7 +1290,12 @@ MARKING
 6. Estimated Part 2 band = the mean of the three criterion bands, rounded DOWN to the nearest half band (6.25 → 6.0, 6.75 → 6.5).
 7. Quote my own words as evidence for every judgement.
 
-OUTPUT (in the chat, in this order)
+OUTPUT (after my talk)
+Reply with ONE code block only (start it with \`\`\`text and end it with \`\`\`) and write nothing outside it, so I can copy it with the copy button and paste it into my practice app.
+Inside the code block, in this order:
+RESULT: {"type":"ielts-speaking-result","ref":"speaking-p2-${Date.now()}","overall":0,"criteria":[{"name":"Fluency and coherence","band":0},{"name":"Lexical resource","band":0},{"name":"Grammatical range and accuracy","band":0},{"name":"Pronunciation","band":null}]}
+(first line, exactly like this with the 0s replaced by the bands; "overall" is the estimated Part 2 band)
+Topic: ${card.title}
 1. Estimated band: the overall figure and the three criterion bands.
 2. For each criterion: what I did that matches the band, quoted evidence, and what is missing for the next band up.
 3. Corrections: every grammar and vocabulary error as "what I said → correct version (why)".
