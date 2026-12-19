@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script>window.__APP_BUILD="20261218-102943";</script>
+<head><script>window.__APP_BUILD="20261219-110443";</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IELTS GT mock tests</title>
@@ -945,6 +945,9 @@ async function writingPieces(){
   return{t1,t2};
 }
 const numOf=id=>{const m=String(id).match(/(\d+)(?:#\d)?$/);return m?+m[1]:1e9};
+const ARCH={listening:200,reading:118}; // tests numbered below these are archived: hidden from the lists and the mock
+const isArch=(mod,n)=>!!ARCH[mod]&&n<ARCH[mod];
+const archId=id=>{const m=String(id).match(/^ppo-(listening|reading)-(\d+)$/);return !!m&&isArch(m[1],+m[2])};
 const realOnly=list=>{const r=list.filter(m=>!m.builtin&&!String(m.id).startsWith('sample-'));return (r.length?r:list).slice().sort((x,y)=>numOf(x.id)-numOf(y.id)||String(x.id).localeCompare(String(y.id)))};
 function nextOf(items){if(!items.length)return null;
   let k=-1;for(const h of S.history){const ids=[h.id,...(h.ids||[])];const i=items.findIndex(x=>ids.includes(x.id));if(i>=0){k=i;break}}
@@ -953,7 +956,7 @@ function nextOf(items){if(!items.length)return null;
 async function mockLists(){
   if(!S.t2)try{S.t2=await getJSON('data/task2.json')}catch{S.t2=[]}
   const all=libItems();const{t1,t2}=await writingPieces();
-  return{L:realOnly(all.filter(m=>m.module==='listening')),R:realOnly(all.filter(m=>m.module==='reading')),W1:realOnly(t1.map(x=>({...x}))),W2:realOnly(t2)}}
+  return{L:realOnly(all.filter(m=>m.module==='listening'&&!archId(m.id))),R:realOnly(all.filter(m=>m.module==='reading'&&!archId(m.id))),W1:realOnly(t1.map(x=>({...x}))),W2:realOnly(t2)}}
 async function renderMock(){
   const box=$('#mock');if(!box)return;
   const keep={};['L','R','W1','W2'].forEach(k=>{const el=$('#mk-'+k);if(el)keep[k]=el.value});
@@ -1092,17 +1095,18 @@ const BK={mod:'listening',filter:'all'};
 function bankStatus(mod,n){const id=bankId(mod,n);const last=lastOf(id);const added=!!packOf(id);return{id,last,added}}
 function renderPacks(){
   const B=BANK[BK.mod];const open=LS.get('libOpen',false);
-  const counts=Object.fromEntries(Object.keys(BANK).map(k=>{let a=0,t=0;for(let n=1;n<=BANK[k].count;n++){const st=bankStatus(k,n);if(st.added)a++;if(st.last)t++}return[k,{a,t}]}));
-  const ns=[...Array(B.count)].map((_,i)=>i+1).filter(n=>{const st=bankStatus(BK.mod,n);return BK.filter==='all'||(BK.filter==='todo'&&!st.last)||(BK.filter==='taken'&&st.last)});
+  const counts=Object.fromEntries(Object.keys(BANK).map(k=>{let a=0,t=0,n0=0,ar=0;for(let n=1;n<=BANK[k].count;n++){if(isArch(k,n)){ar++;continue}n0++;const st=bankStatus(k,n);if(st.added)a++;if(st.last)t++}return[k,{a,t,n:n0,ar}]}));
+  if(BK.filter==='arch'&&!counts[BK.mod].ar)BK.filter='all';
+  const ns=[...Array(B.count)].map((_,i)=>i+1).filter(n=>{if(BK.filter==='arch')return isArch(BK.mod,n);if(isArch(BK.mod,n))return false;const st=bankStatus(BK.mod,n);return BK.filter==='all'||(BK.filter==='todo'&&!st.last)||(BK.filter==='taken'&&st.last)});
   const row=n=>{const st=bankStatus(BK.mod,n);
     const info=st.last?`taken ${fmtDate(st.last.at)}${st.last.band!=null?' · band '+bandStr(st.last.band):''}`:st.added?'not taken yet':'not in the library yet';
-    return `<div class="row"><div><div class="t">${st.last?'✓ ':''}${esc(B.name(n))}</div><div class="m">${info}</div></div><div class="acts">${st.added?`<button class="btn s" data-usemock="${esc(st.id)}">Use in mock</button><button class="btn p" data-start="${esc(st.id)}">Start</button>`:''}</div></div>`};
+    return `<div class="row"><div><div class="t">${st.last?'✓ ':''}${esc(B.name(n))}</div><div class="m">${info}</div></div><div class="acts">${st.added?`${isArch(BK.mod,n)?'':`<button class="btn s" data-usemock="${esc(st.id)}">Use in mock</button>`}<button class="btn p" data-start="${esc(st.id)}">Start</button>`:''}</div></div>`};
   const ad=LS.get('audioDir','');
-  $('#v-packs').innerHTML=`<div class="sec"><button class="libbar" id="lib-tg" aria-expanded="${open}"><span>${open?'Hide library':'Show library'}</span><span class="note">Listening ${counts.listening.t}/${BANK.listening.count} · Reading ${counts.reading.t}/${BANK.reading.count} · Letters ${counts.writing.t}/${BANK.writing.count} taken</span><span aria-hidden="true">${open?'▴':'▾'}</span></button>
+  $('#v-packs').innerHTML=`<div class="sec"><button class="libbar" id="lib-tg" aria-expanded="${open}"><span>${open?'Hide library':'Show library'}</span><span class="note">Listening ${counts.listening.t}/${counts.listening.n} · Reading ${counts.reading.t}/${counts.reading.n} · Letters ${counts.writing.t}/${counts.writing.n} taken</span><span aria-hidden="true">${open?'▴':'▾'}</span></button>
    ${open?`<div style="margin-top:12px">
-   <div class="tabs" id="bk-mod">${Object.entries(BANK).map(([k,v])=>`<button data-bkmod="${k}" aria-current="${BK.mod===k}">${v.label} · ${counts[k].t}/${v.count} taken</button>`).join('')}</div>
+   <div class="tabs" id="bk-mod">${Object.entries(BANK).map(([k,v])=>`<button data-bkmod="${k}" aria-current="${BK.mod===k}">${v.label} · ${counts[k].t}/${counts[k].n} taken</button>`).join('')}</div>
    ${BK.mod==='listening'?`<div class="acts" style="justify-content:flex-start;margin:12px 0 0;align-items:center"><span class="note">Audio folder</span><input class="search" id="ad-dir" style="margin:0;max-width:300px" placeholder="E:\\IELTS Audio" value="${esc(ad)}" spellcheck="false" autocomplete="off"><button class="btn s" id="ad-save">Save</button><button class="btn s" id="ad-test">Check</button><span id="ad-msg" class="note">${ad?'':'Type the folder that holds 1_we.mp3, 2_we.mp3 …'}</span></div>`:''}
-   <div class="seg" style="margin:12px 0">${[['all','All'],['todo','Not taken'],['taken','Taken']].map(([k,t])=>`<label><input type="radio" name="bkf" value="${k}" ${BK.filter===k?'checked':''}>${t}</label>`).join('')}</div>
+   <div class="seg" style="margin:12px 0">${[['all','All'],['todo','Not taken'],['taken','Taken'],...(counts[BK.mod].ar?[['arch',`Archived (${counts[BK.mod].ar})`]]:[])].map(([k,t])=>`<label><input type="radio" name="bkf" value="${k}" ${BK.filter===k?'checked':''}>${t}</label>`).join('')}</div>
    <div id="bk-list">${ns.map(row).join('')||'<p class="note">Nothing here.</p>'}</div>
    <p class="note" style="margin-top:10px">${esc(LS.get('libMsg',''))} <button class="btn s" id="lb-sync2" style="min-height:30px">Sync now</button></p></div>`:''}</div>`;
   const V=$('#v-packs');
